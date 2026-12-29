@@ -77,3 +77,6 @@ Figure 25 | 95% CI relative widths before and after the provenance correction: n
 
 **fig26_global_timeseries**
 Figure 26 | Reporting-country renewable capacity CI time series (2000–2022 observed + 2030 historical-growth bootstrap) vs the COP28 target. Source: this study.
+
+**fig27_public_flows**  
+Figure 27 | Public investment flows to renewables, 2000-2024. (a) Annual commitments in constant 2023 MUSD; (b) technology mix; (c) country concentration (top-5 share 54%, HHI 0.082). Source: IRENA PXWeb API PUBFIN_2026_H2; this study.

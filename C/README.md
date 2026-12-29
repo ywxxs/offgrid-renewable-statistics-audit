@@ -24,6 +24,7 @@ python -m pytest tests/ -q   # 106 tests + 18 status checks
 | `docs/METHOD.md` | Methods: data contract, Weibull scenarios, forecasting discipline, ELCC-like simulation, storage MILP |
 | `docs/RESULTS.md` · `docs/EVIDENCE_CHAIN.md` | Auto-generated results and the claim-to-table evidence chain |
 | `docs/WORKLOG.md` | Tuning decisions, hard findings and mid-course corrections |
+| `docs/conceptual-ladder.md` · `docs/meta_science_revision.md` · `docs/offgrid-penumbra.md` | Conceptual framing, revision meta-science and missingness analyses shared with package A |
 | `figures/` + `figures/_CAPTIONS.json` | Analysis figures with machine-readable captions |
 | `tables/` | Result tables — every number in the paper comes from here |
 | `data/` | Upstream panel (hash-verified), VIIRS provenance, resource caches |

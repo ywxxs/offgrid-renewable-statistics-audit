@@ -1,57 +1,57 @@
 {
-  "module": "22_public_flows",
-  "source": "IRENA PXWeb API PUBFIN_2026_H2 (162 countries/areas + 10 excluded aggregates, 2000-2024, 2023 MUSD)",
-  "scope_boundary": "Public flows are reported by technology but NOT by grid connection; 'off-grid share of public finance' is not identifiable in public data. This module estimates ecological associations, not off-grid finance shares.",
-  "coverage": {
-    "n_countries": 162,
-    "n_aggregates_excluded": 10,
-    "aggregate_musd_excluded_2022": 4540.5,
-    "years": [
-      2000,
-      2024
-    ]
+ "module": "22_public_flows",
+ "source": "IRENA PXWeb API PUBFIN_2026_H2 (162 countries/areas + 10 excluded aggregates, 2000-2024, 2023 MUSD)",
+ "scope_boundary": "Public flows are reported by technology but NOT by grid connection; 'off-grid share of public finance' is not identifiable in public data. This module estimates ecological associations, not off-grid finance shares.",
+ "coverage": {
+  "n_countries": 162,
+  "n_aggregates_excluded": 10,
+  "aggregate_musd_excluded_2022": 4540.5,
+  "years": [
+   2000,
+   2024
+  ]
+ },
+ "concentration_2022": {
+  "total_musd": 27028.4,
+  "renewable_musd": 20262.5,
+  "top5_share": 0.5371,
+  "hhi": 0.0821,
+  "top5_countries": [
+   "SAU",
+   "BRA",
+   "ARE",
+   "IND",
+   "EGY"
+  ]
+ },
+ "panel_fixed_effects": [
+  {
+   "depvar": "off-grid gross stock",
+   "coef_ln_finance_mw_per_musd": -0.1897,
+   "p_value": 0.8853244389801983,
+   "n_obs": 3013,
+   "n_countries": 131,
+   "r2_within": 0.7235,
+   "verdict": "not significant (p≥0.05)"
   },
-  "concentration_2022": {
-    "total_musd": 27028.4,
-    "renewable_musd": 20262.5,
-    "top5_share": 0.5371,
-    "hhi": 0.0821,
-    "top5_countries": [
-      "SAU",
-      "BRA",
-      "ARE",
-      "IND",
-      "EGY"
-    ]
+  {
+   "depvar": "off-grid gross additions",
+   "coef_ln_finance_mw_per_musd": 0.3492,
+   "p_value": 0.3854617517876079,
+   "n_obs": 2882,
+   "n_countries": 131,
+   "r2_within": 0.2151,
+   "verdict": "not significant (p≥0.05)"
   },
-  "panel_fixed_effects": [
-    {
-      "depvar": "off-grid gross stock",
-      "coef_ln_finance_mw_per_musd": -0.1897,
-      "p_value": 0.8853244389801983,
-      "n_obs": 3013,
-      "n_countries": 131,
-      "r2_within": 0.7235,
-      "verdict": "not significant (p≥0.05)"
-    },
-    {
-      "depvar": "off-grid gross additions",
-      "coef_ln_finance_mw_per_musd": 0.3492,
-      "p_value": 0.3854617517876079,
-      "n_obs": 2882,
-      "n_countries": 131,
-      "r2_within": 0.2151,
-      "verdict": "not significant (p≥0.05)"
-    },
-    {
-      "depvar": "total renewable gross additions (on-grid+off-grid)",
-      "coef_ln_finance_mw_per_musd": -73.8946,
-      "p_value": 0.08754042204571524,
-      "n_obs": 3525,
-      "n_countries": 161,
-      "r2_within": 0.8173,
-      "verdict": "not significant (p≥0.05)"
-    }
-  ],
-  "interpretation": "Public finance is a new dimension for this project. The FE panel estimates whether public money follows off-grid deployment within countries over time, net of common year shocks. Results are associational: finance is not randomized and the off-grid split of finance is unobserved."
+  {
+   "depvar": "total renewable gross additions (on-grid+off-grid)",
+   "coef_ln_finance_mw_per_musd": -73.8946,
+   "p_value": 0.08754042204571524,
+   "n_obs": 3525,
+   "n_countries": 161,
+   "r2_within": 0.8173,
+   "verdict": "not significant (p≥0.05)"
+  }
+ ],
+ "interpretation": "Public finance is a new dimension for this project. The FE panel estimates whether public money follows off-grid deployment within countries over time, net of common year shocks. Results are associational: finance is not randomized and the off-grid split of finance is unobserved."
 }

@@ -36,7 +36,7 @@ Each manuscript is independently readable and cross-cites the other three.
 
 | Path | Contents |
 |------|----------|
-| `paper/` | Umbrella manuscript, executive summary, 14 figures (PNG + PDF), figure script |
+| `paper/` | Umbrella manuscript, executive summary, 14 publication figures (PNG; 12 also as PDF), figure script |
 | `A/` | **OffGrid-SDG7** — measurement base: panel, validation, DQI, revision meta-science, provenance fusion, ranking uncertainty, PXWeb reconciliation, public flows, beneficiaries (54 tests) |
 | `B/` | **RePipeline** — global renewable generation/capacity reconstruction with the claim register (55 tests) |
 | `C/` | **OffGrid-AI** — functioning capacity, forecasting, reliable capacity, storage, technology sensitivity, VIIRS checks (106 tests + 18 status checks) |
@@ -47,9 +47,10 @@ Dependency chain: `RePipeline → OffGrid-SDG7 → OffGrid-AI`. A produces the s
 ## Reproducing
 
 ```bash
-cd A && python run_all.py && python -m pytest tests/ -q   # 54 tests
-cd C && python run_all.py && python -m pytest tests/ -q   # 106 tests
-python paper/make_paper_figures.py                        # 14 figures
+(cd A && python run_all.py && python -m pytest tests/ -q)   # 54 tests
+(cd B && python -m pytest tests/ -q)                        # 55 tests, standalone
+(cd C && python run_all.py && python -m pytest tests/ -q)   # 106 tests
+python paper/make_paper_figures.py                          # 14 figures
 ```
 
 First runs download the PXWeb 2026 H2 snapshot (~6 MB), World Bank SPI and VIIRS composites (~1.5 GB, not version-controlled); all hashes are recorded in `A/data/raw/_SOURCES.json` and `C/data/raw/viirs_sources.json`. `A/data/external/owid-datasets.tar.gz` ships with the repository as a fixed, SHA-verified archive. B runs standalone (`python -m pytest tests/ -q`, 55 tests).

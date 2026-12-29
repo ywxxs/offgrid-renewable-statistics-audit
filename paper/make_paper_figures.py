@@ -9,7 +9,7 @@ labelling wherever possible.
 
 Two further figures in the manuscript are produced directly by the analysis
 modules (same style) and copied into paper/figures/:
-  - fig22_public_flows.png   <- A/src/22_public_flows.py   (paper fig 5)
+  - fig27_public_flows.png   <- A/src/22_public_flows.py   (paper fig 5)
   - fig40_active_pathway.png <- C/src/37_active_pathway.py (paper fig 13)
 
 Run from anywhere:  python paper/make_paper_figures.py

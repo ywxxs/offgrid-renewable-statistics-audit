@@ -235,7 +235,7 @@ Panel regressions with country and year fixed effects give three specifications.
 
 Once country scale and common time shocks are absorbed, no significant association remains between public finance flows and off-grid deployment. A reasonable interpretation is that public finance operates project-by-project, acts with lags and is driven by policy cycles, so its within-country annual fluctuations are not synchronised with installation fluctuations. The finding contrasts with the spurious correlation that can appear in cross-sections — country scale raises finance and installations simultaneously, and the association vanishes once fixed effects absorb scale. It points to the same conclusion as the Section 4.2 finding that revisions are not explained by capacity or income: cross-country differences in statistical production and finance allocation are driven mainly by reporting conventions and project cycles, not by observable economic variables.
 
-![Figure 5. Public investment flows, 2000–2024](figures/fig22_public_flows.png)
+![Figure 5. Public investment flows, 2000–2024](figures/fig27_public_flows.png)
 
 *Figure 5 | IRENA PXWeb official public investment flows (constant 2023 USD, 162 countries/areas).* (a) Annual trend: all technologies and the renewable subset. (b) 2022 technology composition (top 8). (c) 2022 country concentration (top five and the remaining 157 countries). 2022–2023 run at about USD 27.0–27.3 billion per year. Data: S4 (PUBFIN table); computation: `A/src/22_public_flows.py`, tables `public_flows_summary.json` and `public_flows_panel_fe.csv`.
 

@@ -34,7 +34,7 @@ Outputs
 tables/public_flows_country_year.csv   country-year finance panel
 tables/public_flows_panel_fe.csv       fixed-effects regression results
 tables/public_flows_summary.json       summary
-figures/fig22_public_flows.png/.svg    trend and association figure
+figures/fig27_public_flows.png/.svg    trend and association figure
 """
 from __future__ import annotations
 
@@ -282,6 +282,23 @@ def make_figure(yearly: pd.DataFrame, fin: pd.DataFrame, cy: pd.DataFrame,
     plt.close(fig)
 
 
+def append_caption() -> None:
+    """Register this module's figure in figures/CAPTIONS.md (idempotent).
+
+    11_visualize writes captions fig01-18 and 19_figure_refit extends them
+    with fig19-26; this module runs last, so it appends its own entry.
+    """
+    name = "fig27_public_flows"
+    caption = ("Figure 27 | Public investment flows to renewables, 2000-2024. "
+               "(a) Annual commitments in constant 2023 MUSD; (b) technology "
+               "mix; (c) country concentration (top-5 share 54%, HHI 0.082). "
+               "Source: IRENA PXWeb API PUBFIN_2026_H2; this study.")
+    path = cm.FIGURES / "CAPTIONS.md"
+    text = path.read_text(encoding="utf-8") if path.exists() else ""
+    keep = text.split(f"\n**{name}**")[0].rstrip()
+    path.write_text(keep + f"\n\n**{name}**  \n{caption}\n", encoding="utf-8")
+
+
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 22_public_flows — SDG 7.a.1 public finance flows and off-grid deployment")
@@ -311,7 +328,8 @@ def main() -> int:
     print("  [4/4] Outputs")
     cy.to_csv(cm.TABLES / "public_flows_country_year.csv", index=False)
     make_figure(tc["yearly"], fin, cy, s,
-                str(cm.FIGURES / "fig22_public_flows"))
+                str(cm.FIGURES / "fig27_public_flows"))
+    append_caption()
 
     summary = {
         "module": "22_public_flows",

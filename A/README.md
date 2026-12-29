@@ -23,7 +23,7 @@ python -m pytest tests/ -q   # 54 tests
 | [`PAPER.md`](PAPER.md) | The paper — *Measurement, provenance and revision behaviour in IRENA off-grid renewable electricity statistics* |
 | `docs/METHOD.md` | Methods: panel rules, validation layers, fusion, revision analysis, uncertainty |
 | `docs/*.md` | Revision meta-science, reconciliation report, penumbra analysis, conceptual ladder, worklog |
-| `figures/` + `figures/CAPTIONS.md` | 26 analysis figures with captions |
+| `figures/` + `figures/CAPTIONS.md` | 27 analysis figures with captions |
 | `tables/` | Result tables — every number in the paper comes from here |
 | `data/` | Hash-pinned inputs (`_SOURCES.json`), the authoritative panel and country–year master table |
 
