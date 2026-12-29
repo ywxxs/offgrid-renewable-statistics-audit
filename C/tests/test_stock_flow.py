@@ -13,6 +13,11 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "src"))
 
 sf = importlib.import_module("22_stock_flow")
 
+RAW_XLSX = pathlib.Path(__file__).resolve().parents[1] / "data" / "raw" / "irena_offgrid_extract_2024.xlsx"
+needs_raw = pytest.mark.skipif(
+    not RAW_XLSX.exists(),
+    reason="raw IRENA extract is re-downloadable and not version-controlled")
+
 
 def test_weibull_survival_bounds_and_monotone():
     tau = np.arange(0.0, 40.0, 0.5)
@@ -44,6 +49,7 @@ def test_family_params_complete():
         assert regular[0] > 0 and early[0] > 0
 
 
+@needs_raw
 def test_authority_excludes_children_and_matches_pdf_totals():
     corr, _, mono = sf.build_corrected_panel()
     assert not corr["technology"].str.startswith("Other off-grid solar PV (of which").any()

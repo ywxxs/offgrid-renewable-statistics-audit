@@ -13,6 +13,11 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "src"))
 rb = importlib.import_module("23_scope_rebase")
 asx = importlib.import_module("24_application_sectors")
 
+RAW_XLSX = pathlib.Path(__file__).resolve().parents[1] / "data" / "raw" / "irena_offgrid_extract_2024.xlsx"
+needs_raw = pytest.mark.skipif(
+    not RAW_XLSX.exists(),
+    reason="raw IRENA extract is re-downloadable and not version-controlled")
+
 
 def test_beneficiaries_panel_is_electricity_only():
     ben = rb.build_corrected_beneficiaries()
@@ -32,6 +37,7 @@ def test_rebase_is_audit_only():
     assert s["downstream_audit"]["sprint_2030_central_authoritative_gw"] is not None
 
 
+@needs_raw
 def test_sector_map_covers_all_application_children():
     raw = pd.read_excel(rb.RAW, sheet_name="data")
     cap = raw[(raw["DataType"] == "ELECCAP") & (raw["Unit"] == "MW")]

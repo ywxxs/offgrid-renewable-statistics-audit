@@ -30,7 +30,19 @@ def test_bundled_owid_archive_is_verified_and_extractable():
     archive = ROOT / "data" / "external" / "owid-datasets.tar.gz"
     extracted = ROOT / "data" / "external" / "owid-extract" / "owid-datasets-master" / "datasets"
     assert archive.exists() and archive.stat().st_size > 1_000_000
-    assert extracted.exists()
+    if extracted.exists():
+        assert any(extracted.iterdir())
+    else:
+        # The extracted tree is regenerable; on a fresh checkout, verify the
+        # archive is extractable into a scratch directory instead.
+        import tarfile
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as td:
+            with tarfile.open(archive, "r:gz") as tf:
+                tf.extractall(td)  # noqa: S202 - fixed, SHA-256-verified archive
+            inner = Path(td) / "owid-datasets-master" / "datasets"
+            assert inner.exists() and any(inner.iterdir())
     ledger = json.loads((ROOT / "data" / "raw" / "_SOURCES.json").read_text(encoding="utf-8"))
     record = next(row for row in ledger["sources"]
                   if row["fname"] == "external/owid-datasets.tar.gz")
