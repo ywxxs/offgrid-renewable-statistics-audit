@@ -55,7 +55,10 @@ def scm_weights(donor_pre: np.ndarray, treated_pre: np.ndarray) -> np.ndarray:
     res = minimize(loss, np.ones(n) / n, method="SLSQP",
                    bounds=[(0.0, 1.0)] * n, constraints=cons,
                    options={"maxiter": 800, "ftol": 1e-10})
-    return res.x
+    # Renormalise: SLSQP satisfies the equality constraint only to its
+    # tolerance, which varies across platforms; the simplex contract is exact.
+    w = np.clip(res.x, 0.0, None)
+    return w / w.sum()
 
 
 def run_scm(panel: pd.DataFrame, treated: str, treat_year: int):
