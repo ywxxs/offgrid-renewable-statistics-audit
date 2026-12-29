@@ -231,13 +231,13 @@ websocket-client==1.9.0
 websockets==16.0
 Werkzeug==3.1.8
 winocr==0.0.15
-winrt-runtime==4.1.0
-winrt-Windows.Foundation==4!10.0.28000.2957
-winrt-Windows.Foundation.Collections==4!10.0.28000.2957
-winrt-Windows.Globalization==4!10.0.28000.2957
-winrt-Windows.Graphics.Imaging==4!10.0.28000.2957
-winrt-Windows.Media.Ocr==4!10.0.28000.2957
-winrt-Windows.Storage.Streams==4!10.0.28000.2957
+winrt-runtime==4.1.0; sys_platform == "win32"
+winrt-Windows.Foundation==4!10.0.28000.2957; sys_platform == "win32"
+winrt-Windows.Foundation.Collections==4!10.0.28000.2957; sys_platform == "win32"
+winrt-Windows.Globalization==4!10.0.28000.2957; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging==4!10.0.28000.2957; sys_platform == "win32"
+winrt-Windows.Media.Ocr==4!10.0.28000.2957; sys_platform == "win32"
+winrt-Windows.Storage.Streams==4!10.0.28000.2957; sys_platform == "win32"
 wrapt==1.17.3
 xlrd==1.2.0
 xlsxwriter==3.2.9
