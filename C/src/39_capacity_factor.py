@@ -31,6 +31,7 @@ GENERIC_PARQUET = (cm.ROOT.parent / "A" / "data" / "processed"
 
 
 def main() -> int:
+    """Run the implied capacity-factor stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 39_capacity_factor — off-grid capacity factor (country × technology family)")
     print("=" * 78)

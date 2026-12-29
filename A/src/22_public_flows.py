@@ -79,6 +79,7 @@ AGG_CODES = {"EUE", "XMX", "XDX", "XCS", "XAS", "XLA", "XAA", "XOC",
 
 
 def load_pubfin() -> pd.DataFrame:
+    """Load and type-cast the PXWeb public-finance table, flagging aggregate rows."""
     df = pd.read_csv(PUBFIN_CSV, dtype=str)
     df["value_musd"] = pd.to_numeric(df["value_musd"], errors="coerce")
     df["year_i"] = df["year"].astype(int) + 2000
@@ -116,6 +117,7 @@ def coverage_audit(fin: pd.DataFrame) -> pd.DataFrame:
 
 
 def trends_and_concentration(cy: pd.DataFrame, fin: pd.DataFrame) -> dict:
+    """Compute 2022 totals, top-5 share, HHI and the technology mix."""
     cty = fin[~fin["is_aggregate"]]
     agg_2022 = float(fin[(fin["is_aggregate"]) &
                          (fin["year_i"] == 2022)]["value_musd"].sum())
@@ -300,6 +302,7 @@ def append_caption() -> None:
 
 
 def main() -> int:
+    """Run the public-flows stage (trends, concentration, panel fixed effects, figure, caption)."""
     print("=" * 78)
     print("OffGrid-SDG7 · 22_public_flows — SDG 7.a.1 public finance flows and off-grid deployment")
     print("=" * 78)

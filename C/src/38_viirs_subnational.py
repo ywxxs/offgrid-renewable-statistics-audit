@@ -54,6 +54,7 @@ RASTER_2023 = DATA_RAW / "viirs_2023_raw.tif"
 
 
 def download_admin1(force: bool = False) -> pathlib.Path:
+    """Download (or cache) the Natural Earth admin-1 boundaries."""
     if ADMIN1_RAW.exists() and ADMIN1_RAW.stat().st_size > 1_000_000 and not force:
         log("admin-1 boundary cache hit")
         return ADMIN1_RAW
@@ -99,6 +100,7 @@ def load_admin1() -> gpd.GeoDataFrame:
 
 def zonal(raster_path, units: gpd.GeoDataFrame, year: int) -> pd.DataFrame:
     # aggregate_country_stats expects .iso3 and .country attributes
+    """Zonal statistics of the VIIRS raster over admin-1 units."""
     units = units.assign(country=units["admin1_name"])
     raster = viirs.open_raster(raster_path)
     try:
@@ -109,6 +111,7 @@ def zonal(raster_path, units: gpd.GeoDataFrame, year: int) -> pd.DataFrame:
 
 
 def gini(values: np.ndarray) -> float:
+    """Gini coefficient of a value vector."""
     v = np.asarray(values, dtype=float)
     v = v[np.isfinite(v)]
     if v.sum() <= 0 or len(v) < 2:
@@ -120,6 +123,7 @@ def gini(values: np.ndarray) -> float:
 
 
 def main() -> int:
+    """Run the VIIRS subnational stage."""
     ensure_dirs()
     download_admin1()
     units = load_admin1()

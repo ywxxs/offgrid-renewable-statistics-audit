@@ -29,6 +29,7 @@ VINTAGES = [2021, 2022, 2023, 2024]
 
 
 def load_revisions() -> pd.DataFrame:
+    """Load the revision dataset across vintages."""
     rev = pd.read_csv("tables/revision_dataset_vintages.csv")
     return rev
 
@@ -123,6 +124,7 @@ def chow_rupture(rates: pd.DataFrame) -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the C revision meta-science stage."""
     ensure_dirs()
     rev = load_revisions()
     log(f"revision cells: {len(rev)}")

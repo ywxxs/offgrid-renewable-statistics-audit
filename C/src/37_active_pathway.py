@@ -116,6 +116,7 @@ def _functioning_path(leaf_history: pd.DataFrame, scenario: str) -> pd.Series:
 
 
 def run_country(cap: pd.DataFrame, fc_row: pd.Series) -> dict:
+    """Compose the 2030 pathway for one country (forecast times retirement)."""
     iso3 = fc_row["iso3"]
     hist = _leaf_series(cap, iso3)
     if hist.sum().sum() <= 0:
@@ -155,6 +156,7 @@ def run_country(cap: pd.DataFrame, fc_row: pd.Series) -> dict:
 
 
 def make_figure(world: pd.DataFrame, cy: pd.DataFrame) -> None:
+    """Render the pathway figure."""
     setup_style()
     fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.5),
                              gridspec_kw={"width_ratios": [1.4, 1.1, 1.0]})
@@ -236,6 +238,7 @@ def make_figure(world: pd.DataFrame, cy: pd.DataFrame) -> None:
 
 
 def main() -> int:
+    """Run the 2030 pathway stage."""
     ensure_dirs()
     if not FORECAST_CSV.exists():
         log("forecast_to_2030.csv missing; run 04_predict first")

@@ -48,6 +48,7 @@ POP_FALLBACK_SIGMA = 0.005
 
 
 def _b(path: Path) -> Path | None:
+    """Return the B-side path if it exists, else raise with a clear message."""
     if path.exists():
         return path
     print(f"  [warn] RePipeline product missing: {path.name} (skipping this integration item)")
@@ -56,6 +57,7 @@ def _b(path: Path) -> Path | None:
 
 # ---------------------------------------------------------------- 1. population σ
 def population_sigma() -> pd.DataFrame:
+    """Load B's population cross-source sigma table (same-progeny fusion, no sqrt-2 division)."""
     p = _b(CC.B_TABLES / "population_cross_source_sigma.csv")
     if p is None:
         return pd.DataFrame(columns=["iso3", "sigma_pop_pct", "sigma_pop_rel"])
@@ -137,6 +139,7 @@ TECH_MAP = {  # Ember (OWID) technology → A's IRENA technology
 
 
 def ember_reconciliation() -> pd.DataFrame:
+    """Reconcile IRENA off-grid capacity against B's Ember-based generation series."""
     p = _b(CC.B_PROCESSED / "generation_long.parquet")
     if p is None:
         return pd.DataFrame()
@@ -164,6 +167,7 @@ def ember_reconciliation() -> pd.DataFrame:
     res = res.merge(ref, on="iso3", how="left")
 
     def attrib(r):
+        """Attribute one reconciliation row to a category by its relative difference."""
         d = r["rel_diff"]
         if abs(d) <= 0.05:
             return "consistent"
@@ -189,6 +193,7 @@ def ember_reconciliation() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- 4. CF cross-validation
 def cf_cross_validation() -> pd.DataFrame:
+    """Cross-validate implied capacity factors from B against the off-grid panel."""
     p = _b(CC.B_TABLES / "implied_capacity_factors.csv")
     if p is None:
         return pd.DataFrame()
@@ -212,6 +217,7 @@ def cf_cross_validation() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- figures
 def make_figures(sig: pd.DataFrame, ember: pd.DataFrame) -> None:
+    """Render the B-integration figures (population sigma, Ember reconciliation)."""
     import matplotlib as mpl
     import matplotlib.pyplot as plt
     mpl.rcParams.update({
@@ -257,6 +263,7 @@ def make_figures(sig: pd.DataFrame, ember: pd.DataFrame) -> None:
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    """Run the B-integration stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 13_b_integration — reusing RePipeline products")
     print("=" * 78)

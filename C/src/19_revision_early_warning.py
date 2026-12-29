@@ -103,6 +103,7 @@ def prep(df: pd.DataFrame, tech_levels: list[str], region_levels: list[str],
 
 
 def main() -> int:
+    """Run the revision early-warning stage (2021 features versus later revisions)."""
     ensure_dirs()
     rates = pd.read_csv(TAB / "revision_rates.csv")
     vint = pd.read_csv(TAB / "revision_dataset_vintages.csv")

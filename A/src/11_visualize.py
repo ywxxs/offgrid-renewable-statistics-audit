@@ -43,6 +43,7 @@ CAP = []  # caption collection
 
 
 def save(fig: plt.Figure, name: str, caption: str) -> None:
+    """Save a figure as PNG (300 dpi) and register its caption in the module CAP list."""
     fig.savefig(FIG / f"{name}.png", bbox_inches="tight")
     fig.savefig(FIG / f"{name}.svg", bbox_inches="tight")
     plt.close(fig)
@@ -51,12 +52,14 @@ def save(fig: plt.Figure, name: str, caption: str) -> None:
 
 
 def load(*names):
+    """Load the named processed tables (parquet or csv) as a tuple."""
     return tuple(pd.read_parquet(PROCESSED / n) if n.endswith(".parquet")
                  else pd.read_csv(TAB / n) for n in names)
 
 
 # ---------------------------------------------------------------- data figures
 def fig01_offgrid_stacked(panel):
+    """Figure 1: stacked area of the off-grid capacity stock by technology family, 2000-2023."""
     by = (panel.groupby(["year", "tech_family"])["capacity_mw"].sum().unstack() / 1000)
     top = by.sum().sort_values(ascending=False).index[:8]
     by = by[top]
@@ -72,6 +75,7 @@ def fig01_offgrid_stacked(panel):
 
 
 def fig02_offgrid_vs_access(master, acc):
+    """Figure 2: off-grid capacity versus survey electricity access for six benchmark countries."""
     sel = ["KEN", "NGA", "ETH", "BGD", "TZA", "UGA"]
     fig, axes = plt.subplots(1, 2, figsize=(6.2, 3.4), sharex=True)
     for iso in sel:
@@ -90,6 +94,7 @@ def fig02_offgrid_vs_access(master, acc):
 
 
 def fig03_sdg7b1_heatmap(master):
+    """Figure 3: SDG 7.b.1 per-capita capacity heatmap (countries by years, log colour scale)."""
     d = master[master["year"] >= 2005]
     top = (d[d["year"] == 2023].nlargest(32, "offgrid_renewable_w_per_capita")["iso3"].tolist())
     piv = d[d["iso3"].isin(top)].pivot_table(index="iso3", columns="year",
@@ -112,6 +117,7 @@ def fig03_sdg7b1_heatmap(master):
 
 
 def fig04_quality_heatmap(panel, flags=None):
+    """Figure 4: validation-flag density heatmap by country and year."""
     piv = panel.groupby(["iso3", "year"])["capacity_mw"].sum().unstack()
     cov = piv.notna().astype(int)
     order = cov[cov.columns[cov.columns >= 2010]].sum(axis=1).sort_values().index
@@ -128,6 +134,7 @@ def fig04_quality_heatmap(panel, flags=None):
 
 def _choropleth(values: pd.Series, name: str, caption: str, cmap="RdYlGn",
                 title=""):
+    """Render a world choropleth map for one series and register it as a figure."""
     import geopandas as gpd
     import map_china
     gdf = gpd.read_file(CC.RAW / "countries.geo.json")[["id", "geometry"]]
@@ -145,6 +152,7 @@ def _choropleth(values: pd.Series, name: str, caption: str, cmap="RdYlGn",
 
 
 def fig05_dqi_map(dqi):
+    """Figure 5: world map of the descriptive data quality index (2022)."""
     v = dqi[dqi["year"] == 2022].set_index("iso3")["dqi"]
     _choropleth(v, "fig05_dqi_choropleth",
                 "Figure 5 | Descriptive data quality audit score (DQI, 0–100; not a reliability probability), 2022."
@@ -153,6 +161,7 @@ def fig05_dqi_map(dqi):
 
 
 def fig06_revision_map(rev_country):
+    """Figure 6: world map of mean relative revision magnitude by country."""
     v = rev_country.set_index("iso3")["rel_abs_mean"].dropna()
     _choropleth(v, "fig06_revision_map",
                 "Figure 6 | IRENA 2021→2024 off-grid installation relative revision magnitude (|Δ|/max, mean)."
@@ -161,6 +170,7 @@ def fig06_revision_map(rev_country):
 
 
 def fig07_reconciliation_map(attr):
+    """Figure 7: world map of the mean absolute log reconciliation gap."""
     v = attr.dropna(subset=["abs_log_gap"]).groupby("iso3")["abs_log_gap"].mean()
     _choropleth(v, "fig07_reconciliation_residual_map",
                 "Figure 7 | Log residuals of IRENA detail recomputation against official UN SDG 7.b.1 values (mean)."
@@ -169,6 +179,7 @@ def fig07_reconciliation_map(attr):
 
 
 def fig08_nameplate_vs_energy_index(ne):
+    """Figure 8: nameplate capacity versus energy index scatter (log-log, regional colour)."""
     d = ne.dropna(subset=["nameplate_wc", "energy_index_wc"])
     d = d[(d["nameplate_wc"] > 0) & (d["energy_index_wc"] > 0)].copy()
     d["lr"] = np.log10(d["nameplate_wc"].clip(lower=1e-2))
@@ -191,6 +202,7 @@ def fig08_nameplate_vs_energy_index(ne):
 
 
 def fig09_penumbra(pen):
+    """Figure 9: missing-data penumbra - missing years versus log GDP with marginal histograms."""
     d = pen.dropna(subset=["log_gdp"]).copy()
     fig, ax = plt.subplots(figsize=(5.8, 4.2))
     regions = d["region"].dropna().unique()
@@ -215,6 +227,7 @@ def fig09_penumbra(pen):
 
 
 def fig10_volatility_map(vol):
+    """Figure 10: world map of new-installation volatility (coefficient of variation)."""
     v = vol.dropna(subset=["cv_log"]).set_index("iso3")["cv_log"]
     _choropleth(v, "fig10_volatility_map",
                 "Figure 10 | Log coefficient of variation of off-grid installations. High volatility can come from real deployment, scope changes or revisions,"
@@ -223,6 +236,7 @@ def fig10_volatility_map(vol):
 
 
 def fig11_inequality(ineq):
+    """Figure 11: within-country inequality of renewable capacity per capita."""
     d = ineq.dropna(subset=["total_renewable_capacity_w_per_capita"]).copy()
     fig, ax = plt.subplots(figsize=(5.8, 4.4))
     sc = ax.scatter(np.log10(d["total_renewable_capacity_w_per_capita"].clip(lower=1e-2)), d["offgrid_share"] * 100,
@@ -242,6 +256,7 @@ def fig11_inequality(ineq):
 
 
 def fig12_ranking_ci(rank):
+    """Figure 12: per-capita capacity ranking with bootstrap confidence intervals (top 25)."""
     d = rank.head(25).iloc[::-1]
     fig, ax = plt.subplots(figsize=(6.2, 5.6))
     y = np.arange(len(d))
@@ -260,6 +275,7 @@ def fig12_ranking_ci(rank):
 
 
 def fig13_rupture_timeline(master, rupture):
+    """Figure 13: capacity timelines for six countries with detected ruptures marked."""
     sel = ["KEN", "IND", "TUN", "SLV", "SYR", "NRU"]
     fig, axes = plt.subplots(len(sel), 1, figsize=(6.2, 7.2), sharex=True)
     rup = rupture[rupture["iso3"].isin(sel) & rupture["significant"]]
@@ -285,6 +301,7 @@ def fig13_rupture_timeline(master, rupture):
 
 
 def fig14_marginal(mc):
+    """Figure 14: marginal association slopes of finance and access with capacity, by region."""
     d = mc.dropna(subset=["association_slope"])
     fig, ax = plt.subplots(figsize=(5.8, 3.2))
     colors = ["#EF4444" if str(v).startswith("significant") else "#9CA3AF" for v in d["verdict"]]
@@ -299,6 +316,7 @@ def fig14_marginal(mc):
 
 
 def fig15_ladder(L):
+    """Figure 15: the conceptual ladder from nameplate to available energy (world totals)."""
     g = L[["L1_nameplate_mw", "L2_energy_index_mw",
            "L3_generation_gwh", "L4_available_gwh"]].sum()
     # capacity (GW) and generation (GWh) have different dimensions: left/right panels each keep one dimension, never mixed axes
@@ -330,6 +348,7 @@ def fig15_ladder(L):
 
 
 def fig16_benford(panel):
+    """Figure 16: Benford first-digit diagnostic of capacity values (descriptive only)."""
     off = panel[panel["capacity_mw"].fillna(0) > 0]
     v = off["capacity_mw"].dropna()
     digits = (v / 10 ** np.floor(np.log10(v))).astype(int)
@@ -348,6 +367,7 @@ def fig16_benford(panel):
 
 
 def fig17_source_corr(sources):
+    """Figure 17: cross-source correlation matrix of the total-renewable indicator."""
     d = pd.read_csv(TAB / "source_independence.csv")
     m = d[d["matrix"].str.startswith("2024")].drop(columns=["matrix"]).set_index("source")
     m = m.astype(float)
@@ -366,6 +386,7 @@ def fig17_source_corr(sources):
 
 
 def fig18_revision_meta(rev_country):
+    """Figure 18: revision magnitude versus GDP and SPI (revision meta-science)."""
     d = rev_country.dropna(subset=["rel_abs_mean"])
     fig, ax = plt.subplots(figsize=(5.8, 4))
     ax.hist(d["rel_abs_mean"] * 100, bins=40, color="#8B5CF6", alpha=0.8)
@@ -382,6 +403,7 @@ def fig18_revision_meta(rev_country):
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    """Run the A visualisation suite (fig01-fig18) and write CAPTIONS.md."""
     print("=" * 78)
     print("OffGrid-SDG7 · 11_visualize — full visualisation suite (18 figures)")
     print("=" * 78)

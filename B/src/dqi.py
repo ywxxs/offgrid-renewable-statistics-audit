@@ -48,6 +48,7 @@ DQI_WEIGHTS = {
 
 def _sigmoid(x: np.ndarray | float, k: float = 2.0,
              center: float = 0.5) -> np.ndarray | float:
+    """Logistic squashing to 0-100 used by the DQI dimensions."""
     return 100.0 / (1.0 + np.exp(-k * (np.asarray(x) - center)))
 
 
@@ -105,6 +106,7 @@ def dqi_components(generation: pd.DataFrame,
 
 
 def _region_lookup():
+    """Return the ISO3-to-region mapping from common."""
     from common import ISO3_TO_REGION
     return ISO3_TO_REGION
 

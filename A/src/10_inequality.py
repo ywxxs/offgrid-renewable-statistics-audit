@@ -39,6 +39,7 @@ YEAR = 2022
 
 
 def inequality_index() -> pd.DataFrame:
+    """Compute within-country inequality of renewable capacity per capita with bootstrap intervals."""
     L = pd.read_csv(TABLES / "conceptual_ladder.csv")
     gini = pd.read_parquet(PROCESSED / "wb_gini.parquet")
     # latest available Gini 2015–2022 (forward-fill per country)
@@ -95,6 +96,7 @@ def ranking_with_ci() -> pd.DataFrame:
     draws = np.vstack(draw_matrices)
 
     def pair_stats(i: int, j: int) -> dict:
+        """Paired bootstrap difference of per-capita capacity between two countries."""
         diff = draws[i] - draws[j]
         lo, hi = np.percentile(diff, [2.5, 97.5])
         cov = float(np.cov(draws[i], draws[j], ddof=1)[0, 1])
@@ -225,6 +227,7 @@ def ranking_population_sensitivity() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the inequality stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 10_inequality — inequality index and uncertainty-annotated rankings")
     print("=" * 78)

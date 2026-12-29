@@ -54,6 +54,7 @@ HOURS = 8760
 
 
 def country_centroids() -> pd.DataFrame:
+    """Return country centroids computed from the Natural Earth admin-0 geometry."""
     import geopandas as gpd
     gdf = gpd.read_file(RAW / "countries.geo.json")
     pts = gdf.to_crs(4326)
@@ -65,6 +66,7 @@ def country_centroids() -> pd.DataFrame:
 
 
 def fetch_tmy(iso3: str, lat: float, lon: float, force: bool = False) -> Path | None:
+    """Fetch (or reuse) the PV-GIS typical meteorological year for one country centroid."""
     out = TMY_DIR / f"{iso3}.csv"
     if out.exists() and not force:
         return out
@@ -109,6 +111,7 @@ def ghi_from_tmy(path: Path) -> float | None:
 
 
 def main() -> int:
+    """Run the capacity-value screening stage for the eight country cases."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="force re-download of the TMY")
     args = ap.parse_args()

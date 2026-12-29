@@ -20,6 +20,7 @@ SEED = 42
 
 
 def build_association_table() -> pd.DataFrame:
+    """Build the association table (finance and access versus capacity), explicitly non-causal."""
     cap = load_authoritative_capacity()
     master = load_country_year_master()
     ghi_path = DATA_RAW / "ghi_by_country.csv"
@@ -27,6 +28,7 @@ def build_association_table() -> pd.DataFrame:
         columns=["iso3", "ghi_kwh_m2_yr"])
 
     def total(year, solar=False):
+        """Total capacity in a year, optionally solar only."""
         sub = cap[cap["year"] == year]
         if solar:
             sub = sub[sub["tech_group"] == "Solar energy"]
@@ -152,6 +154,7 @@ causal_forest_lite = heterogeneity_association
 
 
 def main() -> int:
+    """Run the association stage."""
     ensure_dirs()
     df = build_association_table()
     save_table(df, "association_panel.csv",

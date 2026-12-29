@@ -70,6 +70,7 @@ log: dict[str, list[str]] = {}
 
 
 def _note(stage: str, message: str) -> None:
+    """Append a message to the run log under a stage name."""
     log.setdefault(stage, []).append(message)
     print(f"[02:{stage}] {message}")
 
@@ -145,6 +146,7 @@ def clean_generation() -> pd.DataFrame:
 
 
 def _melt_keep(df: pd.DataFrame, label: str) -> pd.DataFrame:
+    """Melt a wide generation table to long form, keeping the technology columns present."""
     value_vars = [c for c in GENERATION_COLUMNS if c in df.columns]
     out = df.melt(
         id_vars=["Entity", "Code", "Year"], value_vars=value_vars,
@@ -168,6 +170,7 @@ def _audit_codes(df: pd.DataFrame, stage: str) -> pd.DataFrame:
 
 
 def _attach_region(df: pd.DataFrame) -> pd.DataFrame:
+    """Attach the region and subregion columns from the country reference."""
     df = df.copy()
     df["region"] = df["iso3"].map(ISO3_TO_REGION)
     return df
@@ -178,6 +181,7 @@ def _attach_region(df: pd.DataFrame) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 def _clean_capacity_chart(filename: str, technology: str,
                           unit: str) -> pd.DataFrame:
+    """Clean one OWID capacity-chart CSV into the canonical long format."""
     raw = RAW_DIR / filename
     df = pd.read_csv(raw, encoding="utf-8")
     col = [c for c in df.columns if c not in ("Entity", "Code", "Year")][0]
@@ -203,6 +207,7 @@ def _clean_capacity_chart(filename: str, technology: str,
 
 
 def clean_capacity() -> pd.DataFrame:
+    """Clean all capacity-chart sources into capacity_long.parquet."""
     frames = [
         _clean_capacity_chart(
             f"{DATASETS[k]['slug']}.csv", DATASETS[k]["technology"],
@@ -304,6 +309,7 @@ def _dedup(df: pd.DataFrame, keys: list[str], value: str,
 
 
 def _write(df: pd.DataFrame, name: str, sort_by: list[str] | None = None) -> None:
+    """Write a processed table with optional sort."""
     if sort_by:
         df = df.sort_values(sort_by).reset_index(drop=True)
     df.to_parquet(PROCESSED_DIR / f"{name}.parquet", index=False)
@@ -313,6 +319,7 @@ def _write(df: pd.DataFrame, name: str, sort_by: list[str] | None = None) -> Non
 
 # ---------------------------------------------------------------------------
 def main() -> None:
+    """Run the B cleaning stage."""
     log.clear()
     gen = clean_generation()
     cap = clean_capacity()

@@ -72,6 +72,7 @@ class DataWarehouse:
     """An in-memory index of the clean sets and result tables (a real RAG's 'vectorised corpus' is replaced here by structured tables)."""
 
     def __init__(self):
+        """Load the master table into memory."""
         self.master = pd.read_parquet(P / "offgrid_master.parquet")
         self.dqi = pd.read_csv(T / "dqi_scores.csv")
         self.rev = pd.read_csv(T / "revision_country.csv")
@@ -84,6 +85,7 @@ class DataWarehouse:
         self.iso2name = dict(zip(self.ref["iso3"], self.ref["irena_name"]))
 
     def resolve_country(self, text: str) -> str | None:
+        """Resolve a free-text country mention to an ISO3 code via regex."""
         m = re.search(r"\b([A-Z]{3})\b", text)
         if m and m.group(1) in self.iso2name:
             return m.group(1)
@@ -97,6 +99,7 @@ class DataWarehouse:
 
 
 def answer_capacity(dw: DataWarehouse, iso: str, year: int) -> str:
+    """Answer a capacity lookup for one country-year from the warehouse."""
     r = dw.master[(dw.master["iso3"] == iso) & (dw.master["year"] == year)]
     if not len(r):
         return f"{dw.iso2name.get(iso, iso)} has no record in the off-grid master for {year} (missingness as evidence: possibly unreported)."
@@ -114,6 +117,7 @@ def answer_capacity(dw: DataWarehouse, iso: str, year: int) -> str:
 
 
 def answer(dw: DataWarehouse, q: str) -> str:
+    """Route a natural-language question to the retrieval answer (demo)."""
     q0 = q
     year = None
     m = re.search(r"(19[89]\d|20[0-2]\d)", q)
@@ -165,6 +169,7 @@ def answer(dw: DataWarehouse, q: str) -> str:
 
 
 def main() -> int:
+    """Run the retrieval demo loop."""
     dw = DataWarehouse()
     questions = [
         "How much off-grid capacity did Kenya have in 2020",

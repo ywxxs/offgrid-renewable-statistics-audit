@@ -35,6 +35,7 @@ HOURS = 72
 
 
 def synthetic_load():
+    """Synthetic evening-peak load shape (8760 hours)."""
     t = np.arange(HOURS)
     daily = 0.35 + 0.65 * np.exp(-((t % 24 - 19) ** 2) / 18) \
         + 0.35 * np.exp(-((t % 24 - 8) ** 2) / 12)
@@ -44,6 +45,7 @@ def synthetic_load():
 
 
 def pv_profile(ghi_year: float = 1950.0):
+    """PV output profile from annual GHI."""
     t = np.arange(HOURS)
     day = t % 24
     bell = np.where((day >= 6) & (day <= 18),
@@ -56,16 +58,19 @@ PV_PROF = pv_profile()
 
 
 def _crf(r: float, years: int) -> float:
+    """Capital recovery factor."""
     return r / (1 - (1 + r) ** (-years))
 
 
 def _battery_replacement_interval(storage_capex: float) -> float:
+    """Battery replacement interval from cycle life."""
     cycle_years = 8000 / 300
     degradation_years = np.log(0.80) / np.log(1 - 0.02)
     return float(min(15.0, cycle_years, degradation_years))
 
 
 def _annualized_battery_capex(storage_capex: float) -> float:
+    """Annualised battery capex including replacements."""
     interval = _battery_replacement_interval(storage_capex)
     pv = 0.0
     year = 0.0
@@ -117,6 +122,7 @@ def scenario_breakeven() -> pd.DataFrame:
 
 
 def carbon_overlay(df: pd.DataFrame) -> pd.DataFrame:
+    """Carbon-emission overlay at the central scenario."""
     base = df[(df["ghi_kwh_m2_yr"] == 1800.0) & (df["autonomy_h"] == 6.0) &
               (df["pv_lcoe_usd_kwh"] == 0.15) & (df["storage_capex_usd_kwh"] == 280.0) &
               (df["charging_cost_usd_kwh"] == 0.03) &
@@ -245,6 +251,7 @@ def milp_island_sizing(diesel_lcoe: float = 0.55,
 
 
 def main() -> int:
+    """Run the storage-uncertainty stage."""
     ensure_dirs()
     load_authoritative_capacity()  # validate the authority before any scenario
     grid = scenario_breakeven()

@@ -60,10 +60,12 @@ def country_panel() -> pd.DataFrame:
 
 
 def forecast_naive_last(series: pd.Series, horizon: int) -> np.ndarray:
+    """Naive forecast: repeat the last observation."""
     return np.repeat(float(series.iloc[-1]), horizon)
 
 
 def forecast_naive_drift(series: pd.Series, horizon: int) -> np.ndarray:
+    """Drift forecast: last value plus the average historical change."""
     last = float(series.iloc[-1])
     growth = series.pct_change().replace([np.inf, -np.inf], np.nan)
     g = float(np.nanmedian(growth.tail(5))) if len(series) > 5 else 0.0
@@ -77,6 +79,7 @@ def forecast_naive(series: pd.Series, horizon: int) -> np.ndarray:
 
 
 def forecast_arima(series: pd.Series, horizon: int) -> np.ndarray:
+    """ARIMA forecast with a small order search."""
     y = series.values.astype(float)
     order = (1, 1, 1) if len(y) >= 12 else (1, 1, 0)
     try:
@@ -101,6 +104,7 @@ def forecast_damped_trend(series: pd.Series, horizon: int) -> np.ndarray:
 class GatedResidualNetwork(nn.Module):
     def __init__(self, in_dim: int, hidden: int, out_dim: int,
                  context_dim: int = 0, dropout: float = 0.1):
+        """Initialise the gated residual block."""
         super().__init__()
         self.fc1 = nn.Linear(in_dim + context_dim, hidden)
         self.fc2 = nn.Linear(hidden, out_dim)
@@ -110,6 +114,7 @@ class GatedResidualNetwork(nn.Module):
         self.norm = nn.LayerNorm(out_dim)
 
     def forward(self, x, context=None):
+        """Apply gating over the concatenated context."""
         ctx = torch.cat([x, context], dim=-1) if context is not None else x
         h = self.dropout(self.fc2(torch.relu(self.fc1(ctx))))
         x_ = self.skip(x)
@@ -119,12 +124,14 @@ class GatedResidualNetwork(nn.Module):
 
 class VariableSelectionNetwork(nn.Module):
     def __init__(self, n_vars: int, hidden: int, in_dim: int = 1):
+        """Initialise the gated residual block."""
         super().__init__()
         self.weights = nn.Linear(n_vars * in_dim, n_vars)
         self.grns = nn.ModuleList(
             [GatedResidualNetwork(in_dim, hidden, hidden) for _ in range(n_vars)])
 
     def forward(self, x):
+        """Apply gating over the concatenated context."""
         flat = x.flatten(start_dim=1)
         sel = torch.softmax(self.weights(flat), dim=-1)
         trans = torch.stack([g(x[:, i]) for i, g in enumerate(self.grns)], dim=1)
@@ -137,6 +144,7 @@ class TFT(nn.Module):
     def __init__(self, n_static: int, n_seq_feats: int, hidden: int = 16,
                  n_heads: int = 2, dropout: float = 0.1,
                  horizon: int = 4, n_quantiles: int = 3):
+        """Initialise the gated residual block."""
         super().__init__()
         self.horizon = horizon
         self.n_quantiles = n_quantiles
@@ -150,6 +158,7 @@ class TFT(nn.Module):
         self.quantile_head = nn.Linear(hidden, horizon * n_quantiles)
 
     def forward(self, static, seq):
+        """Apply gating over the concatenated context."""
         static_emb, _ = self.static_select(static.unsqueeze(-1))
         seq_emb = self.seq_proj(seq)
         seq_emb = seq_emb * (1.0 + static_emb.unsqueeze(1))
@@ -174,11 +183,13 @@ def load_covariates() -> pd.DataFrame:
 
 
 def _region_map(panel: pd.DataFrame) -> dict:
+    """Map regions to integer categories for the static features."""
     return {r: i for i, r in enumerate(sorted(panel["region"].dropna().unique()))}
 
 
 def _static_vector(sub: pd.DataFrame, origin: int, region_cats: dict,
                    year: int) -> np.ndarray:
+    """Build the static feature vector for one country at an origin."""
     hist = sub[sub["year"] <= origin]
     pop_rows = hist.dropna(subset=["population"])
     pop = float(pop_rows["population"].iloc[-1]) if len(pop_rows) else 0.0
@@ -194,6 +205,7 @@ def _static_vector(sub: pd.DataFrame, origin: int, region_cats: dict,
 
 def _sequence_vector(sub: pd.DataFrame, year: int, n_lags: int,
                      covariates: pd.DataFrame | None) -> tuple[np.ndarray, list[int]]:
+    """Build the lagged sequence features for one country-year."""
     years = list(range(year - n_lags + 1, year + 1))
     full = sub.set_index("year")["capacity_mw"].reindex(
         range(2000, year + 1)).ffill()
@@ -273,6 +285,7 @@ def validate_temporal_contract(meta: list[dict], origin: int, horizon: int) -> N
 def train_tft(panel: pd.DataFrame, countries: list, origin: int,
               horizon: int, epochs: int = 50, hidden: int = 16,
               covariates: pd.DataFrame | None = None) -> TFT:
+    """Train the time-series transformer on the rolling-origin panel."""
     torch.manual_seed(SEED)
     seq, static, target, meta = make_tft_dataset(
         panel, countries, origin, horizon, covariates=covariates)
@@ -342,6 +355,7 @@ def predict_tft(model: TFT, panel: pd.DataFrame, iso: str, horizon: int,
 
 
 def mape(y_true, y_pred):
+    """Mean absolute percentage error."""
     y_true = np.asarray(y_true, dtype=float)
     y_pred = np.asarray(y_pred, dtype=float)
     mask = np.isfinite(y_true) & np.isfinite(y_pred) & (y_true > 0.01)
@@ -351,6 +365,7 @@ def mape(y_true, y_pred):
 
 
 def _score(truth: np.ndarray, pred: np.ndarray) -> dict:
+    """Return the error metrics (MAPE, RMSE) for one forecast."""
     truth = np.asarray(truth, dtype=float)
     pred = np.asarray(pred, dtype=float)
     valid = np.isfinite(truth) & np.isfinite(pred)
@@ -523,6 +538,7 @@ def summarize_conformal_coverage(scores: pd.DataFrame,
 
 def _input_hash(panel: pd.DataFrame, covariates: pd.DataFrame | None,
                 origin: int) -> str:
+    """Hash the training inputs for the artefact sidecar."""
     train = panel[panel["year"] <= origin].sort_values(["iso3", "year"])
     h = hashlib.sha256(pd.util.hash_pandas_object(train, index=True).values.tobytes())
     if covariates is not None:
@@ -624,6 +640,7 @@ def rolling_origin_backtest(panel: pd.DataFrame,
 
 
 def select_models(summary: pd.DataFrame) -> dict:
+    """Apply the pre-declared rule: the transformer enters only if it beats the best simple baseline by 5%."""
     baseline_names = ["naive_last", "naive_drift", "arima", "damped_trend"]
     baseline = summary[summary["model"].isin(baseline_names)]
     best_baseline = float(baseline["median_MAPE_pct"].min())
@@ -769,6 +786,7 @@ def run_forecast(panel: pd.DataFrame, results: pd.DataFrame,
 
 
 def main() -> int:
+    """Run the forecasting stage (rolling origins, conformal calibration, model selection)."""
     ensure_dirs()
     panel = country_panel()
     log(f"authoritative modelling panel: {len(panel)} rows, {panel['iso3'].nunique()} countries")

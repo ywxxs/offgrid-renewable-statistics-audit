@@ -30,10 +30,12 @@ VINTAGES = [2021, 2022, 2023, 2024]
 
 
 def _norm_tech(s) -> str:
+    """Normalise a technology label."""
     return re.sub(r"\s+", " ", str(s).strip().lower())
 
 
 def _gold() -> pd.DataFrame:
+    """Load the gold-standard extract."""
     raw = pd.read_excel(DATA_RAW / "irena_offgrid_extract_2024.xlsx",
                         sheet_name="data")
     raw = raw.rename(columns={"Flow": "flow", "Technology": "technology",
@@ -43,6 +45,7 @@ def _gold() -> pd.DataFrame:
 
 
 def catalogue() -> pd.DataFrame:
+    """Catalogue the extraction errors against gold."""
     gold = _gold()
     rows = []
     for pub_year in VINTAGES:
@@ -111,6 +114,7 @@ def catalogue() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the extraction-error stage."""
     ensure_dirs()
     df = catalogue()
     cols = ["report_year", "correct_cells", "value_mismatch", "row_unresolved",

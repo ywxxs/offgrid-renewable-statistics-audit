@@ -29,6 +29,7 @@ PARAM = "ALLSKY_SFC_SW_DWN"
 
 
 def build() -> None:
+    """Rebuild the country-level GHI table from the country geometry (area-weighted)."""
     if not GEOJSON.exists():
         raise SystemExit(f"missing {GEOJSON}")
     geo = gpd.read_file(GEOJSON)

@@ -49,6 +49,7 @@ def scm_weights(donor_pre: np.ndarray, treated_pre: np.ndarray) -> np.ndarray:
     n = donor_pre.shape[1]
 
     def loss(w):
+        """Inner objective: mean squared pre-treatment gap."""
         return float(np.mean((treated_pre - donor_pre @ w) ** 2))
 
     cons = [{"type": "eq", "fun": lambda w: np.sum(w) - 1.0}]
@@ -62,6 +63,7 @@ def scm_weights(donor_pre: np.ndarray, treated_pre: np.ndarray) -> np.ndarray:
 
 
 def run_scm(panel: pd.DataFrame, treated: str, treat_year: int):
+    """Run synthetic control for one treated country and treatment year."""
     stock = panel.groupby(["country", "year"])["capacity_mw"].sum().unstack(fill_value=np.nan)
     if treated not in stock.index:
         return None
@@ -85,6 +87,7 @@ def run_scm(panel: pd.DataFrame, treated: str, treat_year: int):
 
 
 def main() -> None:
+    """Run the synthetic-control policy stage."""
     corr = load_authoritative_capacity()
     solar_fams = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
     panel = (corr[corr["family"].isin(solar_fams)]

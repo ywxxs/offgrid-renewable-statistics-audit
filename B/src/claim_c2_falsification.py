@@ -77,6 +77,7 @@ def build_frame() -> pd.DataFrame:
 
 
 def main() -> None:
+    """Re-adjudicate claim C2 (long historical regional residuals) on the current data."""
     frame, _ = build_frame()
     frame["era"] = np.where(frame["year"] < CONVERGENCE_START, "historical",
                             "converged")

@@ -70,6 +70,7 @@ SECTOR_COLOR = {
 
 
 def load_applications() -> pd.DataFrame:
+    """Load the application-sector sheet from the raw extract."""
     raw = pd.read_excel(RAW, sheet_name="data")
     cap = raw[(raw["DataType"] == "ELECCAP") & (raw["Unit"] == "MW")].copy()
     cap = cap[cap["Technology"].isin(SECTOR_MAP)].copy()
@@ -78,6 +79,7 @@ def load_applications() -> pd.DataFrame:
 
 
 def main() -> None:
+    """Run the application-sectors stage."""
     load_authoritative_capacity()  # child-sector analysis may read raw only for non-overlapping children
     app = load_applications()
 

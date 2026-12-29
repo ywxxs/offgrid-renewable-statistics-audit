@@ -35,6 +35,7 @@ TAB = C.TAB
 
 
 def tune_isolation_forest() -> pd.DataFrame:
+    """Tune the isolation-forest anomaly detector."""
     panel = m05.build_features()
     labels = m05.label_ground_truth(panel)
     df = panel.merge(labels[["iso3", "year", "label_value"]], on=["iso3", "year"])
@@ -69,6 +70,7 @@ def tune_isolation_forest() -> pd.DataFrame:
 
 
 def tune_early_warning() -> pd.DataFrame:
+    """Tune the revision early-warning threshold."""
     rates = pd.read_csv(TAB / "revision_rates.csv")
     vint = pd.read_csv(TAB / "revision_dataset_vintages.csv")
     vint.columns = [str(c) for c in vint.columns]
@@ -108,6 +110,7 @@ def tune_early_warning() -> pd.DataFrame:
 
 
 def tune_bass() -> pd.DataFrame:
+    """Tune the Bass fit with a multistart search."""
     corr = load_authoritative_capacity()
     solar_fams = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
     g = (corr[corr["family"].isin(solar_fams)]
@@ -115,6 +118,7 @@ def tune_bass() -> pd.DataFrame:
          .sort_values(["iso3", "year"]))
 
     def fit_multistart(stock, years):
+        """Multistart Bass fit."""
         t = years - years[0]
         best, best_sse = None, np.inf
         for m0f in (1.3, 1.6, 2.5):
@@ -158,6 +162,7 @@ def tune_bass() -> pd.DataFrame:
 
 
 def tune_arima() -> pd.DataFrame:
+    """Tune the ARIMA order search."""
     corr = load_authoritative_capacity()
     solar_fams = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
     g = (corr[corr["family"].isin(solar_fams)]
@@ -165,6 +170,7 @@ def tune_arima() -> pd.DataFrame:
          .sort_values(["iso3", "year"]))
 
     def mape(actual, forecast):
+        """Mean absolute percentage error."""
         actual, forecast = np.asarray(actual), np.asarray(forecast)
         mask = actual > 1.0
         return float(np.mean(np.abs((actual[mask] - forecast[mask]) / actual[mask]))) \
@@ -209,6 +215,7 @@ def tune_arima() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the model-tuning stage."""
     ensure_dirs()
     log("== forward tuning: IsolationForest ==")
     tune_isolation_forest()

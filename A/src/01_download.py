@@ -163,6 +163,7 @@ DOWNLOAD_DATE = dt.date.today().isoformat()
 
 # ---------------------------------------------------------------- utilities
 def sha256_of(path: Path) -> str:
+    """Return the SHA-256 hex digest of a file (streamed, constant memory)."""
     h = hashlib.sha256()
     with open(path, "rb") as f:
         for chunk in iter(lambda: f.read(1 << 20), b""):
@@ -171,6 +172,7 @@ def sha256_of(path: Path) -> str:
 
 
 def _prior_sources() -> dict:
+    """Load the previous provenance register from data/raw/_SOURCES.json if present."""
     path = RAW / "_SOURCES.json"
     if not path.exists():
         return {}
@@ -179,6 +181,7 @@ def _prior_sources() -> dict:
 
 
 def _cache_ok(path: Path, prior: dict) -> bool:
+    """True when the cached file exists and its SHA-256 matches the prior register entry."""
     return bool(
         path.exists() and prior.get("sha256")
         and sha256_of(path) == prior["sha256"]
@@ -209,6 +212,7 @@ def fetch(url: str, out: Path, tries: int = 3, timeout: int = 180) -> bool:
 
 
 def fetch_json(url: str, tries: int = 3, timeout: int = 120):
+    """GET a JSON URL with retries and a browser-like User-Agent; return the parsed payload."""
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
@@ -374,6 +378,7 @@ def download_un_sdg(force: bool = False) -> list[dict]:
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    """Run the A data acquisition layer: download, hash-verify and register every source."""
     ap = argparse.ArgumentParser(description="OffGrid-SDG7 data acquisition layer")
     ap.add_argument("--force", action="store_true", help="force re-download of existing files")
     args = ap.parse_args()

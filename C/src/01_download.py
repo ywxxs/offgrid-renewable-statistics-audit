@@ -90,6 +90,7 @@ def fetch_worldbank(indicator_code: str, out_name: str) -> bool:
 
 
 def main() -> int:
+    """Run the C download stage (VIIRS composites, World Bank and NASA POWER caches)."""
     ensure_dirs()
     ledger_path = DATA_RAW / "_SOURCES.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8")) if ledger_path.exists() else {}

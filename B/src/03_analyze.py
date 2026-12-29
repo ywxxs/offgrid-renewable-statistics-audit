@@ -50,16 +50,19 @@ log: dict = {}
 
 
 def _note(stage: str, msg: str) -> None:
+    """Append a message to the run log under a stage name."""
     log.setdefault(stage, []).append(msg)
     print(f"[03:{stage}] {msg}")
 
 
 def _write(df: pd.DataFrame, name: str, note: str = "") -> None:
+    """Write a result table with a provenance note."""
     df.to_csv(TABLES_DIR / f"{name}.csv", index=False)
     _note("io", f"wrote tables/{name}.csv ({len(df)} rows) {note}")
 
 
 def _write_json(obj: dict, name: str) -> None:
+    """Write a JSON result table."""
     (TABLES_DIR / f"{name}.json").write_text(
         json.dumps(obj, indent=2, ensure_ascii=False, default=float) + "\n",
         encoding="utf-8",
@@ -69,6 +72,7 @@ def _write_json(obj: dict, name: str) -> None:
 
 # ---------------------------------------------------------------------------
 def load_processed() -> dict:
+    """Load the processed generation and capacity tables."""
     gen = pd.read_parquet(PROCESSED_DIR / "generation_long.parquet")
     cap = pd.read_parquet(PROCESSED_DIR / "capacity_long.parquet")
     pop = pd.read_parquet(PROCESSED_DIR / "population_long.parquet")
@@ -109,6 +113,7 @@ def world_aggregates(data: dict) -> dict:
     piv["total_generation"] = piv[source_cols].sum(axis=1)
 
     def _cagr(series: pd.Series) -> float:
+        """Compound annual growth rate of a series over its span."""
         y0, y1 = series.index.min(), series.index.max()
         v0, v1 = series.iloc[0], series.iloc[-1]
         if v0 <= 0 or y1 <= y0:
@@ -163,6 +168,7 @@ def world_aggregates(data: dict) -> dict:
 
 # ---------------------------------------------------------------------------
 def run_validation(data: dict) -> pd.DataFrame:
+    """Run the constraint-graph validation (World total versus components, regional residuals)."""
     gen, cap = data["generation"], data["capacity"]
     flags_all = []
 
@@ -293,6 +299,7 @@ def run_reconciliation(data: dict, mix_totals: pd.DataFrame) -> dict:
 
 # ---------------------------------------------------------------------------
 def run_quality_and_uncertainty(data: dict, reconciliation: dict) -> dict:
+    """Run the quality diagnostics and uncertainty stage (DQI, volatility, ranking intervals)."""
     gen, cap = data["generation"], data["capacity"]
 
     vol_cap = vol_mod.capacity_addition_cv(cap)
@@ -375,6 +382,7 @@ def run_quality_and_uncertainty(data: dict, reconciliation: dict) -> dict:
 
 # ---------------------------------------------------------------------------
 def main() -> None:
+    """Run the B analysis stage."""
     log.clear()
     data = load_processed()
     mix = load_mix_totals()

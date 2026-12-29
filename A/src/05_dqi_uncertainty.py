@@ -77,6 +77,7 @@ def compute_dqi() -> pd.DataFrame:
     d = d.merge(yrs[["d5_continuity"]], on="iso3", how="left")
 
     def norm01(s):
+        """Rank-normalise a series to the 0-1 interval."""
         return s.rank(pct=True)
 
     d["DQ1"] = 1 - norm01(d["d1_missing"])
@@ -119,12 +120,14 @@ def compute_dqi() -> pd.DataFrame:
 
 
 def _capacity_panel() -> pd.DataFrame:
+    """Load the authoritative capacity panel aggregated to country-year rows."""
     panel = C.load_offgrid_panel()
     return panel.pivot_table(index="iso3", columns="year", values="capacity_mw")
 
 
 def _imputation_method_wides(pnl: pd.DataFrame, dqi: pd.DataFrame,
                              seed: int = 2026) -> dict[str, pd.DataFrame]:
+    """Impute missing country-year capacities under several methods to expose imputation sensitivity."""
     countries = list(pnl.index)
     years = list(pnl.columns)
     lin_wide = pnl.interpolate(axis=1, limit_area="inside")
@@ -159,6 +162,7 @@ def _imputation_method_wides(pnl: pd.DataFrame, dqi: pd.DataFrame,
 
 
 def _stack_caps(w: pd.DataFrame) -> pd.Series:
+    """Stack a wide country-by-year frame into a long frame with capacity values."""
     s = w.stack()
     s.index.names = ["iso3", "year"]
     return s
@@ -199,6 +203,7 @@ def impute_offgrid_missing(dqi: pd.DataFrame) -> pd.DataFrame:
 
 
 def _simulation_input(dqi: pd.DataFrame, imputed: pd.DataFrame) -> pd.DataFrame:
+    """Assemble the Monte Carlo input frame (point values plus per-country sigma) for the uncertainty run."""
     fusion = pd.read_csv(TABLES / "reconciliation_fusion.csv")
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[
         ["iso3", "irena_name", "region"]]
@@ -322,6 +327,7 @@ def monte_carlo_sdg7(dqi: pd.DataFrame, imputed: pd.DataFrame) -> pd.DataFrame:
 
 
 def _error_metrics(truth: np.ndarray, pred: np.ndarray) -> dict:
+    """Return MAE, RMSE and bias between synthetic truth and predictions."""
     err = pred - truth
     return {
         "n": int(len(truth)),
@@ -433,6 +439,7 @@ def masking_backtests(dqi: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def synthetic_coverage_check() -> pd.DataFrame:
+    """Check the empirical coverage of the synthetic-truth uncertainty intervals."""
     coverage, diagnostics = U.synthetic_truth_coverage()
     coverage.to_csv(TABLES / "synthetic_truth_coverage.csv", index=False)
     (PROCESSED / "synthetic_truth_coverage.json").write_text(
@@ -446,6 +453,7 @@ def synthetic_coverage_check() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the DQI and revision-propagated uncertainty stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 05_dqi_uncertainty — DQI, shared uncertainty and backtests")
     print("=" * 78)

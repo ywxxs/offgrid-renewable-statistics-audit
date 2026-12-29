@@ -110,6 +110,7 @@ matplotlib.rcParams.update({
 
 
 def _remap(c):
+    """Map one legacy colour to the Okabe-Ito palette."""
     if isinstance(c, str):
         key = c.lower()
         if len(key) == 9 and key.startswith("#"):      # #RRGGBBAA
@@ -141,6 +142,7 @@ def _remap_color_value(old):
 
 
 def _remap_artist(a):
+    """Remap all colour properties of a matplotlib artist."""
     for getter, setter in (("get_color", "set_color"),
                            ("get_facecolor", "set_facecolor"),
                            ("get_edgecolor", "set_edgecolor")):
@@ -154,6 +156,7 @@ def _remap_artist(a):
 
 
 def _pretty_title(stem: str) -> str:
+    """Derive a human-readable title from a figure file stem."""
     s = stem
     import re as _re
     m = _re.match(r"fig[_-]?(\d+)[-_]?(.*)", s)
@@ -163,6 +166,7 @@ def _pretty_title(stem: str) -> str:
 
 
 def _style_figure(fig: Figure, fname) -> None:
+    """Apply the journal style and palette remap to a figure before saving."""
     try:
         stem = pathlib.Path(str(fname)).stem
     except Exception:
@@ -227,6 +231,7 @@ if not getattr(Figure, "_journal_patched", False):
     _orig_savefig = Figure.savefig
 
     def _journal_savefig(self, fname, *args, **kwargs):
+        """Patched Figure.savefig that applies the journal style first."""
         try:
             _style_figure(self, fname)
         except Exception:

@@ -74,6 +74,7 @@ def _head_metadata(url: str) -> dict:
 
 
 def _prior_record(target_path: Path) -> dict:
+    """Load the prior provenance record for a target path from _SOURCES.json."""
     if not SOURCES_FILE.exists():
         return {}
     sources = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
@@ -139,11 +140,13 @@ def _validate_csv_schema(path: Path) -> None:
 
 
 def _part_path(target_path: Path) -> Path:
+    """Return the .part download-staging path for a target."""
     return target_path.with_name(target_path.name + ".part")
 
 
 def _verify_and_replace(part_path: Path, target_path: Path,
                         expected_sha256: str | None = None) -> str:
+    """Verify a downloaded .part file's SHA-256 and atomically move it into place."""
     digest = sha256_of(part_path)
     if expected_sha256 is not None and digest != expected_sha256:
         raise ValueError(
@@ -261,6 +264,7 @@ def _fetch_worldbank_population(url: str) -> tuple[str, bytes, int, int]:
 
 def _atomic_worldbank_csv(target: Path, csv_bytes: bytes,
                           expected_sha256: str | None = None) -> str:
+    """Write World Bank CSV bytes to a .part file, verify and atomically replace the target."""
     part_path = _part_path(target)
     try:
         part_path.write_bytes(csv_bytes)
@@ -351,6 +355,7 @@ def download_all(only: list[str] | None = None, overwrite: bool = False) -> dict
 
 
 def main() -> None:
+    """Run the B data acquisition layer: download, hash-verify and register every source."""
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--force", action="store_true",
                     help="re-download every source even if its cache is valid")

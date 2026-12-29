@@ -23,6 +23,7 @@ TARGET_YEAR = 2030
 
 
 def _load_sprint():
+    """Load the sprint module by path."""
     spec = importlib.util.spec_from_file_location(
         "sprint12", Path(__file__).with_name("12_sdg7_sprint.py"))
     mod = importlib.util.module_from_spec(spec)
@@ -31,6 +32,7 @@ def _load_sprint():
 
 
 def load_association_result() -> dict:
+    """Load the partial-linear association result."""
     path = TAB / "association_partial_linear_result.csv"
     if not path.exists():
         raise FileNotFoundError(f"required association result not found: {path}")
@@ -67,6 +69,7 @@ def simulate_with_lever(df: pd.DataFrame, theta: float = 0.0,
 
 
 def decomposition(prob: pd.DataFrame, association: pd.DataFrame) -> pd.DataFrame:
+    """Decompose the 2030 doubling probability by association strength."""
     df = association.merge(prob[["iso3", "prob_double_by_2030"]], on="iso3", how="inner")
     df = df.dropna(subset=["prob_double_by_2030"])
     drivers = ["ghi_kwh_m2_yr", "log_gdp_2010", "access_2010", "low_access_baseline",
@@ -91,6 +94,7 @@ def decomposition(prob: pd.DataFrame, association: pd.DataFrame) -> pd.DataFrame
 
 
 def main() -> int:
+    """Run the sprint-causal stage."""
     ensure_dirs()
     sprint = _load_sprint()
     cap = load_authoritative_capacity()

@@ -34,6 +34,7 @@ def build_corrected_beneficiaries() -> pd.DataFrame:
 
 
 def main() -> None:
+    """Run the scope-rebase stage (audit baselines versus authoritative panel)."""
     cap = load_authoritative_capacity()
     ben = load_authoritative_beneficiaries()
     old_cap = pd.read_parquet(AUDIT_BASELINE_CAPACITY)

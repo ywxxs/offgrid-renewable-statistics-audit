@@ -124,15 +124,18 @@ def atomic_write_bytes(path: pathlib.Path, data: bytes) -> None:
 
 
 def atomic_write_text(path: pathlib.Path, text: str) -> None:
+    """Atomically write text (temporary file plus replace)."""
     atomic_write_bytes(pathlib.Path(path), text.encode("utf-8"))
 
 
 def atomic_write_json(path: pathlib.Path, payload) -> None:
+    """Atomically write JSON."""
     atomic_write_text(path, json.dumps(payload, indent=2, ensure_ascii=False,
                                        default=str) + "\n")
 
 
 def _sha256_bytes(data: bytes) -> str:
+    """SHA-256 hex digest of bytes."""
     return hashlib.sha256(data).hexdigest()
 
 
@@ -202,6 +205,7 @@ def download_cached(url: str, cache_dir: pathlib.Path, filename: str, *,
 
 
 def nasa_power_url(spec: dict, year: int = RESOURCE_YEAR) -> str:
+    """Build the NASA POWER hourly URL for one site-year."""
     params = {
         "parameters": NASA_PARAMETER,
         "community": "RE",
@@ -528,6 +532,7 @@ def capacity_credit_without_storage(pv_per_mw: np.ndarray, load_shape: np.ndarra
     target_fraction = target_pct / 100.0
 
     def meets(scale: float) -> bool:
+        """Inner feasibility check: does this PV scale serve the target load?"""
         if scale == 0:
             return True
         load = load_shape * scale
@@ -568,6 +573,7 @@ def capacity_credit_with_storage(pv_per_mw: np.ndarray, load_shape: np.ndarray, 
     battery_power = REFERENCE_PV_MW * BATTERY_POWER_PER_PV_MW
 
     def meets(scale: float) -> bool:
+        """Inner feasibility check: does this PV scale serve the target load?"""
         load = load_shape * scale
         trace = simulate_system(
             pv_per_mw, load,
@@ -597,6 +603,7 @@ def capacity_credit_with_storage(pv_per_mw: np.ndarray, load_shape: np.ndarray, 
 def _summary_row(spec: dict, source: dict, scenario: str, duration: float,
                  timestamps: pd.DatetimeIndex, pv_per_mw: np.ndarray,
                  load_shape: np.ndarray, credit: float) -> tuple[dict, pd.DataFrame]:
+    """Assemble one summary row from a simulation run."""
     load = load_shape * credit
     battery_power = REFERENCE_PV_MW * BATTERY_POWER_PER_PV_MW if duration > 0 else 0.0
     battery_energy = battery_power * duration
@@ -682,6 +689,7 @@ def _summary_row(spec: dict, source: dict, scenario: str, duration: float,
 
 def _build_assumptions(specs: list[dict], sources: list[dict], durations: tuple[float, ...],
                        all_synthetic: bool) -> dict:
+    """Build the assumptions sidecar (hashes, scenarios, provenance)."""
     capacity_hash = file_sha256(AUTHORITATIVE_CAPACITY) if AUTHORITATIVE_CAPACITY.exists() else None
     fallback = [s for s in sources if s["resource_source_kind"] == "synthetic_fixture"]
     return {
@@ -832,6 +840,7 @@ def _build_assumptions(specs: list[dict], sources: list[dict], durations: tuple[
 
 def _save_figure(summary: pd.DataFrame, assumptions: dict,
                  fig_dir: pathlib.Path) -> None:
+    """Render the reliable-capacity figure."""
     fig_dir.mkdir(parents=True, exist_ok=True)
     countries = [s["iso3"] for s in assumptions["countries"]]
     evening = summary[summary["load_scenario"] == "evening_peak"].copy()
@@ -965,6 +974,7 @@ def run_pipeline(output_root: pathlib.Path = ROOT, *,
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Run the reliable-capacity stage (eight countries, 80 scenarios)."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true",
                         help="bypass verified caches and atomically replace downloads")

@@ -56,6 +56,7 @@ AUTONOMY_HOURS = {
 
 
 def replacement_interval_years(p: dict) -> float:
+    """Years between battery replacements from cycle life and cycles per year."""
     cycle_years = p["cycles_life"] / max(p["cycles_per_year"], 1)
     degradation = p.get("annual_degradation", 0.0)
     degradation_years = (np.log(0.80) / np.log(1 - degradation)
@@ -89,6 +90,7 @@ def lcos(capex_per_kwh: float, charge_efficiency: float,
 
 
 def storage_lcos(name: str, charging_cost: float = CHARGING_COST_USD_KWH) -> float:
+    """Levelised cost of storage for one technology at a given charging cost."""
     p = STORAGE_TECHS[name]
     return lcos(p["capex"], p["charge_efficiency"], p["discharge_efficiency"],
                 p["cycles_per_year"], p["opex_kwh_yr"], charging_cost,
@@ -129,6 +131,7 @@ def storage_demand_by_tech_region(cap: pd.DataFrame) -> pd.DataFrame:
 
 
 def _ghi_by_country() -> pd.Series:
+    """Load the country-level GHI table."""
     path = DATA_RAW / "ghi_by_country.csv"
     if not path.exists():
         return pd.Series(dtype=float)
@@ -190,6 +193,7 @@ def diesel_breakeven(cap: pd.DataFrame) -> pd.DataFrame:
 
 
 def pathway_table() -> pd.DataFrame:
+    """Build the storage-demand pathway table."""
     rows = []
     for name, p in STORAGE_TECHS.items():
         u = storage_lcos(name)
@@ -206,6 +210,7 @@ def pathway_table() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the storage economics stage."""
     ensure_dirs()
     cap = load_authoritative_capacity()
     rows = []

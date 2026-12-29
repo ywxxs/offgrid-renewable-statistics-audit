@@ -51,6 +51,7 @@ SIDE_COST = 8760  # unused placeholder, kept for structural consistency
 
 
 def _capacity_country_year() -> pd.DataFrame:
+    """Aggregate the authoritative panel to country-year totals."""
     panel = CC.load_offgrid_panel()
     out = CC.offgrid_country_year(panel)
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[
@@ -60,6 +61,7 @@ def _capacity_country_year() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- dating detection
 def detect_ruptures() -> pd.DataFrame:
+    """Detect level-shift ruptures in country capacity series with a change-point model."""
     master = _capacity_country_year()
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region"]]
     pnl = master.pivot_table(index="iso3", columns="year", values="offgrid_renewable_capacity_mw")
@@ -135,6 +137,7 @@ def detect_ruptures() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- volatility
 def volatility() -> pd.DataFrame:
+    """Compute per-country log-difference volatility of new installations."""
     master = _capacity_country_year()
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region"]]
     master["lg"] = np.log1p(master["offgrid_renewable_capacity_mw"].clip(lower=0))
@@ -159,6 +162,7 @@ def volatility() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- penumbra
 def penumbra_tests(vol: pd.DataFrame) -> pd.DataFrame:
+    """Run the penumbra tests: missingness against GDP, region and capacity."""
     master = _capacity_country_year()
     gdp = pd.read_parquet(PROCESSED / "wb_gdp.parquet")
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region"]]
@@ -227,6 +231,7 @@ def penumbra_tests(vol: pd.DataFrame) -> pd.DataFrame:
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    """Run the rupture and penumbra stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 09_rupture_penumbra — dating / volatility / penumbra")
     print("=" * 78)

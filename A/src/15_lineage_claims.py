@@ -64,6 +64,7 @@ def lineage_audit() -> pd.DataFrame:
     rows = []
 
     def add(pair, a, b, upstream_note):
+        """Register one correlation pair with its upstream-provenance note."""
         a = a[(a > 0) & np.isfinite(a)]
         b = b[(b > 0) & np.isfinite(b)]
         m = pd.concat([a.rename("a"), b.rename("b")], axis=1).dropna()
@@ -187,6 +188,7 @@ CLAIMS = [
 
 
 def claim_register() -> pd.DataFrame:
+    """Build the lineage claim register with evidence and statuses (C1-C15)."""
     bounded = {"C1", "C3", "C4", "C5", "C6", "C7", "C9", "C10", "C13", "C15"}
     rows = [dict(id=c[0], claim=c[1], evidence=c[2], falsifier=c[3],
                  status=("bounded / under validation" if c[0] in bounded
@@ -257,6 +259,7 @@ def global_aggregate_ci() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- figures
 def make_figures(lin: pd.DataFrame, glob: pd.DataFrame) -> None:
+    """Render the lineage-audit figures."""
     import matplotlib as mpl
     import matplotlib.pyplot as plt
     mpl.rcParams.update({
@@ -321,6 +324,7 @@ def make_figures(lin: pd.DataFrame, glob: pd.DataFrame) -> None:
 
 
 def main() -> int:
+    """Run the lineage-claims stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 15_lineage_claims — provenance audit / claim register / global aggregate CI")
     print("=" * 78)

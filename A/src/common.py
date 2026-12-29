@@ -79,10 +79,12 @@ def build_country_reference(irena_clean: pd.DataFrame) -> pd.DataFrame:
 
 # ---------------------------------------------------------------- display
 def log(msg: str) -> None:
+    """Print a stage-prefixed log line."""
     print(f"  {msg}")
 
 
 def summary(df: pd.DataFrame, label: str) -> None:
+    """Log a DataFrame's shape."""
     log(f"{label}: {len(df)} rows × {df.shape[1]} cols")
 
 

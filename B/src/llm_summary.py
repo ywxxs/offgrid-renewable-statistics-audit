@@ -35,6 +35,7 @@ PROMPT_ABSTRACT = (
 
 
 def pd_read(path: Path):
+    """Read a CSV or parquet path into a DataFrame."""
     import pandas as pd
 
     return pd.read_csv(path)
@@ -110,6 +111,7 @@ def _call_llm(prompt: str) -> str | None:
 
 
 def _top5_text(stats: dict) -> str:
+    """Render the Top-5 rank-separation conclusion as text."""
     if stats["top5_conclusion"] == (
         "no_top5_pairwise_difference_resolved_at_familywise_5pct"
     ):
@@ -118,6 +120,7 @@ def _top5_text(stats: dict) -> str:
 
 
 def fallback_headline(stats: dict) -> str:
+    """Deterministic headline when no LLM is configured."""
     return (
         f"In {stats['year']} renewables supplied {stats['renewable_share_pct']}% of world electricity; "
         f"reporting-country solar PV reached {stats['reporting_country_solar_pv_capacity_gw']} GW and "
@@ -127,6 +130,7 @@ def fallback_headline(stats: dict) -> str:
 
 
 def fallback_abstract(stats: dict) -> str:
+    """Deterministic abstract when no LLM is configured."""
     return (
         f"In {stats['year']} renewables supplied {stats['renewable_share_pct']}% "
         f"of world electricity; capacity-population matched reporters represent "
@@ -136,6 +140,7 @@ def fallback_abstract(stats: dict) -> str:
 
 
 def main() -> None:
+    """Run the summary generation (LLM if configured, deterministic fallback otherwise)."""
     stats = collect_stats()
     headline, abstract = None, None
     if os.environ.get("IRENA_B_LLM_BASE_URL"):

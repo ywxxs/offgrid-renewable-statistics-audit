@@ -133,6 +133,7 @@ def audit_2023(corr: pd.DataFrame, raw: pd.DataFrame | None = None) -> pd.DataFr
 
 
 def weibull_survival(tau: np.ndarray, T: float, alpha: float) -> np.ndarray:
+    """Weibull survival function S(tau) = exp(-(tau/T)^alpha)."""
     return np.exp(-np.power(np.maximum(tau, 0.0) / T, alpha))
 
 
@@ -187,6 +188,7 @@ def default_parameter_grid(family: str) -> list[tuple[float, float]]:
 
 
 def _positive_grid(values, label: str) -> tuple[float, ...]:
+    """Validate and return a positive parameter grid."""
     arr = np.asarray(values, dtype=float).reshape(-1)
     if arr.size == 0 or not np.isfinite(arr).all() or (arr <= 0).any():
         raise ValueError(f"{label} must contain finite positive values")
@@ -194,6 +196,7 @@ def _positive_grid(values, label: str) -> tuple[float, ...]:
 
 
 def _normalise_external_calibration(payload) -> dict:
+    """Normalise an external calibration payload into family parameter grids."""
     if isinstance(payload, dict):
         payload = payload.get("families", payload.get("parameter_grids", payload))
     if isinstance(payload, list):
@@ -247,6 +250,7 @@ def load_external_calibration(path=None) -> dict:
 
 
 def _grid_for_family(family: str, calibration: dict | None) -> list[tuple[float, float]]:
+    """Return the (T, alpha) grid for one technology family."""
     if calibration and family in calibration:
         spec = calibration[family]
         return [(T, alpha) for T in spec["T"] for alpha in spec["alpha"]]
@@ -256,6 +260,7 @@ def _grid_for_family(family: str, calibration: dict | None) -> list[tuple[float,
 def _functioning_bounds_for_series(stock_series: pd.Series,
                                    parameter_grid: list[tuple[float, float]],
                                    reporting_revision_bounds: dict | None = None) -> dict:
+    """Compute the functioning-stock bounds for one series over the parameter grid."""
     bounds = reporting_revision_bounds or REPORTING_REVISION_BOUNDS
     lower_multiplier = float(bounds["stock_multiplier_lower"])
     upper_multiplier = float(bounds["stock_multiplier_upper"])
@@ -379,6 +384,7 @@ def simulate_active_capacity_recovery(n_simulations: int = 50, seed: int = 42,
 
 
 def run_stock_flow(corr: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Run the cohort stock-flow model (regular and early-loss scenarios)."""
     recs = []
     for (iso3, country, family), g in corr.groupby(["iso3", "country", "family"]):
         s = g.groupby("year")["capacity_mw"].sum().sort_index()
@@ -412,6 +418,7 @@ def run_stock_flow(corr: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def make_figures(cy: pd.DataFrame, fam_year: pd.DataFrame) -> dict:
+    """Render the functioning-capacity figures."""
     w = cy.groupby("year")[["reported_mw", "functioning_regular_scenario_mw",
                             "functioning_early_scenario_mw"]].sum().reset_index()
     fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=200)
@@ -471,6 +478,7 @@ def make_figures(cy: pd.DataFrame, fam_year: pd.DataFrame) -> dict:
 
 
 def main() -> None:
+    """Run the stock-flow stage."""
     corr, raw, mono = build_corrected_panel()
     audit = audit_2023(corr, raw)
     audit.to_csv(TAB / "data_audit_reconciliation.csv", index=False)

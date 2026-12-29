@@ -72,6 +72,7 @@ FAMILY_ORDER = ["Solar PV", "Wind", "Hydropower", "Bioenergy", "Geothermal",
 
 # ---------------------------------------------------------------- download layer
 def _sha256(path: Path) -> str:
+    """Return the SHA-256 hex digest of a file."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for chunk in iter(lambda: fh.read(1 << 20), b""):
@@ -80,6 +81,7 @@ def _sha256(path: Path) -> str:
 
 
 def _px_meta(url: str) -> dict:
+    """Fetch PXWeb table metadata (dimensions, codes) from the API."""
     r = requests.get(url, headers=UA, timeout=120)
     r.raise_for_status()
     return r.json()
@@ -87,6 +89,7 @@ def _px_meta(url: str) -> dict:
 
 def _px_query(url: str, selections: list[tuple], label: str,
               max_retry: int = 3) -> list[dict]:
+    """POST a PXWeb query with retries; return the JSON response."""
     payload = {
         "query": [
             {"code": c, "selection": {"filter": f, "values": v}}
@@ -112,6 +115,7 @@ def _px_query(url: str, selections: list[tuple], label: str,
 
 def _rows_to_csv(rows: list[dict], path: Path, key_names: list[str],
                  value_name: str) -> None:
+    """Flatten PXWeb JSON rows into a CSV with key columns and one value column."""
     import csv
     with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -235,6 +239,7 @@ def _register_sources(files: dict) -> None:
 
 # ---------------------------------------------------------------- loading layer
 def load_pxweb_offgrid() -> pd.DataFrame:
+    """Load the snapshotted PXWeb off-grid capacity table."""
     df = pd.read_csv(RAW_PX / "elecstat_2026h2_offgrid_capacity.csv", dtype=str)
     df["value"] = pd.to_numeric(df["value"], errors="coerce")
     df["year_i"] = df["year"].astype(int) + 2000
@@ -243,6 +248,7 @@ def load_pxweb_offgrid() -> pd.DataFrame:
 
 
 def load_pxweb_pubfin() -> pd.DataFrame:
+    """Load the snapshotted PXWeb public-finance table."""
     df = pd.read_csv(RAW_PX / "pubfin_2026h2.csv", dtype=str)
     df["value_musd"] = pd.to_numeric(df["value_musd"], errors="coerce")
     df["year_i"] = df["year"].astype(int) + 2000
@@ -378,6 +384,7 @@ def out_of_time(px: pd.DataFrame) -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the PXWeb official stage (download, reconcile, scope-drift decomposition)."""
     print("=" * 78)
     print("OffGrid-SDG7 · 25_pxweb_official — IRENA PXWeb 2026 H2 official comparison")
     print("=" * 78)

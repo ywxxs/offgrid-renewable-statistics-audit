@@ -171,6 +171,7 @@ def setup_style() -> None:
 
 
 def ensure_dirs() -> None:
+    """Create the C output directories."""
     for d in (DATA_PROC, DATA_META, FIG, TAB, DOCS):
         d.mkdir(parents=True, exist_ok=True)
 
@@ -223,8 +224,10 @@ def save_table(frame, name: str, notes: str = "") -> pathlib.Path:
 
 
 def log(*args: Any) -> None:
+    """Print a C-prefixed log line."""
     print("[C]", *args)
 
 
 def iter_years(start: int, end: int) -> Iterable[int]:
+    """Inclusive year range."""
     return range(start, end + 1)

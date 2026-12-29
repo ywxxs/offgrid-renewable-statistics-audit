@@ -51,6 +51,7 @@ LIGHTS_W_PER_PERSON_RANGE = (0.2, 15.0)
 # ---------------------------------------------------------------------------
 
 def country_centroids() -> pd.DataFrame:
+    """Country centroids from the Natural Earth admin-0 geometry."""
     gdf = gpd.read_file(DATA_RAW / "ne_110m_admin_0_countries.geojson")
     gdf = gdf.to_crs(3857)
     gdf["centroid"] = gdf.geometry.centroid
@@ -192,6 +193,7 @@ def effective_capacity(cap: pd.DataFrame, ghi: pd.DataFrame) -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the physical-constraints stage."""
     ensure_dirs()
     isos = country_centroids()
     log(f"countries with centroids: {len(isos)}")

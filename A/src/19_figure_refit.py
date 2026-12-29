@@ -44,6 +44,7 @@ mpl.rcParams.update({
 
 
 def save(fig, name, caption):
+    """Save a refit figure as PNG and register its caption."""
     fig.savefig(F / f"{name}.png", bbox_inches="tight", facecolor="white")
     fig.savefig(F / f"{name}.svg", bbox_inches="tight", facecolor="white")
     plt.close(fig)
@@ -51,6 +52,7 @@ def save(fig, name, caption):
 
 
 def _choropleth(values: pd.Series, name, caption, cmap, title, vmax=None):
+    """Render a world choropleth for one refit series."""
     import geopandas as gpd
     import map_china
     gdf = gpd.read_file(CC.RAW / "countries.geo.json")[["id", "geometry"]]
@@ -69,6 +71,7 @@ def _choropleth(values: pd.Series, name, caption, cmap, title, vmax=None):
 
 
 def refit_02():
+    """Redraw figure 02 (off-grid stacked) with the refit style."""
     master = pd.read_parquet(CC.PROCESSED / "offgrid_master.parquet")
     acc = pd.read_parquet(CC.PROCESSED / "owid_access.parquet")
     sel = ["KEN", "NGA", "ETH", "BGD", "TZA", "UGA"]
@@ -92,6 +95,7 @@ def refit_02():
 
 
 def refit_07():
+    """Redraw figure 07 (reconciliation map)."""
     attr = pd.read_csv(T / "reconciliation_attribution.csv")
     v = attr.dropna(subset=["abs_log_gap"]).groupby("iso3")["abs_log_gap"].mean()
     _choropleth(v, "fig07_reconciliation_residual_map",
@@ -101,6 +105,7 @@ def refit_07():
 
 
 def refit_08():
+    """Redraw figure 08 (nameplate versus energy index)."""
     ne = pd.read_csv(T / "nameplate_vs_energy_index.csv").dropna(
         subset=["nameplate_wc", "energy_index_wc"])
     ne = ne[(ne["nameplate_wc"] > 0) & (ne["energy_index_wc"] > 0)].copy()
@@ -135,6 +140,7 @@ def refit_08():
 
 
 def refit_09():
+    """Redraw figure 09 (penumbra)."""
     pen = pd.read_csv(T / "penumbra_missing_by_country.csv").dropna(subset=["log_gdp"])
     fig, ax = plt.subplots(figsize=(6.6, 4.6))
     for reg, col in REG_COLORS.items():
@@ -168,6 +174,7 @@ def refit_09():
 
 
 def refit_11():
+    """Redraw figure 11 (inequality)."""
     ineq = pd.read_csv(T / "inequality_index.csv").dropna(subset=["total_renewable_capacity_w_per_capita"])
     fig, ax = plt.subplots(figsize=(6.6, 5.0))
     sc = ax.scatter(ineq["total_renewable_capacity_w_per_capita"].clip(lower=1e-2), ineq["offgrid_share"] * 100,
@@ -189,6 +196,7 @@ def refit_11():
 
 
 def refit_12():
+    """Redraw figure 12 (ranking confidence intervals)."""
     rank = pd.read_csv(T / "sdg7_ranking_with_ci.csv")
     d = rank.head(20).iloc[::-1]
     fig, ax = plt.subplots(figsize=(7.4, 6.4))
@@ -213,6 +221,7 @@ def refit_12():
 
 
 def refit_19():
+    """Redraw figure 19 (population sigma)."""
     sig = pd.read_csv(T / "population_sigma_empirical.csv")
     fig, axes = plt.subplots(1, 2, figsize=(8.6, 3.8),
                              gridspec_kw={"width_ratios": [1.6, 1]})
@@ -283,6 +292,7 @@ def refit_22():
 
 
 def refit_23():
+    """Redraw figure 23 (global aggregate confidence intervals)."""
     glob = pd.read_csv(T / "global_aggregate_ci.csv")
     scen = pd.read_csv(T / "global_2030_scenarios.csv")
     proj = float(scen.iloc[0]["cap_2030_gw"])
@@ -351,6 +361,7 @@ def write_captions_tail() -> None:
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    """Run the figure-refit stage: redraw the weak figures and extend CAPTIONS.md."""
     print("=" * 78)
     print("OffGrid-SDG7 · 19_figure_refit — redrawing weak figures (diagnostics-driven)")
     print("=" * 78)

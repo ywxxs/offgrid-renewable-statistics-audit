@@ -119,6 +119,7 @@ def reconcile_generation_sources(aggregates: pd.DataFrame,
     adjudicate them.
     """
     def _totals(df: pd.DataFrame) -> pd.DataFrame:
+        """Sum generation by entity-year."""
         return (df.groupby(["entity", "year"], as_index=False)
                 .agg(value_gwh=("value_gwh", "sum")))
 
@@ -152,6 +153,7 @@ def reconcile_generation_sources(aggregates: pd.DataFrame,
 
     def _build_pair_map(pairs: dict, left: pd.DataFrame, right: pd.DataFrame,
                         kind: str) -> list[pd.DataFrame]:
+        """Build the source-pair comparison map for reconciliation."""
         rows = []
         for left_name, right_name in pairs.items():
             left_rows = left[left["entity"] == left_name]
@@ -324,6 +326,7 @@ def fuse_population(population: pd.DataFrame,
     sig = sigma.set_index("iso3")["sigma_pop_pct"].to_dict()
 
     def _sigma_of(iso3: str) -> float:
+        """Return the per-country sigma for reconciliation weighting."""
         s = sig.get(iso3, np.nan)
         if pd.notna(s) and s > 0:
             return float(s)

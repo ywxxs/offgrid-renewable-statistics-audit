@@ -57,6 +57,7 @@ def historical_cagr(cap: pd.DataFrame) -> pd.DataFrame:
 
 
 def simulate(df: pd.DataFrame) -> pd.DataFrame:
+    """Monte Carlo the SDG 7.b.1 sprint trajectories."""
     rng = np.random.default_rng(7)
     years = list(range(2024, TARGET_YEAR + 1))
     rows = []
@@ -92,6 +93,7 @@ def simulate(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the sprint stage."""
     ensure_dirs()
     cap = load_authoritative_capacity()
     cagr = historical_cagr(cap)

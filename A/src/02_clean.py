@@ -47,6 +47,7 @@ RAW, PROC = C.RAW, C.PROCESSED
 
 # ---------------------------------------------------------------- IRENA 2024
 def clean_irena_2024() -> pd.DataFrame:
+    """Clean the IRENA 2024 dedicated extract into the authoritative off-grid capacity panel."""
     src = RAW / "IRENA_Stats_extract_2024_H2.xlsx"
     df = pd.read_excel(src, sheet_name="Country")
     ops = [
@@ -104,6 +105,7 @@ def clean_irena_2024() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- IRENA 2021
 def clean_irena_2021() -> pd.DataFrame:
+    """Clean the IRENA 2021 generic-statistics mirror into a comparable wide table."""
     src = RAW / "irena_elec_2021_01.xlsx"
     df = pd.read_excel(src, sheet_name="data")
     ops = [
@@ -142,6 +144,7 @@ def clean_irena_2021() -> pd.DataFrame:
 # ---------------------------------------------------------------- OWID
 def _clean_owid(fname: str, value_col: str, out_name: str,
                 description: str, extra_cols: list[str] | None = None) -> pd.DataFrame:
+    """Reshape one OWID CSV into a long country-year table with the canonical columns."""
     df = pd.read_csv(RAW / fname)
     df.columns = [c.strip() for c in df.columns]
     ren = {"Entity": "entity", "Code": "iso3", "Year": "year"}
@@ -164,6 +167,7 @@ def _clean_owid(fname: str, value_col: str, out_name: str,
 
 
 def clean_owid_all() -> dict[str, pd.DataFrame]:
+    """Clean every OWID series (population, electricity mix, electrification) into processed parquets."""
     pop = _clean_owid("population.csv", "Population", "owid_population.parquet",
                       "Population (UN World Population Prospects, OWID-hosted)")
     acc = _clean_owid("share-of-the-population-with-access-to-electricity.csv",
@@ -198,6 +202,7 @@ def clean_owid_all() -> dict[str, pd.DataFrame]:
 
 # ---------------------------------------------------------------- World Bank
 def _clean_wb(fname: str, out_name: str, value_name: str, description: str) -> pd.DataFrame:
+    """Reshape one World Bank API JSON dump into a long country-year table."""
     j = json.loads((RAW / fname).read_text(encoding="utf-8"))
     rows = j[1]
     df = pd.DataFrame([{
@@ -231,6 +236,7 @@ def _clean_wb(fname: str, out_name: str, value_name: str, description: str) -> p
 
 
 def clean_wb_all() -> dict[str, pd.DataFrame]:
+    """Clean every World Bank indicator used by the audit into processed parquets."""
     return dict(
         access=_clean_wb("wb_access_electricity.csv", "wb_access.parquet", "access_pct",
                          "Electrification rate (World Bank EG.ELC.ACCS.ZS)"),
@@ -303,6 +309,7 @@ def clean_un_sdg():
 
 # ---------------------------------------------------------------- country reference table
 def build_reference(irena24: pd.DataFrame) -> pd.DataFrame:
+    """Build the country reference table (ISO3, IRENA name, region, subregion) from the 2024 extract."""
     ref = C.build_country_reference(irena24)
     ref.to_parquet(PROC / "country_reference.parquet", index=False)
     C.write_sidecar("country_reference.parquet",
@@ -408,6 +415,7 @@ def build_offgrid_master(irena24: pd.DataFrame, ref: pd.DataFrame,
 
 # ---------------------------------------------------------------- main
 def main() -> int:
+    """Run the full cleaning stage: IRENA extracts, OWID and World Bank series, country reference."""
     print("=" * 78)
     print("OffGrid-SDG7 · 02_clean — data cleaning starting")
     print("=" * 78)

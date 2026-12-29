@@ -84,6 +84,7 @@ def build_features() -> pd.DataFrame:
 
 
 def train_evaluate(feat: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Train and evaluate the revision early-warning model (logistic regression, five-fold CV)."""
     feat_cols = ["n_years_2021", "vol_2021", "first_year", "mean_log_cap", "log_gdp"]
     X = feat[feat_cols].to_numpy(dtype=float)
     y = feat["high_risk"].to_numpy()
@@ -151,6 +152,7 @@ def train_evaluate(feat: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def make_figure(risk: pd.DataFrame) -> None:
+    """Render the revision-risk figure."""
     import matplotlib as mpl
     import matplotlib.pyplot as plt
     from sklearn.calibration import calibration_curve
@@ -186,6 +188,7 @@ def make_figure(risk: pd.DataFrame) -> None:
 
 
 def main() -> int:
+    """Run the revision-forecasting stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 16_revision_forecast — revision-rate prediction (meta-science → early warning)")
     print("=" * 78)

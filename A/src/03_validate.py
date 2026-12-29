@@ -342,6 +342,7 @@ def benford_foresic(df: pd.DataFrame) -> pd.DataFrame:
 
 # ---------------------------------------------------------------- helpers
 def _empty_flags() -> pd.DataFrame:
+    """Return an empty validation-flags frame with the canonical column set."""
     return pd.DataFrame(columns=["iso3", "irena_name", "year", "technology",
                                  "producer_type", "capacity_mw", "layer", "code", "reason"])
 
@@ -350,6 +351,7 @@ _ref_cache: pd.DataFrame | None = None
 
 
 def _ref_names() -> pd.DataFrame:
+    """Return the cached country reference mapping (IRENA name to ISO3/region)."""
     global _ref_cache
     if _ref_cache is None:
         _ref_cache = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name"]]
@@ -358,6 +360,7 @@ def _ref_names() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- off-grid authoritative panel validation
 def _canonical_offgrid_frame(panel: pd.DataFrame) -> pd.DataFrame:
+    """Restrict the panel to canonical off-grid electricity leaf rows with region labels."""
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[
         ["iso3", "irena_name", "region"]]
     off = panel.merge(ref, on="iso3", how="left")
@@ -371,6 +374,7 @@ def _canonical_offgrid_frame(panel: pd.DataFrame) -> pd.DataFrame:
 
 
 def _canonical_offgrid_generation(panel: pd.DataFrame, generic: pd.DataFrame) -> pd.DataFrame:
+    """Join the off-grid panel with the generic mirror on country-year-family for cross checks."""
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[
         ["iso3", "irena_name", "region"]]
     gen = generic[(generic["producer_type"] == "Off-grid electricity")
@@ -452,6 +456,7 @@ def validate_offgrid_capacity(panel: pd.DataFrame, generic: pd.DataFrame) -> tup
 
 # ---------------------------------------------------------------- main
 def validate() -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Run the five-layer validation: types/units, coverage, physics, stock logic, version completeness."""
     generic = pd.read_parquet(PROCESSED / C.GENERIC_IRENA_FILENAME)
     panel = C.load_offgrid_panel()
     print("=" * 78)

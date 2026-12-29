@@ -42,6 +42,7 @@ import validate as val  # noqa: E402
 
 
 def main() -> None:
+    """Re-adjudicate claim C6 (capacity-factor violations) under envelope sensitivities."""
     cap = pd.read_parquet(PROCESSED_DIR / "capacity_long.parquet")
     gen = pd.read_parquet(PROCESSED_DIR / "generation_long.parquet")
     cf = val.layer4_physical(cap, gen)

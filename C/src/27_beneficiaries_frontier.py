@@ -46,6 +46,7 @@ BEN_TECH_MAP = {
 
 
 def norm_tech(s: str) -> str:
+    """Map a raw technology label to the beneficiary taxonomy."""
     for k, v in BEN_TECH_MAP.items():
         if s.strip() == k:
             return v
@@ -66,6 +67,7 @@ def norm_tech(s: str) -> str:
 
 
 def load_panels():
+    """Load the beneficiaries and capacity panels."""
     ben = load_authoritative_beneficiaries()
     cap = load_authoritative_capacity()
     ben["family"] = ben["technology"].map(norm_tech)
@@ -73,6 +75,7 @@ def load_panels():
 
 
 def main() -> None:
+    """Run the beneficiaries-frontier stage."""
     ben, cap = load_panels()
 
     b_cy = (ben.groupby(["iso3", "country", "year"])["beneficiaries_thousand"]

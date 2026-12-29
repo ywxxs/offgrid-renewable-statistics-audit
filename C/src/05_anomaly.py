@@ -88,6 +88,7 @@ FEATS_B = ["log_cap", "n_obs_so_far", "gap_before", "trailing_growth_mean",
 
 
 def build_tech_panel() -> pd.DataFrame:
+    """Build the technology-level panel for anomaly detection."""
     cap = load_authoritative_capacity()
     tp = (cap.groupby(["iso3", "country", "region", "tech_group",
                        "technology", "year"], as_index=False)
@@ -115,6 +116,7 @@ def build_tech_panel() -> pd.DataFrame:
 
 
 def robust_z(panel: pd.DataFrame) -> pd.Series:
+    """Robust z-scores against a rolling median (shifted to avoid leakage)."""
     roll = panel.groupby("iso3")["capacity_mw"].transform(
         lambda s: s.shift(1).rolling(5, min_periods=2).median())
     std = panel.groupby("iso3")["capacity_mw"].transform(
@@ -134,6 +136,7 @@ class AutoEnc(nn.Module):
 
 def autoencoder_scores(X_train: np.ndarray, X_score: np.ndarray,
                        epochs: int = 100) -> np.ndarray:
+    """Train a small autoencoder and return reconstruction error as anomaly scores."""
     torch.manual_seed(SEED)
     model = AutoEnc(X_train.shape[1])
     opt = torch.optim.Adam(model.parameters(), lr=1e-2)
@@ -150,6 +153,7 @@ def autoencoder_scores(X_train: np.ndarray, X_score: np.ndarray,
 
 
 def evaluate(y: np.ndarray, score: np.ndarray, name: str) -> dict:
+    """Evaluate an anomaly scorer against injected faults."""
     score = np.nan_to_num(score, nan=0.0)
     if y.sum() == 0 or len(np.unique(y)) < 2:
         return {"detector": name, "n_anomaly": int(y.sum()),
@@ -174,6 +178,7 @@ def evaluate(y: np.ndarray, score: np.ndarray, name: str) -> dict:
 
 
 def _robust_z_sliced(frame: pd.DataFrame, keys: list) -> np.ndarray:
+    """Robust z-scores computed within groups."""
     grouped = frame.groupby(keys)
     roll = grouped["capacity_mw"].transform(
         lambda s: s.shift(1).rolling(5, min_periods=2).median())
@@ -212,6 +217,7 @@ def forward_scores(frame: pd.DataFrame, feat_cols: list, label_col: str,
 
 
 def main() -> int:
+    """Run the anomaly detection stage."""
     ensure_dirs()
     panel = build_features()
     labels = label_ground_truth(panel)

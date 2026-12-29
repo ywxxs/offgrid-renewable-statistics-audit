@@ -67,6 +67,7 @@ def theil_decompose(y: np.ndarray, groups: np.ndarray):
 
 
 def main() -> None:
+    """Run the beneficiaries convergence (Theil) stage."""
     ben = load_authoritative_beneficiaries()
     master = load_country_year_master()
     df = (ben.groupby(["iso3", "country", "region", "year"])["beneficiaries_thousand"]

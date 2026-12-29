@@ -87,6 +87,7 @@ caption_store: dict[str, str] = {}
 
 
 def savefig(fig: plt.Figure, name: str) -> None:
+    """Save a figure as PNG and SVG."""
     for ext in ("png", "svg"):
         fig.savefig(FIGURES_DIR / f"{name}.{ext}")
     plt.close(fig)
@@ -97,6 +98,7 @@ def savefig(fig: plt.Figure, name: str) -> None:
 # Figure 1 - world generation stacked area + renewable share
 # ---------------------------------------------------------------------------
 def fig1(data: dict, summary: dict) -> None:
+    """Figure 1: world renewable generation stacked by source with the headline share."""
     world = data["aggregates"]
     world = world[world["entity"] == "World"]
     piv = world.pivot_table(index="year", columns="technology",
@@ -148,6 +150,7 @@ def fig1(data: dict, summary: dict) -> None:
 # Figure 2 - top-15 countries by solar+wind capacity, 2024
 # ---------------------------------------------------------------------------
 def fig2(data: dict) -> None:
+    """Figure 2: reporting-country capacity by technology over time."""
     cap = data["capacity"]
     cross = (cap[cap["year"] == LATEST_YEAR]
              .pivot_table(index=["iso3", "entity", "region"],
@@ -209,6 +212,7 @@ FLAGGED_FLAGS = ["cf_physically_impossible",
 
 
 def fig3() -> None:
+    """Figure 3: implied capacity-factor distribution with the physical screening envelope."""
     cf = pd.read_csv(TABLES_DIR / "implied_capacity_factors.csv")
     cf = cf[(cf["year"] == LATEST_YEAR)
             & cf["technology"].isin(["solar_pv", "wind"])
@@ -319,6 +323,7 @@ PAIR_STYLE = {
 
 
 def fig4() -> None:
+    """Figure 4: reconciliation of generation sources (Ember versus EI versus IRENA)."""
     gen_rec = pd.read_csv(TABLES_DIR / "reconciliation_generation_sources.csv")
     pop = pd.read_csv(TABLES_DIR / "reconciliation_population.csv")
 
@@ -447,6 +452,7 @@ def fig4() -> None:
 # Figure 5 - volatility profile (innovation #8)
 # ---------------------------------------------------------------------------
 def fig5() -> None:
+    """Figure 5: new-installation volatility by country."""
     vol = pd.read_csv(TABLES_DIR / "volatility_capacity.csv").dropna(
         subset=["addition_cv"])
     vol = vol[vol["technology"].isin(["solar_pv", "wind"])]
@@ -493,6 +499,7 @@ def fig5() -> None:
 # Figure 6 - per-capita ranking with 95% CI (innovation #10)
 # ---------------------------------------------------------------------------
 def fig6() -> None:
+    """Figure 6: per-capita capacity ranking with confidence intervals."""
     pc = pd.read_csv(TABLES_DIR / "percapita_capacity_with_ci.csv")
     verdict = json.loads((TABLES_DIR / "top5_rank_conclusion.json")
                          .read_text(encoding="utf-8"))
@@ -543,6 +550,7 @@ def fig6() -> None:
 # Figure 7 - DQI distribution
 # ---------------------------------------------------------------------------
 def fig7() -> None:
+    """Figure 7: data quality index scores."""
     dqi = pd.read_csv(TABLES_DIR / "dqi_scores.csv")
     pca = json.loads((TABLES_DIR / "dqi_pca_diagnostic.json")
                      .read_text(encoding="utf-8"))
@@ -604,6 +612,7 @@ def fig7() -> None:
 # Figure 8 - solar PV learning curve (bonus)
 # ---------------------------------------------------------------------------
 def fig8() -> None:
+    """Figure 8: solar PV price versus cumulative capacity (experience-curve context)."""
     df = pd.read_csv(RAW_DIR / "solar-pv-prices-vs-cumulative-capacity.csv")
     df = df.rename(columns={
         "Solar PV module cost": "module_cost",
@@ -649,6 +658,7 @@ def fig8() -> None:
 # Figure 9 - world per-capita CI trajectory (claim C5 as a time series)
 # ---------------------------------------------------------------------------
 def fig9() -> None:
+    """Figure 9: world per-capita capacity confidence band over time."""
     w = pd.read_csv(TABLES_DIR / "percapita_world_ci_series.csv")
 
     fig, (ax, axcov) = plt.subplots(
@@ -715,6 +725,7 @@ def fig9() -> None:
 
 # ---------------------------------------------------------------------------
 def main() -> None:
+    """Run the B visualisation suite."""
     data = {
         "aggregates": pd.read_parquet(PROCESSED_DIR / "aggregates_long.parquet"),
         "capacity": pd.read_parquet(PROCESSED_DIR / "capacity_long.parquet"),

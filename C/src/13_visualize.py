@@ -28,6 +28,7 @@ mpl.use("Agg")
 
 
 def load_all():
+    """Load every table the C figures need."""
     return {
         "cap": load_authoritative_capacity(),
         "ben": load_authoritative_beneficiaries(),
@@ -55,6 +56,7 @@ def load_all():
 
 
 def fig_capacity_evolution(D):
+    """Figure: capacity evolution (stock, additions, shares)."""
     cap = D["cap"]
     yearly = cap.groupby(["year", "tech_group"])["capacity_mw"].sum() / 1000
     piv = yearly.unstack("tech_group").fillna(0)
@@ -70,6 +72,7 @@ def fig_capacity_evolution(D):
 
 
 def fig_model_comparison(D):
+    """Figure: forecast model comparison (MAPE and RMSE bars)."""
     m = D["model"].sort_values("median_MAPE_pct")
     selected = set(D["selection"]["headline_models"])
     colors = [PALETTE[0] if name in selected else PALETTE[7] for name in m["model"]]
@@ -89,6 +92,7 @@ def fig_model_comparison(D):
 
 
 def fig_forecast_ci(D):
+    """Figure: forecast paths with conformal intervals."""
     fc = D["fc"]
     top = fc.nlargest(12, "fc_2030")
     fig, ax = plt.subplots(figsize=(7.2, 4.4))
@@ -113,6 +117,7 @@ def fig_forecast_ci(D):
 
 
 def fig_anomaly(D):
+    """Figure: anomaly scores versus injected faults."""
     an = D["an"]
     fig, axes = plt.subplots(1, 2, figsize=(9, 3.6))
     for ax, (track, sub) in zip(axes, an.groupby("track")):
@@ -133,6 +138,7 @@ def fig_anomaly(D):
 
 
 def fig_revision(D):
+    """Figure: top-15 revision sigma by country."""
     rev = D["rev"].nlargest(15, "sigma")
     fig, ax = plt.subplots(figsize=(7, 4))
     ax.barh(np.arange(len(rev)), rev["sigma"], color=PALETTE[3])
@@ -147,6 +153,7 @@ def fig_revision(D):
 
 
 def fig_revision_gdp(D):
+    """Figure: revision sigma versus GDP."""
     rev = D["rev"]
     tests = D["tests"]
     master = load_country_year_master()
@@ -169,6 +176,7 @@ def fig_revision_gdp(D):
 
 
 def fig_dqi_map(D):
+    """Figure: DQI map."""
     import map_china
     dqi = D["dqi"]
     world = gpd.read_file(DATA_RAW / "ne_110m_admin_0_countries.geojson")
@@ -187,6 +195,7 @@ def fig_dqi_map(D):
 
 
 def fig_sdg7_ci(D):
+    """Figure: SDG 7.b.1 per-capita capacity with intervals."""
     sdg = D["sdg"]
     metric = "offgrid_renewable_capacity_w_per_capita"
     latest = sdg[sdg["year"] == 2023].dropna(subset=[metric])
@@ -209,6 +218,7 @@ def fig_sdg7_ci(D):
 
 
 def fig_storage_pathway(D):
+    """Figure: storage demand pathway."""
     path = D["path"]
     lcos = path.groupby("technology")["lcos_usd_kwh"].first()
     span = {"Li-ion LFP": (2, 8), "Lead-acid": (2, 8), "VRFB flow": (2, 24),
@@ -232,6 +242,7 @@ def fig_storage_pathway(D):
 
 
 def fig_breakeven(D):
+    """Figure: storage versus diesel breakeven grid."""
     grid = D["bev_grid"]
     fig, axes = plt.subplots(1, 2, figsize=(9.5, 4))
     for ax, h in zip(axes, [6, 24]):
@@ -263,6 +274,7 @@ def fig_breakeven(D):
 
 
 def fig_storage_demand(D):
+    """Figure: storage demand by duration."""
     demand = D["demand"]
     piv = demand.pivot_table(index="region", columns="tech_group", values="storage_gwh",
                              aggfunc="sum").fillna(0)
@@ -277,6 +289,7 @@ def fig_storage_demand(D):
 
 
 def fig_gap(D):
+    """Figure: beneficiaries versus access gap."""
     gap = D["gap"].dropna(subset=["beneficiaries_log_growth", "access_delta_per_year"])
     fig, ax = plt.subplots(figsize=(6.8, 4.4))
     ax.scatter(gap["beneficiaries_log_growth"],
@@ -299,6 +312,7 @@ def fig_gap(D):
 
 
 def fig_energy_index(D):
+    """Figure: energy index versus GHI."""
     eff = D["eff"].dropna(subset=["ghi_kwh_m2_yr"])
     metric = "irradiance_adjusted_energy_index_mw"
     fig, ax = plt.subplots(figsize=(6.5, 4.4))
@@ -314,6 +328,7 @@ def fig_energy_index(D):
 
 
 def fig_sprint(D):
+    """Figure: SDG sprint trajectories."""
     g, sprint = D["gpath"], D["sprint"]
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.8))
     years = [c for c in g.columns if c.startswith("fc_")]
@@ -339,6 +354,7 @@ def fig_sprint(D):
 
 
 def fig_physical(D):
+    """Figure: physical-constraint flags."""
     flags, eff = D["flags"], D["eff"]
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
     if len(flags):
@@ -361,6 +377,7 @@ def fig_physical(D):
 
 
 def fig_imputation(D):
+    """Figure: imputation sensitivity."""
     imp = D["imp"]
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9),
                              gridspec_kw={"width_ratios": [1.3, 1.0]})
@@ -415,6 +432,7 @@ def fig_imputation(D):
 
 
 def main() -> int:
+    """Run the C visualisation suite."""
     ensure_dirs()
     setup_style()
     D = load_all()

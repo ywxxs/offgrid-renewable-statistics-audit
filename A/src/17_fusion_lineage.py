@@ -25,6 +25,7 @@ warnings.filterwarnings("ignore")
 
 
 def cluster_and_fuse() -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Cluster the total-renewable sources by provenance and fuse with one effective observation."""
     w = pd.read_csv(T / "multi_source_wide.csv")
     corrected = pd.read_csv(T / "reconciliation_fusion.csv")
     source_cols = ["s1_irena_detail_wc", "s2_irena_published_wc", "s3_un_official_wc"]
@@ -79,6 +80,7 @@ def cluster_and_fuse() -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def make_figure(out: pd.DataFrame) -> None:
+    """Render the provenance-aware fusion figure (25.4% versus 14.6% interval widths)."""
     import matplotlib.pyplot as plt
 
     old_w = pd.to_numeric(out["ci_width_old_pct"], errors="coerce")
@@ -100,6 +102,7 @@ def make_figure(out: pd.DataFrame) -> None:
 
 
 def main() -> int:
+    """Run the provenance-aware fusion stage."""
     print("=" * 78)
     print("OffGrid-SDG7 · 17_fusion_lineage — provenance fusion audit")
     print("=" * 78)

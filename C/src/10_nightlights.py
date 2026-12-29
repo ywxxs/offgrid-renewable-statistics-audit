@@ -26,6 +26,7 @@ def viirs_zonal_stats(raster_path, countries_gdf, out_csv):
 
 
 def build_claimed_vs_survey() -> pd.DataFrame:
+    """Build the claimed-beneficiaries versus survey-access comparison."""
     ben = load_authoritative_beneficiaries()
     master = load_country_year_master()
     claimed = (ben.groupby(["iso3", "country", "region", "year"], as_index=False)
@@ -74,6 +75,7 @@ def build_claimed_vs_survey() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the nightlights descriptive stage."""
     ensure_dirs()
     df = build_claimed_vs_survey()
     save_table(df.sort_values("growth_access_gap_z", ascending=False),

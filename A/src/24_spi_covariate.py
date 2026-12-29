@@ -49,6 +49,7 @@ SPI_RAW = cm.RAW / "wb_spi.csv"
 
 
 def sha256_of(path: Path) -> str:
+    """Return the SHA-256 hex digest of a file."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for chunk in iter(lambda: fh.read(1 << 20), b""):
@@ -57,6 +58,7 @@ def sha256_of(path: Path) -> str:
 
 
 def download_spi(force: bool = False) -> pd.DataFrame:
+    """Download (or reuse) the World Bank Statistical Performance Indicators."""
     if SPI_RAW.exists() and not force:
         return pd.read_csv(SPI_RAW)
     last_exc = None
@@ -83,6 +85,7 @@ def download_spi(force: bool = False) -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the SPI-covariate stage (revision magnitude versus statistical capacity)."""
     print("=" * 78)
     print("OffGrid-SDG7 · 24_spi_covariate — statistical performance (SPI) and revision magnitude")
     print("=" * 78)

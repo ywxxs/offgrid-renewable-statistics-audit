@@ -41,10 +41,12 @@ MIN_YEARS = 10
 
 
 def bass_cum(t, m, p, q):
+    """Bass cumulative adoption curve."""
     return m * (1.0 - np.exp(-(p + q) * t)) / (1.0 + (q / p) * np.exp(-(p + q) * t))
 
 
 def fit_bass(cum: np.ndarray, years: np.ndarray):
+    """Fit the Bass model to a cumulative series."""
     t = years - years[0]
     m0 = cum[-1] * 1.6
     try:
@@ -67,6 +69,7 @@ def fit_bass(cum: np.ndarray, years: np.ndarray):
 
 
 def main() -> None:
+    """Run the Bass diffusion stage."""
     corr = load_authoritative_capacity()
     solar_fams = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
     solar = (corr[corr["family"].isin(solar_fams)]

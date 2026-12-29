@@ -62,6 +62,7 @@ REGION_TOKENS = {"africa", "asia", "europe", "oceania", "world",
 
 
 def _norm(s: str) -> str:
+    """ASCII-normalise a name for matching."""
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore")
     return s.decode().lower().strip()
 
@@ -80,6 +81,7 @@ def build_country_lookup() -> Dict[str, str]:
 
 def name_to_iso(name: str, lut: Dict[str, str],
                 state: Optional[dict] = None) -> Optional[str]:
+    """Resolve a country name to ISO3, recording unresolved names."""
     n = _norm(name)
     if n in lut:
         return lut[n]
@@ -101,9 +103,11 @@ class LLMVerificationLayer:
     """
 
     def __init__(self):
+        """Initialise the resolver with an unresolved list."""
         self.delegated: List[str] = []
 
     def resolve(self, name: str, lut: Dict[str, str]) -> Optional[str]:
+        """Resolve one name, delegating failures to the unresolved list."""
         iso = name_to_iso(name, lut, {"unresolved": self.delegated})
         if iso is None:
             self.delegated.append(name)
@@ -114,10 +118,12 @@ NUM_RE = re.compile(r"^-?\d[\d ,.]*$")
 
 
 def _is_num(tok: str) -> bool:
+    """True when a token is numeric."""
     return bool(NUM_RE.match(tok.replace(" ", "")))
 
 
 def _to_float(tok: str) -> float:
+    """Parse a numeric token (spaces and thousands separators removed)."""
     cleaned = tok.replace(" ", "").replace(",", "")
     return float(cleaned)
 
@@ -206,6 +212,7 @@ def extract_pdf_tables(pdf_path: pathlib.Path, pub_year: int,
 # ---------------------------------------------------------------------------
 
 def _norm_tech(s) -> str:
+    """Normalise a technology label."""
     return re.sub(r"\s+", " ", str(s).strip().lower())
 
 
@@ -278,6 +285,7 @@ def build_revision_dataset(vintages: Dict[int, pd.DataFrame]) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 
 def main() -> int:
+    """Run the LLM-assisted extraction stage."""
     ensure_dirs()
     lut = build_country_lookup()
     llm = LLMVerificationLayer()
@@ -324,6 +332,7 @@ def main() -> int:
 
 
 def _gold() -> pd.DataFrame:
+    """Load the gold-standard extract for accuracy scoring."""
     raw = pd.read_excel(DATA_RAW / "irena_offgrid_extract_2024.xlsx",
                         sheet_name="data")
     raw = raw.rename(columns={"Flow": "flow", "Technology": "technology",

@@ -21,6 +21,7 @@ TEST_YEARS = (2019, 2023)
 
 
 def calibrate() -> pd.DataFrame:
+    """Calibrate the anomaly fusion weights."""
     detail = pd.read_csv(TAB / "anomaly_scores_detail.csv")
     cols = ["value_anomaly_robust_z", "value_anomaly_isolation_forest",
             "value_anomaly_autoencoder"]
@@ -56,6 +57,7 @@ def calibrate() -> pd.DataFrame:
 
 
 def dqi_v2(p: pd.DataFrame) -> pd.DataFrame:
+    """Compute DQI v2 with the anomaly dimension."""
     dqi = pd.read_csv(TAB / "dqi_scores.csv")
     per = p.groupby("iso3")["p_anomaly_ml"].mean().rename("ml_anomaly_rate")
     merged = dqi.merge(per, on="iso3", how="left")
@@ -73,6 +75,7 @@ def dqi_v2(p: pd.DataFrame) -> pd.DataFrame:
 
 
 def anomaly_suppressed_backtest() -> pd.DataFrame:
+    """Backtest forecasting with anomaly-suppressed training."""
     pred = importlib.import_module("04_predict")
     p = pd.read_csv(TAB / "anomaly_probabilities.csv")
     threshold = float(p.loc[p["year"] <= TRAIN_END, "p_anomaly_ml"].quantile(0.90))
@@ -120,6 +123,7 @@ def anomaly_suppressed_backtest() -> pd.DataFrame:
 
 
 def main() -> int:
+    """Run the anomaly-fusion stage."""
     ensure_dirs()
     p = calibrate()
     dqi_v2(p)

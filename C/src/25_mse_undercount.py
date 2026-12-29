@@ -39,6 +39,7 @@ COPULA_Z_95 = 1.959963984540054
 
 
 def norm_name(s: str) -> str:
+    """Normalise a country name for matching."""
     s = str(s).lower().strip()
     s = re.sub(r"[^a-z0-9]+", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
@@ -57,6 +58,7 @@ def norm_name(s: str) -> str:
 
 
 def iso_name_map() -> dict:
+    """ISO3-to-name map from the authoritative panel."""
     cap = load_authoritative_capacity()
     mapping = {}
     for _, row in cap[["iso3", "country"]].drop_duplicates().iterrows():
@@ -73,6 +75,7 @@ def iso_name_map() -> dict:
 
 
 def load_lists():
+    """Load the 2021 and 2024 country lists."""
     v21 = pd.read_parquet(A_DATA)
     v21 = v21[(v21["producer_type"] == "Off-grid electricity") &
               (v21["technology"].str.contains("solar", case=False, na=False) |
@@ -95,6 +98,7 @@ def load_lists():
 
 
 def lp(n1: int, n2: int, n11: int) -> float:
+    """Lincoln-Petersen estimator (nan when the overlap is zero)."""
     return float("nan") if n11 == 0 else n1 * n2 / n11
 
 
@@ -262,6 +266,7 @@ def build_mse_partial_identification(l1: pd.DataFrame, l2: pd.DataFrame) -> pd.D
 
 
 def main() -> None:
+    """Run the MSE undercount stage."""
     l1, l2, v24 = load_lists()
     keys1, keys2 = set(l1["key"]), set(l2["key"])
     n1, n2, n11 = len(keys1), len(keys2), len(keys1 & keys2)
