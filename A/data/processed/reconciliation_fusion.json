@@ -1,0 +1,25 @@
+{
+  "file": "reconciliation_fusion.csv",
+  "description": "\"SDG 7.b.1 multi-source fused estimates and residuals (total-renewable construct)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:38",
+  "inputs": [
+    "irena_2024_clean.parquet",
+    "owid_population.parquet",
+    "un_sdg7b1.parquet"
+  ],
+  "outputs": [
+    "multi_source_wide.csv",
+    "reconciliation_fusion.csv",
+    "source_independence.csv",
+    "reconciliation_attribution.csv"
+  ],
+  "cleaning_ops": [
+    "[\"multi-source wide table (detail recomputation / IRENA published values / UN official; generic IRENA only for the total-renewable/SDG scope)\",",
+    "\"independence audit: Pearson correlation matrix → same-progeny clustering (UN vs IRENA detail r≈1)\",",
+    "\"within-cluster inverse-variance fusion (log domain, weights 1/σ²), residuals exposed as statistical discrepancy\",",
+    "\"difference attribution: reconciled / rounding_or_vintage / un_series_lag / unresolved\"],"
+  ],
+  "rows": 4176,
+  "generic_scope": "generic_irena_generation_total_renewable_sdg_cross_vintage"
+}

@@ -1,0 +1,807 @@
+iso3,tech_n,n,late_revision_shift
+ABW,other off-grid solar pv,17,0.0
+AFG,number of people connected to hydropower,27,-0.9534418585271928
+AFG,number of people connected to solar mini-grids (tier 2+),27,-0.6666666666666666
+AFG,number of people using shs (11-50 w),24,-0.2808216089466089
+AFG,number of people using shs (>50 w),24,-0.2436951754385965
+AFG,number of people using solar lights (<11 w),25,-0.18927395202488145
+AFG,other off-grid solar pv,26,-0.005555785120643669
+AFG,solar home systems (shs 11-50 w),25,-0.21103527818364856
+AFG,solar home systems (shs >50 w),27,-0.2729615320885162
+AFG,solar lights and solar home systems (shs),25,-0.15440252837109658
+AGO,number of people using shs (11-50 w),7,0.0
+AGO,number of people using shs (>50 w),11,0.0
+AGO,number of people using solar lights (<11 w),13,0.0
+AGO,other off-grid solar pv,25,-0.8898809523809523
+AGO,solar home systems (shs 11-50 w),11,0.0
+AGO,solar home systems (shs >50 w),19,-9.73628205128254
+AGO,solar lights and solar home systems (shs),13,0.0
+ARE,number of people using solar lights (<11 w),13,0.0
+ARE,other off-grid solar pv,20,-8.911433880175498
+ARE,solar home systems (shs >50 w),25,-3.1204606481483466
+ARE,solar lights and solar home systems (shs),13,0.0
+ARG,number of people connected to hydropower,27,0.0
+ARG,other off-grid solar pv,27,-0.24432420088607656
+ARG,production of biogas for agriculture,17,0.0
+ARG,production of biogas for commercial and public services,27,0.0
+ARG,production of biogas for off-grid electricity,13,0.0
+ARG,solar home systems (shs >50 w),27,5.595158574156165
+ARG,solar lights and solar home systems (shs),16,3.441881515223044
+ARG,total biogas production,21,-0.24166666666666667
+ATG,other off-grid solar pv,13,0.0
+AUS,number of people using shs (11-50 w),13,0.0
+AUS,number of people using solar lights (<11 w),13,0.0
+AUS,solar home systems (shs 11-50 w),13,0.0
+AUS,solar home systems (shs >50 w),18,0.49456786457821267
+AUS,solar lights and solar home systems (shs),13,0.0
+BDI,number of people using shs (11-50 w),13,0.0
+BDI,number of people using shs (>50 w),13,0.0
+BDI,number of people using solar lights (<11 w),25,-3.309884082109297
+BDI,other off-grid solar pv,20,0.0
+BDI,other solid biofuels (electricity),17,-0.33110337409616136
+BDI,production of biogas for commercial and public services,13,0.0
+BDI,production of biogas for industry,13,0.0
+BDI,solar home systems (shs 11-50 w),13,0.0
+BDI,solar home systems (shs >50 w),13,0.0
+BDI,solar lights and solar home systems (shs),25,-14.8106039167922
+BEN,number of people connected to solar mini-grids (tier 1),20,-2.2756430041152265
+BEN,number of people connected to solar mini-grids (tier 2+),20,-0.26944444444444443
+BEN,number of people using shs (11-50 w),13,0.0
+BEN,number of people using shs (>50 w),13,0.0
+BEN,number of people using solar lights (<11 w),20,-0.949546924934119
+BEN,other off-grid solar pv,23,-0.13281030444964875
+BEN,production of biogas for cooking,9,-0.3051525038919996
+BEN,solar home systems (shs 11-50 w),13,0.0
+BEN,solar home systems (shs >50 w),20,-0.25867728100644344
+BEN,solar lights and solar home systems (shs),20,-0.9734651488966312
+BEN,total biogas production,5,0.11757490875137933
+BFA,number of people connected to solar mini-grids (tier 1),11,0.0
+BFA,number of people connected to solar mini-grids (tier 2+),18,-0.10917874396135267
+BFA,number of people using biogas for cooking,26,-0.47043560041958493
+BFA,number of people using shs (11-50 w),13,0.0
+BFA,number of people using shs (>50 w),27,-0.7152298321519531
+BFA,number of people using solar lights (<11 w),27,-0.8940687941281296
+BFA,other off-grid solar pv,27,-0.8393555068139524
+BFA,production of biogas for cooking,9,3.2903664933296257
+BFA,solar home systems (shs 11-50 w),13,0.0
+BFA,solar home systems (shs >50 w),27,-0.6553466940558257
+BFA,solar lights and solar home systems (shs),27,-0.492114824093856
+BFA,total biogas production,5,-2.8113871704579982
+BGD,number of people connected to solar mini-grids (tier 1),20,-0.15384615384615385
+BGD,number of people connected to solar mini-grids (tier 2+),27,-1.0388441197804088
+BGD,number of people using biogas for cooking,27,-0.07405838941367336
+BGD,number of people using shs (11-50 w),27,-1.0138933489580777
+BGD,number of people using shs (>50 w),14,-13.732256020362433
+BGD,number of people using solar lights (<11 w),20,-0.2396434309894522
+BGD,other off-grid solar pv,27,-0.7131517140587202
+BGD,other solid biofuels (electricity),16,-1.4476190476190474
+BGD,production of biogas for cooking,9,2.0214888340257664
+BGD,production of biogas for off-grid electricity,27,-2.2194528125144033
+BGD,solar home systems (shs 11-50 w),27,-0.5648151577642255
+BGD,solar home systems (shs >50 w),27,-21.71626785344131
+BGD,solar lights and solar home systems (shs),27,-0.19127918637725844
+BGD,total biogas production,5,-1.165911903285947
+BHS,other off-grid solar pv,13,0.5994008714596949
+BLZ,solar home systems (shs >50 w),18,25.319370928719074
+BOL,number of people using biogas for cooking,27,-0.07407407407407407
+BOL,number of people using shs (11-50 w),24,-0.3
+BOL,number of people using solar lights (<11 w),27,-1.351176123048269
+BOL,other off-grid solar pv,27,-5.904012345679013
+BOL,other solid biofuels (electricity),17,0.09337187128405833
+BOL,production of biogas for commercial and public services,27,-0.1527777777777778
+BOL,production of biogas for cooking,9,0.43943449710501087
+BOL,production of biogas for off-grid electricity,11,0.0
+BOL,solar home systems (shs 11-50 w),24,-0.31109349555431426
+BOL,solar home systems (shs >50 w),27,-17.591384911041942
+BOL,solar lights and solar home systems (shs),25,-0.44401513738312764
+BOL,total biogas production,21,-0.12700963285805575
+BRA,number of people connected to solar mini-grids (tier 2+),26,0.0
+BRA,number of people using shs (>50 w),11,0.7
+BRA,other off-grid solar pv,27,-0.261437908496732
+BRA,production of biogas for agriculture,20,-0.11007130124777183
+BRA,production of biogas for commercial and public services,23,0.0
+BRA,production of biogas for industry,13,0.0
+BRA,solar home systems (shs >50 w),27,-14.754662880186135
+BRA,total biogas production,19,0.0
+BRB,solar home systems (shs >50 w),25,0.0
+BTN,number of people connected to hydropower,27,0.6666666666666666
+BTN,number of people using biogas for cooking,25,-0.5412930253623188
+BTN,production of biogas for cooking,9,23.5201091813128
+BTN,total biogas production,5,-0.48659976716120923
+BWA,number of people using shs (>50 w),10,0.0
+BWA,number of people using solar lights (<11 w),13,0.0
+BWA,other off-grid solar pv,27,-0.13894040797937413
+BWA,production of biogas for commercial and public services,27,0.0
+BWA,solar home systems (shs >50 w),26,8.207523602033406
+BWA,solar lights and solar home systems (shs),13,0.0
+BWA,total biogas production,5,0.0
+CHL,number of people using shs (11-50 w),10,0.0
+CHL,other off-grid solar pv,14,-0.014379084967320275
+CHL,solar home systems (shs 11-50 w),11,0.0
+CHL,solar home systems (shs >50 w),27,-0.4487764246202833
+CHL,solar lights and solar home systems (shs),11,0.0
+CMR,number of people connected to solar mini-grids (tier 1),27,-0.66706465237167
+CMR,number of people connected to solar mini-grids (tier 2+),15,0.025843406745046038
+CMR,number of people using biogas for cooking,25,0.0
+CMR,number of people using shs (11-50 w),11,0.0
+CMR,number of people using solar lights (<11 w),17,-0.31773454066981843
+CMR,other off-grid solar pv,26,-2.88229327122085
+CMR,production of biogas for cooking,9,-0.40834967066344774
+CMR,solar home systems (shs 11-50 w),11,0.0
+CMR,solar home systems (shs >50 w),27,-3.664127897275301
+CMR,solar lights and solar home systems (shs),13,0.0
+CMR,total biogas production,5,0.15535923108200322
+COG,number of people connected to solar mini-grids (tier 2+),9,-0.30952380952380953
+COG,number of people using shs (11-50 w),11,0.0
+COG,number of people using shs (>50 w),11,0.0
+COG,number of people using solar lights (<11 w),27,-5.928653138245717
+COG,other off-grid solar pv,27,-4.844505564686403
+COG,other solid biofuels (electricity),17,4.932919030141252
+COG,solar home systems (shs 11-50 w),11,0.0
+COG,solar home systems (shs >50 w),26,-2.6790740740740944
+COG,solar lights and solar home systems (shs),27,-0.5550083797657374
+COK,other off-grid solar pv,25,-7.025047827501625
+COL,number of people connected to hydropower,15,-20.974747474747474
+COL,number of people connected to solar mini-grids (tier 2+),20,-2.3964646464646466
+COL,number of people using shs (11-50 w),13,0.0
+COL,number of people using shs (>50 w),10,0.0
+COL,number of people using solar lights (<11 w),13,0.0
+COL,other off-grid solar pv,20,-3.007068589370113
+COL,other solid biofuels (electricity),17,0.08893073864825282
+COL,production of biogas for agriculture,13,0.0
+COL,production of biogas for off-grid electricity,11,0.0
+COL,solar home systems (shs 11-50 w),13,0.0
+COL,solar home systems (shs >50 w),27,-6.334148534579681
+COL,solar lights and solar home systems (shs),13,9.460884845324612
+COL,total biogas production,13,-0.10984466717246337
+COM,number of people using shs (11-50 w),12,0.0
+COM,number of people using shs (>50 w),12,0.0
+COM,solar home systems (shs 11-50 w),12,0.0
+COM,solar home systems (shs >50 w),12,0.0
+COM,solar lights and solar home systems (shs),12,0.0
+CPV,number of people connected to solar mini-grids (tier 2+),21,-0.11538461538461539
+CPV,number of people using shs (11-50 w),12,0.0
+CPV,number of people using shs (>50 w),12,0.0
+CPV,number of people using solar lights (<11 w),12,0.0
+CPV,solar home systems (shs 11-50 w),12,0.0
+CPV,solar home systems (shs >50 w),26,-0.32462860610314226
+CPV,solar lights and solar home systems (shs),12,0.0
+CRI,other off-grid solar pv,27,-1.5225820207647953
+CRI,production of biogas for agriculture,26,0.0
+CRI,production of biogas for commercial and public services,17,0.0
+CRI,production of biogas for industry,25,0.0
+CRI,production of biogas for off-grid electricity,27,-0.17771060860897522
+CRI,solar home systems (shs >50 w),26,-12.998477190012837
+CRI,total biogas production,13,-0.1365003808073115
+CUB,number of people connected to hydropower,17,-0.8308823529411764
+CUB,number of people using biogas for cooking,27,-0.2832944288826642
+CUB,number of people using shs (>50 w),20,-1.1785714285714286
+CUB,other off-grid solar pv,23,-6.893000573723465
+CUB,production of biogas for cooking,9,18.162549444445883
+CUB,production of biogas for industry,27,0.0
+CUB,solar home systems (shs >50 w),23,-1.370742727380718
+CUB,solar lights and solar home systems (shs),23,-1.370742727380718
+CUB,total biogas production,13,1.8630637774661076
+DJI,solar home systems (shs >50 w),27,5.740011926058437
+DOM,number of people connected to hydropower,27,-0.32017827851161185
+DOM,number of people using shs (11-50 w),11,0.0
+DOM,number of people using solar lights (<11 w),10,0.0
+DOM,other off-grid solar pv,27,-0.034028492734419435
+DOM,other solid biofuels (electricity),17,-0.2833157047154239
+DOM,production of biogas for industry,15,0.0
+DOM,production of biogas for off-grid electricity,27,-0.6376877239898683
+DOM,solar home systems (shs 11-50 w),11,0.0
+DOM,solar home systems (shs >50 w),27,-0.8687537667685423
+DOM,solar lights and solar home systems (shs),12,-0.18785714285714286
+DOM,total biogas production,13,-0.576245733293926
+DZA,number of people connected to solar mini-grids (tier 2+),27,-3.3481078030496643
+DZA,other off-grid solar pv,27,19.617031630170313
+DZA,solar home systems (shs >50 w),27,-2.5739617993124213
+ECU,number of people connected to solar mini-grids (tier 2+),16,-0.35714285714285715
+ECU,number of people using biogas for cooking,17,0.0
+ECU,other off-grid solar pv,27,-14.010202143101354
+ECU,production of biogas for cooking,6,11.1525
+ECU,production of biogas for industry,9,0.0
+ECU,production of biogas for off-grid electricity,27,0.0
+ECU,solar home systems (shs >50 w),27,-4.2385698129972935
+ECU,total biogas production,21,-0.11902350098448966
+EGY,number of people connected to solar mini-grids (tier 2+),17,0.7816129032258065
+EGY,number of people using shs (>50 w),9,0.0
+EGY,other off-grid solar pv,11,0.47204354860612135
+EGY,solar home systems (shs >50 w),27,2.447579804444163
+EGY,solar lights and solar home systems (shs),9,0.0
+ERI,number of people connected to solar mini-grids (tier 2+),13,-9.672619047619047
+ERI,number of people using shs (11-50 w),12,0.0
+ERI,number of people using shs (>50 w),12,0.0
+ERI,number of people using solar lights (<11 w),13,0.0
+ERI,other off-grid solar pv,27,-3.409624325469523
+ERI,solar home systems (shs 11-50 w),12,0.0
+ERI,solar home systems (shs >50 w),27,-16.010740740741443
+ERI,solar lights and solar home systems (shs),13,0.0
+ETH,number of people connected to hydropower,27,-0.3097222222222222
+ETH,number of people connected to solar mini-grids (tier 2+),9,-0.225
+ETH,number of people using biogas for cooking,27,-0.5321224333333089
+ETH,number of people using shs (11-50 w),23,-9.215934626598116
+ETH,number of people using shs (>50 w),13,0.0
+ETH,number of people using solar lights (<11 w),27,-0.184295281206779
+ETH,other off-grid solar pv,27,-1.6543220850214504
+ETH,other solid biofuels (electricity),13,57.29868627451299
+ETH,production of biogas for cooking,9,25.657255537871155
+ETH,solar home systems (shs 11-50 w),23,-7.662682142286032
+ETH,solar home systems (shs >50 w),27,-3.0002031483506975
+ETH,solar lights and solar home systems (shs),27,-0.44086799831292534
+ETH,total biogas production,5,2.601654377833924
+FJI,number of people connected to hydropower,27,2.9555555555555557
+FJI,number of people connected to solar mini-grids (tier 2+),20,0.0
+FJI,number of people using shs (11-50 w),13,0.0
+FJI,number of people using shs (>50 w),27,-0.10045306001188353
+FJI,number of people using solar lights (<11 w),13,0.0
+FJI,other off-grid solar pv,27,-0.1834951082235683
+FJI,solar home systems (shs 11-50 w),13,0.0
+FJI,solar home systems (shs >50 w),27,-0.758329613663886
+FJI,solar lights and solar home systems (shs),27,-0.8697719723979318
+FSM,other off-grid solar pv,25,8.0
+GAB,number of people using shs (11-50 w),7,0.0
+GAB,number of people using solar lights (<11 w),13,0.0
+GAB,other off-grid solar pv,25,-0.028846153846153848
+GAB,production of biogas for industry,20,0.0
+GAB,production of biogas for off-grid electricity,20,0.0
+GAB,solar home systems (shs 11-50 w),11,0.0
+GAB,solar home systems (shs >50 w),27,0.0
+GAB,solar lights and solar home systems (shs),13,0.0
+GHA,number of people connected to solar mini-grids (tier 1),15,-0.3
+GHA,number of people connected to solar mini-grids (tier 2+),11,0.0
+GHA,number of people using shs (11-50 w),25,-0.4220260642135642
+GHA,number of people using shs (>50 w),13,0.0
+GHA,number of people using solar lights (<11 w),25,-0.32476602796986426
+GHA,other off-grid solar pv,26,-2.645253964430569
+GHA,other solid biofuels (electricity),17,0.0
+GHA,production of biogas for agriculture,20,0.0
+GHA,production of biogas for commercial and public services,27,-0.06294093669491337
+GHA,production of biogas for cooking,6,0.1467391304347826
+GHA,production of biogas for industry,27,-0.2832264484741265
+GHA,production of biogas for off-grid electricity,27,-0.02107236312399356
+GHA,solar home systems (shs 11-50 w),25,-0.6812852093962586
+GHA,solar home systems (shs >50 w),21,-2.5621631278966106
+GHA,solar lights and solar home systems (shs),25,-0.3713030925863624
+GHA,total biogas production,5,-0.40699870516348347
+GIN,number of people connected to hydropower,27,0.0
+GIN,number of people connected to solar mini-grids (tier 2+),13,-0.022817460317460334
+GIN,number of people using shs (11-50 w),13,0.0
+GIN,number of people using shs (>50 w),25,-1.2186930394167237
+GIN,number of people using solar lights (<11 w),13,0.0
+GIN,other off-grid solar pv,25,-15.015885190365392
+GIN,solar home systems (shs 11-50 w),13,0.0
+GIN,solar home systems (shs >50 w),27,-0.738740947711001
+GIN,solar lights and solar home systems (shs),25,-0.7461082922693885
+GMB,number of people connected to solar mini-grids (tier 2+),20,0.0
+GMB,number of people using shs (11-50 w),12,0.0
+GMB,number of people using shs (>50 w),13,0.0
+GMB,number of people using solar lights (<11 w),13,0.0
+GMB,other off-grid solar pv,26,-6.909370323471855
+GMB,solar home systems (shs 11-50 w),12,0.0
+GMB,solar home systems (shs >50 w),27,-1.046873679574369
+GMB,solar lights and solar home systems (shs),13,0.0
+GTM,number of people connected to hydropower,18,-0.6851851851851852
+GTM,number of people using shs (11-50 w),23,-4.314821143768511
+GTM,number of people using solar lights (<11 w),13,0.0
+GTM,production of biogas for agriculture,9,0.0
+GTM,solar home systems (shs 11-50 w),23,-4.627747941281776
+GTM,solar home systems (shs >50 w),26,-0.3093681917211329
+GTM,solar lights and solar home systems (shs),23,-3.321179761000203
+GUY,other solid biofuels (electricity),18,-0.13064580428572758
+HND,number of people connected to hydropower,18,0.0
+HND,number of people using shs (11-50 w),26,-0.10991034406594179
+HND,number of people using solar lights (<11 w),22,-2.543040293040293
+HND,other off-grid solar pv,24,-30.04927090728918
+HND,production of biogas for off-grid electricity,23,-0.3277310924369748
+HND,solar home systems (shs 11-50 w),26,-0.10985720529135294
+HND,solar home systems (shs >50 w),20,-0.7401534972963544
+HND,solar lights and solar home systems (shs),26,-0.3532847571874167
+HND,total biogas production,10,-0.3278867102396513
+HTI,number of people connected to hydropower,27,-0.20424836601307192
+HTI,number of people connected to solar mini-grids (tier 2+),23,-0.4266666666666666
+HTI,number of people using shs (11-50 w),11,0.0
+HTI,number of people using solar lights (<11 w),22,-0.15765795033533056
+HTI,other off-grid solar pv,27,-0.010527182065377422
+HTI,solar home systems (shs 11-50 w),13,0.0
+HTI,solar home systems (shs >50 w),24,-1.4131860766251718
+HTI,solar lights and solar home systems (shs),22,-0.3057022915814032
+IDN,number of people connected to hydropower,27,-0.04582264845308724
+IDN,number of people connected to solar mini-grids (tier 2+),27,-0.09042084731415256
+IDN,number of people using biogas for cooking,27,-0.3851173636458477
+IDN,number of people using shs (11-50 w),13,0.0
+IDN,number of people using shs (>50 w),27,-0.07995774067202638
+IDN,number of people using solar lights (<11 w),27,-1.2527706702289896
+IDN,other off-grid solar pv,27,-0.6029395235992027
+IDN,other solid biofuels (electricity),18,0.4371338987721136
+IDN,production of biogas for agriculture,23,0.0
+IDN,production of biogas for cooking,9,24.26528453933529
+IDN,solar home systems (shs 11-50 w),13,0.0
+IDN,solar home systems (shs >50 w),23,-10.972004825761745
+IDN,solar lights and solar home systems (shs),27,-7.525868241522503
+IDN,total biogas production,5,-0.5302103146057792
+IND,number of people connected to hydropower,27,-0.07724532759369998
+IND,number of people connected to solar mini-grids (tier 1),23,-0.1337632072840839
+IND,number of people connected to solar mini-grids (tier 2+),27,-0.011632249867359189
+IND,number of people using biogas electricity,27,-0.8498938695238194
+IND,number of people using biogas for cooking,27,-0.3309031390860444
+IND,number of people using shs (11-50 w),27,-0.5798578290660524
+IND,number of people using shs (>50 w),11,0.0
+IND,number of people using solar lights (<11 w),27,-0.41466691698635777
+IND,other off-grid solar pv,27,-0.19453418131515388
+IND,other solid biofuels (electricity),17,-0.05509520384548933
+IND,production of biogas for cooking,9,-17.191765098686407
+IND,production of biogas for off-grid electricity,27,-7.021628263406424
+IND,solar home systems (shs 11-50 w),27,-0.061740290385899566
+IND,solar home systems (shs >50 w),27,-0.11289742782609152
+IND,solar lights and solar home systems (shs),27,-0.18276074456191138
+IND,total biogas production,5,0.5242798495594079
+IRN,solar home systems (shs >50 w),27,-0.05555555555555555
+IRQ,number of people using solar lights (<11 w),13,0.0
+IRQ,other off-grid solar pv,17,-0.003957783641160913
+IRQ,production of biogas for commercial and public services,17,0.0
+IRQ,solar home systems (shs >50 w),27,-0.4152031793379261
+IRQ,solar lights and solar home systems (shs),13,0.0
+IRQ,total biogas production,8,0.0
+JAM,production of biogas for commercial and public services,27,-0.16666666666666666
+JAM,solar home systems (shs >50 w),25,-0.05989583333333333
+JAM,total biogas production,13,0.35
+KEN,number of people connected to hydropower,27,0.643435724805386
+KEN,number of people connected to solar mini-grids (tier 1),26,-0.07204673323451176
+KEN,number of people connected to solar mini-grids (tier 2+),25,-0.5465832166199813
+KEN,number of people using biogas for cooking,27,-0.6383508289516542
+KEN,number of people using shs (11-50 w),27,-0.4559917294440713
+KEN,number of people using shs (>50 w),20,-5.78688438914494
+KEN,number of people using solar lights (<11 w),27,-0.7991721426891226
+KEN,other off-grid solar pv,27,-0.6489252223062221
+KEN,production of biogas for agriculture,23,0.0
+KEN,production of biogas for commercial and public services,27,0.0
+KEN,production of biogas for cooking,9,28.270487747308746
+KEN,production of biogas for off-grid electricity,27,-3.850967048497912
+KEN,solar home systems (shs 11-50 w),27,-0.5657200660511363
+KEN,solar home systems (shs >50 w),27,-4.282519526148148
+KEN,solar lights and solar home systems (shs),27,-0.45842541027888184
+KEN,total biogas production,5,0.02334589934270459
+KHM,number of people using biogas electricity,20,0.008746355685131112
+KHM,number of people using biogas for cooking,27,-0.11936093711410753
+KHM,number of people using shs (11-50 w),25,-0.1400984866055773
+KHM,number of people using solar lights (<11 w),20,-0.13201403666754583
+KHM,other solid biofuels (electricity),18,0.5833333333333334
+KHM,production of biogas for cooking,9,24.12737214663649
+KHM,production of biogas for off-grid electricity,20,0.0
+KHM,solar home systems (shs 11-50 w),25,-0.14526931944082036
+KHM,solar home systems (shs >50 w),27,16.900024659437133
+KHM,solar lights and solar home systems (shs),25,-0.14927379933304374
+KHM,total biogas production,5,-7.527065934442534
+KIR,other off-grid solar pv,25,-4.544745822682346
+KNA,solar home systems (shs >50 w),23,0.0
+KOR,other off-grid solar pv,25,-0.42613636363636365
+KOR,solar home systems (shs >50 w),15,-0.75
+LBN,number of people using solar lights (<11 w),13,0.0
+LBN,other off-grid solar pv,26,2.6609559732993278
+LBN,solar home systems (shs >50 w),27,-3.052984508200303
+LBN,solar lights and solar home systems (shs),13,0.0
+LBR,number of people connected to hydropower,27,-0.0017921146953405018
+LBR,number of people connected to solar mini-grids (tier 1),11,-0.072
+LBR,number of people connected to solar mini-grids (tier 2+),11,-1.6
+LBR,number of people using shs (11-50 w),13,0.0
+LBR,number of people using shs (>50 w),13,0.0
+LBR,number of people using solar lights (<11 w),20,-0.2622806233930522
+LBR,other off-grid solar pv,27,-3.063983855650523
+LBR,solar home systems (shs 11-50 w),13,0.0
+LBR,solar home systems (shs >50 w),13,0.0
+LBR,solar lights and solar home systems (shs),20,-2.414985241479954
+LCA,production of biogas for agriculture,13,0.0
+LCA,total biogas production,7,0.0
+LKA,number of people connected to hydropower,27,-0.3596834318608512
+LKA,number of people using biogas for cooking,27,-0.0261371571420591
+LKA,number of people using shs (>50 w),27,0.0
+LKA,production of biogas for commercial and public services,20,-0.9659194971694972
+LKA,production of biogas for cooking,9,32.139313845392806
+LKA,solar home systems (shs >50 w),27,-29.64903531240581
+LKA,solar lights and solar home systems (shs),20,-12.519045414300598
+LKA,total biogas production,5,2.3154816683027466
+LSO,number of people connected to hydropower,27,0.0
+LSO,number of people using solar lights (<11 w),13,0.0
+LSO,solar lights and solar home systems (shs),24,14.051667465909702
+MAR,number of people using shs (>50 w),27,0.09633418584825235
+MAR,solar home systems (shs >50 w),27,-4.653864485729024
+MAR,solar lights and solar home systems (shs),22,-4.530002980851716
+MDG,number of people connected to hydropower,17,33.9537037037037
+MDG,number of people connected to solar mini-grids (tier 1),27,-0.6581196581196581
+MDG,number of people connected to solar mini-grids (tier 2+),20,-0.4735172235172234
+MDG,number of people using shs (11-50 w),13,0.0
+MDG,number of people using shs (>50 w),13,0.0
+MDG,number of people using solar lights (<11 w),13,0.0
+MDG,other off-grid solar pv,26,-0.23612087210669533
+MDG,other solid biofuels (electricity),18,0.037608833535143826
+MDG,solar home systems (shs 11-50 w),13,0.0
+MDG,solar home systems (shs >50 w),27,-3.6701347591433793
+MDG,solar lights and solar home systems (shs),13,0.0
+MDV,number of people connected to solar mini-grids (tier 2+),23,0.0
+MDV,solar home systems (shs >50 w),23,46.1281590413961
+MLI,number of people connected to solar mini-grids (tier 1),27,-1.2039631265529673
+MLI,number of people connected to solar mini-grids (tier 2+),27,-0.41784020813050504
+MLI,number of people using biogas for cooking,23,-0.07142857142857142
+MLI,number of people using shs (11-50 w),13,0.0
+MLI,number of people using shs (>50 w),25,-0.6331482780115318
+MLI,number of people using solar lights (<11 w),20,-0.18269390006512687
+MLI,other off-grid solar pv,27,-4.938936362017965
+MLI,other solid biofuels (electricity),17,1.7794575682929494
+MLI,production of biogas for commercial and public services,13,0.0
+MLI,production of biogas for cooking,7,0.21787341196773177
+MLI,solar home systems (shs 11-50 w),13,0.0
+MLI,solar home systems (shs >50 w),27,-0.6090278576057454
+MLI,solar lights and solar home systems (shs),25,-0.42619222756921715
+MLI,total biogas production,4,0.32252515273203924
+MMR,number of people connected to hydropower,27,-0.15370539042239323
+MMR,number of people connected to solar mini-grids (tier 1),20,-0.05465367965367973
+MMR,number of people connected to solar mini-grids (tier 2+),13,-0.3324850588008482
+MMR,number of people using biogas for cooking,25,0.0
+MMR,number of people using shs (11-50 w),13,0.0
+MMR,number of people using solar lights (<11 w),27,-0.491648536388565
+MMR,other off-grid solar pv,17,0.556353962818004
+MMR,other solid biofuels (electricity),17,0.0026453596067783913
+MMR,production of biogas for cooking,9,-0.4748429820798242
+MMR,production of biogas for off-grid electricity,27,0.0
+MMR,solar home systems (shs 11-50 w),13,0.0
+MMR,solar home systems (shs >50 w),27,27.470840371784753
+MMR,solar lights and solar home systems (shs),27,24.08248751208452
+MMR,total biogas production,5,57.870789838127884
+MNG,number of people using shs (>50 w),27,-0.0048520135856380394
+MNG,other off-grid solar pv,27,8.550161285127556
+MNG,solar home systems (shs >50 w),18,-2.930028456064746
+MNG,solar lights and solar home systems (shs),18,-2.930028456064746
+MOZ,number of people connected to hydropower,27,9.707070707070706
+MOZ,number of people connected to solar mini-grids (tier 1),25,-0.16666666666666666
+MOZ,number of people connected to solar mini-grids (tier 2+),25,-0.011363636363636364
+MOZ,number of people using biogas electricity,13,0.6666666666666669
+MOZ,number of people using shs (11-50 w),13,0.0
+MOZ,number of people using shs (>50 w),13,0.0
+MOZ,number of people using solar lights (<11 w),25,-0.3545941464978686
+MOZ,other off-grid solar pv,25,-0.27400456594160455
+MOZ,production of biogas for off-grid electricity,13,0.0
+MOZ,solar home systems (shs 11-50 w),13,0.0
+MOZ,solar home systems (shs >50 w),26,-3.5038281113596295
+MOZ,solar lights and solar home systems (shs),25,-4.402635367695172
+MRT,number of people connected to solar mini-grids (tier 1),24,-0.125
+MRT,number of people using shs (11-50 w),12,0.0
+MRT,number of people using shs (>50 w),12,0.0
+MRT,number of people using solar lights (<11 w),12,0.0
+MRT,other off-grid solar pv,25,0.0
+MRT,solar home systems (shs 11-50 w),12,0.0
+MRT,solar home systems (shs >50 w),27,3.753008417814397
+MRT,solar lights and solar home systems (shs),12,0.0
+MTQ,solar home systems (shs >50 w),26,-0.029411764705882353
+MUS,number of people using shs (11-50 w),13,0.0
+MUS,number of people using shs (>50 w),13,0.0
+MUS,number of people using solar lights (<11 w),27,1.971472829553923
+MUS,solar home systems (shs 11-50 w),13,0.0
+MUS,solar home systems (shs >50 w),13,0.0
+MUS,solar lights and solar home systems (shs),27,-2.581228986913976
+MWI,number of people connected to hydropower,27,-0.028754048158825755
+MWI,number of people using shs (11-50 w),13,0.0
+MWI,number of people using shs (>50 w),13,0.0
+MWI,number of people using solar lights (<11 w),27,-2.0234092250522275
+MWI,other off-grid solar pv,26,-9.00261968433156
+MWI,solar home systems (shs 11-50 w),13,0.0
+MWI,solar home systems (shs >50 w),26,-0.4714307359684637
+MWI,solar lights and solar home systems (shs),27,-0.7257239971174533
+MYS,number of people connected to hydropower,18,0.07407407407407407
+MYS,number of people connected to solar mini-grids (tier 2+),23,-0.19047619047619047
+MYS,number of people using shs (11-50 w),13,0.0
+MYS,number of people using solar lights (<11 w),13,0.0
+MYS,other solid biofuels (electricity),17,-0.30737554073085316
+MYS,solar home systems (shs 11-50 w),13,0.0
+MYS,solar home systems (shs >50 w),27,-2.1194604316005226
+MYS,solar lights and solar home systems (shs),13,0.0
+NAM,number of people connected to solar mini-grids (tier 2+),27,-0.25925925925925924
+NAM,number of people using solar lights (<11 w),13,0.0
+NAM,solar home systems (shs >50 w),27,-0.11404622243600876
+NAM,solar lights and solar home systems (shs),13,0.0
+NER,number of people connected to solar mini-grids (tier 2+),23,-0.7153846153846153
+NER,number of people using shs (11-50 w),13,0.0
+NER,number of people using shs (>50 w),13,0.0
+NER,number of people using solar lights (<11 w),23,-1.0175389546022988
+NER,other off-grid solar pv,25,58.29833333333651
+NER,solar home systems (shs 11-50 w),13,0.0
+NER,solar home systems (shs >50 w),27,-1.24245349915453
+NER,solar lights and solar home systems (shs),23,-8.077447500739426
+NGA,number of people connected to hydropower,15,0.0
+NGA,number of people connected to solar mini-grids (tier 1),26,-0.7574235539606999
+NGA,number of people connected to solar mini-grids (tier 2+),23,-2.2590661395283242
+NGA,number of people using biogas for cooking,27,-0.26851851851851855
+NGA,number of people using shs (11-50 w),13,0.0
+NGA,number of people using shs (>50 w),25,-0.23552176033833644
+NGA,number of people using solar lights (<11 w),27,-0.5485566710257666
+NGA,other off-grid solar pv,27,-1.2822530378027193
+NGA,other solid biofuels (electricity),17,-0.43861885562228686
+NGA,production of biogas for agriculture,13,0.0
+NGA,production of biogas for commercial and public services,27,0.0
+NGA,production of biogas for cooking,9,-0.1725299411695127
+NGA,production of biogas for off-grid electricity,13,0.0
+NGA,solar home systems (shs 11-50 w),13,0.0
+NGA,solar home systems (shs >50 w),27,-1.548602684374603
+NGA,solar lights and solar home systems (shs),27,-0.7533910210792544
+NGA,total biogas production,5,0.16680753245094254
+NIC,number of people connected to hydropower,27,-0.6615497076023392
+NIC,number of people connected to solar mini-grids (tier 2+),9,0.0
+NIC,number of people using biogas for cooking,20,-0.14166666666666666
+NIC,other off-grid solar pv,12,0.05733625073786493
+NIC,production of biogas for agriculture,23,-0.910866910866911
+NIC,production of biogas for commercial and public services,20,-0.030555555555555558
+NIC,production of biogas for cooking,7,-2.2410254687838096
+NIC,production of biogas for industry,13,0.0
+NIC,production of biogas for off-grid electricity,13,0.0
+NIC,solar home systems (shs >50 w),27,-0.6509215137533721
+NIC,total biogas production,11,-6.170929346712821
+NPL,number of people connected to hydropower,27,-0.9546035878380924
+NPL,number of people connected to solar mini-grids (tier 2+),27,-0.016658746457205685
+NPL,number of people using biogas for cooking,27,-1.308441024518561
+NPL,number of people using shs (11-50 w),27,-0.9678293976625384
+NPL,number of people using shs (>50 w),11,0.0
+NPL,number of people using solar lights (<11 w),20,-0.301260129637078
+NPL,other off-grid solar pv,27,-3.5278513187783984
+NPL,production of biogas for cooking,9,1.0876168379209257
+NPL,solar home systems (shs 11-50 w),27,0.08926685074840146
+NPL,solar home systems (shs >50 w),27,-0.07125533584766468
+NPL,solar lights and solar home systems (shs),27,-0.0013347837718808014
+NPL,total biogas production,5,-1.277425340945244
+NRU,number of people using shs (11-50 w),12,0.0
+NRU,solar home systems (shs 11-50 w),12,0.0
+NRU,solar lights and solar home systems (shs),14,-1.0248447204968945
+OMN,solar home systems (shs >50 w),16,-0.55
+PAK,number of people connected to hydropower,27,-1.1738933980438997
+PAK,number of people connected to solar mini-grids (tier 2+),9,0.0
+PAK,number of people using biogas for cooking,27,-0.3722756406102482
+PAK,number of people using shs (11-50 w),13,0.0
+PAK,number of people using shs (>50 w),11,0.0
+PAK,number of people using solar lights (<11 w),27,-0.3843087594276706
+PAK,other off-grid solar pv,25,-4.096922107509644
+PAK,production of biogas for agriculture,26,-0.3904436341861517
+PAK,production of biogas for cooking,9,21.963185320861303
+PAK,production of biogas for off-grid electricity,27,-0.263354894516314
+PAK,solar home systems (shs 11-50 w),13,0.0
+PAK,solar home systems (shs >50 w),27,-0.9907855007902641
+PAK,solar lights and solar home systems (shs),27,-2.4612167417849466
+PAK,total biogas production,5,-1.9678382898273112
+PAN,number of people using shs (11-50 w),23,-0.6857142857142857
+PAN,number of people using solar lights (<11 w),13,0.0
+PAN,other off-grid solar pv,27,0.8045267489711936
+PAN,other solid biofuels (electricity),17,-1.373655865297735
+PAN,production of biogas for agriculture,13,0.0
+PAN,solar home systems (shs 11-50 w),23,-0.9141296131979361
+PAN,solar home systems (shs >50 w),19,-0.96
+PAN,solar lights and solar home systems (shs),23,-0.5858880987581399
+PAN,total biogas production,7,0.0
+PER,number of people connected to solar mini-grids (tier 1),27,0.0
+PER,number of people using biogas electricity,27,1.0
+PER,number of people using shs (11-50 w),27,-0.3258883614509051
+PER,number of people using shs (>50 w),14,-30.46666666666667
+PER,number of people using solar lights (<11 w),27,-0.7283212502131333
+PER,other off-grid solar pv,27,12.044465647342047
+PER,other solid biofuels (electricity),18,0.13868507948067843
+PER,production of biogas for agriculture,26,-0.05479456604776297
+PER,production of biogas for cooking,6,0.5589826839826839
+PER,production of biogas for off-grid electricity,27,0.0
+PER,solar home systems (shs 11-50 w),27,-0.3307828899067015
+PER,solar home systems (shs >50 w),27,-14.719167812615122
+PER,solar lights and solar home systems (shs),27,6.298906180210318
+PER,total biogas production,21,-0.03351748710856194
+PHL,number of people connected to hydropower,27,0.6588220213888848
+PHL,number of people using shs (11-50 w),20,-0.11825396825396826
+PHL,number of people using shs (>50 w),11,-0.10864431794223066
+PHL,number of people using solar lights (<11 w),23,-0.2331736676763004
+PHL,other off-grid solar pv,26,-1.1894487231803426
+PHL,production of biogas for commercial and public services,26,0.0
+PHL,production of biogas for off-grid electricity,26,0.0
+PHL,solar home systems (shs 11-50 w),20,-0.08715974658521702
+PHL,solar home systems (shs >50 w),25,-3.765815205832897
+PHL,solar lights and solar home systems (shs),23,-0.5659466394682473
+PHL,total biogas production,5,-0.2473718791064389
+PRI,other off-grid solar pv,15,-2.061466717459342
+PRI,solar home systems (shs >50 w),9,-0.25000000000000006
+PRY,other off-grid solar pv,14,-19.88502894954508
+PRY,solar home systems (shs >50 w),27,-0.44346089958636226
+PSE,other off-grid solar pv,26,-2.6875816993464055
+PSE,solar home systems (shs >50 w),27,-19.872165123014796
+RWA,number of people connected to hydropower,27,0.28920259572848706
+RWA,number of people using biogas for cooking,27,-0.536380557763795
+RWA,number of people using shs (11-50 w),27,-0.4171875563159475
+RWA,number of people using shs (>50 w),20,-0.23230211825630412
+RWA,number of people using solar lights (<11 w),27,-0.4601813940116557
+RWA,other off-grid solar pv,22,-0.5669841269841271
+RWA,production of biogas for commercial and public services,26,-0.11721966274119465
+RWA,production of biogas for cooking,9,26.14517745506192
+RWA,solar home systems (shs 11-50 w),27,-0.4484671556813667
+RWA,solar home systems (shs >50 w),20,-0.28346227299099175
+RWA,solar lights and solar home systems (shs),27,-0.48357534661814
+RWA,total biogas production,5,0.2418518952867732
+SAU,other off-grid solar pv,23,-0.7142857142857142
+SDN,other off-grid solar pv,24,57.28444444444762
+SDN,solar home systems (shs >50 w),27,26.225740867321225
+SEN,number of people connected to solar mini-grids (tier 2+),13,-0.3337526959022286
+SEN,number of people using biogas for cooking,26,-0.3851420122415593
+SEN,number of people using shs (11-50 w),13,0.0
+SEN,number of people using shs (>50 w),13,0.0
+SEN,number of people using solar lights (<11 w),25,-0.36380931488842805
+SEN,other off-grid solar pv,26,-7.983156836546454
+SEN,production of biogas for cooking,9,29.118780852111655
+SEN,production of biogas for industry,20,0.0
+SEN,production of biogas for off-grid electricity,20,0.0
+SEN,solar home systems (shs 11-50 w),13,0.0
+SEN,solar home systems (shs >50 w),27,-0.49851248967435857
+SEN,solar lights and solar home systems (shs),25,-0.6075760148050987
+SEN,total biogas production,5,0.4809903839299327
+SLB,number of people connected to hydropower,18,0.2592592592592593
+SLB,other off-grid solar pv,25,0.0
+SLB,other solid biofuels (electricity),17,0.0
+SLE,number of people connected to hydropower,18,-0.107981220657277
+SLE,number of people connected to solar mini-grids (tier 1),11,-0.15384615384615385
+SLE,number of people connected to solar mini-grids (tier 2+),8,-0.3921677215189873
+SLE,number of people using shs (11-50 w),13,0.0
+SLE,number of people using shs (>50 w),13,0.0
+SLE,number of people using solar lights (<11 w),20,-0.2712762590253253
+SLE,other off-grid solar pv,27,-2.065093757366748
+SLE,solar home systems (shs 11-50 w),13,0.0
+SLE,solar home systems (shs >50 w),27,-5.31937991021342
+SLE,solar lights and solar home systems (shs),20,-1.264623668355394
+SLV,number of people connected to hydropower,27,-0.16666666666666666
+SLV,production of biogas for agriculture,13,0.0
+SLV,solar home systems (shs >50 w),24,-0.1492094861660079
+SLV,total biogas production,7,0.0
+SOM,number of people using shs (11-50 w),13,0.0
+SOM,number of people using shs (>50 w),13,0.0
+SOM,number of people using solar lights (<11 w),17,-0.5876572968978948
+SOM,other off-grid solar pv,23,-2.1366622192410705
+SOM,solar home systems (shs 11-50 w),13,0.0
+SOM,solar home systems (shs >50 w),27,-2.318055555555555
+SOM,solar lights and solar home systems (shs),13,0.0
+SSD,number of people using shs (11-50 w),13,0.0
+SSD,number of people using shs (>50 w),12,0.0
+SSD,number of people using solar lights (<11 w),13,0.0
+SSD,other off-grid solar pv,26,0.7824865868795543
+SSD,solar home systems (shs 11-50 w),13,0.0
+SSD,solar home systems (shs >50 w),27,-2.077051487185236
+SSD,solar lights and solar home systems (shs),13,0.0
+STP,number of people using shs (11-50 w),13,0.0
+STP,number of people using shs (>50 w),12,0.0
+STP,number of people using solar lights (<11 w),12,0.0
+STP,solar home systems (shs 11-50 w),13,0.0
+STP,solar home systems (shs >50 w),12,0.0
+STP,solar lights and solar home systems (shs),13,0.0
+SUR,other solid biofuels (electricity),9,0.0
+SWZ,number of people using solar lights (<11 w),12,0.0
+SWZ,other off-grid solar pv,11,0.0
+SWZ,solar lights and solar home systems (shs),12,0.0
+SYC,number of people using shs (11-50 w),13,0.0
+SYC,number of people using shs (>50 w),12,0.0
+SYC,other off-grid solar pv,20,0.2897581135242921
+SYC,solar home systems (shs 11-50 w),13,0.0
+SYC,solar home systems (shs >50 w),12,0.0
+SYC,solar lights and solar home systems (shs),13,0.0
+SYR,other off-grid solar pv,14,-36.43645833333532
+SYR,solar home systems (shs >50 w),27,1.0318352059925093
+TCD,number of people connected to solar mini-grids (tier 2+),20,0.0
+TCD,number of people using shs (11-50 w),9,0.0
+TCD,number of people using solar lights (<11 w),13,0.0
+TCD,other off-grid solar pv,25,-1.3784744528673605
+TCD,solar home systems (shs 11-50 w),11,0.0
+TCD,solar home systems (shs >50 w),27,-0.8842592592592591
+TCD,solar lights and solar home systems (shs),13,0.0
+TGO,number of people connected to solar mini-grids (tier 2+),10,-0.08571428571428572
+TGO,number of people using shs (11-50 w),11,0.0
+TGO,number of people using shs (>50 w),11,0.0
+TGO,number of people using solar lights (<11 w),13,0.0
+TGO,other off-grid solar pv,25,3.4732157179806746
+TGO,solar home systems (shs 11-50 w),13,0.0
+TGO,solar home systems (shs >50 w),11,0.0
+TGO,solar lights and solar home systems (shs),13,0.0
+THA,number of people connected to hydropower,27,-0.05263157894736842
+THA,number of people using biogas for cooking,11,0.0
+THA,number of people using shs (11-50 w),13,0.0
+THA,number of people using solar lights (<11 w),13,0.0
+THA,other off-grid solar pv,9,0.22708406756669053
+THA,production of biogas for agriculture,20,0.0
+THA,production of biogas for commercial and public services,20,0.0
+THA,solar home systems (shs 11-50 w),13,0.0
+THA,solar home systems (shs >50 w),27,-0.7444571911493116
+THA,solar lights and solar home systems (shs),13,0.0
+TJK,number of people connected to hydropower,27,-0.13885088223323516
+TON,solar home systems (shs >50 w),15,2.4266908866908867
+TUN,number of people using shs (>50 w),26,-3.1687357817388775
+TUN,solar home systems (shs >50 w),27,-3.1971939115570525
+TUN,solar lights and solar home systems (shs),26,-3.135392764526366
+TZA,number of people connected to hydropower,27,-1.5140348892266446
+TZA,number of people connected to solar mini-grids (tier 1),25,-0.4861111111111111
+TZA,number of people connected to solar mini-grids (tier 2+),23,-0.3095238095238095
+TZA,number of people using biogas for cooking,27,-0.7835882984433709
+TZA,number of people using shs (11-50 w),27,-0.41137256206682815
+TZA,number of people using shs (>50 w),23,-0.42944266853230034
+TZA,number of people using solar lights (<11 w),27,-0.6331723807973342
+TZA,other off-grid solar pv,27,-0.42331692289751915
+TZA,other solid biofuels (electricity),17,0.16587628037083488
+TZA,production of biogas for commercial and public services,23,-0.125
+TZA,production of biogas for cooking,9,29.152109935565914
+TZA,solar home systems (shs 11-50 w),27,-0.42524305862302864
+TZA,solar home systems (shs >50 w),27,-3.8452402777372736
+TZA,solar lights and solar home systems (shs),27,-0.490271968051432
+TZA,total biogas production,5,0.3483973888990335
+UGA,number of people connected to hydropower,27,7.444444444444445
+UGA,number of people connected to solar mini-grids (tier 1),9,-1.075
+UGA,number of people connected to solar mini-grids (tier 2+),27,0.3042930634834463
+UGA,number of people using biogas electricity,25,1.0
+UGA,number of people using biogas for cooking,27,-0.41972965099805915
+UGA,number of people using shs (11-50 w),27,-0.8854654027308307
+UGA,number of people using shs (>50 w),27,-0.09951561438457127
+UGA,number of people using solar lights (<11 w),27,-0.4803995736911975
+UGA,other off-grid solar pv,27,-0.24894165857875128
+UGA,production of biogas for cooking,9,28.236841323276423
+UGA,production of biogas for industry,18,0.0
+UGA,production of biogas for off-grid electricity,25,-0.6444444444444445
+UGA,solar home systems (shs 11-50 w),27,-0.46142147522249594
+UGA,solar home systems (shs >50 w),27,-0.12208852417269754
+UGA,solar lights and solar home systems (shs),27,-0.25618317693579645
+UGA,total biogas production,5,-0.14944059384967823
+URY,other off-grid solar pv,24,-1.4433745708205603
+URY,production of biogas for industry,23,-0.02982005980040056
+URY,production of biogas for off-grid electricity,23,-3.073169584039149
+URY,solar home systems (shs >50 w),25,-0.9625
+URY,total biogas production,19,-0.04482758620689655
+VEN,number of people connected to solar mini-grids (tier 2+),20,-0.556818181818182
+VEN,other off-grid solar pv,27,-29.149166666668254
+VEN,production of biogas for industry,26,0.0
+VEN,solar home systems (shs >50 w),24,-0.2895220588235294
+VEN,total biogas production,21,0.0
+VNM,number of people connected to hydropower,27,0.0
+VNM,number of people using biogas for cooking,27,-0.8286121380533479
+VNM,other off-grid solar pv,27,0.1571812938076975
+VNM,other solid biofuels (electricity),18,-3.142948833464007
+VNM,production of biogas for cooking,9,-0.04735638093071193
+VNM,production of biogas for off-grid electricity,13,0.0
+VNM,total biogas production,5,13.753019971548689
+VUT,number of people using shs (11-50 w),13,0.0
+VUT,number of people using solar lights (<11 w),13,0.0
+VUT,other off-grid solar pv,25,-0.6743534482758622
+VUT,solar home systems (shs 11-50 w),13,0.0
+VUT,solar lights and solar home systems (shs),13,-0.07150636023678603
+WSM,number of people using shs (11-50 w),12,0.0
+WSM,number of people using solar lights (<11 w),13,0.0
+WSM,solar home systems (shs 11-50 w),12,0.0
+WSM,solar lights and solar home systems (shs),13,-1.3113553113553114
+YEM,number of people using solar lights (<11 w),13,0.0
+YEM,other off-grid solar pv,18,-0.0009468333333333439
+YEM,solar home systems (shs >50 w),24,-1.4880848851325743
+YEM,solar lights and solar home systems (shs),13,0.0
+ZAF,number of people using shs (>50 w),25,-0.1780260438124498
+ZAF,number of people using solar lights (<11 w),20,-0.13246363445122963
+ZAF,other off-grid solar pv,25,-0.33162847404587675
+ZAF,production of biogas for commercial and public services,15,0.0
+ZAF,solar home systems (shs >50 w),27,-3.400232196535954
+ZAF,solar lights and solar home systems (shs),25,-0.1814102153099394
+ZMB,number of people connected to hydropower,27,-0.4891534391534391
+ZMB,number of people connected to solar mini-grids (tier 1),20,-1.0833333333333333
+ZMB,number of people connected to solar mini-grids (tier 2+),12,-1.4444444444444444
+ZMB,number of people using biogas for cooking,15,-0.5158555729984301
+ZMB,number of people using shs (11-50 w),13,0.0
+ZMB,number of people using shs (>50 w),13,0.0
+ZMB,number of people using solar lights (<11 w),20,-0.7027095558551205
+ZMB,other off-grid solar pv,20,-0.41180300426084404
+ZMB,production of biogas for cooking,7,-1.0320690093998097
+ZMB,solar home systems (shs 11-50 w),13,0.0
+ZMB,solar home systems (shs >50 w),21,-17.669879514471017
+ZMB,solar lights and solar home systems (shs),20,-1.4105670455809678
+ZWE,number of people connected to hydropower,27,-0.16666666666666666
+ZWE,number of people connected to solar mini-grids (tier 2+),13,0.0
+ZWE,number of people using biogas for cooking,25,0.0
+ZWE,number of people using shs (11-50 w),13,0.0
+ZWE,number of people using shs (>50 w),13,0.0
+ZWE,number of people using solar lights (<11 w),27,-0.47479345536465545
+ZWE,other off-grid solar pv,25,-4.204459436369551
+ZWE,production of biogas for commercial and public services,20,-0.07080949408101658
+ZWE,production of biogas for cooking,8,0.11083879589520937
+ZWE,solar home systems (shs 11-50 w),13,0.0
+ZWE,solar home systems (shs >50 w),27,-1.8386752979990801
+ZWE,solar lights and solar home systems (shs),27,-0.5580625496747955
+ZWE,total biogas production,5,15.96919691508307

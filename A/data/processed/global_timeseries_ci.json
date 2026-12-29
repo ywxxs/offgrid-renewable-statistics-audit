@@ -1,0 +1,20 @@
+{
+  "file": "global_timeseries_ci.csv",
+  "description": "\"Global CI time series and the 2030 target\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T15:02:27",
+  "inputs": [
+    "fusion_lineage.csv",
+    "multi_source_wide.csv"
+  ],
+  "outputs": [
+    "global_timeseries_ci.csv",
+    "global_2030_scenarios.csv",
+    "fig26_global_timeseries"
+  ],
+  "cleaning_ops": [
+    "[\"yearly reporting-country aggregate CI (lineage-corrected per-country σ sampling)\",",
+    "\"2030 historical-growth bootstrap (resampled 2015–2022 growth rates)\",",
+    "\"against the COP28 11,000 GW target: a baseline-pathway comparison only\"],"
+  ]
+}

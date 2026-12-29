@@ -1,0 +1,21 @@
+{
+  "file": "fusion_lineage.csv",
+  "description": "\"provenance fusion sensitivity audit\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:55:25",
+  "inputs": [
+    "multi_source_wide.csv",
+    "reconciliation_fusion.csv"
+  ],
+  "outputs": [
+    "fusion_lineage.csv",
+    "fusion_lineage_comparison.csv",
+    "fig25_fusion_lineage"
+  ],
+  "cleaning_ops": [
+    "[\"corrected estimates read the provenance-merged results of 04_reconcile\",",
+    "\"naive three-source independent fusion is a null control only and never enters downstream\",",
+    "\"the CI width difference quantifies the precision overstatement caused by pseudo-replication\"],"
+  ],
+  "rows": 4176
+}

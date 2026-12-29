@@ -1,0 +1,28 @@
+{
+ "module": "31_scm_policy",
+ "treated": "Bangladesh",
+ "treatment_year": 2010,
+ "donor_pool_size": 67,
+ "fit": {
+  "pre_rmspe_mw": 1.29,
+  "top_weights": [
+   [
+    "Indonesia",
+    0.895
+   ],
+   [
+    "India",
+    0.105
+   ]
+  ]
+ },
+ "effect": {
+  "att_mw": -7.3,
+  "post_rmspe_mw": 124.3,
+  "rmspe_ratio": 96.66,
+  "placebo_p_value": 0.733,
+  "n_placebos": 30
+ },
+ "interpretation": "positive gap = programme scale-up associated with capacity above the synthetic counterfactual; the placebo p-value is the Abadie permutation inference",
+ "caveat": "treatment date is the programme scale-up era (2010), not a randomised rollout; SCM reports an association, and the donor pool is the set of countries with pre-2010 data. Reported stock is used directly and is never cumsummed again."
+}

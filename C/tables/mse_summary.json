@@ -1,0 +1,469 @@
+{
+ "module": "25_mse_undercount",
+ "design": "same-system vintage overlap; ISO3 + authoritative region",
+ "pooled": {
+  "n1_2021": 1596,
+  "n2_2024": 1746,
+  "n11_both": 1316,
+  "n10_only2021": 280,
+  "n01_only2024": 430,
+  "lp_independence_scenario": 2117.5,
+  "unseen_independence_scenario": 91.5,
+  "unseen_share_scenario_pct": 4.32,
+  "identification_status": "not_identified_same_reporting_system",
+  "lp_interpretation": "independence_scenario_only_not_lower_bound"
+ },
+ "per_year": [
+  {
+   "year": 2000,
+   "n1": 33,
+   "n2": 21,
+   "n11": 16,
+   "lp_independence_scenario": 43.3125,
+   "unseen_independence_scenario": 5.3125,
+   "unseen_share_scenario_pct": 12.27
+  },
+  {
+   "year": 2001,
+   "n1": 39,
+   "n2": 23,
+   "n11": 18,
+   "lp_independence_scenario": 49.833333333333336,
+   "unseen_independence_scenario": 5.833333333333336,
+   "unseen_share_scenario_pct": 11.71
+  },
+  {
+   "year": 2002,
+   "n1": 41,
+   "n2": 26,
+   "n11": 21,
+   "lp_independence_scenario": 50.76190476190476,
+   "unseen_independence_scenario": 4.761904761904759,
+   "unseen_share_scenario_pct": 9.38
+  },
+  {
+   "year": 2003,
+   "n1": 46,
+   "n2": 31,
+   "n11": 26,
+   "lp_independence_scenario": 54.84615384615385,
+   "unseen_independence_scenario": 3.8461538461538467,
+   "unseen_share_scenario_pct": 7.01
+  },
+  {
+   "year": 2004,
+   "n1": 48,
+   "n2": 36,
+   "n11": 28,
+   "lp_independence_scenario": 61.714285714285715,
+   "unseen_independence_scenario": 5.714285714285715,
+   "unseen_share_scenario_pct": 9.26
+  },
+  {
+   "year": 2005,
+   "n1": 53,
+   "n2": 42,
+   "n11": 31,
+   "lp_independence_scenario": 71.80645161290323,
+   "unseen_independence_scenario": 7.806451612903231,
+   "unseen_share_scenario_pct": 10.87
+  },
+  {
+   "year": 2006,
+   "n1": 54,
+   "n2": 44,
+   "n11": 33,
+   "lp_independence_scenario": 72.0,
+   "unseen_independence_scenario": 7.0,
+   "unseen_share_scenario_pct": 9.72
+  },
+  {
+   "year": 2007,
+   "n1": 57,
+   "n2": 48,
+   "n11": 36,
+   "lp_independence_scenario": 76.0,
+   "unseen_independence_scenario": 7.0,
+   "unseen_share_scenario_pct": 9.21
+  },
+  {
+   "year": 2008,
+   "n1": 62,
+   "n2": 53,
+   "n11": 38,
+   "lp_independence_scenario": 86.47368421052632,
+   "unseen_independence_scenario": 9.473684210526315,
+   "unseen_share_scenario_pct": 10.96
+  },
+  {
+   "year": 2009,
+   "n1": 67,
+   "n2": 68,
+   "n11": 47,
+   "lp_independence_scenario": 96.93617021276596,
+   "unseen_independence_scenario": 8.936170212765958,
+   "unseen_share_scenario_pct": 9.22
+  },
+  {
+   "year": 2010,
+   "n1": 75,
+   "n2": 85,
+   "n11": 58,
+   "lp_independence_scenario": 109.91379310344827,
+   "unseen_independence_scenario": 7.9137931034482705,
+   "unseen_share_scenario_pct": 7.2
+  },
+  {
+   "year": 2011,
+   "n1": 82,
+   "n2": 98,
+   "n11": 71,
+   "lp_independence_scenario": 113.1830985915493,
+   "unseen_independence_scenario": 4.183098591549296,
+   "unseen_share_scenario_pct": 3.7
+  },
+  {
+   "year": 2012,
+   "n1": 86,
+   "n2": 103,
+   "n11": 75,
+   "lp_independence_scenario": 118.10666666666667,
+   "unseen_independence_scenario": 4.106666666666669,
+   "unseen_share_scenario_pct": 3.48
+  },
+  {
+   "year": 2013,
+   "n1": 97,
+   "n2": 118,
+   "n11": 91,
+   "lp_independence_scenario": 125.78021978021978,
+   "unseen_independence_scenario": 1.780219780219781,
+   "unseen_share_scenario_pct": 1.42
+  },
+  {
+   "year": 2014,
+   "n1": 101,
+   "n2": 125,
+   "n11": 95,
+   "lp_independence_scenario": 132.89473684210526,
+   "unseen_independence_scenario": 1.8947368421052602,
+   "unseen_share_scenario_pct": 1.43
+  },
+  {
+   "year": 2015,
+   "n1": 103,
+   "n2": 128,
+   "n11": 97,
+   "lp_independence_scenario": 135.91752577319588,
+   "unseen_independence_scenario": 1.9175257731958766,
+   "unseen_share_scenario_pct": 1.41
+  },
+  {
+   "year": 2016,
+   "n1": 107,
+   "n2": 135,
+   "n11": 103,
+   "lp_independence_scenario": 140.24271844660194,
+   "unseen_independence_scenario": 1.2427184466019412,
+   "unseen_share_scenario_pct": 0.89
+  },
+  {
+   "year": 2017,
+   "n1": 109,
+   "n2": 139,
+   "n11": 105,
+   "lp_independence_scenario": 144.2952380952381,
+   "unseen_independence_scenario": 1.2952380952380906,
+   "unseen_share_scenario_pct": 0.9
+  },
+  {
+   "year": 2018,
+   "n1": 109,
+   "n2": 141,
+   "n11": 106,
+   "lp_independence_scenario": 144.99056603773585,
+   "unseen_independence_scenario": 0.9905660377358458,
+   "unseen_share_scenario_pct": 0.68
+  },
+  {
+   "year": 2019,
+   "n1": 113,
+   "n2": 141,
+   "n11": 110,
+   "lp_independence_scenario": 144.84545454545454,
+   "unseen_independence_scenario": 0.8454545454545439,
+   "unseen_share_scenario_pct": 0.58
+  },
+  {
+   "year": 2020,
+   "n1": 114,
+   "n2": 141,
+   "n11": 111,
+   "lp_independence_scenario": 144.8108108108108,
+   "unseen_independence_scenario": 0.810810810810807,
+   "unseen_share_scenario_pct": 0.56
+  }
+ ],
+ "region_estimates": [
+  {
+   "region": "Africa",
+   "n1": 657,
+   "n2": 661,
+   "n11": 533,
+   "lp_independence_scenario": 814.7786116322702,
+   "unseen_independence_scenario": 29.778611632270213,
+   "unseen_share_scenario_pct": 3.65
+  },
+  {
+   "region": "Asia",
+   "n1": 283,
+   "n2": 314,
+   "n11": 255,
+   "lp_independence_scenario": 348.47843137254904,
+   "unseen_independence_scenario": 6.478431372549039,
+   "unseen_share_scenario_pct": 1.86
+  },
+  {
+   "region": "Central America and the Caribbean",
+   "n1": 138,
+   "n2": 206,
+   "n11": 95,
+   "lp_independence_scenario": 299.2421052631579,
+   "unseen_independence_scenario": 50.242105263157896,
+   "unseen_share_scenario_pct": 16.79
+  },
+  {
+   "region": "Middle East",
+   "n1": 71,
+   "n2": 131,
+   "n11": 71,
+   "lp_independence_scenario": 131.0,
+   "unseen_independence_scenario": 0.0,
+   "unseen_share_scenario_pct": 0.0
+  },
+  {
+   "region": "Oceania",
+   "n1": 194,
+   "n2": 226,
+   "n11": 173,
+   "lp_independence_scenario": 253.4335260115607,
+   "unseen_independence_scenario": 6.433526011560701,
+   "unseen_share_scenario_pct": 2.54
+  },
+  {
+   "region": "South America",
+   "n1": 211,
+   "n2": 208,
+   "n11": 189,
+   "lp_independence_scenario": 232.2116402116402,
+   "unseen_independence_scenario": 2.2116402116402014,
+   "unseen_share_scenario_pct": 0.95
+  }
+ ],
+ "dependence_caveat": "Both lists share one reporting system; capture independence is not credible.",
+ "partial_identification": {
+  "method": "two_list_overlap_with_capture_probability_and_binary_dependence_constraints",
+  "capture_probability_bounds": {
+   "lower": 0.25,
+   "upper": 0.95,
+   "status": "assumption_not_externally_identified"
+  },
+  "copula_overlap_constraint": "95% binomial normal-approximation interval around Gaussian-copula joint probability",
+  "dependence_grid": [
+   -0.75,
+   -0.5,
+   -0.25,
+   0.0,
+   0.25,
+   0.5,
+   0.75
+  ],
+  "pooled": {
+   "scope": "pooled",
+   "scope_value": "all",
+   "n1": 1596,
+   "n2": 1746,
+   "n11": 1316,
+   "n_union": 2026,
+   "n_population_lower": 2026,
+   "n_population_upper": 3544,
+   "n_population_feasible": 1519,
+   "n_unseen_lower": 0,
+   "n_unseen_upper": 1518,
+   "dependence_rho": NaN,
+   "dependence_rho_lower": -0.75,
+   "dependence_rho_upper": 0.75,
+   "capture_probability_lower": 0.25,
+   "capture_probability_upper": 0.95,
+   "bound_status": "conditional_partial_identification_over_dependence_range"
+  },
+  "dependence_sensitivity": [
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2026,
+    "n_population_upper": 2070,
+    "n_population_feasible": 45,
+    "n_unseen_lower": 0,
+    "n_unseen_upper": 44,
+    "dependence_rho": -0.75,
+    "dependence_rho_lower": -0.75,
+    "dependence_rho_upper": -0.75,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   },
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2026,
+    "n_population_upper": 2086,
+    "n_population_feasible": 61,
+    "n_unseen_lower": 0,
+    "n_unseen_upper": 60,
+    "dependence_rho": -0.5,
+    "dependence_rho_lower": -0.5,
+    "dependence_rho_upper": -0.5,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   },
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2026,
+    "n_population_upper": 2123,
+    "n_population_feasible": 98,
+    "n_unseen_lower": 0,
+    "n_unseen_upper": 97,
+    "dependence_rho": -0.25,
+    "dependence_rho_lower": -0.25,
+    "dependence_rho_upper": -0.25,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   },
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2052,
+    "n_population_upper": 2192,
+    "n_population_feasible": 141,
+    "n_unseen_lower": 26,
+    "n_unseen_upper": 166,
+    "dependence_rho": 0.0,
+    "dependence_rho_lower": 0.0,
+    "dependence_rho_upper": 0.0,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   },
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2125,
+    "n_population_upper": 2320,
+    "n_population_feasible": 196,
+    "n_unseen_lower": 99,
+    "n_unseen_upper": 294,
+    "dependence_rho": 0.25,
+    "dependence_rho_lower": 0.25,
+    "dependence_rho_upper": 0.25,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   },
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2272,
+    "n_population_upper": 2594,
+    "n_population_feasible": 323,
+    "n_unseen_lower": 246,
+    "n_unseen_upper": 568,
+    "dependence_rho": 0.5,
+    "dependence_rho_lower": 0.5,
+    "dependence_rho_upper": 0.5,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   },
+   {
+    "scope": "pooled",
+    "scope_value": "all",
+    "n1": 1596,
+    "n2": 1746,
+    "n11": 1316,
+    "n_union": 2026,
+    "n_population_lower": 2714,
+    "n_population_upper": 3544,
+    "n_population_feasible": 831,
+    "n_unseen_lower": 688,
+    "n_unseen_upper": 1518,
+    "dependence_rho": 0.75,
+    "dependence_rho_lower": 0.75,
+    "dependence_rho_upper": 0.75,
+    "capture_probability_lower": 0.25,
+    "capture_probability_upper": 0.95,
+    "bound_status": "conditional_partial_identification"
+   }
+  ],
+  "assumptions": [
+   "The target population is the set of country-years with off-grid solar activity.",
+   "Each list captures every population unit with a probability in [0.25, 0.95].",
+   "Binary capture dependence is represented by a Gaussian-copula correlation on the stated grid.",
+   "Observed overlap is feasible within a 95% binomial normal-approximation interval around the Gaussian-copula joint probability.",
+   "Observed list and overlap counts are exact conditional on the two vintages.",
+   "Bounds are conditional on these assumptions; they are not externally calibrated.",
+   "Lincoln-Petersen is retained only as the rho=0 independence scenario, not as truth."
+  ],
+  "table": "mse_partial_identification.csv"
+ },
+ "scenario_bounds_2023_solar_gw": {
+  "published_authoritative_gw": 4.151605601147259,
+  "phi_0.1": {
+   "invisible_share_assumed": 0.1,
+   "true_gw_scenario": 4.61,
+   "status": "assumption_not_estimate"
+  },
+  "phi_0.2": {
+   "invisible_share_assumed": 0.2,
+   "true_gw_scenario": 5.19,
+   "status": "assumption_not_estimate"
+  },
+  "phi_0.35": {
+   "invisible_share_assumed": 0.35,
+   "true_gw_scenario": 6.39,
+   "status": "assumption_not_estimate"
+  },
+  "phi_0.5": {
+   "invisible_share_assumed": 0.5,
+   "true_gw_scenario": 8.3,
+   "status": "assumption_not_estimate"
+  }
+ }
+}

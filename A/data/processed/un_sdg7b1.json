@@ -1,0 +1,22 @@
+{
+  "file": "un_sdg7b1.parquet",
+  "description": "UN SDG 7.b.1 official total series (fed by IRENA, W/person, tech=ALL)",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:31",
+  "inputs": [
+    "data/raw/un_sdg_7b1.json"
+  ],
+  "outputs": [
+    "un_sdg7b1.parquet",
+    "un_sdg7b1_by_tech.parquet"
+  ],
+  "cleaning_ops": [
+    "Parse UN SDG API JSON (44,800 records)",
+    "\"Extract dimensions Type of renewable technology / Reporting Type\",",
+    "\"Keep nature='E' (IRENA-estimated country records), reporting_type='G' (global monitoring)\",",
+    "\"Drop M49 ≥ 900 regional aggregates and World; tech='ALL' is the total (deduplicated master)\",",
+    "→ total 5575 rows; by-tech 33450 rows"
+  ],
+  "rows": 5575,
+  "source_note": "Renewable electricity generating capacity from IRENA's electricity capacity database; population from UN WPP (year-end capacity, mid-year population)"
+}

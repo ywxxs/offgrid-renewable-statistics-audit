@@ -1,0 +1,22 @@
+{
+  "world_generation_gwh_2024": 30930230.0,
+  "world_renewables_gwh_2024": 9877610.0,
+  "renewable_share_2024_pct": 31.935132716439547,
+  "renewable_share_2000_pct": 18.716284938980728,
+  "world_generation_cagr_pct": 2.982224727054361,
+  "renewables_cagr_pct": 5.300632833609775,
+  "capacity_scope": {
+    "geographic_scope": "reporting countries only",
+    "technologies": [
+      "solar_pv",
+      "wind",
+      "geothermal"
+    ],
+    "complete_global_renewable_capacity": false
+  },
+  "reporting_country_capacity_2024_gw_by_tech": {
+    "geothermal": 15.364695,
+    "solar_pv": 1883.17762672913,
+    "wind": 1132.5869380388199
+  }
+}

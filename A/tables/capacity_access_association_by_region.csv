@@ -1,0 +1,5 @@
+region,association_slope,p_value,n,verdict
+Americas,12.605740918336865,0.39923752758600184,5,not significant
+Africa,5.512961021802037,0.004127619841610335,47,significant (reference category)
+Oceania,4.4154625401141185,0.8945095884120216,6,not significant
+Asia,-1.264563026979471,0.34545375146188734,8,not significant

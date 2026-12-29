@@ -1,0 +1,25 @@
+{
+  "file": "multivintage_summary.csv",
+  "description": "\"multi-source revision-history meta-science\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:54:00",
+  "inputs": [
+    "irena_2021_clean.parquet",
+    "offgrid_renewable_capacity_panel.parquet",
+    "\"data/external/owid-extract (OWID datasets old vintage)\",",
+    "../B/data/processed/generation_long.parquet"
+  ],
+  "outputs": [
+    "multivintage_revision_rates.csv",
+    "multivintage_summary.csv",
+    "multivintage_benchmark.csv",
+    "fig21_multivintage_revision"
+  ],
+  "cleaning_ops": [
+    "adjacent-vintage revision rates for four source/vintage channels: IRENA (2021→2024), Ember(archive→refresh), Ember(2022→2026), BP(2020→2021)",
+    "per-cell R = |new−old|/old (positive starts); LogNormal fit μ, σ\",",
+    "\"benchmarked against the Hoesly & Smith (2018) UN energy revision baselines\"],"
+  ],
+  "irena_2024_offgrid_scope": "canonical_offgrid_renewable_capacity_panel",
+  "irena_2021_scope": "generic_cross_vintage_comparator"
+}

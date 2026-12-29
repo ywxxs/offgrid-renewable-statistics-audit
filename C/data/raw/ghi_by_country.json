@@ -1,0 +1,9 @@
+{
+  "source": "NASA POWER climatology point API (community=RE), ALLSKY_SFC_SW_DWN kWh/m2-day monthly climatology = sum(monthly)/12*365; country representative coordinate = Natural Earth 110m admin-0 centroid (EPSG:4326)",
+  "n_countries": 118,
+  "median_ghi_kwh_m2_yr": 2097.4,
+  "min_ghi_kwh_m2_yr": 1249.0,
+  "max_ghi_kwh_m2_yr": 2682.2,
+  "n_fetch_failed": 0,
+  "rebuilt_from_zero_cache": true
+}

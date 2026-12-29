@@ -1,0 +1,31 @@
+{
+  "taxonomy_mapping": "config/taxonomy_mapping.csv",
+  "description": "IRENA off-grid taxonomy labels mapped to the canonical analysis categories used across the pipeline.",
+  "fields": {
+    "tech_group": {
+      "source": "IRENA 'Group Technology' field",
+      "values": ["Solar energy", "Wind energy", "Hydropower (excl. Pumped Storage)", "Bioenergy"],
+      "notes": "IRENA's own top-level grouping; preserved verbatim."
+    },
+    "subtech": {
+      "source": "IRENA 'Sub-Technology' field",
+      "values": "22 labels incl. 'Solar PV (Residential)', 'Solar home systems', 'Solar mini-grids', 'Onshore wind energy', 'Biogas (electricity)'",
+      "notes": "Nesting is IRENA-native; the project does not reclassify."
+    },
+    "technology": {
+      "source": "IRENA 'Technology' field",
+      "values": "42 labels incl. capacity measures ('Solar home systems (SHS >50 W)') and their paired beneficiary measures ('Number of people using SHS (>50 W)')",
+      "notes": "Per v1 section 3.1.2, beneficiary labels are the access-flow counterpart of capacity labels; the pairs join on (iso3, year, technology stem)."
+    },
+    "flow": {
+      "source": "IRENA 'Flow' field",
+      "values": ["Off-grid capacity", "Off-grid energy access", "Off-grid biogas production"],
+      "notes": "Splits the extract into the capacity and beneficiaries panels."
+    },
+    "unit": {
+      "source": "IRENA 'Unit' field",
+      "values": ["MW", "Thousands", "1,000 m3"],
+      "notes": "MW for capacity, thousands of people for beneficiaries, 1,000 m3 for biogas; no unit conversion was needed beyond explicit field separation."
+    }
+  }
+}

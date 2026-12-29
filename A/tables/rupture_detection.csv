@@ -1,0 +1,207 @@
+iso3,break_year,n_pre,n_post,chow_F,chow_p,significant,attribution,irena_name,region
+KNA,2014,14,10,1.4572624479608034e+28,0.0,True,methodological-dating candidate (near the IRENA 2015 update),Saint Kitts and Nevis,Americas
+ABW,2014,14,10,1.4233055488660514e+28,0.0,True,methodological-dating candidate (near the IRENA 2015 update),Aruba,Americas
+TTO,2014,14,10,1.4229345851036057e+28,0.0,True,methodological-dating candidate (near the IRENA 2015 update),Trinidad and Tobago,Americas
+GUF,2019,19,5,16490.40745725518,0.0,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",French Guiana,Americas
+SLV,2019,19,5,13743.343185615859,0.0,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",El Salvador,Americas
+REU,2019,19,5,2086.2686875961153,0.0,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Réunion,Africa
+TUN,2019,19,5,1218.6859085743383,0.0,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Tunisia,Africa
+FSM,2009,9,15,1097.3730787711595,0.0,True,policy/market event or data revision (not a methodology window),Micronesia (Federated States of),Oceania
+SAU,2019,19,5,652.0223602484475,0.0,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Saudi Arabia,Asia
+MWI,2014,14,10,193.54864427691788,1.1102230246251565e-15,True,methodological-dating candidate (near the IRENA 2015 update),Malawi,Africa
+KEN,2014,14,10,169.31987980889974,3.9968028886505635e-15,True,methodological-dating candidate (near the IRENA 2015 update),Kenya,Africa
+MDV,2014,14,10,160.0048545876883,6.994405055138486e-15,True,methodological-dating candidate (near the IRENA 2015 update),Maldives,Asia
+RWA,2014,14,10,133.00642275109072,4.141131881851834e-14,True,methodological-dating candidate (near the IRENA 2015 update),Rwanda,Africa
+LBR,2014,14,10,122.48179982452702,9.137135492665038e-14,True,methodological-dating candidate (near the IRENA 2015 update),Liberia,Africa
+SOM,2019,19,5,105.96049731422129,3.6415315207705135e-13,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Somalia,Africa
+SEN,2014,14,10,83.32649072969481,3.525624236999647e-12,True,methodological-dating candidate (near the IRENA 2015 update),Senegal,Africa
+BLZ,2019,19,5,80.62997055879309,4.798939023942239e-12,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Belize,Americas
+NGA,2019,19,5,79.96576510367622,5.185296636511794e-12,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Nigeria,Africa
+URY,2014,14,10,75.23196934461444,9.168332759657005e-12,True,methodological-dating candidate (near the IRENA 2015 update),Uruguay,Americas
+ZMB,2014,14,10,68.53481540661993,2.179978420002726e-11,True,methodological-dating candidate (near the IRENA 2015 update),Zambia,Africa
+CIV,2014,14,10,63.596933215096975,4.347811000116053e-11,True,methodological-dating candidate (near the IRENA 2015 update),Côte d'Ivoire,Africa
+PHL,2019,19,5,62.6048083676764,5.024458626934347e-11,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Philippines (the),Asia
+PSE,2019,19,5,59.50723341668911,8.003397944378321e-11,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",State of Palestine (the),Asia
+ARE,2019,19,5,57.563429185020546,1.084249356964051e-10,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",United Arab Emirates (the),Asia
+TGO,2014,14,10,55.03614350093213,1.6321954898756985e-10,True,methodological-dating candidate (near the IRENA 2015 update),Togo,Africa
+SLE,2014,14,10,54.88162320449557,1.6744516884159566e-10,True,methodological-dating candidate (near the IRENA 2015 update),Sierra Leone,Africa
+COD,2014,14,10,51.56348726674781,2.946787258650829e-10,True,methodological-dating candidate (near the IRENA 2015 update),Democratic Republic of the Congo (the),Africa
+IND,2014,14,10,51.2325132864585,3.1232882946596874e-10,True,methodological-dating candidate (near the IRENA 2015 update),India,Asia
+NIC,2019,19,5,51.10753466001065,3.1929348054404727e-10,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Nicaragua,Americas
+LKA,2009,9,15,50.69827579355303,3.4332314768903416e-10,True,policy/market event or data revision (not a methodology window),Sri Lanka,Asia
+SDN,2014,14,10,49.301177610730655,4.4160508583246383e-10,True,methodological-dating candidate (near the IRENA 2015 update),Sudan (the),Africa
+COG,2019,19,5,49.19222270513084,4.5048165198124934e-10,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Congo (the),Africa
+GUY,2009,9,15,47.99766903001976,5.618002729690375e-10,True,policy/market event or data revision (not a methodology window),Guyana,Americas
+AUS,2014,14,10,46.57776453674288,7.351930175758525e-10,True,methodological-dating candidate (near the IRENA 2015 update),Australia,Oceania
+LBR,2019,19,5,43.48809858005431,1.355165091254662e-09,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Liberia,Africa
+CAF,2014,14,10,43.20781143642044,1.435186525178267e-09,True,methodological-dating candidate (near the IRENA 2015 update),Central African Republic (the),Africa
+PRY,2019,19,5,43.13110066524759,1.4579830676098027e-09,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Paraguay,Americas
+FJI,2014,14,10,42.53755206236249,1.6484523746029822e-09,True,methodological-dating candidate (near the IRENA 2015 update),Fiji,Oceania
+PAN,2014,14,10,42.30748308695885,1.7295087584301427e-09,True,methodological-dating candidate (near the IRENA 2015 update),Panama,Americas
+PRY,2014,14,10,40.69775284166823,2.4358106642807797e-09,True,methodological-dating candidate (near the IRENA 2015 update),Paraguay,Americas
+CMR,2014,14,10,40.317109722130695,2.6458598645362486e-09,True,methodological-dating candidate (near the IRENA 2015 update),Cameroon,Africa
+SSD,2014,14,10,37.09334613063806,5.486941456744887e-09,True,methodological-dating candidate (near the IRENA 2015 update),South Sudan,Africa
+ARE,2014,14,10,36.46878608800818,6.36002850384898e-09,True,methodological-dating candidate (near the IRENA 2015 update),United Arab Emirates (the),Asia
+CPV,2014,14,10,32.0819500466505,1.9172347487383945e-08,True,methodological-dating candidate (near the IRENA 2015 update),Cabo Verde,Africa
+MLI,2014,14,10,31.166878296295696,2.4527476938374093e-08,True,methodological-dating candidate (near the IRENA 2015 update),Mali,Africa
+SYC,2014,14,10,31.008827076715665,2.5609392273473475e-08,True,methodological-dating candidate (near the IRENA 2015 update),Seychelles,Africa
+SDN,2019,19,5,30.954332278353696,2.5994510433058338e-08,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Sudan (the),Africa
+ETH,2014,14,10,30.642637301711158,2.8323415945941122e-08,True,methodological-dating candidate (near the IRENA 2015 update),Ethiopia,Africa
+ZMB,2019,19,5,29.799882583409023,3.585305030640029e-08,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Zambia,Africa
+NGA,2014,14,10,29.770385212984618,3.615376398258263e-08,True,methodological-dating candidate (near the IRENA 2015 update),Nigeria,Africa
+TCD,2014,14,10,28.348035912031158,5.454453899655931e-08,True,methodological-dating candidate (near the IRENA 2015 update),Chad,Africa
+MDV,2019,19,5,28.09793114449991,5.873908581754961e-08,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Maldives,Asia
+COK,2019,19,5,27.36960969710252,7.311435001877697e-08,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Cook Islands (the),Oceania
+BEN,2014,14,10,27.037944644323233,8.090878744759777e-08,True,methodological-dating candidate (near the IRENA 2015 update),Benin,Africa
+RWA,2019,19,5,26.708404130169537,8.956770036760986e-08,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Rwanda,Africa
+MHL,2014,14,10,25.92381969569611,1.1458193382996029e-07,True,methodological-dating candidate (near the IRENA 2015 update),Marshall Islands (the),Oceania
+CUB,2019,19,5,25.032618812822044,1.5271756959034377e-07,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Cuba,Americas
+DJI,2019,19,5,24.41330670091025,1.873909613037128e-07,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Djibouti,Africa
+COL,2014,14,10,24.337882393571608,1.9217433655516203e-07,True,methodological-dating candidate (near the IRENA 2015 update),Colombia,Americas
+JOR,2019,19,5,24.260646407864087,1.972121365101387e-07,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Jordan,Asia
+VNM,2019,19,5,23.964965102371497,2.1788462134519904e-07,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Viet Nam,Asia
+KEN,2019,19,5,23.48892221729204,2.563560449475588e-07,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Kenya,Africa
+SEN,2019,19,5,21.36174027285723,5.484773479835781e-07,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Senegal,Africa
+LBY,2009,9,15,20.048892450433545,9.041606600090901e-07,True,policy/market event or data revision (not a methodology window),Libya,Africa
+MDG,2009,9,15,19.946472344680966,9.411178496510075e-07,True,policy/market event or data revision (not a methodology window),Madagascar,Africa
+BHS,2019,19,5,19.688709960193634,1.0416936425672318e-06,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Bahamas (the),Americas
+GHA,2014,14,10,19.473336100174166,1.1348251229836848e-06,True,methodological-dating candidate (near the IRENA 2015 update),Ghana,Africa
+MWI,2019,19,5,19.45466932457429,1.1433182051101554e-06,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Malawi,Africa
+THA,2014,14,10,18.68473218764305,1.5626618481423549e-06,True,methodological-dating candidate (near the IRENA 2015 update),Thailand,Asia
+GNB,2014,14,10,18.360361336186006,1.7878030847962023e-06,True,methodological-dating candidate (near the IRENA 2015 update),Guinea-Bissau,Africa
+PSE,2014,14,10,18.02035083150555,2.0627349130997175e-06,True,methodological-dating candidate (near the IRENA 2015 update),State of Palestine (the),Asia
+GIN,2014,14,10,17.846874782242942,2.220663252949784e-06,True,methodological-dating candidate (near the IRENA 2015 update),Guinea,Africa
+YEM,2014,14,10,17.824537751191816,2.241946470249445e-06,True,methodological-dating candidate (near the IRENA 2015 update),Yemen,Asia
+MNG,2009,9,15,17.28203407868658,2.8343888045512244e-06,True,policy/market event or data revision (not a methodology window),Mongolia,Asia
+DZA,2014,14,10,16.776266986097596,3.5447101259800107e-06,True,methodological-dating candidate (near the IRENA 2015 update),Algeria,Africa
+UGA,2014,14,10,16.6882389940088,3.6872866366888246e-06,True,methodological-dating candidate (near the IRENA 2015 update),Uganda,Africa
+COG,2014,14,10,16.250501453911994,4.496549913413084e-06,True,methodological-dating candidate (near the IRENA 2015 update),Congo (the),Africa
+VUT,2014,14,10,16.19440525663532,4.613664606578638e-06,True,methodological-dating candidate (near the IRENA 2015 update),Vanuatu,Oceania
+COK,2014,14,10,16.07814860991338,4.8672009165251495e-06,True,methodological-dating candidate (near the IRENA 2015 update),Cook Islands (the),Oceania
+BFA,2014,14,10,15.942001413883947,5.183762468052855e-06,True,methodological-dating candidate (near the IRENA 2015 update),Burkina Faso,Africa
+LBN,2014,14,10,15.850892997166373,5.408215078661627e-06,True,methodological-dating candidate (near the IRENA 2015 update),Lebanon,Asia
+CHL,2019,19,5,15.074571311773425,7.81862540666367e-06,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Chile,Americas
+BLZ,2014,14,10,15.001541567947415,8.100169797464751e-06,True,methodological-dating candidate (near the IRENA 2015 update),Belize,Americas
+ZAF,2014,14,10,14.8891717804996,8.555386397990361e-06,True,methodological-dating candidate (near the IRENA 2015 update),South Africa,Africa
+JAM,2014,14,10,14.691103461902932,9.427792581062633e-06,True,methodological-dating candidate (near the IRENA 2015 update),Jamaica,Americas
+HND,2019,19,5,13.886122561605035,1.4128344294928041e-05,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Honduras,Americas
+TUN,2014,14,10,13.579643502784755,1.6552702300831612e-05,True,methodological-dating candidate (near the IRENA 2015 update),Tunisia,Africa
+SWZ,2014,14,10,13.44150377090437,1.7791985804982424e-05,True,methodological-dating candidate (near the IRENA 2015 update),Eswatini,Africa
+ECU,2014,14,10,13.367595653617665,1.8496631247533202e-05,True,methodological-dating candidate (near the IRENA 2015 update),Ecuador,Americas
+HTI,2014,14,10,13.321060654546734,1.8956000313985477e-05,True,methodological-dating candidate (near the IRENA 2015 update),Haiti,Americas
+REU,2014,14,10,13.103934300976974,2.1271646720832926e-05,True,methodological-dating candidate (near the IRENA 2015 update),Réunion,Africa
+HND,2014,14,10,12.96161729523893,2.2957321729744073e-05,True,methodological-dating candidate (near the IRENA 2015 update),Honduras,Americas
+GAB,2014,14,10,12.704575642575659,2.638632293516796e-05,True,methodological-dating candidate (near the IRENA 2015 update),Gabon,Africa
+ERI,2014,14,10,12.14610800415539,3.5947168789518535e-05,True,methodological-dating candidate (near the IRENA 2015 update),Eritrea,Africa
+IRN,2009,9,15,12.112141152699033,3.6640856739378336e-05,True,policy/market event or data revision (not a methodology window),Iran (Islamic Republic of),Asia
+SUR,2014,14,10,11.761991203025959,4.471560783780859e-05,True,methodological-dating candidate (near the IRENA 2015 update),Suriname,Americas
+SAU,2014,14,10,11.641684782608714,4.792615252080523e-05,True,methodological-dating candidate (near the IRENA 2015 update),Saudi Arabia,Asia
+PAK,2009,9,15,11.087464750947143,6.637591039471147e-05,True,policy/market event or data revision (not a methodology window),Pakistan,Asia
+BWA,2014,14,10,11.081175927289026,6.66256796511e-05,True,methodological-dating candidate (near the IRENA 2015 update),Botswana,Africa
+KIR,2014,14,10,10.716187099303912,8.305299310362724e-05,True,methodological-dating candidate (near the IRENA 2015 update),Kiribati,Oceania
+TZA,2014,14,10,10.647877832059553,8.659655096976415e-05,True,methodological-dating candidate (near the IRENA 2015 update),United Republic of Tanzania (the),Africa
+UZB,2014,14,10,10.440859968302915,9.838973597442457e-05,True,methodological-dating candidate (near the IRENA 2015 update),Uzbekistan,Asia
+SOM,2014,14,10,10.408624218228274,0.00010037990707689737,True,methodological-dating candidate (near the IRENA 2015 update),Somalia,Africa
+MHL,2019,19,5,10.300773353001246,0.0001073665044021288,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Marshall Islands (the),Oceania
+TLS,2019,19,5,10.168826748478903,0.00011664959218316007,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Timor-Leste,Asia
+LAO,2019,19,5,10.094280119530865,0.00012228139394088178,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Lao People's Democratic Republic (the),Asia
+CUB,2014,14,10,9.838474069197884,0.00014399713855772767,True,methodological-dating candidate (near the IRENA 2015 update),Cuba,Americas
+IDN,2019,19,5,9.593255856762276,0.00016884554338736368,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Indonesia,Asia
+PYF,2019,19,5,9.50311831710042,0.0001791327101952067,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",French Polynesia,Oceania
+TZA,2009,9,15,9.16708343628946,0.0002240043036380035,True,policy/market event or data revision (not a methodology window),United Republic of Tanzania (the),Africa
+IRQ,2014,14,10,9.11594483990214,0.0002318555183097315,True,methodological-dating candidate (near the IRENA 2015 update),Iraq,Asia
+DMA,2009,9,15,9.091962266041355,0.0002356411149753157,True,policy/market event or data revision (not a methodology window),Dominica,Americas
+BFA,2019,19,5,8.903190968544308,0.00026791940364301325,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Burkina Faso,Africa
+LAO,2014,14,10,8.587177066930067,0.0003333667776095339,True,methodological-dating candidate (near the IRENA 2015 update),Lao People's Democratic Republic (the),Asia
+BRN,2014,14,10,8.332550120012153,0.00039892624031534485,True,methodological-dating candidate (near the IRENA 2015 update),Brunei Darussalam,Asia
+OMN,2014,14,10,8.272313607981042,0.00041642587419177257,True,methodological-dating candidate (near the IRENA 2015 update),Oman,Asia
+PLW,2014,14,10,8.178265033124516,0.0004454554969004487,True,methodological-dating candidate (near the IRENA 2015 update),Palau,Oceania
+JOR,2014,14,10,7.818798716608219,0.0005786996364949282,True,methodological-dating candidate (near the IRENA 2015 update),Jordan,Asia
+PHL,2009,9,15,7.679417241973491,0.0006416566170315274,True,policy/market event or data revision (not a methodology window),Philippines (the),Asia
+DOM,2014,14,10,7.37878001610343,0.0008046047713481386,True,methodological-dating candidate (near the IRENA 2015 update),Dominican Republic (the),Americas
+NPL,2014,14,10,7.236959191073168,0.0008967996009739965,True,methodological-dating candidate (near the IRENA 2015 update),Nepal,Asia
+HND,2009,9,15,7.076108076398052,0.0010156135656933518,True,policy/market event or data revision (not a methodology window),Honduras,Americas
+MAR,2014,14,10,7.033670855633039,0.0010497640504029127,True,methodological-dating candidate (near the IRENA 2015 update),Morocco,Africa
+ZWE,2014,14,10,6.991419503686545,0.0010850185310238292,True,methodological-dating candidate (near the IRENA 2015 update),Zimbabwe,Africa
+LSO,2014,14,10,6.966884385807021,0.001106084399232432,True,methodological-dating candidate (near the IRENA 2015 update),Lesotho,Africa
+CRI,2014,14,10,6.90929922459266,0.001157308303865845,True,methodological-dating candidate (near the IRENA 2015 update),Costa Rica,Americas
+DJI,2014,14,10,6.776526049648784,0.001285601044958784,True,methodological-dating candidate (near the IRENA 2015 update),Djibouti,Africa
+MRT,2014,14,10,6.714425894761551,0.0013508852821925155,True,methodological-dating candidate (near the IRENA 2015 update),Mauritania,Africa
+MDG,2014,14,10,6.550914119016115,0.0015408113040671356,True,methodological-dating candidate (near the IRENA 2015 update),Madagascar,Africa
+LAO,2004,4,20,6.215113155181069,0.0020293458885598525,True,policy/market event or data revision (not a methodology window),Lao People's Democratic Republic (the),Asia
+SLB,2009,9,15,6.036383590217696,0.002356703438870067,True,policy/market event or data revision (not a methodology window),Solomon Islands,Oceania
+IND,2019,19,5,5.898346096630902,0.002649095522885947,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",India,Asia
+PYF,2004,4,20,5.888564733458769,0.0026712711454250915,True,policy/market event or data revision (not a methodology window),French Polynesia,Oceania
+GUY,2014,14,10,5.838928369304691,0.0027869767812606083,True,methodological-dating candidate (near the IRENA 2015 update),Guyana,Americas
+PER,2009,9,15,5.7243278348902065,0.0030756089805508147,True,policy/market event or data revision (not a methodology window),Peru,Americas
+VNM,2014,14,10,5.6308745500585164,0.003335219031428749,True,methodological-dating candidate (near the IRENA 2015 update),Viet Nam,Asia
+KOR,2009,9,15,5.367892976588677,0.004203413093703756,True,policy/market event or data revision (not a methodology window),Republic of Korea (the),Asia
+BRA,2014,14,10,5.262104666634585,0.004619909868134875,True,methodological-dating candidate (near the IRENA 2015 update),Brazil,Americas
+NER,2004,4,20,5.248004899239752,0.004678744066706209,True,policy/market event or data revision (not a methodology window),Niger (the),Africa
+GMB,2014,14,10,5.2318685849506865,0.0047470818258705805,True,methodological-dating candidate (near the IRENA 2015 update),Gambia (the),Africa
+KWT,2014,14,10,5.188712746070487,0.004935261278832925,True,methodological-dating candidate (near the IRENA 2015 update),Kuwait,Asia
+VIR,2014,14,10,5.184465463116644,0.004954217014676354,True,methodological-dating candidate (near the IRENA 2015 update),United States Virgin Islands,Americas
+CYM,2014,14,10,5.18297101449268,0.004960905667430127,True,methodological-dating candidate (near the IRENA 2015 update),Cayman Islands,Americas
+BRB,2014,14,10,5.182971014492645,0.004960905667430349,True,methodological-dating candidate (near the IRENA 2015 update),Barbados,Americas
+KIR,2019,19,5,5.031296384728162,0.005693880209287183,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Kiribati,Oceania
+AFG,2014,14,10,4.799418507483413,0.007053041772157265,True,methodological-dating candidate (near the IRENA 2015 update),Afghanistan,Asia
+NCL,2019,19,5,4.7747557627017665,0.007217242961522263,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",New Caledonia,Oceania
+GTM,2014,14,10,4.766907235973069,0.00727036783513213,True,methodological-dating candidate (near the IRENA 2015 update),Guatemala,Americas
+VGB,2009,9,15,4.706483972152389,0.007693920678515931,True,policy/market event or data revision (not a methodology window),British Virgin Islands,Americas
+ARG,2009,9,15,4.695991612104087,0.007770173266290259,True,policy/market event or data revision (not a methodology window),Argentina,Americas
+PER,2014,14,10,4.5991687664354615,0.008513997310581223,True,methodological-dating candidate (near the IRENA 2015 update),Peru,Americas
+MOZ,2014,14,10,4.585496680527448,0.008625138216257322,True,methodological-dating candidate (near the IRENA 2015 update),Mozambique,Africa
+PLW,2019,19,5,4.553718094756634,0.008889621262732406,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Palau,Oceania
+KHM,2014,14,10,4.482931050844117,0.009511067174464594,True,methodological-dating candidate (near the IRENA 2015 update),Cambodia,Asia
+MMR,2014,14,10,4.409281109514054,0.010208217839430822,True,methodological-dating candidate (near the IRENA 2015 update),Myanmar,Asia
+GTM,2009,9,15,4.398948077834828,0.010310397966327267,True,policy/market event or data revision (not a methodology window),Guatemala,Americas
+ASM,2014,14,10,4.174653216620624,0.01282662248566424,True,methodological-dating candidate (near the IRENA 2015 update),American Samoa,Oceania
+SLV,2009,9,15,4.101635519696276,0.013784145710435958,True,policy/market event or data revision (not a methodology window),El Salvador,Americas
+HTI,2004,4,20,4.08656521186747,0.013991284543284355,True,policy/market event or data revision (not a methodology window),Haiti,Americas
+TLS,2009,9,15,3.9262448054521926,0.016416798305851632,True,policy/market event or data revision (not a methodology window),Timor-Leste,Asia
+ARG,2019,19,5,3.8481920777378047,0.017759781721378487,True,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Argentina,Americas
+NAM,2014,14,10,3.840090962539645,0.017905854817303446,True,methodological-dating candidate (near the IRENA 2015 update),Namibia,Africa
+BDI,2014,14,10,3.7340839983652447,0.019942227340413066,True,methodological-dating candidate (near the IRENA 2015 update),Burundi,Africa
+BTN,2014,14,10,3.693249827189328,0.0207924791801829,True,methodological-dating candidate (near the IRENA 2015 update),Bhutan,Asia
+PAK,2014,14,10,3.4331360138977964,0.02722094819168608,True,methodological-dating candidate (near the IRENA 2015 update),Pakistan,Asia
+BHS,2009,9,15,3.3408167713296586,0.029995186744471103,True,policy/market event or data revision (not a methodology window),Bahamas (the),Americas
+TJK,2009,9,15,3.291146669544933,0.031612892180089,True,policy/market event or data revision (not a methodology window),Tajikistan,Asia
+SYR,2014,14,10,2.715628544130058,0.05903253129430652,False,methodological-dating candidate (near the IRENA 2015 update),Syrian Arab Republic (the),Asia
+MTQ,2009,9,15,2.5612906341276,0.07013668204930712,False,policy/market event or data revision (not a methodology window),Martinique,Americas
+NRU,2014,14,10,2.3379273409952104,0.0903179769170862,False,methodological-dating candidate (near the IRENA 2015 update),Nauru,Oceania
+KHM,2009,9,15,2.313562625669463,0.09286604307945368,False,policy/market event or data revision (not a methodology window),Cambodia,Asia
+AFG,2009,9,15,2.216293359652992,0.10382081349002448,False,policy/market event or data revision (not a methodology window),Afghanistan,Asia
+SLB,2004,4,20,2.0526558615944874,0.12543025806040076,False,policy/market event or data revision (not a methodology window),Solomon Islands,Oceania
+LBY,2004,4,20,1.7968616296466116,0.16910406270702216,False,policy/market event or data revision (not a methodology window),Libya,Africa
+MUS,2014,14,10,1.7880248179498486,0.170868164032681,False,methodological-dating candidate (near the IRENA 2015 update),Mauritius,Africa
+BGD,2009,9,15,1.701149754796245,0.18925071399057036,False,policy/market event or data revision (not a methodology window),Bangladesh,Asia
+TON,2014,14,10,1.6461983498902808,0.20191079507762555,False,methodological-dating candidate (near the IRENA 2015 update),Tonga,Oceania
+PNG,2009,9,15,1.5240001701638841,0.23323042157582075,False,policy/market event or data revision (not a methodology window),Papua New Guinea,Oceania
+EGY,2014,14,10,1.5098717798264882,0.23715357878021315,False,methodological-dating candidate (near the IRENA 2015 update),Egypt,Africa
+PRK,2014,14,10,1.5021015653781278,0.23933927691068368,False,methodological-dating candidate (near the IRENA 2015 update),Democratic People's Republic of Korea (the),Asia
+VEN,2009,9,15,1.4228817202651525,0.2628007860858611,False,policy/market event or data revision (not a methodology window),Venezuela (Bolivarian Republic of),Americas
+BOL,2014,14,10,1.3932206994689427,0.2721592316987196,False,methodological-dating candidate (near the IRENA 2015 update),Bolivia (Plurinational State of),Americas
+EGY,2009,9,15,1.3438599179072757,0.28846351417109584,False,policy/market event or data revision (not a methodology window),Egypt,Africa
+FLK,2009,9,15,1.2123054663563737,0.3366732892283377,False,policy/market event or data revision (not a methodology window),Falkland Islands (Malvinas),Americas
+FLK,2014,14,10,1.1557447227017974,0.35967500341808023,False,methodological-dating candidate (near the IRENA 2015 update),Falkland Islands (Malvinas),Americas
+COM,2014,14,10,1.1302568711652907,0.3705121274643709,False,methodological-dating candidate (near the IRENA 2015 update),Comoros (the),Africa
+SLB,2014,14,10,1.1135132370922634,0.37779448760582257,False,methodological-dating candidate (near the IRENA 2015 update),Solomon Islands,Oceania
+PRK,2009,9,15,1.086686664792843,0.38973587165949564,False,policy/market event or data revision (not a methodology window),Democratic People's Republic of Korea (the),Asia
+WSM,2014,14,10,1.0529457328984881,0.4052405789758696,False,methodological-dating candidate (near the IRENA 2015 update),Samoa,Oceania
+GUF,2004,4,20,1.0358304795244766,0.41331501785655,False,policy/market event or data revision (not a methodology window),French Guiana,Americas
+GNQ,2014,14,10,0.988014272918834,0.4366318749338871,False,methodological-dating candidate (near the IRENA 2015 update),Equatorial Guinea,Africa
+STP,2014,14,10,0.9725094544897783,0.44443485092040624,False,methodological-dating candidate (near the IRENA 2015 update),Sao Tome and Principe,Africa
+MHL,2009,9,15,0.9641409546783356,0.4486960528321584,False,policy/market event or data revision (not a methodology window),Marshall Islands (the),Oceania
+CHL,2009,9,15,0.9421553330563044,0.4600574857419195,False,policy/market event or data revision (not a methodology window),Chile,Americas
+NER,2019,19,5,0.8368696851819155,0.5178197751060571,False,"methodological-dating candidate (near the IRENA 2018, 2020 update)",Niger (the),Africa
+NAM,2004,4,20,0.8303821253410274,0.5215598657983966,False,policy/market event or data revision (not a methodology window),Namibia,Africa
+MAR,2009,9,15,0.8280164626206991,0.5229288473535305,False,policy/market event or data revision (not a methodology window),Morocco,Africa
+BOL,2004,4,20,0.8000715078572539,0.5393082405374694,False,policy/market event or data revision (not a methodology window),Bolivia (Plurinational State of),Americas
+IDN,2009,9,15,0.7766534112126374,0.5533265502313278,False,policy/market event or data revision (not a methodology window),Indonesia,Asia
+AGO,2009,9,15,0.6513405468025005,0.6326111267831114,False,policy/market event or data revision (not a methodology window),Angola,Africa
+VNM,2004,4,20,0.6066913617895007,0.6624176424055922,False,policy/market event or data revision (not a methodology window),Viet Nam,Asia
+MYS,2009,9,15,0.3899777652001721,0.8132940842407397,False,policy/market event or data revision (not a methodology window),Malaysia,Asia
+NCL,2004,4,20,0.07307799670604063,0.9895320941565451,False,policy/market event or data revision (not a methodology window),New Caledonia,Oceania
+WSM,2004,4,20,0.05710597569495093,0.9934461227120033,False,policy/market event or data revision (not a methodology window),Samoa,Oceania
+AGO,2014,14,10,0.029960778924093292,0.9981171368413752,False,methodological-dating candidate (near the IRENA 2015 update),Angola,Africa
+SYR,2004,4,20,0.027381848618039002,0.9984208905828577,False,policy/market event or data revision (not a methodology window),Syrian Arab Republic (the),Asia

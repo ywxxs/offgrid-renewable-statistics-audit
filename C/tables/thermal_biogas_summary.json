@@ -1,0 +1,61 @@
+{
+ "module": "28_thermal_biogas",
+ "world_2023": {
+  "cooking_beneficiaries_million": 128.2,
+  "electricity_beneficiaries_million": 155.0,
+  "cooking_share_of_offgrid_beneficiaries_pct": 45.3,
+  "solar_cookers_capacity_mw": 77.1,
+  "biogas_production_1000m3": 30384355.4
+ },
+ "top12_cooking_2023": [
+  {
+   "country": "China",
+   "total_million": 111.94
+  },
+  {
+   "country": "India",
+   "total_million": 10.53
+  },
+  {
+   "country": "Viet Nam",
+   "total_million": 1.22
+  },
+  {
+   "country": "Nepal",
+   "total_million": 1.03
+  },
+  {
+   "country": "Chad",
+   "total_million": 0.75
+  },
+  {
+   "country": "Uganda",
+   "total_million": 0.41
+  },
+  {
+   "country": "Kenya",
+   "total_million": 0.29
+  },
+  {
+   "country": "Bangladesh",
+   "total_million": 0.28
+  },
+  {
+   "country": "Senegal",
+   "total_million": 0.22
+  },
+  {
+   "country": "Ethiopia",
+   "total_million": 0.22
+  },
+  {
+   "country": "Pakistan",
+   "total_million": 0.19
+  },
+  {
+   "country": "Madagascar",
+   "total_million": 0.18
+  }
+ ],
+ "sdg712_link": "cooking beneficiaries are a large share of the off-grid total; SDG 7.1.2 (clean cooking) coverage in the portfolio was zero before this module"
+}

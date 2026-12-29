@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets (LLM endpoint configuration, never committed)
+.env
+.env.*
+
+# Large runtime artefacts are NOT ignored (they are the deliverables), but
+# the raw download cache may be regenerated:
+data/raw/*.csv.tmp

@@ -1,0 +1,3 @@
+test,coef_log_gdp,p_log_gdp,r2,n,u,p,n_hi,n_lo
+revision_sigma_vs_gdp_ols,-0.07053577363314438,0.0016311929295349703,0.18922623057139087,118.0,,,,
+big_revisions_gdp_mwu,,,,,1052.0,0.0002098962515419104,59.0,59.0

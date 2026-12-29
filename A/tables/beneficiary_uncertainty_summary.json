@@ -1,0 +1,17 @@
+{
+ "module": "23_beneficiary_uncertainty",
+ "method": "capacity LogNormal MC (sigma from revision propagation) x bootstrap of country frontier rates (people per MW)",
+ "n_draws": 2000,
+ "seed": 42,
+ "n_country_years": 2160,
+ "n_countries": 118,
+ "reported_2023_million": 155.03,
+ "consistency_rate_all": 0.7565,
+ "consistency_rate_2023": 0.8036,
+ "interpretation": "Reported beneficiary counts are single-vintage values with no revision history and no external truth. The implied interval is the 'capacity x people-per-MW' envelope, not a confidence interval for reported counts; the coverage rate measures whether the two reported quantities (people and capacity) tell a mutually consistent story. A coverage near the nominal 95% would indicate consistency; large deviation indicates the two reports are not tied by a stable conversion.",
+ "boundaries": [
+  "No revision history exists for ELECACC (single 2024 extract).",
+  "Frontier rates are themselves reported-value ratios, not physical constants.",
+  "The interval propagates capacity sigma and rate dispersion only; reporting error in the beneficiary counts themselves is not modelled."
+ ]
+}

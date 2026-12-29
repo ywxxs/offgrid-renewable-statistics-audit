@@ -1,0 +1,484 @@
+pair_kind,left_series,right_series,year,left_gwh,right_gwh,rel_diff_pct,attribution
+ember_vs_ei,Africa (Ember),Africa (EI),2000,441070.0,437418.99799999996,0.8346692797280005,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2001,459450.0,457247.7237,0.4816374551150176,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2002,487700.0,485560.339013,0.44065810468566613,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2003,509150.0,505961.28969500004,0.6302281162501884,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2004,540140.0,537180.42538,0.5509461030539925,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2005,560750.0,557054.817065,0.663342784552005,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2006,586800.0,582536.709207,0.7318492938931843,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2007,610230.0,606921.54771,0.5451202552427573,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2008,621690.0,620276.18007,0.2279339390141411,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2009,624580.0,626557.65393,-0.3156379812129748,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2010,672500.0,668987.88116,0.5249899047364097,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2011,688770.0,684640.48687,0.6031651953390966,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2012,725540.0,718947.6686,0.9169417591738227,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2013,741000.0,741864.55103,-0.11653758476525616,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2014,768150.0,766794.3750000001,0.17679120298709589,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2015,790120.0,787175.5528,0.37405216530500635,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2016,805890.0,796111.1443,1.2283279501881927,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2017,825710.0,821929.5946,0.4599427280434911,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2018,855840.0,844663.654,1.3231711755410775,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2019,876050.0,865465.4127,1.2229936800107568,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2020,861180.0,848062.199,1.5467970410033542,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2021,905850.0,892433.6243,1.5033471772786917,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2022,923260.0,904703.184,2.0511496287604523,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2023,930980.0,914145.113,1.8415989716065995,definition_or_calendar_effect
+ember_vs_ei,Africa (Ember),Africa (EI),2024,965350.0,956694.996,0.9046774610703573,consistent
+ember_vs_ei,Africa (Ember),Africa (EI),2025,998120.0,985970.8790000001,1.2321987655783417,definition_or_calendar_effect
+ember_vs_ei,Europe (Ember),Europe (EI),2000,4478250.0,3556702.15925,25.91017744776038,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2001,4559110.0,3623667.3495,25.81480473446532,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2002,4597140.0,3657868.30502,25.678116778861575,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2003,4708890.0,3746821.5557399997,25.676921890932995,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2004,4811680.0,3830784.14186,25.60561550366385,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2005,4893970.0,3885721.8393,25.947512518848555,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2006,4991640.0,3941840.9236999997,26.632202988917392,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2007,5067600.0,3991236.9707000004,26.96815641871603,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2008,5115310.0,4018863.672,27.2824961851555,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2009,4870910.0,3828596.54,27.224426734711514,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2010,5091390.0,3994709.2789999996,27.453330002390906,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2011,5072410.0,3950478.855,28.39987723462957,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2012,5113430.0,3980441.0700000003,28.46390412708709,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2013,5071880.0,3947061.96,28.497602809356458,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2014,4999510.0,3863501.413,29.40360221372073,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2015,5045200.0,3905823.88,29.171210863711554,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2016,5106620.0,3941923.236,29.5464090564548,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2017,5144410.0,3980295.108,29.246949294293383,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2018,5168050.0,3986692.467,29.63252226698528,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2019,5119810.0,3921225.744,30.56657112470493,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2020,4960360.0,3801895.23,30.47071788982465,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2021,5193480.0,3967982.6629999997,30.88464444230865,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2022,5045610.0,3816663.214,32.19950823777347,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2023,4979970.0,3733110.1799999997,33.40002731984729,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2024,5093600.0,3815126.008,33.51066227744896,unresolved_discrepancy
+ember_vs_ei,Europe (Ember),Europe (EI),2025,5101690.0,3865299.634,31.986921663832902,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2000,4406210.0,4839810.2327,-8.959033760670938,scope_vintage_candidate
+ember_vs_ei,North America (Ember),North America (EI),2001,4315610.0,4768361.8588,-9.494914023029674,scope_vintage_candidate
+ember_vs_ei,North America (Ember),North America (EI),2002,4444330.0,4911389.7484,-9.509726825327913,scope_vintage_candidate
+ember_vs_ei,North America (Ember),North America (EI),2003,4457520.0,4929568.5248,-9.575858869294276,scope_vintage_candidate
+ember_vs_ei,North America (Ember),North America (EI),2004,4550780.0,5045291.596600001,-9.801447292625266,scope_vintage_candidate
+ember_vs_ei,North America (Ember),North America (EI),2005,4655830.0,5166646.4586000005,-9.886808836121057,scope_vintage_candidate
+ember_vs_ei,North America (Ember),North America (EI),2006,4655720.0,5173962.81815,-10.016361469240369,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2007,4777120.0,5308607.4756000005,-10.011805883988995,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2008,4743010.0,5271829.9886,-10.031051641337822,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2009,4554100.0,5065863.5603,-10.102197862385646,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2010,4721380.0,5275817.782,-10.5090396391556,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2011,4727590.0,5284519.3652,-10.538883987587056,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2012,4677660.0,5232380.941,-10.601692561283253,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2013,4711760.0,5278969.470000001,-10.744700707655364,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2014,4749460.0,5312011.257,-10.590174413856673,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2015,4745580.0,5313184.700999999,-10.68294691304765,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2016,4755170.0,5322864.213,-10.66520185905784,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2017,4722160.0,5285411.686000001,-10.656723060796605,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2018,4863270.0,5445824.466,-10.697268515301426,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2019,4814570.0,5399117.2,-10.826718116065347,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2020,4699590.0,5282457.82,-11.034026959821523,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2021,4806530.0,5397600.4799999995,-10.950615596506683,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2022,4951510.0,5557850.431,-10.909621238060263,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2023,4895910.0,5516480.244,-11.24938759048332,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2024,5028410.0,5660190.547,-11.161824708089641,unresolved_discrepancy
+ember_vs_ei,North America (Ember),North America (EI),2025,5172820.0,5814232.403,-11.03176410129473,unresolved_discrepancy
+ember_vs_ei,Middle East (Ember),Middle East (EI),2000,482980.0,478148.497,1.0104607732354802,definition_or_calendar_effect
+ember_vs_ei,Middle East (Ember),Middle East (EI),2001,509570.0,508992.536,0.11345235129341427,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2002,543910.0,546390.511,-0.4539813466855863,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2003,577070.0,574091.403,0.5188367191068963,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2004,607620.0,608005.681,-0.06343378229059382,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2005,660710.0,658362.692,0.3565372139890273,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2006,701250.0,697863.143,0.48531822234376976,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2007,745960.0,748330.4619999999,-0.31676673881009826,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2008,775700.0,773666.782,0.262802804424915,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2009,813640.0,818401.335,-0.5817848525381453,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2010,899820.0,892598.2755000001,0.8090677181685743,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2011,921330.0,909459.201965,1.3052589945048272,definition_or_calendar_effect
+ember_vs_ei,Middle East (Ember),Middle East (EI),2012,964170.0,973774.4045,-0.9863069367623686,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2013,1001940.0,1008182.645,-0.6191978240212633,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2014,1076090.0,1082772.9985,-0.6172114108181639,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2015,1126290.0,1134177.7552,-0.6954602278025717,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2016,1160230.0,1166544.97,-0.5413396107652817,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2017,1240790.0,1246002.485,-0.41833664561271744,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2018,1247940.0,1255737.3708,-0.6209396153458745,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2019,1289370.0,1296991.0574,-0.5875952155967462,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2020,1304660.0,1310963.8138,-0.4808533792956084,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2021,1357730.0,1364362.53503,-0.48612702707012356,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2022,1412240.0,1418384.128,-0.4331780001418647,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2023,1490890.0,1495241.6281,-0.2910317649147912,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2024,1554170.0,1555656.0354000002,-0.09552467680415415,consistent
+ember_vs_ei,Middle East (Ember),Middle East (EI),2025,1581740.0,1602111.1039,-1.2715163043568483,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2000,9620070.0,9817923.8917,-2.0152314672887592,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2001,9609450.0,9821662.681400001,-2.1606594350046624,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2002,9826390.0,10047466.0316,-2.2003162877555433,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2003,9937520.0,10157074.6405,-2.1615932566307476,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2004,10177750.0,10408436.8773,-2.216345067174401,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2005,10403320.0,10635055.93,-2.17898177052652,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2006,10498760.0,10726443.171,-2.122634384672489,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2007,10734330.0,10966999.5514,-2.121542453882007,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2008,10750310.0,10978772.402,-2.0809467000006463,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2009,10335490.0,10551919.04,-2.051087003032949,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2010,10747560.0,10986610.2,-2.175832177972413,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2011,10720110.0,10932149.413,-1.939594904803014,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2012,10727680.0,10936816.8,-1.9122273310823013,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2013,10723700.0,10935080.92,-1.9330530934927908,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2014,10668480.0,10878131.0,-1.9272704106983083,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2015,10725970.0,10924510.71,-1.817387664037549,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2016,10839150.0,10987013.64,-1.3458037356181947,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2017,10901950.0,11031567.16,-1.1749659692050514,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2018,11077990.0,11215596.29,-1.2269190727085195,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2019,10952670.0,11094005.16,-1.2739777741368938,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2020,10658750.0,10820437.836000001,-1.494281825288618,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2021,10969500.0,11139331.27,-1.5246092057373528,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2022,11056620.0,11229850.58,-1.5425902487831684,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2023,10896060.0,11082359.67,-1.6810469570331128,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2024,11158410.0,11355660.11,-1.7370202004047073,definition_or_calendar_effect
+ember_vs_ei,OECD (Ember),OECD (EI),2025,11365010.0,11582352.225,-1.8764946944963043,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2000,4199280.0,4266475.91143,-1.5749745885118145,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2001,4386020.0,4458260.0957,-1.6203652130945905,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2002,4674170.0,4741529.19074,-1.4206216608673425,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2003,5022330.0,5078067.0862,-1.0976043690220083,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2004,5490540.0,5547787.268,-1.0318937124753529,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2005,5897070.0,5953596.3385,-0.9494486237580787,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2006,6377580.0,6439113.2857,-0.9556173803721264,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2007,6927250.0,6996827.59,-0.9944162422901699,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2008,7216330.0,7287237.4852,-0.9730365634989859,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2009,7440910.0,7520967.595999999,-1.064458727924547,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2010,8168120.0,8219132.7016,-0.6206579629754577,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2011,8789720.0,8835954.849000001,-0.5232580947970088,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2012,9210100.0,9238793.715,-0.3105785872609436,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2013,9753860.0,9772060.978,-0.18625526427819347,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2014,10280300.0,10289610.659,-0.09048601845645388,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2015,10374500.0,10392180.9,-0.17013656873506092,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2016,10924760.0,10877936.42,0.4304454281780043,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2017,11563560.0,11496846.9,0.5802730138121578,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2018,12342440.0,12288557.86,0.43847407168411706,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2019,12731170.0,12687262.92,0.3460721219135898,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2020,12938560.0,12856773.23,0.6361376104010162,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2021,13970770.0,13843515.129999999,0.919238132836866,consistent
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2022,14524920.0,14356871.99,1.1705057349334196,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2023,15250020.0,15098629.814,1.0026749967710726,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2024,16119510.0,15953311.42,1.041781079955876,definition_or_calendar_effect
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),2025,16728880.0,16507094.46,1.3435770937001053,definition_or_calendar_effect
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2000,1007870.0,808150.6300519999,24.71313670016557,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2001,999470.0,795648.558019,25.617018962300786,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2002,1030790.0,820944.1862189999,25.561520174408102,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2003,1078120.0,860820.4004210001,25.24331433975374,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2004,1133710.0,901426.3481870001,25.76845598979683,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2005,1183180.0,942466.715302,25.540773036304714,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2006,1235820.0,987695.145532,25.121603117159502,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2007,1290060.0,1032615.1871300001,24.931340936939865,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2008,1332710.0,1071204.73698,24.412257899199563,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2009,1337360.0,1082102.774453,23.589000192336805,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2010,1405550.0,1138895.8297640001,23.41339420755061,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2011,1462200.0,1180248.58965,23.889154608827965,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2012,1520440.0,1231029.91067,23.50959036994364,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2013,1571960.0,1270223.20977,23.754627368573715,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2014,1571830.0,1288459.9422,21.992927255166013,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2015,1611770.0,1298848.1922,24.09225417405944,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2016,1628540.0,1306301.7540000002,24.66797927915817,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2017,1630070.0,1302845.7136000001,25.11611950549536,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2018,1668540.0,1312231.366,27.15288197127275,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2019,1679900.0,1331103.6030000001,26.203549912560774,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2020,1639000.0,1312915.277,24.83669195662806,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2021,1702100.0,1367086.675,24.505638971281755,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2022,1732060.0,1394299.972,24.224344458353034,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2023,1789390.0,1458063.5019999999,22.723735800637314,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2024,1831230.0,1506802.35,21.530869659182567,unresolved_discrepancy
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),2025,1846940.0,1524767.524,21.129285017484413,unresolved_discrepancy
+plain_vs_ei,Africa,Africa (EI),1965,13905.635,13905.635,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1966,15510.004,15510.004,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1967,16190.636000000002,16190.636000000002,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1968,18938.341,18938.341,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1969,22100.89,22100.89,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1970,27630.43,27630.43,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1971,26177.391,26177.391,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1972,29798.196,29798.196,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1973,31515.707000000002,31515.707000000002,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1974,35842.076,35842.076,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1975,37889.97,37889.97,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1976,41982.634000000005,41982.634000000005,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1977,46117.77,46117.77,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1978,46501.939999999995,46501.939999999995,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1979,49766.23,49766.23,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1980,48518.782999999996,48518.782999999996,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1981,50410.905000000006,50410.905000000006,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1982,50442.238,50442.238,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1983,45477.16,45477.16,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1984,48648.975,48648.975,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1985,256770.104,256770.104,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1986,268218.771,268218.771,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1987,278376.53,278376.53,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1988,293783.571,293783.571,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1989,305479.728,305479.728,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1990,316770.022,316770.022,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1991,323033.392,323033.392,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1992,326531.244,326531.244,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1993,337724.53,337724.53,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1994,349812.696,349812.696,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1995,361413.91000000003,361413.91000000003,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1996,379915.8191,379915.8191,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1997,398266.13539999997,398266.13539999997,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1998,404035.7433,404035.7433,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),1999,415998.1048,415998.1048,0.0,consistent
+plain_vs_ei,Africa,Africa (EI),2000,441070.0,437418.99799999996,0.8346692797280005,consistent
+plain_vs_ei,Africa,Africa (EI),2001,459450.0,457247.7237,0.4816374551150176,consistent
+plain_vs_ei,Africa,Africa (EI),2002,487700.0,485560.339013,0.44065810468566613,consistent
+plain_vs_ei,Africa,Africa (EI),2003,509150.0,505961.28969500004,0.6302281162501884,consistent
+plain_vs_ei,Africa,Africa (EI),2004,540140.0,537180.42538,0.5509461030539925,consistent
+plain_vs_ei,Africa,Africa (EI),2005,560750.0,557054.817065,0.663342784552005,consistent
+plain_vs_ei,Africa,Africa (EI),2006,586800.0,582536.709207,0.7318492938931843,consistent
+plain_vs_ei,Africa,Africa (EI),2007,610229.9998999999,606921.54771,0.5451202387661528,consistent
+plain_vs_ei,Africa,Africa (EI),2008,621690.0,620276.18007,0.2279339390141411,consistent
+plain_vs_ei,Africa,Africa (EI),2009,624579.9849,626557.65393,-0.3156403912066707,consistent
+plain_vs_ei,Africa,Africa (EI),2010,672410.0,668987.88116,0.5115367462361476,consistent
+plain_vs_ei,Africa,Africa (EI),2011,688680.0,684640.48687,0.5900196099222222,consistent
+plain_vs_ei,Africa,Africa (EI),2012,725450.0002,718947.6686,0.9044234906084282,consistent
+plain_vs_ei,Africa,Africa (EI),2013,740910.0002,741864.55103,-0.12866915243148785,consistent
+plain_vs_ei,Africa,Africa (EI),2014,768060.005,766794.3750000001,0.1650546797503422,consistent
+plain_vs_ei,Africa,Africa (EI),2015,790030.0,787175.5528,0.36261888340494375,consistent
+plain_vs_ei,Africa,Africa (EI),2016,805800.0,796111.1443,1.2170229960188683,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2017,825619.9798,821929.5946,0.44899042743387046,consistent
+plain_vs_ei,Africa,Africa (EI),2018,855749.98,844663.654,1.3125136789655212,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2019,875960.0,865465.4127,1.212594650924288,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2020,861090.0,848062.199,1.536184611855336,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2021,905759.999,892433.6243,1.4932622816013643,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2022,923170.0,904703.184,2.0412016146944376,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2023,930889.9704,914145.113,1.8317504695777964,definition_or_calendar_effect
+plain_vs_ei,Africa,Africa (EI),2024,961769.999,956694.996,0.5304724098295491,consistent
+plain_vs_ei,Europe,Europe (EI),1965,405896.9172,324881.33999999997,24.93697458893763,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1966,445888.638,354461.9,25.793107242273415,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1967,447095.84500000003,358825.74,24.599713777501034,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1968,478865.2243,375045.66,27.681846605024045,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1969,492692.654,377501.82399999996,30.51397971523444,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1970,523326.0873,397759.417,31.568497170237958,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1971,536376.074,407662.02349999995,31.57371623555219,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1972,567821.548,438468.58800000005,29.501077965475574,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1973,585208.731,451354.091,29.656237235700612,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1974,644640.1200000001,494712.36,30.30604693199906,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1975,681168.762,532689.7119999999,27.87345928693289,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1976,686771.177,521419.298,31.711883245257255,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1977,815848.512,626594.0410000001,30.20368190829952,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1978,859140.789,646448.919,32.90157408399967,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1979,912547.388,691340.568,31.99679437877282,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1980,958396.899,712019.76,34.60257043989902,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1981,1062041.173,800934.593,32.60023755772526,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1982,1089337.591,828573.221,31.47149381502881,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1983,1186466.132001,906051.452,30.9490900745226,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1984,1357539.138101,1024201.0881010001,32.54615269136762,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1985,3393329.309101,2843412.190101,19.340042253264254,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1986,3492209.549101,2907538.339601,20.108804810471888,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1987,3628258.37101,3008053.7819999997,20.61813497887786,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1988,3735397.649101,3088308.400101,20.952870153085666,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1989,3771396.0659089996,3150123.326909,19.722171944601673,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1990,3789103.768431,3171296.12743,19.481234680586823,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1991,3799965.398,3191817.6489999997,19.05333624527497,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1992,3723394.5241,3150291.2941,18.192071033981275,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1993,3698318.355,3137947.4142,17.857881819949586,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1994,3647779.2032,3154279.2232,15.645411996828448,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1995,3692938.1933,3233575.8133,14.20601855415294,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1996,3769862.250713,3310298.66171,13.88284369379539,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1997,3799671.2442429997,3343068.926243,13.658178400561344,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1998,3848459.3935000002,3411907.4855,12.794951500158438,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),1999,3930152.6650600005,3451273.4650600003,13.875434816976314,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2000,4331610.04,3556702.15925,21.787258141215975,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2001,4410110.0003,3623667.3495,21.70294828272565,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2002,4432260.0,3657868.30502,21.17057341614069,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2003,4524490.0,3746821.5557399997,20.755417163345808,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2004,4661929.9985,3830784.14186,21.69649413439529,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2005,4732340.0,3885721.8393,21.78792501659139,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2006,4815390.005,3941840.9236999997,22.160942011836575,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2007,4876080.0001,3991236.9707000004,22.169644045084393,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2008,4916940.0,4018863.672,22.3465238260513,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2009,4676100.0,3828596.54,22.136139213039147,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2010,4880210.0,3994709.2789999996,22.166837663382324,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2011,4843019.9,3950478.855,22.593236864699037,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2012,4873939.9,3980441.0700000003,22.44723170841969,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2013,4831729.8889999995,3947061.96,22.41332763370149,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2014,4747559.96,3863501.413,22.882314576754105,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2015,4783430.0,3905823.88,22.469167759812052,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2016,4832220.004,3941923.236,22.585340066221413,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2017,4847119.985,3980295.108,21.777904740223104,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2018,4867899.991,3986692.467,22.103724611171526,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2019,4819630.04,3921225.744,22.91131280505028,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2020,4658360.0,3801895.23,22.52731120105064,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2021,4865599.87,3967982.6629999997,22.621500224029596,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2022,4725050.001,3816663.214,23.800548700967987,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2023,4556239.99,3733110.1799999997,22.04943787648937,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2024,4650720.1,3815126.008,21.902136135158546,unresolved_discrepancy
+plain_vs_ei,Europe,Europe (EI),2025,4626240.0,3865299.634,19.68645223016105,unresolved_discrepancy
+plain_vs_ei,North America,North America (EI),1965,344955.4889,343234.4689,0.5014123451865293,consistent
+plain_vs_ei,North America,North America (EI),1966,363017.33749999997,361099.33749999997,0.5311557792597723,consistent
+plain_vs_ei,North America,North America (EI),1967,396492.491,394446.49100000004,0.5187015340947579,consistent
+plain_vs_ei,North America,North America (EI),1968,408862.575,406648.55399999995,0.5444556431399646,consistent
+plain_vs_ei,North America,North America (EI),1969,453957.47300000006,451489.443,0.5466417960076262,consistent
+plain_vs_ei,North America,North America (EI),1970,469664.025,466859.323,0.6007595568569268,consistent
+plain_vs_ei,North America,North America (EI),1971,514649.363,510248.464,0.8625011755057501,consistent
+plain_vs_ei,North America,North America (EI),1972,563191.9199999999,558708.02,0.8025479927780358,consistent
+plain_vs_ei,North America,North America (EI),1973,617177.333,612515.512,0.7610943573948208,consistent
+plain_vs_ei,North America,North America (EI),1974,695152.855,690197.3960000001,0.717977064057181,consistent
+plain_vs_ei,North America,North America (EI),1975,743215.8920000001,738293.403,0.6667388574783268,consistent
+plain_vs_ei,North America,North America (EI),1976,768146.124,762194.8539999999,0.7808068984942294,consistent
+plain_vs_ei,North America,North America (EI),1977,786481.492,780824.0530000001,0.7245472239569822,consistent
+plain_vs_ei,North America,North America (EI),1978,893607.788,886360.887,0.8176016232539326,consistent
+plain_vs_ei,North America,North America (EI),1979,888235.3759999999,880039.197,0.9313424933730408,consistent
+plain_vs_ei,North America,North America (EI),1980,889906.022,881295.4169999999,0.9770395753686415,consistent
+plain_vs_ei,North America,North America (EI),1981,924519.3999999999,914474.103,1.0984780178077829,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1982,971502.794,962081.3899999999,0.9792730737677088,consistent
+plain_vs_ei,North America,North America (EI),1983,1026483.540949,1016354.6949490001,0.9965857441636712,consistent
+plain_vs_ei,North America,North America (EI),1984,1084911.436566,1073768.843566,1.0377087272336396,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1985,3054068.3635763,3211887.733576,-4.913601691301639,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1986,3043392.29705,3243781.62505,-6.177645450991508,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1987,3184734.9497983004,3374235.5597980004,-5.61610494114538,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1988,3305865.209657,3532099.717657,-6.405099688127475,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1989,3516712.1451000003,3768561.9371,-6.682915027099287,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1990,3619407.19594,3820138.12694,-5.254546415073976,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1991,3697882.5708,3893128.6607600003,-5.015146093884432,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1992,3746625.8669000003,3921336.0219,-4.4553732203583944,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1993,3872787.7805200005,4055453.6493200003,-4.5042030952721746,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1994,3955599.99164,4143843.6036400003,-4.542729649223364,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1995,4119107.9365,4260269.5088,-3.3134423070751087,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1996,4226860.578199999,4375588.92225,-3.399047458359545,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1997,4261053.0096,4438017.2006,-3.9874606834798856,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),1998,4350173.5148,4580485.6892,-5.02811688601138,scope_vintage_candidate
+plain_vs_ei,North America,North America (EI),1999,4473530.61864,4683758.666499999,-4.488447480516648,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2000,4709230.001,4839810.2327,-2.698044456737971,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2001,4627969.9897,4768361.8588,-2.944236894289114,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2002,4766249.97,4911389.7484,-2.9551671896387957,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2003,4792509.98094,4929568.5248,-2.78033550341123,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2004,4895479.99996,5045291.596600001,-2.96933475046236,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2005,5017699.98,5166646.4586000005,-2.8828463451776387,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2006,5031100.01096,5173962.81815,-2.7611873569876573,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2007,5162570.10404,5308607.4756000005,-2.750954411891135,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2008,5132339.9459999995,5271829.9886,-2.6459510815340916,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2009,4942230.1,5065863.5603,-2.440520926558054,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2010,5120429.9431,5275817.782,-2.945284415056014,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2011,5145190.034,5284519.3652,-2.636556355863156,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2012,5104170.0,5232380.941,-2.45033651879896,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2013,5141660.08,5278969.470000001,-2.6010642944673172,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2014,5185949.89,5312011.257,-2.373138174996916,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2015,5193760.002,5313184.700999999,-2.2477046389432322,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2016,5215950.193,5322864.213,-2.008580638575844,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2017,5187939.902,5285411.686000001,-1.8441663543103786,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2018,5352140.031,5445824.466,-1.7202984705970796,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2019,5304199.9399999995,5399117.2,-1.7580144398421413,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2020,5164450.005,5282457.82,-2.2339565978777736,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2021,5282670.07,5397600.4799999995,-2.129287086472158,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2022,5436590.04,5557850.431,-2.1817857912052876,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2023,5401649.982,5516480.244,-2.0815856655137166,definition_or_calendar_effect
+plain_vs_ei,North America,North America (EI),2024,5533949.96,5660190.547,-2.2303239785259525,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1965,143030.87,157758.55,-9.335582762392272,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1966,149751.56,164538.83,-8.98710049171979,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1967,140052.69999999998,154919.74,-9.596607895159138,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1968,156004.28,170870.11000000002,-8.700076332835517,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1969,162669.01150000002,177578.5816,-8.396040764411637,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1970,170779.18598,188375.8465,-9.341250933675301,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1971,189349.24302,210242.572,-9.93772516253273,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1972,197101.99802,217508.54799999998,-9.381953108344037,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1973,185474.37000000002,207887.071,-10.781190428143542,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1974,219556.1,242748.22969999997,-9.553985101626454,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1975,240713.65300000002,263296.19580000004,-8.576858747003598,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1976,256081.03300000002,273411.9,-6.338739096579189,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1977,249205.676,263988.319,-5.599733751855895,scope_vintage_candidate
+plain_vs_ei,Asia,Asia Pacific (EI),1978,293564.209,307021.2519,-4.3830981786183,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1979,328352.418,343287.76200000005,-4.350677668492022,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1980,361714.22000000003,375735.01900000003,-3.731565675543274,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1981,388191.8817,401140.1457,-3.2278654078376796,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1982,411803.76900000003,420589.87,-2.088994915640732,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1983,450509.21800000005,463238.172,-2.7478206178570206,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1984,482223.493,494483.97400000005,-2.4794496171073135,definition_or_calendar_effect
+plain_vs_ei,Asia,Asia Pacific (EI),1985,2042188.526,1714465.8830000001,19.115145203504753,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1986,2156424.47,1803919.686,19.541046463196047,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1987,2336497.085,1958460.3350000002,19.302752434861016,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1988,2503056.7879999997,2110629.56,18.592899267458364,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1989,2678324.923,2274205.966,17.769672713979677,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1990,2873483.930232,2456423.101234,16.978379204644618,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1991,3021307.14591,2621306.26591,15.259601108119181,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1992,3192028.36213,2766692.82603,15.373428235266898,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1993,3342201.577802,2901055.13866,15.206413461888415,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1994,3597063.0360000003,3158541.88006,13.883658111624285,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1995,3819096.893303,3375619.1554,13.137670971962748,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1996,4008474.1344,3551146.11165,12.87832176912337,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1997,4196968.30495,3720292.16045,12.812868558214042,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1998,4325183.165349999,3828332.27696,12.978259263966988,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),1999,4538936.079609999,4020021.6277,12.908250252546255,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2000,4806640.0001,4266475.91143,12.660661864347711,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2001,5017830.0198,4458260.0957,12.55130728329883,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2002,5346539.9998,4741529.19074,12.759824620326278,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2003,5738939.9997,5078067.0862,13.014261180124379,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2004,6247910.0,5547787.268,12.619855415840359,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2005,6719410.002,5953596.3385,12.86304310804092,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2006,7255080.041999999,6439113.2857,12.672036041237241,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2007,7864729.97,6996827.59,12.40422704198718,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2008,8190399.9328,7287237.4852,12.393756199578723,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2009,8449360.0,7520967.595999999,12.344055364548618,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2010,9279120.0,8219132.7016,12.896583336507689,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2011,9940440.0,8835954.849000001,12.499895821955196,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2012,10413759.695,9238793.715,12.717742340023666,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2013,10995949.861,9772060.978,12.524368050458962,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2014,11608339.891,10289610.659,12.816123716464913,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2015,11762559.69,10392180.9,13.186633327370187,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2016,12359390.0,10877936.42,13.618884343506762,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2017,13101640.031,11496846.9,13.958550069932643,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2018,13890530.01,12288557.86,13.036290899638573,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2019,14320719.98,12687262.92,12.874778983456272,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2020,14545220.1,12856773.23,13.132742094728531,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2021,15656379.97,13843515.129999999,13.095408376961856,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2022,16257720.103,14356871.99,13.239987890983487,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2023,17060700.0,15098629.814,12.995021469966087,unresolved_discrepancy
+plain_vs_ei,Asia,Asia Pacific (EI),2024,18014909.902,15953311.42,12.922699417849131,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1965,39581.554,41302.555,-4.166814861695611,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1966,44095.222,46013.225,-4.168373331797537,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1967,46652.61,48698.614,-4.2013598169344215,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1968,49550.686,51764.69,-4.277054494096267,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1969,53435.425,55903.424999999996,-4.41475634095763,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1970,63451.42334000001,66256.12334,-4.233118176273905,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1971,70862.116,75263.02089999999,-5.847366804273458,scope_vintage_candidate
+plain_vs_ei,South America,South and Central America (EI),1972,80424.3876,84908.2877,-5.280874484058167,scope_vintage_candidate
+plain_vs_ei,South America,South and Central America (EI),1973,90670.7206,95332.5206,-4.8900416884602995,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1974,105358.7451,110314.2451,-4.492166896041244,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1975,116408.8278,121331.32800000001,-4.0570727124984645,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1976,129426.4052,135377.71029999998,-4.396074572994151,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1977,142787.64849999998,148445.0486,-3.8111073109918654,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1978,157920.5369,165167.43670000002,-4.387608081103079,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1979,178664.7632,186860.963,-4.386255785270679,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1980,199577.896,208188.501,-4.135965703504432,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1981,202098.861,212144.17600000004,-4.735135882306771,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1982,218168.00790000003,227589.41300000003,-4.139649984509606,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1983,236743.74049999999,246872.546,-4.102848074487803,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1984,262933.8674,274076.47260000004,-4.065509561728082,definition_or_calendar_effect
+plain_vs_ei,South America,South and Central America (EI),1985,358183.465,408701.493,-12.360617434788766,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1986,386530.4,439883.54349999997,-12.128924641164703,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1987,405264.2296,462052.7985,-12.290493442385234,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1988,426388.8767,484284.523,-11.954882625889732,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1989,437791.77199999994,497038.1788,-11.919890528940602,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1990,446634.69899999996,508089.398,-12.09525316645163,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1991,472243.9465,533443.58,-11.472559759740655,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1992,483888.04999999993,550195.623,-12.051635859705865,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1993,514188.07699999993,581568.658172,-11.586006265157451,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1994,539365.301,610750.141778,-11.688059632730722,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1995,570596.8010000001,645813.077778,-11.646756525400642,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1996,599583.466,678106.1799860001,-11.579707766064187,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1997,634018.789,717175.172,-11.594989097029146,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1998,658902.215,748575.0973799999,-11.979143133915827,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),1999,676767.6309999999,771774.1739299999,-12.3101479861928,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2000,704850.004,808150.6300519999,-12.782348019125243,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2001,687110.02,795648.558019,-13.641517592797307,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2002,708869.996,820944.1862189999,-13.65186477964804,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2003,743129.9989900001,860820.4004210001,-13.671888046965583,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2004,789010.0,901426.3481870001,-12.470941016212615,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2005,821310.001,942466.715302,-12.855277786990818,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2006,860440.0009999999,987695.145532,-12.884050823542006,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2007,904609.97003,1032615.1871300001,-12.396216780015752,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2008,943380.0,1071204.73698,-11.932801692080886,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2009,949229.998,1082102.774453,-12.27912723171482,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2010,1006500.0,1138895.8297640001,-11.62492883931579,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2011,1044599.999997,1180248.58965,-11.493221923122677,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2012,1093930.0,1231029.91067,-11.137008896508611,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2013,1142059.95,1270223.20977,-10.089821913520751,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2014,1135340.0,1288459.9422,-11.883950535439466,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2015,1163590.001,1298848.1922,-10.413702849360597,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2016,1167759.9898,1306301.7540000002,-10.60564787391383,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2017,1164289.988,1302845.7136000001,-10.634852934131818,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2018,1179670.0,1312231.366,-10.101981208091312,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2019,1190270.006,1331103.6030000001,-10.580213041463765,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2020,1174140.006,1312915.277,-10.570009613803888,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2021,1225959.997,1367086.675,-10.323169743425382,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2022,1246979.957,1394299.972,-10.565876637627884,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2023,1283650.004,1458063.5019999999,-11.961996014628992,unresolved_discrepancy
+plain_vs_ei,South America,South and Central America (EI),2024,1320499.994,1506802.35,-12.364087167769558,unresolved_discrepancy

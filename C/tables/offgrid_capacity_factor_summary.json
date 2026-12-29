@@ -1,0 +1,62 @@
+{
+ "module": "39_capacity_factor",
+ "source": "IRENA 2024 generic extract, off-grid rows, 2015-2022",
+ "n_observations": 2755,
+ "n_countries": 147,
+ "share_cf_above_one": 0.0127,
+ "median_cf_plausible": 0.198,
+ "by_family": {
+  "Bioenergy": {
+   "n": 457,
+   "median": 0.3
+  },
+  "Geothermal": {
+   "n": 8,
+   "median": 0.2539
+  },
+  "Hydropower": {
+   "n": 450,
+   "median": 0.3931
+  },
+  "Other": {
+   "n": 545,
+   "median": 0.1962
+  },
+  "Solar PV": {
+   "n": 998,
+   "median": 0.1644
+  },
+  "Wind": {
+   "n": 262,
+   "median": 0.2
+  }
+ },
+ "by_region": {
+  "Africa": {
+   "n": 948,
+   "median": 0.1894
+  },
+  "Americas": {
+   "n": 785,
+   "median": 0.2083
+  },
+  "Asia": {
+   "n": 646,
+   "median": 0.1999
+  },
+  "Europe": {
+   "n": 74,
+   "median": 0.1257
+  },
+  "Oceania": {
+   "n": 267,
+   "median": 0.1655
+  }
+ },
+ "interpretation": "Implied off-grid capacity factors from reported generation and capacity. The distribution is a reporting-consistency diagnostic, not a physical capacity credit: reported off-grid generation and capacity are independent reporting tracks, and values above 1.0 (physically impossible) indicate the two tracks disagree for those country-family-years. The median sits far below on-grid solar/wind fleet factors, consistent with part-time operation and reporting noise.",
+ "boundaries": [
+  "Generation and capacity come from the same extract but are not reconciled at source; cf>1 cells are flagged, not dropped from the raw table.",
+  "No adjustment for curtailment, downtime or seasonality; this is an implied ratio, not a measured plant-level factor.",
+  "2023 generation is absent from the extract; latest year is 2022."
+ ]
+}

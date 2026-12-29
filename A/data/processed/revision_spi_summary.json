@@ -1,0 +1,20 @@
+{
+  "file": "revision_spi_summary.json",
+  "description": "\"Statistical performance (SPI) and country revision magnitude\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:44",
+  "inputs": [
+    "wb_spi.csv",
+    "revision_country.csv",
+    "wb_gdp.parquet"
+  ],
+  "outputs": [
+    "revision_spi_tests.csv",
+    "revision_spi_summary.json"
+  ],
+  "cleaning_ops": [
+    "[\"SPI.INDEX downloaded from the World Bank API (cached + SHA-256)\",",
+    "\"merged with the country revision magnitudes of module 07 (2020 cross-section)\",",
+    "\"OLS: SPI / log GDP / joint, three specifications\"],"
+  ]
+}

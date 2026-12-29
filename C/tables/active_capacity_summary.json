@@ -1,0 +1,433 @@
+{
+ "module": "22_stock_flow",
+ "year": 2023,
+ "method": "conditional_partial_identification_over_admissible_grids",
+ "parameter_status": "not_externally_identified",
+ "external_calibration_file": null,
+ "parameter_grids": {
+  "biofuels": {
+   "T": [
+    9.0,
+    12.0,
+    15.0,
+    18.0,
+    20.0,
+    25.0,
+    30.0
+   ],
+   "alpha": [
+    1.44,
+    1.8,
+    2.0,
+    2.16,
+    2.5,
+    3.0
+   ],
+   "status": "not_externally_identified"
+  },
+  "biogas": {
+   "T": [
+    7.5,
+    10.0,
+    11.25,
+    12.5,
+    15.0,
+    18.75,
+    22.5
+   ],
+   "alpha": [
+    1.44,
+    1.8,
+    2.0,
+    2.16,
+    2.5,
+    3.0
+   ],
+   "status": "not_externally_identified"
+  },
+  "hydro": {
+   "T": [
+    18.75,
+    25.0,
+    26.25,
+    31.25,
+    35.0,
+    37.5,
+    43.75,
+    52.5
+   ],
+   "alpha": [
+    1.76,
+    2.2,
+    2.4,
+    2.64,
+    3.0,
+    3.6
+   ],
+   "status": "not_externally_identified"
+  },
+  "lights": {
+   "T": [
+    2.25,
+    3.0,
+    3.75,
+    4.5,
+    5.0,
+    6.25,
+    7.5
+   ],
+   "alpha": [
+    1.6,
+    2.0,
+    2.4
+   ],
+   "status": "not_externally_identified"
+  },
+  "minigrid": {
+   "T": [
+    11.25,
+    15.0,
+    18.75,
+    22.5,
+    25.0,
+    31.25,
+    37.5
+   ],
+   "alpha": [
+    1.6,
+    2.0,
+    2.4,
+    3.0,
+    3.6
+   ],
+   "status": "not_externally_identified"
+  },
+  "other_pv": {
+   "T": [
+    7.5,
+    10.0,
+    11.25,
+    12.5,
+    15.0,
+    18.75,
+    22.5
+   ],
+   "alpha": [
+    1.44,
+    1.8,
+    2.0,
+    2.16,
+    2.5,
+    3.0
+   ],
+   "status": "not_externally_identified"
+  },
+  "pumps": {
+   "T": [
+    7.5,
+    10.0,
+    11.25,
+    12.5,
+    15.0,
+    18.75,
+    22.5
+   ],
+   "alpha": [
+    1.44,
+    1.8,
+    2.0,
+    2.16,
+    2.5,
+    3.0
+   ],
+   "status": "not_externally_identified"
+  },
+  "shs_large": {
+   "T": [
+    6.0,
+    8.0,
+    9.0,
+    10.0,
+    12.0,
+    15.0,
+    18.0
+   ],
+   "alpha": [
+    1.28,
+    1.6,
+    1.76,
+    1.92,
+    2.2,
+    2.64
+   ],
+   "status": "not_externally_identified"
+  },
+  "shs_mid": {
+   "T": [
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.0,
+    12.5,
+    15.0
+   ],
+   "alpha": [
+    1.28,
+    1.6,
+    1.76,
+    1.92,
+    2.2,
+    2.64
+   ],
+   "status": "not_externally_identified"
+  },
+  "wind": {
+   "T": [
+    11.25,
+    15.0,
+    16.5,
+    18.75,
+    22.0,
+    22.5,
+    27.5,
+    33.0
+   ],
+   "alpha": [
+    1.6,
+    2.0,
+    2.24,
+    2.4,
+    2.8,
+    3.36
+   ],
+   "status": "not_externally_identified"
+  }
+ },
+ "reporting_revision_bounds": {
+  "relative_error_lower": -0.25,
+  "relative_error_upper": 0.25,
+  "stock_multiplier_lower": 0.8,
+  "stock_multiplier_upper": 1.3333333333333333,
+  "assumption": "Reporting error is a common multiplicative vintage distortion across all years and cohorts: observed = true * (1 + r), with r in [-0.25, 0.25]. Time-varying revisions are not covered by this bound."
+ },
+ "assumptions": [
+  "Functioning capacity is a Weibull cohort convolution of positive reported-stock changes.",
+  "The first observed stock is an age-0 burn-in cohort and missing years are carried forward.",
+  "Negative stock changes are reporting revisions, not negative installations.",
+  "Bounds are conditional on the stated parameter grids and common multiplicative revision bound.",
+  "Scenario parameters are not estimated service lives."
+ ],
+ "world": {
+  "scope": "world",
+  "family": "world",
+  "year": 2023,
+  "reported_mw": 11143.16934114726,
+  "functioning_lower_mw": 4623.329582048017,
+  "functioning_upper_mw": 14658.02014939983,
+  "lower_T": NaN,
+  "lower_alpha": NaN,
+  "upper_T": NaN,
+  "upper_alpha": NaN,
+  "revision_stock_multiplier_lower": 0.8,
+  "revision_stock_multiplier_upper": 1.3333333333333333,
+  "functioning_lower_share_reported": 0.41490256860549657,
+  "functioning_upper_share_reported": 1.3154264913908857,
+  "n_parameter_combinations": 404,
+  "parameter_status": "not_externally_identified"
+ },
+ "families": [
+  {
+   "scope": "family",
+   "family": "biofuels",
+   "year": 2023,
+   "reported_mw": 5089.072,
+   "functioning_lower_mw": 1649.5582940309287,
+   "functioning_upper_mw": 6785.4293333333335,
+   "lower_T": 9.0,
+   "lower_alpha": 3.0,
+   "upper_T": 30.0,
+   "upper_alpha": 3.0,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.32413734646138403,
+   "functioning_upper_share_reported": 1.3333333333333333,
+   "n_parameter_combinations": 42,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "biogas",
+   "year": 2023,
+   "reported_mw": 38.211,
+   "functioning_lower_mw": 9.725487023804742,
+   "functioning_upper_mw": 47.09334511554044,
+   "lower_T": 7.5,
+   "lower_alpha": 3.0,
+   "upper_T": 22.5,
+   "upper_alpha": 3.0,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.2545206098716271,
+   "functioning_upper_share_reported": 1.232455186086217,
+   "n_parameter_combinations": 42,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "hydro",
+   "year": 2023,
+   "reported_mw": 1671.01564,
+   "functioning_lower_mw": 944.8357888543217,
+   "functioning_upper_mw": 2199.963911432237,
+   "lower_T": 18.75,
+   "lower_alpha": 1.76,
+   "upper_T": 52.5,
+   "upper_alpha": 3.6,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.565426059599491,
+   "functioning_upper_share_reported": 1.3165429806702689,
+   "n_parameter_combinations": 48,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "lights",
+   "year": 2023,
+   "reported_mw": 68.2589,
+   "functioning_lower_mw": 0.46242698411403016,
+   "functioning_upper_mw": 91.01186666666666,
+   "lower_T": 2.25,
+   "lower_alpha": 2.4,
+   "upper_T": 7.5,
+   "upper_alpha": 2.0,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.006774603518574577,
+   "functioning_upper_share_reported": 1.3333333333333333,
+   "n_parameter_combinations": 21,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "minigrid",
+   "year": 2023,
+   "reported_mw": 723.804713,
+   "functioning_lower_mw": 475.24160685170045,
+   "functioning_upper_mw": 962.5253566576557,
+   "lower_T": 11.25,
+   "lower_alpha": 1.6,
+   "upper_T": 37.5,
+   "upper_alpha": 3.6,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.6565881629617137,
+   "functioning_upper_share_reported": 1.329813607690139,
+   "n_parameter_combinations": 35,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "other_pv",
+   "year": 2023,
+   "reported_mw": 1595.5146023999998,
+   "functioning_lower_mw": 612.9747114210555,
+   "functioning_upper_mw": 2029.7270688741673,
+   "lower_T": 7.5,
+   "lower_alpha": 1.44,
+   "upper_T": 22.5,
+   "upper_alpha": 3.0,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.3841862120841819,
+   "functioning_upper_share_reported": 1.2721457176393234,
+   "n_parameter_combinations": 42,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "pumps",
+   "year": 2023,
+   "reported_mw": 1338.5287759972593,
+   "functioning_lower_mw": 742.8204697523263,
+   "functioning_upper_mw": 1759.6615915313116,
+   "lower_T": 7.5,
+   "lower_alpha": 1.44,
+   "upper_T": 22.5,
+   "upper_alpha": 3.0,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.5549529327069523,
+   "functioning_upper_share_reported": 1.3146236547811914,
+   "n_parameter_combinations": 42,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "shs_large",
+   "year": 2023,
+   "reported_mw": 315.4799245,
+   "functioning_lower_mw": 73.93743990004674,
+   "functioning_upper_mw": 402.71780758666284,
+   "lower_T": 6.0,
+   "lower_alpha": 2.64,
+   "upper_T": 18.0,
+   "upper_alpha": 2.64,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.23436496004374677,
+   "functioning_upper_share_reported": 1.2765243564227582,
+   "n_parameter_combinations": 42,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "shs_mid",
+   "year": 2023,
+   "reported_mw": 110.01868524999999,
+   "functioning_lower_mw": 36.16921145790765,
+   "functioning_upper_mw": 128.88733635238555,
+   "lower_T": 4.5,
+   "lower_alpha": 1.28,
+   "upper_T": 15.0,
+   "upper_alpha": 2.64,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.32875516895806256,
+   "functioning_upper_share_reported": 1.171504059146949,
+   "n_parameter_combinations": 42,
+   "parameter_status": "not_externally_identified"
+  },
+  {
+   "scope": "family",
+   "family": "wind",
+   "year": 2023,
+   "reported_mw": 193.2651,
+   "functioning_lower_mw": 77.60414577181136,
+   "functioning_upper_mw": 251.00253184986937,
+   "lower_T": 11.25,
+   "lower_alpha": 1.6,
+   "upper_T": 33.0,
+   "upper_alpha": 3.36,
+   "revision_stock_multiplier_lower": 0.8,
+   "revision_stock_multiplier_upper": 1.3333333333333333,
+   "functioning_lower_share_reported": 0.40154247079173305,
+   "functioning_upper_share_reported": 1.2987473260814777,
+   "n_parameter_combinations": 48,
+   "parameter_status": "not_externally_identified"
+  }
+ ],
+ "simulation_recovery": {
+  "n_simulations": 500,
+  "n_covered": 500,
+  "coverage_rate": 1.0,
+  "median_bound_width_mw": 46.37774187775174,
+  "revision_range": [
+   -0.25,
+   0.25
+  ],
+  "true_parameters": "known by simulation and drawn from the admissible grid",
+  "failures": []
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "file": "owid_population.parquet",
+  "description": "\"Population (UN World Population Prospects, OWID-hosted)\")",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/population.csv"
+  ],
+  "outputs": [
+    "owid_population.parquet"
+  ],
+  "cleaning_ops": [
+    "Read population.csv",
+    "Normalise Entity/Code/Year",
+    "Drop OWID_ regional aggregate codes",
+    "Drop rows missing Population",
+    "58824 → 54809 rows"
+  ],
+  "rows": 54809
+}

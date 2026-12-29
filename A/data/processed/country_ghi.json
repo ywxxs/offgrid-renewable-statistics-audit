@@ -1,0 +1,21 @@
+{
+  "file": "country_ghi.csv",
+  "description": "\"per-country solar irradiance and PV capacity factors (physical derivation)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:10",
+  "inputs": [
+    "countries.geo.json"
+  ],
+  "outputs": [
+    "country_ghi.csv",
+    "nameplate_vs_energy_index.csv"
+  ],
+  "cleaning_ops": [
+    "[\"GeoJSON polygon representative points → PV-GIS TMY (PVGIS-SARAH2) hourly G(h)\",",
+    "annual GHI = ΣG(h)/1000; CF = η·GHI·(1−losses)/8760 (v2 §2.2)",
+    "η=0.8, losses=0.15, CF∈[0.05,0.3]",
+    "\"energy index / nameplate ratio = CF / global mean CF; not reliable capacity or ELCC\"],"
+  ],
+  "rows": 169,
+  "source": "PV-GIS (EU JRC) TMY API"
+}

@@ -1,0 +1,1569 @@
+iso3,entity,year,technology,capacity_mw,original_value,original_unit,source_column,region,addition_mw,flag,baseline_addition_mw
+ABW,Aruba,2014,solar_pv,4.9110004,0.0049110004,GW,Solar,Latin America & Caribbean,3.3110003,implausible_jump,0.5000000316666666
+ABW,Aruba,2018,solar_pv,14.815,0.014815,GW,Solar,Latin America & Caribbean,7.499999999999999,implausible_jump,1.2630000000000001
+ABW,Aruba,2022,solar_pv,14.804,0.014804,GW,Solar,Latin America & Caribbean,-0.010999999999999233,yoy_decline,1.5105999999999997
+ABW,Aruba,2025,wind,20.0,0.02,GW,Wind,Latin America & Caribbean,-10.0,yoy_decline,0.0
+AFG,Afghanistan,2012,solar_pv,16.122,0.016122,GW,Solar,South Asia,16.002,implausible_jump,0.059000000000000004
+AFG,Afghanistan,2018,solar_pv,23.076,0.023076,GW,Solar,South Asia,-0.22499999999999787,yoy_decline,1.4357999999999997
+AFG,Afghanistan,2019,solar_pv,52.591003,0.052591003,GW,Solar,South Asia,29.515003,implausible_jump,1.2466000000000002
+AFG,Afghanistan,2020,solar_pv,52.013002,0.052013002,GW,Solar,South Asia,-0.5780010000000004,yoy_decline,6.8456006
+AGO,Angola,2019,solar_pv,1.365785,0.001365785,GW,Solar,Sub-Saharan Africa,0.9292600200000001,implausible_jump,0.083079996
+AGO,Angola,2022,solar_pv,285.45988,0.28545988,GW,Solar,Sub-Saharan Africa,284.018435,implausible_jump,0.22271200000000002
+AIA,Anguilla,2018,solar_pv,1.1720000000000002,0.001172,GW,Solar,Latin America & Caribbean,-1.1,yoy_decline,0.442
+ALB,Albania,2010,solar_pv,0.40000002,0.00040000002,GW,Solar,Europe & Central Asia,0.10000002000000002,implausible_jump,0.019999997999999998
+ALB,Albania,2011,solar_pv,0.5640000000000001,0.000564,GW,Solar,Europe & Central Asia,0.16399998000000005,implausible_jump,0.040000002
+ALB,Albania,2016,solar_pv,1.0,0.001,GW,Solar,Europe & Central Asia,-0.050000000000000044,yoy_decline,0.129999996
+ALB,Albania,2019,solar_pv,14.0,0.014,GW,Solar,Europe & Central Asia,13.0,implausible_jump,0.0484
+ALB,Albania,2022,solar_pv,100.14,0.10014,GW,Solar,Europe & Central Asia,77.14,implausible_jump,4.4
+ALB,Albania,2023,solar_pv,206.73399,0.20673399,GW,Solar,Europe & Central Asia,106.59399,implausible_jump,19.828
+ALB,Albania,2024,solar_pv,719.57,0.71957,GW,Solar,Europe & Central Asia,512.83601,implausible_jump,41.146798000000004
+AND,Andorra,2019,solar_pv,0.525,0.000525,GW,Solar,Europe & Central Asia,0.16000000000000003,implausible_jump,0.047599999999999996
+AND,Andorra,2021,solar_pv,1.0520001,0.0010520001,GW,Solar,Europe & Central Asia,0.4080001000000001,implausible_jump,0.0906
+AND,Andorra,2022,solar_pv,1.8159999999999998,0.001816,GW,Solar,Europe & Central Asia,0.7639998999999997,implausible_jump,0.17020002
+AND,Andorra,2023,solar_pv,4.81,0.00481,GW,Solar,Europe & Central Asia,2.9939999999999998,implausible_jump,0.310599996
+ARE,United Arab Emirates,2013,solar_pv,125.80199999999999,0.125802,GW,Solar,Middle East & North Africa,112.59600049999999,implausible_jump,1.043333166666666
+ARE,United Arab Emirates,2017,solar_pv,353.47,0.35347,GW,Solar,Middle East & North Africa,218.05999000000003,implausible_jump,24.531802199999998
+ARE,United Arab Emirates,2018,solar_pv,599.88904,0.59988904,GW,Solar,Middle East & North Africa,246.41904,implausible_jump,68.0528001
+ARE,United Arab Emirates,2019,solar_pv,1935.233,1.935233,GW,Solar,Middle East & North Africa,1335.34396,implausible_jump,94.817408
+ARE,United Arab Emirates,2023,solar_pv,5942.297,5.942297,GW,Solar,Middle East & North Africa,2346.0998999999997,implausible_jump,648.54542
+ARE,United Arab Emirates,2021,wind,0.015000000000000001,1.5e-05,GW,Wind,Middle East & North Africa,-1.685,yoy_decline,0.425
+ARG,Argentina,2005,solar_pv,0.193,0.000193,GW,Solar,Latin America & Caribbean,-0.07700001999999995,yoy_decline,0.034250004999999986
+ARG,Argentina,2006,solar_pv,0.11599999600000001,0.000115999996,GW,Solar,Latin America & Caribbean,-0.077000004,yoy_decline,0.012
+ARG,Argentina,2010,solar_pv,4.41,0.00441,GW,Solar,Latin America & Caribbean,1.6830000000000003,implausible_jump,0.491399996
+ARG,Argentina,2012,solar_pv,11.459999999999999,0.01146,GW,Solar,Latin America & Caribbean,5.390000299999999,implausible_jump,1.1907999408000003
+ARG,Argentina,2014,solar_pv,13.723,0.013723,GW,Solar,Latin America & Caribbean,-0.032999999999999474,yoy_decline,2.7218000000000004
+ARG,Argentina,2016,solar_pv,13.738,0.013738,GW,Solar,Latin America & Caribbean,-0.46499899999999883,yoy_decline,1.9585997999999996
+ARG,Argentina,2017,solar_pv,13.590001,0.013590001,GW,Solar,Latin America & Caribbean,-0.14799899999999866,yoy_decline,1.53360006
+ARG,Argentina,2018,solar_pv,196.106,0.196106,GW,Solar,Latin America & Caribbean,182.515999,implausible_jump,0.42600020000000055
+ARG,Argentina,2019,solar_pv,445.85200000000003,0.445852,GW,Solar,Latin America & Caribbean,249.74600000000004,implausible_jump,36.47
+ARG,Argentina,2020,solar_pv,767.87204,0.76787204,GW,Solar,Latin America & Caribbean,322.02003999999994,implausible_jump,86.42580000000001
+ARG,Argentina,2025,solar_pv,2591.752,2.591752,GW,Solar,Latin America & Caribbean,851.1519000000001,implausible_jump,258.94962
+ARG,Argentina,2001,wind,0.06899999999999999,6.9e-05,GW,Wind,Latin America & Caribbean,-6.474,yoy_decline,
+ARG,Argentina,2003,wind,0.06899999999999999,6.9e-05,GW,Wind,Latin America & Caribbean,-2.7000001,yoy_decline,-1.88699995
+ARG,Argentina,2009,wind,0.88,0.00088,GW,Wind,Latin America & Caribbean,0.8089999999999999,implausible_jump,0.0004000000000000031
+ARG,Argentina,2011,wind,7.433000000000001,0.007433,GW,Wind,Latin America & Caribbean,6.299,implausible_jump,0.213
+ARG,Argentina,2012,wind,110.033005,0.110033005,GW,Wind,Latin America & Caribbean,102.600005,implausible_jump,1.4728
+ARG,Argentina,2018,wind,751.155,0.751155,GW,Wind,Latin America & Caribbean,523.60001,implausible_jump,23.504397
+ARG,Argentina,2019,wind,1609.4551,1.6094551,GW,Wind,Latin America & Caribbean,858.3000999999999,implausible_jump,117.62460000000002
+ARG,Argentina,2020,wind,2624.0,2.624,GW,Wind,Latin America & Caribbean,1014.5449000000001,implausible_jump,284.24302
+ARM,Armenia,2020,solar_pv,50.5,0.0505,GW,Solar,Europe & Central Asia,29.400002,implausible_jump,6.699999333333333
+ARM,Armenia,2021,solar_pv,146.1,0.1461,GW,Solar,Europe & Central Asia,95.6,implausible_jump,12.375
+ARM,Armenia,2022,solar_pv,235.19501,0.23519501,GW,Solar,Europe & Central Asia,89.09501,implausible_jump,29.02
+ARM,Armenia,2023,solar_pv,401.70002,0.40170002,GW,Solar,Europe & Central Asia,166.50501,implausible_jump,46.559002
+ARM,Armenia,2015,wind,2.6,0.0026,GW,Wind,Europe & Central Asia,-0.040000000000000036,yoy_decline,0.0
+ARM,Armenia,2023,wind,2.9000002,0.0029000002,GW,Wind,Europe & Central Asia,-0.02499980000000024,yoy_decline,0.0
+ASM,American Samoa,2019,solar_pv,4.81,0.00481,GW,Solar,East Asia & Pacific,-0.3499997000000006,yoy_decline,0.54879994
+ASM,American Samoa,2022,solar_pv,7.1099997,0.0071099997,GW,Solar,East Asia & Pacific,2.2999997000000008,implausible_jump,0.17799999999999994
+ATG,Antigua and Barbuda,2015,solar_pv,3.4,0.0034,GW,Solar,Latin America & Caribbean,2.99999998,implausible_jump,0.060000003
+ATG,Antigua and Barbuda,2018,solar_pv,8.713999999999999,0.008714,GW,Solar,Latin America & Caribbean,4.399999699999999,implausible_jump,0.8028000600000003
+AUS,Australia,2003,geothermal,0.1,0.1,MW,Geothermal (total),East Asia & Pacific,-0.1,yoy_decline,0.0
+AUS,Australia,2006,geothermal,0.1,0.1,MW,Geothermal (total),East Asia & Pacific,-0.1,yoy_decline,0.0
+AUS,Australia,2009,solar_pv,332.0,0.332,GW,Solar,East Asia & Pacific,247.0,implausible_jump,9.120000000000001
+AUS,Australia,2010,solar_pv,1091.0,1.091,GW,Solar,East Asia & Pacific,759.0,implausible_jump,57.1199994
+AUS,Australia,2012,solar_pv,2511.0,2.511,GW,Solar,East Asia & Pacific,1090.0,implausible_jump,271.91999999999996
+AUS,Australia,2018,solar_pv,11127.774000000001,11.127774,GW,Solar,East Asia & Pacific,3886.5470000000014,implausible_jump,946.0454
+AUS,Australia,2004,wind,379.0,0.379,GW,Wind,East Asia & Pacific,189.0,implausible_jump,52.333333333333336
+AUS,Australia,2005,wind,740.0,0.74,GW,Wind,East Asia & Pacific,361.0,implausible_jump,86.5
+AUT,Austria,2005,geothermal,0.915,0.915,MW,Geothermal (total),Europe & Central Asia,-1.085,yoy_decline,0.0
+AUT,Austria,2017,geothermal,0.915,0.915,MW,Geothermal (total),Europe & Central Asia,-0.009000000000000008,yoy_decline,0.0018000000000000017
+AUT,Austria,2021,geothermal,0.25,0.25,MW,Geothermal (total),Europe & Central Asia,-0.665,yoy_decline,0.0
+AUT,Austria,2003,solar_pv,23.0,0.023,GW,Solar,Europe & Central Asia,14.0,implausible_jump,2.0
+AUT,Austria,2005,solar_pv,23.550998,0.023550998,GW,Solar,Europe & Central Asia,-3.449002,yoy_decline,5.5
+AUT,Austria,2009,solar_pv,52.268002,0.052268002,GW,Solar,Europe & Central Asia,19.026000000000003,implausible_jump,2.0484004
+AUT,Austria,2010,solar_pv,92.35799999999999,0.092358,GW,Solar,Europe & Central Asia,40.08999799999999,implausible_jump,5.0536004000000005
+AUT,Austria,2011,solar_pv,178.25699,0.17825699,GW,Solar,Europe & Central Asia,85.89899000000001,implausible_jump,13.761400399999996
+AUT,Austria,2012,solar_pv,341.87403,0.34187403,GW,Solar,Europe & Central Asia,163.61704,implausible_jump,30.619398
+AUT,Austria,2013,solar_pv,631.164,0.631164,GW,Solar,Europe & Central Asia,289.28997,implausible_jump,62.96300599999999
+AUT,Austria,2021,solar_pv,2791.299,2.791299,GW,Solar,Europe & Central Asia,740.1681999999996,implausible_jump,221.69956000000008
+AUT,Austria,2023,solar_pv,6394.311,6.394311,GW,Solar,Europe & Central Asia,2593.91,implausible_jump,504.89338
+AUT,Austria,2003,wind,322.0,0.322,GW,Wind,Europe & Central Asia,213.0,implausible_jump,29.5
+AUT,Austria,2012,wind,1337.15,1.33715,GW,Wind,Europe & Central Asia,231.1840000000002,implausible_jump,27.53939999999998
+AUT,Austria,2013,wind,1674.538,1.674538,GW,Wind,Europe & Central Asia,337.3879999999999,implausible_jump,69.19820000000001
+AUT,Austria,2014,wind,2110.2748,2.1102748,GW,Wind,Europe & Central Asia,435.73680000000013,implausible_jump,136.5128
+AZE,Azerbaijan,2011,solar_pv,1.0,0.001,GW,Solar,Europe & Central Asia,0.7,implausible_jump,0.066666665
+AZE,Azerbaijan,2014,solar_pv,2.4,0.0024,GW,Solar,Europe & Central Asia,1.4,implausible_jump,0.179999999
+AZE,Azerbaijan,2015,solar_pv,4.8,0.0048,GW,Solar,Europe & Central Asia,2.4,implausible_jump,0.459999999
+AZE,Azerbaijan,2016,solar_pv,24.9,0.0249,GW,Solar,Europe & Central Asia,20.099999999999998,implausible_jump,0.9
+AZE,Azerbaijan,2019,solar_pv,33.099998,0.033099998,GW,Solar,Europe & Central Asia,-1.8000040000000013,yoy_decline,6.7800004000000005
+AZE,Azerbaijan,2023,solar_pv,281.8,0.2818,GW,Solar,Europe & Central Asia,230.599998,implausible_jump,4.560000400000001
+AZE,Azerbaijan,2024,solar_pv,281.0,0.281,GW,Solar,Europe & Central Asia,-0.8000000000000114,yoy_decline,49.379999600000005
+AZE,Azerbaijan,2015,wind,8.0,0.008,GW,Wind,Europe & Central Asia,5.3,implausible_jump,0.14000000000000004
+AZE,Azerbaijan,2016,wind,15.7,0.0157,GW,Wind,Europe & Central Asia,7.699999999999999,implausible_jump,1.2
+AZE,Azerbaijan,2018,wind,66.0,0.066,GW,Wind,Europe & Central Asia,50.3,implausible_jump,2.7399999999999998
+AZE,Azerbaijan,2022,wind,64.0,0.064,GW,Wind,Europe & Central Asia,-2.0,yoy_decline,10.059999999999999
+AZE,Azerbaijan,2025,wind,63.5,0.0635,GW,Wind,Europe & Central Asia,-3.1200000000000045,yoy_decline,0.12400000000000092
+BDI,Burundi,2015,solar_pv,0.72362,0.00072362,GW,Solar,Sub-Saharan Africa,0.29734000000000005,implausible_jump,0.011640009999999978
+BDI,Burundi,2016,solar_pv,1.5185501000000001,0.0015185501,GW,Solar,Sub-Saharan Africa,0.7949301000000001,implausible_jump,0.10687334
+BDI,Burundi,2021,solar_pv,9.01764,0.00901764,GW,Solar,Sub-Saharan Africa,6.95777,implausible_jump,0.26725000000000004
+BDI,Burundi,2022,solar_pv,8.86341,0.00886341,GW,Solar,Sub-Saharan Africa,-0.1542300000000001,yoy_decline,1.49981798
+BEL,Belgium,2007,solar_pv,20.0,0.02,GW,Solar,Europe & Central Asia,18.0,implausible_jump,0.25
+BEL,Belgium,2008,solar_pv,62.0,0.062,GW,Solar,Europe & Central Asia,42.0,implausible_jump,3.8
+BEL,Belgium,2009,solar_pv,386.0,0.386,GW,Solar,Europe & Central Asia,324.0,implausible_jump,12.2
+BEL,Belgium,2010,solar_pv,840.1999999999999,0.8402,GW,Solar,Europe & Central Asia,454.19999999999993,implausible_jump,77.0
+BEL,Belgium,2011,solar_pv,1864.9,1.8649,GW,Solar,Europe & Central Asia,1024.7000000000003,implausible_jump,167.64
+BEL,Belgium,2020,solar_pv,5453.0,5.453,GW,Solar,Europe & Central Asia,930.0,implausible_jump,309.17998
+BEL,Belgium,2003,wind,67.0,0.067,GW,Wind,Europe & Central Asia,36.0,implausible_jump,8.5
+BEL,Belgium,2005,wind,167.0,0.167,GW,Wind,Europe & Central Asia,71.0,implausible_jump,20.5
+BEL,Belgium,2009,wind,608.0,0.608,GW,Wind,Europe & Central Asia,284.0,implausible_jump,51.4
+BEN,Benin,2022,solar_pv,33.38176,0.03338176,GW,Solar,Sub-Saharan Africa,27.3658297,implausible_jump,0.76417006
+BES,Bonaire Sint Eustatius and Saba,2023,solar_pv,16.23,0.01623,GW,Solar,Latin America & Caribbean,9.585,implausible_jump,0.42799999999999994
+BFA,Burkina Faso,2010,solar_pv,0.20900000000000002,0.000209,GW,Solar,Sub-Saharan Africa,0.09700000000000002,implausible_jump,0.00040000000000000034
+BFA,Burkina Faso,2012,solar_pv,0.833,0.000833,GW,Solar,Sub-Saharan Africa,0.5660000000000001,implausible_jump,0.0314
+BFA,Burkina Faso,2013,solar_pv,1.341,0.001341,GW,Solar,Sub-Saharan Africa,0.508,implausible_jump,0.1446
+BFA,Burkina Faso,2017,solar_pv,38.252,0.038252,GW,Solar,Sub-Saharan Africa,35.087,implausible_jump,0.5796000000000001
+BFA,Burkina Faso,2023,solar_pv,177.04199,0.17704199,GW,Solar,Sub-Saharan Africa,87.14498,implausible_jump,10.329002
+BGD,Bangladesh,2008,solar_pv,11.104999000000001,0.011104999,GW,Solar,South Asia,4.500999000000002,implausible_jump,1.4957499999999997
+BGD,Bangladesh,2009,solar_pv,18.323999,0.018323999,GW,Solar,South Asia,7.218999999999999,implausible_jump,2.0967998000000003
+BGD,Bangladesh,2010,solar_pv,32.339,0.032339,GW,Solar,South Asia,14.015000999999998,implausible_jump,3.38539982
+BGD,Bangladesh,2011,solar_pv,90.247005,0.090247005,GW,Solar,South Asia,57.908005,implausible_jump,5.9712
+BGD,Bangladesh,2016,solar_pv,165.41201,0.16541201,GW,Solar,South Asia,-30.71698999999998,yoy_decline,32.757999999999996
+BGD,Bangladesh,2017,solar_pv,216.65400000000002,0.216654,GW,Solar,South Asia,51.241990000000015,implausible_jump,15.033001000000002
+BGD,Bangladesh,2021,solar_pv,505.717,0.505717,GW,Solar,South Asia,162.45,implausible_jump,29.4276
+BGD,Bangladesh,2023,solar_pv,745.9050000000001,0.745905,GW,Solar,South Asia,223.05000000000018,implausible_jump,61.24019999999998
+BGR,Bulgaria,2010,solar_pv,25.0,0.025,GW,Solar,Europe & Central Asia,23.0,implausible_jump,0.985
+BGR,Bulgaria,2011,solar_pv,154.0,0.154,GW,Solar,Europe & Central Asia,129.0,implausible_jump,8.323333333333332
+BGR,Bulgaria,2012,solar_pv,921.987,0.921987,GW,Solar,Europe & Central Asia,767.987,implausible_jump,38.4925
+BGR,Bulgaria,2014,solar_pv,1028.9170000000001,1.028917,GW,Solar,Europe & Central Asia,-9.617999999999938,yoy_decline,207.686999999
+BGR,Bulgaria,2015,solar_pv,1027.888,1.027888,GW,Solar,Europe & Central Asia,-1.0290000000002237,yoy_decline,205.38340000000008
+BGR,Bulgaria,2020,solar_pv,1100.211,1.100211,GW,Solar,Europe & Central Asia,55.82100000000014,implausible_jump,3.0945999999999456
+BGR,Bulgaria,2021,solar_pv,1274.713,1.274713,GW,Solar,Europe & Central Asia,174.50199999999995,implausible_jump,14.464600000000019
+BGR,Bulgaria,2022,solar_pv,1736.537,1.736537,GW,Solar,Europe & Central Asia,461.82400000000007,implausible_jump,48.965599999999995
+BGR,Bulgaria,2023,solar_pv,2927.2459999999996,2.927246,GW,Solar,Europe & Central Asia,1190.7089999999996,implausible_jump,141.1672
+BGR,Bulgaria,2024,solar_pv,4559.877,4.559877,GW,Solar,Europe & Central Asia,1632.6310000000008,implausible_jump,378.8376199999999
+BGR,Bulgaria,2008,wind,114.0,0.114,GW,Wind,Europe & Central Asia,84.0,implausible_jump,9.666666666666666
+BGR,Bulgaria,2009,wind,333.0,0.333,GW,Wind,Europe & Central Asia,219.0,implausible_jump,28.25
+BGR,Bulgaria,2017,wind,698.39,0.69839,GW,Wind,Europe & Central Asia,-0.6100000000000136,yoy_decline,31.6
+BGR,Bulgaria,2020,wind,702.8,0.7028,GW,Wind,Europe & Central Asia,-0.32000000000005,yoy_decline,0.824000000000001
+BGR,Bulgaria,2022,wind,704.31,0.70431,GW,Wind,Europe & Central Asia,-0.06500000000005457,yoy_decline,1.075
+BHR,Bahrain,2019,solar_pv,9.704,0.009704,GW,Solar,Middle East & North Africa,3.394000000000001,implausible_jump,0.3274999999999999
+BHR,Bahrain,2021,solar_pv,21.334998000000002,0.021334998,GW,Solar,Middle East & North Africa,11.233998000000001,implausible_jump,1.0202000000000002
+BHR,Bahrain,2022,solar_pv,45.592,0.045592,GW,Solar,Middle East & North Africa,24.257001999999996,implausible_jump,3.0669996000000004
+BHR,Bahrain,2025,solar_pv,112.22999999999999,0.11223,GW,Solar,Middle East & North Africa,46.201999999999984,implausible_jump,11.264800000000001
+BHS,Bahamas,2011,solar_pv,0.651,0.000651,GW,Solar,Latin America & Caribbean,0.35100000000000003,implausible_jump,0.066666665
+BHS,Bahamas,2013,solar_pv,1.414,0.001414,GW,Solar,Latin America & Caribbean,0.55399997,implausible_jump,0.15200000499999997
+BHS,Bahamas,2017,solar_pv,2.813,0.002813,GW,Solar,Latin America & Caribbean,-0.05899999999999972,yoy_decline,0.44420000000000004
+BHS,Bahamas,2019,solar_pv,4.6689995,0.0046689995,GW,Solar,Latin America & Caribbean,1.7419995,implausible_jump,0.30260000000000004
+BHS,Bahamas,2021,solar_pv,10.211999500000001,0.0102119995,GW,Solar,Latin America & Caribbean,5.099999500000001,implausible_jump,0.46720000000000006
+BHS,Bahamas,2022,solar_pv,15.264,0.015264,GW,Solar,Latin America & Caribbean,5.052000499999998,implausible_jump,1.4679999000000001
+BIH,Bosnia and Herzegovina,2013,solar_pv,1.339,0.001339,GW,Solar,Europe & Central Asia,0.99,implausible_jump,0.009800000000000008
+BIH,Bosnia and Herzegovina,2014,solar_pv,7.1659999999999995,0.007166,GW,Solar,Europe & Central Asia,5.827,implausible_jump,0.20780000000000004
+BIH,Bosnia and Herzegovina,2016,solar_pv,14.119999499999999,0.0141199995,GW,Solar,Europe & Central Asia,5.949999499999999,implausible_jump,1.574
+BIH,Bosnia and Herzegovina,2020,solar_pv,34.89,0.03489,GW,Solar,Europe & Central Asia,12.540000000000003,implausible_jump,3.0367999999999995
+BIH,Bosnia and Herzegovina,2021,solar_pv,56.509997999999996,0.056509998,GW,Solar,Europe & Central Asia,21.619997999999995,implausible_jump,5.343999999999999
+BIH,Bosnia and Herzegovina,2022,solar_pv,101.56,0.10156,GW,Solar,Europe & Central Asia,45.050002000000006,implausible_jump,8.4779997
+BIH,Bosnia and Herzegovina,2023,solar_pv,212.19,0.21219,GW,Solar,Europe & Central Asia,110.63,implausible_jump,17.112000000000002
+BIH,Bosnia and Herzegovina,2024,solar_pv,607.64,0.60764,GW,Solar,Europe & Central Asia,395.45,implausible_jump,38.808
+BIH,Bosnia and Herzegovina,2019,wind,87.0,0.087,GW,Wind,Europe & Central Asia,36.0,implausible_jump,10.14
+BIH,Bosnia and Herzegovina,2024,wind,219.0,0.219,GW,Wind,Europe & Central Asia,84.0,implausible_jump,16.8
+BLM,Saint Barthelemy,2022,solar_pv,0.062,6.2e-05,GW,Solar,Latin America & Caribbean,0.018999999999999996,implausible_jump,0.0038000000000000004
+BLM,Saint Barthelemy,2024,solar_pv,1.2,0.0012,GW,Solar,Latin America & Caribbean,1.138,implausible_jump,0.0076
+BLR,Belarus,2022,solar_pv,272.5,0.2725,GW,Solar,Europe & Central Asia,108.79999999999998,implausible_jump,23.340000000000003
+BLR,Belarus,2024,solar_pv,265.0,0.265,GW,Solar,Europe & Central Asia,-7.699999999999989,yoy_decline,23.74
+BLR,Belarus,2007,wind,1.9,0.0019,GW,Wind,Europe & Central Asia,0.7999999999999998,implausible_jump,0.10000000000000002
+BLR,Belarus,2012,wind,5.0,0.005,GW,Wind,Europe & Central Asia,3.0,implausible_jump,0.18
+BLR,Belarus,2013,wind,7.0,0.007,GW,Wind,Europe & Central Asia,2.0,implausible_jump,0.62
+BLR,Belarus,2015,wind,22.0,0.022,GW,Wind,Europe & Central Asia,13.0,implausible_jump,1.42
+BLR,Belarus,2016,wind,62.0,0.062,GW,Wind,Europe & Central Asia,40.0,implausible_jump,4.0200000000000005
+BLR,Belarus,2021,wind,111.69999999999999,0.1117,GW,Wind,Europe & Central Asia,-0.30000000000001137,yoy_decline,18.0
+BLZ,Belize,2012,solar_pv,0.49783,0.00049783,GW,Solar,Latin America & Caribbean,0.487,implausible_jump,3.4e-05
+BLZ,Belize,2018,solar_pv,1.088865,0.001088865,GW,Solar,Latin America & Caribbean,0.35105996000000006,implausible_jump,0.047995007999999985
+BLZ,Belize,2019,solar_pv,6.835755,0.006835755,GW,Solar,Latin America & Caribbean,5.74689,implausible_jump,0.080841992
+BOL,Bolivia,2013,solar_pv,0.424,0.000424,GW,Solar,Latin America & Caribbean,0.355,implausible_jump,0.033999999999999996
+BOL,Bolivia,2015,solar_pv,5.617,0.005617,GW,Solar,Latin America & Caribbean,5.18800002,implausible_jump,0.106999995
+BOL,Bolivia,2017,solar_pv,10.698999,0.010698999,GW,Solar,Latin America & Caribbean,5.071999000000001,implausible_jump,1.1118
+BOL,Bolivia,2018,solar_pv,70.497,0.070497,GW,Solar,Latin America & Caribbean,59.798001,implausible_jump,2.1259998
+BOL,Bolivia,2020,solar_pv,121.322,0.121322,GW,Solar,Latin America & Caribbean,50.319,implausible_jump,14.114800004
+BOL,Bolivia,2021,wind,127.8,0.1278,GW,Wind,Latin America & Caribbean,100.8,implausible_jump,4.8
+BRA,Brazil,2003,solar_pv,2.276,0.002276,GW,Solar,Latin America & Caribbean,0.6800000999999998,implausible_jump,0.01749994999999993
+BRA,Brazil,2009,solar_pv,2.527,0.002527,GW,Solar,Latin America & Caribbean,0.22999999999999998,implausible_jump,0.00420000000000007
+BRA,Brazil,2011,solar_pv,8.144,0.008144,GW,Solar,Latin America & Caribbean,5.5649999999999995,implausible_jump,0.06060000000000008
+BRA,Brazil,2014,solar_pv,22.728,0.022728,GW,Solar,Latin America & Caribbean,12.602001000000001,implausible_jump,1.5657998
+BRA,Brazil,2015,solar_pv,49.794,0.049794,GW,Solar,Latin America & Caribbean,27.065999999999995,implausible_jump,4.0402000000000005
+BRA,Brazil,2016,solar_pv,135.046,0.135046,GW,Solar,Latin America & Caribbean,85.252,implausible_jump,9.443
+BRA,Brazil,2017,solar_pv,1206.452,1.206452,GW,Solar,Latin America & Caribbean,1071.406,implausible_jump,25.380399999999998
+BRA,Brazil,2018,solar_pv,2454.3940000000002,2.454394,GW,Solar,Latin America & Caribbean,1247.9420000000002,implausible_jump,239.4516
+BRA,Brazil,2019,solar_pv,4666.103,4.666103,GW,Solar,Latin America & Caribbean,2211.709,implausible_jump,488.8536002000001
+BRA,Brazil,2020,solar_pv,8382.364000000001,8.382364,GW,Solar,Latin America & Caribbean,3716.2610000000013,implausible_jump,928.675
+BRA,Brazil,2021,solar_pv,14306.791000000001,14.306791,GW,Solar,Latin America & Caribbean,5924.427,implausible_jump,1666.5140000000004
+BRA,Brazil,2022,solar_pv,25065.971,25.065971,GW,Solar,Latin America & Caribbean,10759.18,implausible_jump,2834.349
+BRA,Brazil,2004,wind,24.605999999999998,0.024606,GW,Wind,Latin America & Caribbean,4.799999999999997,implausible_jump,0.20000033333333297
+BRA,Brazil,2006,wind,232.906,0.232906,GW,Wind,Latin America & Caribbean,208.3,implausible_jump,1.0800001999999993
+BRA,Brazil,2009,wind,603.758,0.603758,GW,Wind,Latin America & Caribbean,264.83000000000004,implausible_jump,63.824400000000004
+BRA,Brazil,2011,wind,1526.9079000000002,1.5269079,GW,Wind,Latin America & Caribbean,596.3499300000002,implausible_jump,181.190394
+BRA,Brazil,2014,wind,5029.543000000001,5.029543,GW,Wind,Latin America & Caribbean,2778.2800000000007,implausible_jump,382.467
+BRB,Barbados,2007,solar_pv,0.6,0.0006,GW,Solar,Latin America & Caribbean,0.39999998999999997,implausible_jump,0.020000001
+BRB,Barbados,2013,solar_pv,0.42700000000000005,0.000427,GW,Solar,Latin America & Caribbean,-1.073,yoy_decline,0.18
+BRB,Barbados,2015,solar_pv,3.095,0.003095,GW,Solar,Latin America & Caribbean,1.7999999000000002,implausible_jump,0.09900001199999998
+BRB,Barbados,2016,solar_pv,14.938,0.014938,GW,Solar,Latin America & Caribbean,11.843,implausible_jump,0.41900000000000004
+BRB,Barbados,2019,solar_pv,33.211,0.033211,GW,Solar,Latin America & Caribbean,15.964001,implausible_jump,3.3639997999999998
+BRN,Brunei,2020,solar_pv,1.4610001000000001,0.0014610001,GW,Solar,East Asia & Pacific,0.23500009999999993,implausible_jump,0.002399960000000023
+BRN,Brunei,2021,solar_pv,4.881,0.004881,GW,Solar,East Asia & Pacific,3.4199999,implausible_jump,0.04920002000000005
+BTN,Bhutan,2014,solar_pv,0.12000000000000001,0.00012,GW,Solar,South Asia,-0.010999999999999996,yoy_decline,0.0166
+BTN,Bhutan,2023,solar_pv,1.27,0.00127,GW,Solar,South Asia,0.87799998,implausible_jump,0.054400004
+BTN,Bhutan,2024,solar_pv,3.3699998,0.0033699998,GW,Solar,South Asia,2.0999998,implausible_jump,0.22999999999999998
+BTN,Bhutan,2025,solar_pv,21.2,0.0212,GW,Solar,South Asia,17.8300002,implausible_jump,0.6499999599999999
+BWA,Botswana,2012,solar_pv,1.6119998999999998,0.0016119999,GW,Solar,Sub-Saharan Africa,1.4429998999999998,implausible_jump,0.07449999999999998
+BWA,Botswana,2019,solar_pv,5.9065,0.0059065,GW,Solar,Sub-Saharan Africa,2.2015000000000002,implausible_jump,0.39804002
+BWA,Botswana,2023,solar_pv,9.259409999999999,0.00925941,GW,Solar,Sub-Saharan Africa,3.000000299999999,implausible_jump,0.57168198
+BWA,Botswana,2024,solar_pv,65.56399,0.06556399,GW,Solar,Sub-Saharan Africa,56.30458,implausible_jump,1.1108819999999997
+BWA,Botswana,2025,solar_pv,168.86399999999998,0.168864,GW,Solar,Sub-Saharan Africa,103.30000999999997,implausible_jump,11.931498000000001
+CAF,Central African Republic,2019,solar_pv,0.29630999999999996,0.00029631,GW,Solar,Sub-Saharan Africa,-0.0029100000000000237,yoy_decline,0.051055001
+CAF,Central African Republic,2021,solar_pv,0.33682998000000003,0.00033682998,GW,Solar,Sub-Saharan Africa,-0.0019400199999999868,yoy_decline,0.04795400000000001
+CAF,Central African Republic,2022,solar_pv,0.33392,0.00033392,GW,Solar,Sub-Saharan Africa,-0.002909980000000034,yoy_decline,0.025613996000000007
+CAF,Central African Republic,2023,solar_pv,40.440459999999995,0.04044046,GW,Solar,Sub-Saharan Africa,40.106539999999995,implausible_jump,0.012010004000000008
+CAN,Canada,2008,solar_pv,4.0,0.004,GW,Solar,North America,2.0,implausible_jump,0.3333333333333333
+CAN,Canada,2009,solar_pv,50.0,0.05,GW,Solar,North America,46.0,implausible_jump,0.75
+CAN,Canada,2010,solar_pv,188.0,0.188,GW,Solar,North America,138.0,implausible_jump,9.8
+CAN,Canada,2011,solar_pv,423.0,0.423,GW,Solar,North America,235.0,implausible_jump,37.4
+CAN,Canada,2021,solar_pv,3854.0,3.854,GW,Solar,North America,786.0,implausible_jump,185.4
+CAN,Canada,2003,wind,327.0,0.327,GW,Wind,North America,166.0,implausible_jump,34.5
+CAN,Canada,2006,wind,1423.0,1.423,GW,Wind,North America,746.0,implausible_jump,117.0
+CAN,Canada,2022,wind,15237.0,15.237,GW,Wind,North America,1359.0,implausible_jump,381.0
+CHE,Switzerland,2008,solar_pv,49.0,0.049,GW,Solar,Europe & Central Asia,12.0,implausible_jump,3.4
+CHE,Switzerland,2009,solar_pv,79.0,0.079,GW,Solar,Europe & Central Asia,30.0,implausible_jump,5.4
+CHE,Switzerland,2010,solar_pv,125.0,0.125,GW,Solar,Europe & Central Asia,46.0,implausible_jump,11.0
+CHE,Switzerland,2011,solar_pv,222.0,0.222,GW,Solar,Europe & Central Asia,97.0,implausible_jump,19.4
+CHE,Switzerland,2012,solar_pv,434.0,0.434,GW,Solar,Europe & Central Asia,212.0,implausible_jump,38.4
+CHE,Switzerland,2013,solar_pv,747.0,0.747,GW,Solar,Europe & Central Asia,313.0,implausible_jump,79.4
+CHE,Switzerland,2004,wind,9.0,0.009,GW,Wind,Europe & Central Asia,4.0,implausible_jump,0.6666666666666666
+CHE,Switzerland,2010,wind,42.0,0.042,GW,Wind,Europe & Central Asia,24.0,implausible_jump,1.8
+CHE,Switzerland,2016,wind,75.0,0.075,GW,Wind,Europe & Central Asia,15.0,implausible_jump,3.6
+CHE,Switzerland,2020,wind,87.120004,0.087120004,GW,Wind,Europe & Central Asia,12.120003999999994,implausible_jump,3.0
+CHE,Switzerland,2024,wind,102.161005,0.102161005,GW,Wind,Europe & Central Asia,13.840005000000005,implausible_jump,2.6641999999999997
+CHL,Chile,2022,geothermal,83.37,83.37,MW,Geothermal (total),Latin America & Caribbean,31.970000000000006,implausible_jump,6.85
+CHL,Chile,2013,solar_pv,15.059,0.015059,GW,Solar,Latin America & Caribbean,13.023,implausible_jump,1.017
+CHL,Chile,2014,solar_pv,221.069,0.221069,GW,Solar,Latin America & Caribbean,206.01,implausible_jump,5.018999999999999
+CHL,Chile,2015,solar_pv,576.079,0.576079,GW,Solar,Latin America & Caribbean,355.01,implausible_jump,55.266749999999995
+CHL,Chile,2016,solar_pv,1125.105,1.125105,GW,Solar,Latin America & Caribbean,549.0260000000001,implausible_jump,115.2154
+CHL,Chile,2022,solar_pv,6887.1307,6.8871307,GW,Solar,Latin America & Caribbean,2174.8616999999995,implausible_jump,717.4328
+CHL,Chile,2009,wind,163.0,0.163,GW,Wind,Latin America & Caribbean,143.0,implausible_jump,3.6
+CHL,Chile,2014,wind,736.0,0.736,GW,Wind,Latin America & Caribbean,435.0,implausible_jump,56.2
+CHL,Chile,2021,wind,3140.43,3.14043,GW,Wind,Latin America & Caribbean,847.8917999999999,implausible_jump,276.50764
+CHN,China,2010,geothermal,24.05,24.05,MW,Geothermal (total),East Asia & Pacific,-0.6999999999999993,yoy_decline,0.6200000000000003
+CHN,China,2011,geothermal,26.15,26.15,MW,Geothermal (total),East Asia & Pacific,2.099999999999998,implausible_jump,0.4800000000000004
+CHN,China,2013,geothermal,25.95,25.95,MW,Geothermal (total),East Asia & Pacific,-0.1999999999999993,yoy_decline,0.9
+CHN,China,2015,geothermal,25.75,25.75,MW,Geothermal (total),East Asia & Pacific,-0.1999999999999993,yoy_decline,0.23999999999999985
+CHN,China,2005,solar_pv,141.19998999999999,0.14119999,GW,Solar,East Asia & Pacific,64.59997999999999,implausible_jump,10.7712525
+CHN,China,2009,solar_pv,414.8,0.4148,GW,Solar,East Asia & Pacific,161.8,implausible_jump,37.280001000000006
+CHN,China,2010,solar_pv,1021.8000000000001,1.0218,GW,Solar,East Asia & Pacific,607.0,implausible_jump,67.639998
+CHN,China,2011,solar_pv,3107.8,3.1078,GW,Solar,East Asia & Pacific,2086.0,implausible_jump,176.120002
+CHN,China,2012,solar_pv,6718.799599999999,6.7187996,GW,Solar,East Asia & Pacific,3610.999599999999,implausible_jump,589.52
+CHN,China,2013,solar_pv,17758.8,17.7588,GW,Solar,East Asia & Pacific,11040.0004,implausible_jump,1303.9599199999998
+CHN,China,2014,solar_pv,28398.800000000003,28.3988,GW,Solar,East Asia & Pacific,10640.000000000004,implausible_jump,3501.16
+CHN,China,2016,solar_pv,77818.794,77.818794,GW,Solar,East Asia & Pacific,34269.99399999999,implausible_jump,8505.4
+CHN,China,2017,solar_pv,130832.29,130.83229,GW,Solar,East Asia & Pacific,53013.496,implausible_jump,14942.198799999998
+CHN,China,2023,solar_pv,609920.84,609.92084,GW,Solar,East Asia & Pacific,216889.03999999998,implausible_jump,52439.902
+CHN,China,2024,solar_pv,887099.7999999999,887.0998,GW,Solar,East Asia & Pacific,277178.95999999996,implausible_jump,86931.796
+CHN,China,2004,wind,763.0,0.763,GW,Wind,East Asia & Pacific,216.0,implausible_jump,68.66666666666667
+CHN,China,2006,wind,2070.0,2.07,GW,Wind,East Asia & Pacific,1010.0,implausible_jump,143.8
+CHN,China,2007,wind,4200.0,4.2,GW,Wind,East Asia & Pacific,2130.0,implausible_jump,337.4
+CHN,China,2008,wind,8387.728,8.387728,GW,Wind,East Asia & Pacific,4187.727999999999,implausible_jump,750.2
+CHN,China,2009,wind,17599.41,17.59941,GW,Wind,East Asia & Pacific,9211.682,implausible_jump,1568.1455999999998
+CHN,China,2010,wind,29633.478,29.633478,GW,Wind,East Asia & Pacific,12034.068,implausible_jump,3367.282
+CHN,China,2020,wind,281992.65,281.99265,GW,Wind,East Asia & Pacific,72410.74000000002,implausible_jump,22552.556
+CIV,Cote d'Ivoire,2017,solar_pv,1.007275,0.001007275,GW,Solar,Sub-Saharan Africa,0.5567799999999999,implausible_jump,0.14716500033333332
+CIV,Cote d'Ivoire,2018,solar_pv,2.097085,0.002097085,GW,Solar,Sub-Saharan Africa,1.08981,implausible_jump,0.24956875024999997
+CIV,Cote d'Ivoire,2019,solar_pv,4.205864999999999,0.004205865,GW,Solar,Sub-Saharan Africa,2.1087799999999994,implausible_jump,0.4176170001999999
+CIV,Cote d'Ivoire,2023,solar_pv,39.083995,0.039083995,GW,Solar,Sub-Saharan Africa,30.075360000000003,implausible_jump,1.600272
+CMR,Cameroon,2015,solar_pv,0.14537001000000002,0.00014537001,GW,Solar,Sub-Saharan Africa,0.08157001000000001,implausible_jump,0.010506000000000001
+CMR,Cameroon,2016,solar_pv,0.43573100000000003,0.000435731,GW,Solar,Sub-Saharan Africa,0.29036099000000004,implausible_jump,0.026820002000000003
+CMR,Cameroon,2017,solar_pv,23.30233,0.02330233,GW,Solar,Sub-Saharan Africa,22.866599,implausible_jump,0.07889220000000001
+CMR,Cameroon,2023,solar_pv,89.41063000000001,0.08941063,GW,Solar,Sub-Saharan Africa,36.434562000000014,implausible_jump,5.9347476
+CMR,Cameroon,2025,solar_pv,89.41063000000001,0.08941063,GW,Solar,Sub-Saharan Africa,-0.018419999999977676,yoy_decline,12.641057999999997
+COD,Democratic Republic of Congo,2014,solar_pv,1.2610101,0.0012610101,GW,Solar,Sub-Saharan Africa,0.8729101,implausible_jump,0.182625
+COD,Democratic Republic of Congo,2016,solar_pv,4.609954999999999,0.004609955,GW,Solar,Sub-Saharan Africa,3.254924999999999,implausible_jump,0.33304500000000004
+COG,Congo,2017,solar_pv,0.05726,5.726e-05,GW,Solar,Sub-Saharan Africa,0.029499998999999996,implausible_jump,0.008173333666666668
+COG,Congo,2019,solar_pv,0.06211,6.211e-05,GW,Solar,Sub-Saharan Africa,-0.0019399900000000025,yoy_decline,0.012161998
+COG,Congo,2020,solar_pv,0.52189,0.00052189,GW,Solar,Sub-Saharan Africa,0.45977999999999997,implausible_jump,0.009382
+COK,Cook Islands,2014,solar_pv,1.6710002,0.0016710002,GW,Solar,East Asia & Pacific,0.9600001999999999,implausible_jump,0.13080000060000002
+COK,Cook Islands,2015,solar_pv,2.8970002,0.0028970002,GW,Solar,East Asia & Pacific,1.226,implausible_jump,0.32280004059999995
+COK,Cook Islands,2018,solar_pv,4.8330002,0.0048330002,GW,Solar,East Asia & Pacific,1.8220002000000002,implausible_jump,0.5908000005999999
+COK,Cook Islands,2008,wind,0.0,0.0,GW,Wind,East Asia & Pacific,-0.04,yoy_decline,0.0
+COL,Colombia,2017,solar_pv,11.32,0.01132,GW,Solar,Latin America & Caribbean,9.8000001,implausible_jump,0.04199997999999998
+COL,Colombia,2019,solar_pv,22.612002,0.022612002,GW,Solar,Latin America & Caribbean,9.232002000000001,implausible_jump,2.3999999999999995
+COL,Colombia,2020,solar_pv,73.62599999999999,0.073626,GW,Solar,Latin America & Caribbean,51.01399799999999,implausible_jump,4.238400400000001
+COL,Colombia,2021,solar_pv,152.74099999999999,0.152741,GW,Solar,Latin America & Caribbean,79.115,implausible_jump,14.4332
+COL,Colombia,2022,solar_pv,307.415,0.307415,GW,Solar,Latin America & Caribbean,154.67400000000004,implausible_jump,30.244200019999994
+COL,Colombia,2023,solar_pv,532.94504,0.53294504,GW,Solar,Latin America & Caribbean,225.53003999999993,implausible_jump,59.21900000000001
+COL,Colombia,2024,solar_pv,1417.0611,1.4170611,GW,Solar,Latin America & Caribbean,884.11606,implausible_jump,103.91300799999999
+COL,Colombia,2005,wind,10.0,0.01,GW,Wind,Latin America & Caribbean,-10.0,yoy_decline,
+COL,Colombia,2022,wind,33.8,0.0338,GW,Wind,Latin America & Caribbean,15.379999999999999,implausible_jump,0.08399999999999963
+COM,Comoros,2020,solar_pv,1.15241,0.00115241,GW,Solar,Sub-Saharan Africa,-0.01261000000000001,yoy_decline,0.1199733333333333
+COM,Comoros,2021,solar_pv,3.36186,0.00336186,GW,Solar,Sub-Saharan Africa,2.2094500000000004,implausible_jump,0.08682749999999997
+COM,Comoros,2022,solar_pv,3.0339998,0.0030339998,GW,Solar,Sub-Saharan Africa,-0.32786019999999994,yoy_decline,0.511352
+COM,Comoros,2025,solar_pv,9.36989,0.00936989,GW,Solar,Sub-Saharan Africa,6.3,implausible_jump,0.38097400000000003
+CPV,Cape Verde,2015,solar_pv,5.9590028,0.0059590028,GW,Solar,Sub-Saharan Africa,0.38470280000000034,implausible_jump,0.018575000000000008
+CPV,Cape Verde,2018,solar_pv,10.710074,0.010710074,GW,Solar,Sub-Saharan Africa,4.493521000000001,implausible_jump,0.12845059999999986
+CPV,Cape Verde,2019,solar_pv,14.071674,0.014071674,GW,Solar,Sub-Saharan Africa,3.3615999999999993,implausible_jump,1.0271548000000001
+CPV,Cape Verde,2004,wind,2.4,0.0024,GW,Wind,Sub-Saharan Africa,-0.28000020000000037,yoy_decline,
+CPV,Cape Verde,2006,wind,2.1,0.0021,GW,Wind,Sub-Saharan Africa,-0.2999999999999998,yoy_decline,0.09999999999999994
+CPV,Cape Verde,2010,wind,1.8,0.0018,GW,Wind,Sub-Saharan Africa,-0.30000000000000004,yoy_decline,-0.05999999999999996
+CPV,Cape Verde,2012,wind,27.2,0.0272,GW,Wind,Sub-Saharan Africa,10.2,implausible_jump,2.9799999999999995
+CPV,Cape Verde,2018,wind,26.899999,0.026899999,GW,Wind,Sub-Saharan Africa,-0.3000009999999982,yoy_decline,0.0
+CPV,Cape Verde,2023,wind,26.8,0.0268,GW,Wind,Sub-Saharan Africa,-0.0999990000000004,yoy_decline,-0.060000199999999636
+CRI,Costa Rica,2015,geothermal,217.361,217.361,MW,Geothermal (total),Latin America & Caribbean,-0.10000000000002274,yoy_decline,10.35
+CRI,Costa Rica,2016,geothermal,206.86,206.86,MW,Geothermal (total),Latin America & Caribbean,-10.500999999999976,yoy_decline,10.329999999999995
+CRI,Costa Rica,2021,geothermal,258.84,258.84,MW,Geothermal (total),Latin America & Caribbean,-3.0200000000000387,yoy_decline,8.899800000000004
+CRI,Costa Rica,2011,solar_pv,0.76717103,0.00076717103,GW,Solar,Latin America & Caribbean,0.15151002999999996,implausible_jump,0.02134760600000001
+CRI,Costa Rica,2012,solar_pv,2.273855,0.002273855,GW,Solar,Latin America & Caribbean,1.50668397,implausible_jump,0.047460206000000005
+CRI,Costa Rica,2014,solar_pv,4.766445,0.004766445,GW,Solar,Latin America & Caribbean,2.2130002,implausible_jump,0.3963357599999999
+CRI,Costa Rica,2015,solar_pv,8.524446,0.008524446,GW,Solar,Latin America & Caribbean,3.7580009999999993,implausible_jump,0.8347463999999999
+CRI,Costa Rica,2016,solar_pv,13.381453,0.013381453,GW,Solar,Latin America & Caribbean,4.857007000000001,implausible_jump,1.581757
+CRI,Costa Rica,2018,solar_pv,31.554695000000002,0.031554695,GW,Solar,Latin America & Caribbean,12.695061000000003,implausible_jump,3.3171558000000005
+CRI,Costa Rica,2023,solar_pv,72.54918,0.07254918,GW,Solar,Latin America & Caribbean,-0.038009999999985666,yoy_decline,10.7455112
+CRI,Costa Rica,2009,wind,119.625,0.119625,GW,Wind,Latin America & Caribbean,49.705004,implausible_jump,0.2739980000000003
+CRI,Costa Rica,2014,wind,196.465,0.196465,GW,Wind,Latin America & Caribbean,48.37999000000002,implausible_jump,15.633002799999996
+CRI,Costa Rica,2015,wind,278.145,0.278145,GW,Wind,Latin America & Caribbean,81.67999999999998,implausible_jump,15.368
+CRI,Costa Rica,2020,wind,393.52,0.39352,GW,Wind,Latin America & Caribbean,-17.40002000000004,yoy_decline,42.891004
+CRI,Costa Rica,2021,wind,390.22,0.39022,GW,Wind,Latin America & Caribbean,-3.2999999999999545,yoy_decline,23.075
+CRI,Costa Rica,2023,wind,407.61998,0.40761998,GW,Wind,Latin America & Caribbean,17.39997999999997,implausible_jump,2.4789960000000066
+CRI,Costa Rica,2024,wind,402.335,0.402335,GW,Wind,Latin America & Caribbean,-5.284980000000019,yoy_decline,-0.03100000000000591
+CUB,Cuba,2015,solar_pv,18.299002,0.018299002,GW,Solar,Latin America & Caribbean,11.034002300000001,implausible_jump,3.33249985
+CUB,Cuba,2017,solar_pv,70.397004,0.070397004,GW,Solar,Latin America & Caribbean,38.985006,implausible_jump,7.702999499999999
+CUB,Cuba,2018,solar_pv,124.30999399999999,0.124309994,GW,Solar,Latin America & Caribbean,53.91298999999999,implausible_jump,13.959400799999997
+CUB,Cuba,2024,solar_pv,391.69300000000004,0.391693,GW,Solar,Latin America & Caribbean,112.05000000000007,implausible_jump,31.066601199999997
+CUB,Cuba,2025,solar_pv,566.693,0.566693,GW,Solar,Latin America & Caribbean,174.99999999999994,implausible_jump,47.96620000000001
+CUB,Cuba,2008,wind,11.05,0.01105,GW,Wind,Latin America & Caribbean,5.1000003000000005,implausible_jump,1.08999994
+CUW,Curacao,2013,solar_pv,3.125,0.003125,GW,Solar,Latin America & Caribbean,3.0,implausible_jump,0.0199999998
+CUW,Curacao,2014,solar_pv,7.7250000000000005,0.007725,GW,Solar,Latin America & Caribbean,4.6000000000000005,implausible_jump,0.6199999998
+CUW,Curacao,2024,solar_pv,14.361,0.014361,GW,Solar,Latin America & Caribbean,1.0000000000000018,implausible_jump,0.2872001999999997
+CUW,Curacao,2017,wind,47.25,0.04725,GW,Wind,Latin America & Caribbean,17.25,implausible_jump,3.6
+CYP,Cyprus,2009,solar_pv,4.0,0.004,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.25
+CYP,Cyprus,2010,solar_pv,7.0,0.007,GW,Solar,Europe & Central Asia,3.0,implausible_jump,0.6
+CYP,Cyprus,2012,solar_pv,17.0,0.017,GW,Solar,Europe & Central Asia,7.0,implausible_jump,1.8
+CYP,Cyprus,2013,solar_pv,35.0,0.035,GW,Solar,Europe & Central Asia,18.0,implausible_jump,3.2
+CYP,Cyprus,2014,solar_pv,64.0,0.064,GW,Solar,Europe & Central Asia,29.0,implausible_jump,6.6
+CYP,Cyprus,2020,solar_pv,229.13401,0.22913401,GW,Solar,Europe & Central Asia,77.87301,implausible_jump,17.452199999999998
+CYP,Cyprus,2011,wind,134.22501,0.13422501,GW,Wind,Europe & Central Asia,52.000015000000005,implausible_jump,16.399999
+CYP,Cyprus,2021,wind,157.5,0.1575,GW,Wind,Europe & Central Asia,-0.22499999999999432,yoy_decline,0.0
+CZE,Czechia,2003,solar_pv,0.28900002,0.00028900002,GW,Solar,Europe & Central Asia,0.13400002000000003,implausible_jump,0.0415000025
+CZE,Czechia,2007,solar_pv,3.9610000000000003,0.003961,GW,Solar,Europe & Central Asia,3.12,implausible_jump,0.1434
+CZE,Czechia,2008,solar_pv,39.5,0.0395,GW,Solar,Europe & Central Asia,35.539,implausible_jump,0.7612
+CZE,Czechia,2009,solar_pv,464.6,0.4646,GW,Solar,Europe & Central Asia,425.1,implausible_jump,7.842199996000001
+CZE,Czechia,2010,solar_pv,1727.0,1.727,GW,Solar,Europe & Central Asia,1262.4,implausible_jump,92.8374
+CZE,Czechia,2016,solar_pv,2055.408,2.055408,GW,Solar,Europe & Central Asia,-7.630000000000109,yoy_decline,67.2076
+CZE,Czechia,2019,solar_pv,2084.8482000000004,2.0848482,GW,Solar,Europe & Central Asia,17.32820000000038,implausible_jump,2.914800000000014
+CZE,Czechia,2020,solar_pv,2124.177,2.124177,GW,Solar,Europe & Central Asia,39.328799999999774,implausible_jump,5.6778400000001055
+CZE,Czechia,2021,solar_pv,2176.671,2.176671,GW,Solar,Europe & Central Asia,52.49399999999969,implausible_jump,12.227800000000025
+CZE,Czechia,2022,solar_pv,2403.759,2.403759,GW,Solar,Europe & Central Asia,227.0880000000002,implausible_jump,24.252599999999983
+CZE,Czechia,2023,solar_pv,3239.3990000000003,3.239399,GW,Solar,Europe & Central Asia,835.6400000000003,implausible_jump,68.37060000000001
+CZE,Czechia,2024,solar_pv,3984.21,3.98421,GW,Solar,Europe & Central Asia,744.8109999999997,implausible_jump,234.37580000000008
+CZE,Czechia,2006,wind,43.5,0.0435,GW,Wind,Europe & Central Asia,21.5,implausible_jump,5.0
+CZE,Czechia,2007,wind,113.800004,0.113800004,GW,Wind,Europe & Central Asia,70.300004,implausible_jump,8.3
+CZE,Czechia,2021,wind,339.414,0.339414,GW,Wind,Europe & Central Asia,-0.009999999999990905,yoy_decline,11.684799999999996
+CZE,Czechia,2022,wind,339.09499999999997,0.339095,GW,Wind,Europe & Central Asia,-0.3190000000000168,yoy_decline,11.482799999999997
+CZE,Czechia,2024,wind,363.09999999999997,0.3631,GW,Wind,Europe & Central Asia,20.599999999999966,implausible_jump,5.2599959999999895
+DEU,Germany,2009,geothermal,6.0,6.0,MW,Geothermal (total),Europe & Central Asia,3.0,implausible_jump,0.7
+DEU,Germany,2011,geothermal,6.0,6.0,MW,Geothermal (total),Europe & Central Asia,-1.0,yoy_decline,1.3599999999999999
+DEU,Germany,2012,geothermal,16.0,16.0,MW,Geothermal (total),Europe & Central Asia,10.0,implausible_jump,1.16
+DEU,Germany,2013,geothermal,26.0,26.0,MW,Geothermal (total),Europe & Central Asia,10.0,implausible_jump,2.6
+DEU,Germany,2017,geothermal,32.0,32.0,MW,Geothermal (total),Europe & Central Asia,-1.0,yoy_decline,5.4
+DEU,Germany,2024,geothermal,48.0,48.0,MW,Geothermal (total),Europe & Central Asia,-4.0,yoy_decline,3.4
+DEU,Germany,2025,geothermal,77.55,77.55,MW,Geothermal (total),Europe & Central Asia,29.549999999999997,implausible_jump,1.6
+DEU,Germany,2004,solar_pv,1105.0,1.105,GW,Solar,Europe & Central Asia,670.0,implausible_jump,107.0
+DEU,Germany,2005,solar_pv,2056.0,2.056,GW,Solar,Europe & Central Asia,951.0,implausible_jump,247.75
+DEU,Germany,2009,solar_pv,10566.0,10.566,GW,Solar,Europe & Central Asia,4446.0,implausible_jump,1137.0
+DEU,Germany,2010,solar_pv,18006.0,18.006,GW,Solar,Europe & Central Asia,7440.0,implausible_jump,1892.2
+DEU,Germany,2023,solar_pv,75519.0,75.519,GW,Solar,Europe & Central Asia,14331.0,implausible_jump,3779.0
+DJI,Djibouti,2013,solar_pv,0.10500000000000001,0.000105,GW,Solar,Middle East & North Africa,0.062000000000000006,implausible_jump,0.0170000005
+DJI,Djibouti,2016,solar_pv,0.40499999999999997,0.000405,GW,Solar,Middle East & North Africa,0.29999999999999993,implausible_jump,0.0192000002
+DMA,Dominica,2004,solar_pv,0.100000005,0.000100000005,GW,Solar,Latin America & Caribbean,0.010000004999999992,implausible_jump,0.003333333333333336
+DMA,Dominica,2006,solar_pv,0.12000000000000001,0.00012,GW,Solar,Latin America & Caribbean,0.019999995000000007,implausible_jump,0.004000001
+DMA,Dominica,2007,solar_pv,0.18000000000000002,0.00018,GW,Solar,Latin America & Caribbean,0.06000000000000001,implausible_jump,0.008000000000000002
+DMA,Dominica,2016,solar_pv,0.63,0.00063,GW,Solar,Latin America & Caribbean,0.4,implausible_jump,0.0020000000000000018
+DMA,Dominica,2018,solar_pv,0.315,0.000315,GW,Solar,Latin America & Caribbean,-0.315,yoy_decline,0.08
+DNK,Denmark,2005,solar_pv,3.0,0.003,GW,Solar,Europe & Central Asia,1.0,implausible_jump,0.25
+DNK,Denmark,2009,solar_pv,5.0,0.005,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.2
+DNK,Denmark,2010,solar_pv,7.0,0.007,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.6
+DNK,Denmark,2011,solar_pv,17.0,0.017,GW,Solar,Europe & Central Asia,10.0,implausible_jump,0.8
+DNK,Denmark,2012,solar_pv,402.0,0.402,GW,Solar,Europe & Central Asia,385.0,implausible_jump,2.8
+DNK,Denmark,2021,solar_pv,1704.041,1.704041,GW,Solar,Europe & Central Asia,399.74599999999987,implausible_jump,104.43741000000003
+DNK,Denmark,2022,solar_pv,3069.8998,3.0698998,GW,Solar,Europe & Central Asia,1365.8588000000002,implausible_jump,170.61759999999998
+DNK,Denmark,2007,wind,3124.2142,3.1242142,GW,Wind,Europe & Central Asia,-11.481800000000021,yoy_decline,127.70864000000002
+DNK,Denmark,2009,wind,3482.087,3.482087,GW,Wind,Europe & Central Asia,319.21680000000015,implausible_jump,8.590840000000025
+DNK,Denmark,2010,wind,3801.829,3.801829,GW,Wind,Europe & Central Asia,319.7420000000002,implausible_jump,71.675
+DNK,Denmark,2013,wind,4818.923,4.818923,GW,Wind,Europe & Central Asia,656.982,implausible_jump,207.54536
+DNK,Denmark,2019,wind,6110.543,6.110543,GW,Wind,Europe & Central Asia,-12.11700000000019,yoy_decline,260.7474
+DNK,Denmark,2021,wind,7003.948,7.003948,GW,Wind,Europe & Central Asia,745.4107000000004,implausible_jump,236.3142600000001
+DOM,Dominican Republic,2016,solar_pv,71.31,0.07131,GW,Solar,Latin America & Caribbean,47.71000000000001,implausible_jump,5.897499999999999
+DOM,Dominican Republic,2018,solar_pv,191.0,0.191,GW,Solar,Latin America & Caribbean,96.049995,implausible_jump,18.404001
+DOM,Dominican Republic,2019,solar_pv,334.79998,0.33479998,GW,Solar,Latin America & Caribbean,143.79998,implausible_jump,36.528
+DOM,Dominican Republic,2025,solar_pv,2083.0570000000002,2.083057,GW,Solar,Latin America & Caribbean,660.4700000000003,implausible_jump,217.557404
+DOM,Dominican Republic,2012,wind,87.3,0.0873,GW,Wind,Latin America & Caribbean,53.8,implausible_jump,11.166666666666666
+DOM,Dominican Republic,2013,wind,85.5,0.0855,GW,Wind,Latin America & Caribbean,-1.7999999999999972,yoy_decline,21.825
+DOM,Dominican Republic,2014,wind,79.5,0.0795,GW,Wind,Latin America & Caribbean,-6.0,yoy_decline,17.1
+DOM,Dominican Republic,2017,wind,135.0,0.135,GW,Wind,Latin America & Caribbean,-0.3000099999999861,yoy_decline,20.360001999999998
+DOM,Dominican Republic,2018,wind,183.29999999999998,0.1833,GW,Wind,Latin America & Caribbean,48.29999999999998,implausible_jump,9.540000000000001
+DOM,Dominican Republic,2019,wind,370.3,0.3703,GW,Wind,Latin America & Caribbean,187.00000000000003,implausible_jump,19.559999999999995
+DOM,Dominican Republic,2025,wind,482.20003,0.48220003,GW,Wind,Latin America & Caribbean,49.50003000000004,implausible_jump,12.479999999999995
+DZA,Algeria,2015,solar_pv,61.740004,0.061740004,GW,Solar,Middle East & North Africa,33.440006,implausible_jump,0.8249994999999997
+DZA,Algeria,2016,solar_pv,261.73999999999995,0.26174,GW,Solar,Middle East & North Africa,199.99999599999995,implausible_jump,7.348000799999999
+DZA,Algeria,2022,solar_pv,450.79999999999995,0.4508,GW,Solar,Middle East & North Africa,84.05997999999994,implausible_jump,21.00000400000001
+DZA,Algeria,2018,wind,10.0,0.01,GW,Wind,Middle East & North Africa,-0.19999900000000004,yoy_decline,0.0
+ECU,Ecuador,2012,solar_pv,0.08,8e-05,GW,Solar,Latin America & Caribbean,0.04,implausible_jump,0.004
+ECU,Ecuador,2013,solar_pv,3.91,0.00391,GW,Solar,Latin America & Caribbean,3.83,implausible_jump,0.012
+ECU,Ecuador,2014,solar_pv,26.450000000000003,0.02645,GW,Solar,Latin America & Caribbean,22.540000000000003,implausible_jump,0.778
+ECU,Ecuador,2015,solar_pv,25.55,0.02555,GW,Solar,Latin America & Caribbean,-0.9000000000000021,yoy_decline,5.2860000000000005
+ECU,Ecuador,2022,solar_pv,28.690001,0.028690001,GW,Solar,Latin America & Caribbean,1.000001000000001,implausible_jump,0.23399999999999962
+ECU,Ecuador,2023,solar_pv,29.994998,0.029994998,GW,Solar,Latin America & Caribbean,1.3049970000000002,implausible_jump,0.43400019999999984
+ECU,Ecuador,2024,solar_pv,84.265,0.084265,GW,Solar,Latin America & Caribbean,54.270002000000005,implausible_jump,0.46499959999999946
+ECU,Ecuador,2025,solar_pv,131.355,0.131355,GW,Solar,Latin America & Caribbean,47.08999999999999,implausible_jump,11.318999999999999
+EGY,Egypt,2007,solar_pv,0.7,0.0007,GW,Solar,Middle East & North Africa,0.09999999999999998,implausible_jump,0.019999999999999997
+EGY,Egypt,2008,solar_pv,0.9,0.0009,GW,Solar,Middle East & North Africa,0.20000000000000007,implausible_jump,0.019999999999999997
+EGY,Egypt,2009,solar_pv,1.3,0.0013,GW,Solar,Middle East & North Africa,0.4,implausible_jump,0.06000000000000001
+EGY,Egypt,2010,solar_pv,15.0,0.015,GW,Solar,Middle East & North Africa,13.7,implausible_jump,0.14
+EGY,Egypt,2011,solar_pv,35.0,0.035,GW,Solar,Middle East & North Africa,20.0,implausible_jump,2.88
+EGY,Egypt,2016,solar_pv,59.0,0.059,GW,Solar,Middle East & North Africa,23.0,implausible_jump,4.2
+EGY,Egypt,2017,solar_pv,180.0,0.18,GW,Solar,Middle East & North Africa,121.0,implausible_jump,4.8
+EGY,Egypt,2018,solar_pv,764.2000300000001,0.76420003,GW,Solar,Middle East & North Africa,584.2000300000001,implausible_jump,29.0
+EGY,Egypt,2019,solar_pv,1647.2,1.6472,GW,Solar,Middle East & North Africa,882.99997,implausible_jump,145.84000600000002
+EGY,Egypt,2020,solar_pv,1643.0,1.643,GW,Solar,Middle East & North Africa,-4.2000000000000455,yoy_decline,322.44
+EGY,Egypt,2024,solar_pv,2554.2799999999997,2.55428,GW,Solar,Middle East & North Africa,733.9998999999998,implausible_jump,211.216014
+EGY,Egypt,2025,solar_pv,3267.2799999999997,3.26728,GW,Solar,Middle East & North Africa,713.0,implausible_jump,181.41599999999994
+EGY,Egypt,2006,wind,235.0,0.235,GW,Wind,Middle East & North Africa,85.0,implausible_jump,15.2
+EGY,Egypt,2015,wind,755.0,0.755,GW,Wind,Middle East & North Africa,200.0,implausible_jump,23.0
+EGY,Egypt,2018,wind,1130.0,1.13,GW,Wind,Middle East & North Africa,375.0,implausible_jump,40.0
+EGY,Egypt,2025,wind,3028.0,3.028,GW,Wind,Middle East & North Africa,829.0,implausible_jump,213.4
+ERI,Eritrea,2010,solar_pv,0.0040259997,4.0259997e-06,GW,Solar,Sub-Saharan Africa,0.0025299997000000005,implausible_jump,0.000448
+ERI,Eritrea,2012,solar_pv,0.008106,8.106e-06,GW,Solar,Sub-Saharan Africa,0.0040800003,implausible_jump,0.0008564999250000001
+ERI,Eritrea,2013,solar_pv,0.034505999999999995,3.4506e-05,GW,Solar,Sub-Saharan Africa,0.026399999999999993,implausible_jump,0.0015012
+ERI,Eritrea,2014,solar_pv,7.858906,0.007858906,GW,Solar,Sub-Saharan Africa,7.8244,implausible_jump,0.0066019999999999985
+ERI,Eritrea,2017,solar_pv,23.354476,0.023354476,GW,Solar,Sub-Saharan Africa,14.340469999999998,implausible_jump,1.8019960000600002
+ERI,Eritrea,2020,solar_pv,25.906457,0.025906457,GW,Solar,Sub-Saharan Africa,-0.012608000000000175,yoy_decline,3.6120317999999996
+ERI,Eritrea,2021,solar_pv,25.124636,0.025124636,GW,Solar,Sub-Saharan Africa,-0.7818210000000008,yoy_decline,3.6095102
+ERI,Eritrea,2022,solar_pv,24.785135,0.024785135,GW,Solar,Sub-Saharan Africa,-0.3395009999999985,yoy_decline,3.2221259999999994
+ESP,Spain,2006,solar_pv,158.755,0.158755,GW,Solar,Europe & Central Asia,91.79499999999999,implausible_jump,9.533199800000002
+ESP,Spain,2007,solar_pv,523.9209999999999,0.523921,GW,Solar,Europe & Central Asia,365.16599999999994,implausible_jump,27.122400199999998
+ESP,Spain,2008,solar_pv,3467.249,3.467249,GW,Solar,Europe & Central Asia,2943.328,implausible_jump,99.18999979999998
+ESP,Spain,2019,solar_pv,11146.392,11.146392,GW,Solar,Europe & Central Asia,4045.816599999999,implausible_jump,15.160480000000097
+ESP,Spain,2021,solar_pv,16056.005,16.056005,GW,Solar,Europe & Central Asia,3581.2379999999994,implausible_jump,1086.8028
+ESP,Spain,2022,solar_pv,26238.125,26.238125,GW,Solar,Europe & Central Asia,10182.12,implausible_jump,1802.4023999999997
+ESP,Spain,2014,wind,22925.0,22.925,GW,Wind,Europe & Central Asia,-33.0,yoy_decline,1280.6
+ESP,Spain,2018,wind,23405.054,23.405054,GW,Wind,Europe & Central Asia,280.5740000000005,implausible_jump,67.09599999999992
+ESP,Spain,2019,wind,25590.076,25.590076,GW,Wind,Europe & Central Asia,2185.022000000001,implausible_jump,89.41080000000002
+EST,Estonia,2012,solar_pv,0.37999998,0.00037999998,GW,Solar,Europe & Central Asia,0.17999997,implausible_jump,0.0500000025
+EST,Estonia,2013,solar_pv,1.5,0.0015,GW,Solar,Europe & Central Asia,1.12000002,implausible_jump,0.09333332500000001
+EST,Estonia,2014,solar_pv,3.3399998,0.0033399998,GW,Solar,Europe & Central Asia,1.8399998000000002,implausible_jump,0.34999999875
+EST,Estonia,2015,solar_pv,6.5,0.0065,GW,Solar,Europe & Central Asia,3.1600002,implausible_jump,0.6479999590000001
+EST,Estonia,2018,solar_pv,31.9,0.0319,GW,Solar,Europe & Central Asia,16.9,implausible_jump,2.924000004
+EST,Estonia,2019,solar_pv,120.6,0.1206,GW,Solar,Europe & Central Asia,88.69999999999999,implausible_jump,6.08
+EST,Estonia,2020,solar_pv,207.67,0.20767,GW,Solar,Europe & Central Asia,87.07,implausible_jump,23.452000039999994
+EST,Estonia,2021,solar_pv,394.77,0.39477,GW,Solar,Europe & Central Asia,187.1,implausible_jump,40.233999999999995
+EST,Estonia,2005,wind,31.0,0.031,GW,Wind,Europe & Central Asia,24.0,implausible_jump,3.0
+EST,Estonia,2011,wind,180.0,0.18,GW,Wind,Europe & Central Asia,72.0,implausible_jump,15.4
+EST,Estonia,2013,wind,248.0,0.248,GW,Wind,Europe & Central Asia,-18.0,yoy_decline,43.2
+EST,Estonia,2018,wind,310.0,0.31,GW,Wind,Europe & Central Asia,-1.7999699999999734,yoy_decline,9.159993999999994
+EST,Estonia,2021,wind,316.0,0.316,GW,Wind,Europe & Central Asia,-1.0,yoy_decline,3.4
+EST,Estonia,2023,wind,337.0,0.337,GW,Wind,Europe & Central Asia,21.0,implausible_jump,0.8400060000000054
+EST,Estonia,2024,wind,693.04997,0.69304997,GW,Wind,Europe & Central Asia,356.04997000000003,implausible_jump,5.4
+ETH,Ethiopia,2011,solar_pv,0.33500002,0.00033500002,GW,Solar,Sub-Saharan Africa,0.30700002,implausible_jump,0.009
+ETH,Ethiopia,2012,solar_pv,1.148,0.001148,GW,Solar,Sub-Saharan Africa,0.8129999799999998,implausible_jump,0.083500005
+ETH,Ethiopia,2013,solar_pv,3.3440000000000003,0.003344,GW,Solar,Sub-Saharan Africa,2.1960000000000006,implausible_jump,0.22939999999999997
+ETH,Ethiopia,2014,solar_pv,9.130999000000001,0.009130999,GW,Solar,Sub-Saharan Africa,5.786999000000001,implausible_jump,0.6686000000000001
+ETH,Ethiopia,2017,solar_pv,12.494000999999999,0.012494001,GW,Solar,Sub-Saharan Africa,-1.545999000000002,yoy_decline,2.740999996
+ETH,Ethiopia,2018,solar_pv,12.3459995,0.0123459995,GW,Solar,Sub-Saharan Africa,-0.14800149999999945,yoy_decline,2.2692002000000002
+ETH,Ethiopia,2020,solar_pv,20.184,0.020184,GW,Solar,Sub-Saharan Africa,7.8380005000000015,implausible_jump,0.6430000999999999
+ETH,Ethiopia,2015,wind,324.0,0.324,GW,Wind,Sub-Saharan Africa,153.0,implausible_jump,30.0
+ETH,Ethiopia,2023,wind,324.00602,0.32400602,GW,Wind,Sub-Saharan Africa,-79.99998,yoy_decline,15.999996
+ETH,Ethiopia,2025,wind,504.006,0.504006,GW,Wind,Sub-Saharan Africa,100.0,implausible_jump,15.999996
+FIN,Finland,2014,solar_pv,11.0,0.011,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.6
+FIN,Finland,2015,solar_pv,17.0,0.017,GW,Solar,Europe & Central Asia,6.0,implausible_jump,1.0
+FIN,Finland,2016,solar_pv,37.0,0.037,GW,Solar,Europe & Central Asia,20.0,implausible_jump,2.0
+FIN,Finland,2017,solar_pv,77.0,0.077,GW,Solar,Europe & Central Asia,40.0,implausible_jump,6.0
+FIN,Finland,2018,solar_pv,133.0,0.133,GW,Solar,Europe & Central Asia,56.0,implausible_jump,13.8
+FIN,Finland,2019,solar_pv,210.0,0.21,GW,Solar,Europe & Central Asia,77.0,implausible_jump,24.8
+FIN,Finland,2022,solar_pv,649.00017,0.64900017,GW,Solar,Europe & Central Asia,251.00017000000003,implausible_jump,72.2
+FIN,Finland,2003,wind,52.0,0.052,GW,Wind,Europe & Central Asia,9.0,implausible_jump,2.5
+FIN,Finland,2004,wind,82.0,0.082,GW,Wind,Europe & Central Asia,30.0,implausible_jump,4.666666666666667
+FIN,Finland,2010,wind,197.0,0.197,GW,Wind,Europe & Central Asia,50.0,implausible_jump,13.0
+FIN,Finland,2013,wind,447.0,0.447,GW,Wind,Europe & Central Asia,190.0,implausible_jump,29.4
+FIN,Finland,2015,wind,1004.9999999999999,1.005,GW,Wind,Europe & Central Asia,377.9999999999999,implausible_jump,96.0
+FIN,Finland,2016,wind,1565.0,1.565,GW,Wind,Europe & Central Asia,560.0000000000001,implausible_jump,161.59999999999997
+FIN,Finland,2018,wind,2041.0,2.041,GW,Wind,Europe & Central Asia,-3.0,yoy_decline,357.4
+FIN,Finland,2022,wind,5677.0,5.677,GW,Wind,Europe & Central Asia,2420.0,implausible_jump,338.4
+FJI,Fiji,2003,solar_pv,0.114,0.000114,GW,Solar,East Asia & Pacific,-0.03399999999999999,yoy_decline,0.0
+FJI,Fiji,2004,solar_pv,0.04,4e-05,GW,Solar,East Asia & Pacific,-0.07400000000000001,yoy_decline,-0.011333333333333329
+FJI,Fiji,2012,solar_pv,0.9259999999999999,0.000926,GW,Solar,East Asia & Pacific,0.6419999999999999,implausible_jump,0.028600000000000004
+FJI,Fiji,2013,solar_pv,1.6290001,0.0016290001,GW,Solar,East Asia & Pacific,0.7030001000000001,implausible_jump,0.15699999999999997
+FJI,Fiji,2015,solar_pv,4.198,0.004198,GW,Solar,East Asia & Pacific,1.9980000000000002,implausible_jump,0.40040000000000003
+FJI,Fiji,2004,wind,0.0,0.0,GW,Wind,East Asia & Pacific,-0.060000000000000005,yoy_decline,0.0
+FLK,Falkland Islands,2010,wind,2.32,0.00232,GW,Wind,Latin America & Caribbean,0.9899999999999998,implausible_jump,0.21400000000000002
+FLK,Falkland Islands,2014,wind,3.31,0.00331,GW,Wind,Latin America & Caribbean,0.9900000000000002,implausible_jump,0.19799999999999995
+FRA,France,2012,geothermal,13.5,13.5,MW,Geothermal (total),Europe & Central Asia,-1.4000000000000004,yoy_decline,
+FRA,France,2015,geothermal,14.75,14.75,MW,Geothermal (total),Europe & Central Asia,-0.25,yoy_decline,0.033333333333333215
+FRA,France,2007,solar_pv,26.0,0.026,GW,Solar,Europe & Central Asia,11.0,implausible_jump,1.6
+FRA,France,2008,solar_pv,80.0,0.08,GW,Solar,Europe & Central Asia,54.0,implausible_jump,3.6
+FRA,France,2009,solar_pv,277.0,0.277,GW,Solar,Europe & Central Asia,197.0,implausible_jump,14.2
+FRA,France,2010,solar_pv,1044.0,1.044,GW,Solar,Europe & Central Asia,767.0,implausible_jump,53.2
+FRA,France,2011,solar_pv,2988.578,2.988578,GW,Solar,Europe & Central Asia,1944.578,implausible_jump,206.2
+FRA,France,2021,solar_pv,14390.625999999998,14.390626,GW,Solar,Europe & Central Asia,3100.74,implausible_jump,894.0690999999999
+FRA,France,2005,wind,690.0,0.69,GW,Wind,Europe & Central Asia,332.0,implausible_jump,80.0
+FRA,France,2006,wind,1412.0,1.412,GW,Wind,Europe & Central Asia,722.0,implausible_jump,130.4
+FRA,France,2007,wind,2223.0,2.223,GW,Wind,Europe & Central Asia,811.0,implausible_jump,269.2
+FRO,Faroe Islands,2005,wind,4.11,0.00411,GW,Wind,Europe & Central Asia,1.9799998000000003,implausible_jump,0.49500005
+FRO,Faroe Islands,2014,wind,20.310000000000002,0.02031,GW,Wind,Europe & Central Asia,11.700000000000003,implausible_jump,0.8999999999999998
+FRO,Faroe Islands,2018,wind,16.350001,0.016350001,GW,Wind,Europe & Central Asia,-3.9599990000000034,yoy_decline,2.3400000000000007
+FRO,Faroe Islands,2019,wind,12.75,0.01275,GW,Wind,Europe & Central Asia,-3.600000999999999,yoy_decline,1.5480002
+FRO,Faroe Islands,2022,wind,47.7,0.0477,GW,Wind,Europe & Central Asia,25.200000000000003,implausible_jump,0.43799999999999956
+FRO,Faroe Islands,2023,wind,65.699995,0.065699995,GW,Wind,Europe & Central Asia,17.999995,implausible_jump,5.478
+FSM,Micronesia (country),2009,solar_pv,0.35800002000000003,0.00035800002,GW,Solar,East Asia & Pacific,0.17500002000000003,implausible_jump,0.016599998999999997
+FSM,Micronesia (country),2014,solar_pv,0.88199996,0.00088199996,GW,Solar,East Asia & Pacific,0.44899996000000003,implausible_jump,0.05
+FSM,Micronesia (country),2016,solar_pv,3.7820001999999997,0.0037820002,GW,Solar,East Asia & Pacific,2.90000024,implausible_jump,0.10479998799999998
+FSM,Micronesia (country),2024,solar_pv,7.151,0.007151,GW,Solar,East Asia & Pacific,-0.06500000000000039,yoy_decline,0.5350000000000001
+GAB,Gabon,2013,solar_pv,0.0462,4.62e-05,GW,Solar,Sub-Saharan Africa,0.026,implausible_jump,6.666666666666626e-05
+GAB,Gabon,2020,solar_pv,0.09021,9.021e-05,GW,Solar,Sub-Saharan Africa,-0.007760000000000003,yoy_decline,0.010354000000000002
+GAB,Gabon,2021,solar_pv,0.49021000000000003,0.00049021,GW,Solar,Sub-Saharan Africa,0.4,implausible_jump,0.0064019993999999995
+GAB,Gabon,2023,solar_pv,0.50379004,0.00050379004,GW,Solar,Sub-Saharan Africa,-0.005819959999999957,yoy_decline,0.08582
+GAB,Gabon,2024,solar_pv,11.493120000000001,0.01149312,GW,Solar,Sub-Saharan Africa,10.989329960000001,implausible_jump,0.08349200920000001
+GBR,United Kingdom,2010,solar_pv,95.0,0.095,GW,Solar,Europe & Central Asia,68.0,implausible_jump,3.8
+GBR,United Kingdom,2011,solar_pv,1000.0,1.0,GW,Solar,Europe & Central Asia,905.0,implausible_jump,16.8
+GBR,United Kingdom,2012,solar_pv,1753.0,1.753,GW,Solar,Europe & Central Asia,753.0,implausible_jump,197.2
+GBR,United Kingdom,2013,solar_pv,2937.0,2.937,GW,Solar,Europe & Central Asia,1184.0,implausible_jump,347.0
+GBR,United Kingdom,2014,solar_pv,5528.0,5.528,GW,Solar,Europe & Central Asia,2591.0,implausible_jump,582.8
+GBR,United Kingdom,2015,solar_pv,9601.0,9.601,GW,Solar,Europe & Central Asia,4073.0,implausible_jump,1100.2
+GBR,United Kingdom,2023,solar_pv,16428.059999999998,16.42806,GW,Solar,Europe & Central Asia,1615.5009999999966,implausible_jump,412.3198000000004
+GBR,United Kingdom,2024,solar_pv,18952.53,18.95253,GW,Solar,Europe & Central Asia,2524.470000000001,implausible_jump,673.7977999999996
+GBR,United Kingdom,2003,wind,742.0,0.742,GW,Wind,Europe & Central Asia,207.0,implausible_jump,50.0
+GBR,United Kingdom,2005,wind,1565.0,1.565,GW,Wind,Europe & Central Asia,632.0,implausible_jump,124.5
+GEO,Georgia,2019,solar_pv,2.836,0.002836,GW,Solar,Europe & Central Asia,1.8839999699999999,implausible_jump,0.32600001500000003
+GEO,Georgia,2021,solar_pv,18.466,0.018466,GW,Solar,Europe & Central Asia,13.6599997,implausible_jump,1.126500075
+GEO,Georgia,2022,solar_pv,35.336,0.035336,GW,Solar,Europe & Central Asia,16.869999999999997,implausible_jump,3.6332
+GEO,Georgia,2023,solar_pv,64.166,0.064166,GW,Solar,Europe & Central Asia,28.83,implausible_jump,6.977199999999999
+GEO,Georgia,2024,solar_pv,138.51601,0.13851601,GW,Solar,Europe & Central Asia,74.35001,implausible_jump,12.642799993999997
+GEO,Georgia,2025,solar_pv,316.91602,0.31691602,GW,Solar,Europe & Central Asia,178.40001,implausible_jump,27.136001999999998
+GEO,Georgia,2025,wind,21.0,0.021,GW,Wind,Europe & Central Asia,-0.05299999999999727,yoy_decline,0.010599999999999454
+GHA,Ghana,2021,solar_pv,163.05816000000002,0.16305816,GW,Solar,Sub-Saharan Africa,57.15439000000002,implausible_jump,14.54111
+GIN,Guinea,2016,solar_pv,0.26688500000000004,0.000266885,GW,Solar,Sub-Saharan Africa,0.15636000000000005,implausible_jump,0.030174999999999997
+GIN,Guinea,2017,solar_pv,0.46573498,0.00046573498,GW,Solar,Sub-Saharan Africa,0.19884997999999998,implausible_jump,0.06172125000000001
+GIN,Guinea,2018,solar_pv,12.979575,0.012979575,GW,Solar,Sub-Saharan Africa,12.51384002,implausible_jump,0.089146996
+GLP,Guadeloupe,2012,geothermal,13.5,13.5,MW,Geothermal (total),Latin America & Caribbean,-1.0,yoy_decline,0.0
+GLP,Guadeloupe,2014,geothermal,11.5,11.5,MW,Geothermal (total),Latin America & Caribbean,-2.0,yoy_decline,-0.2
+GLP,Guadeloupe,2018,geothermal,14.7,14.7,MW,Geothermal (total),Latin America & Caribbean,-0.3000000000000007,yoy_decline,0.3
+GLP,Guadeloupe,2019,geothermal,14.5,14.5,MW,Geothermal (total),Latin America & Caribbean,-0.1999999999999993,yoy_decline,0.23999999999999985
+GLP,Guadeloupe,2009,solar_pv,11.074,0.011074,GW,Solar,Latin America & Caribbean,6.039999999999999,implausible_jump,1.491666666666667
+GLP,Guadeloupe,2010,solar_pv,22.478001000000003,0.022478001,GW,Solar,Latin America & Caribbean,11.404001000000003,implausible_jump,2.62875
+GLP,Guadeloupe,2011,solar_pv,55.065999999999995,0.055066,GW,Solar,Latin America & Caribbean,32.587998999999996,implausible_jump,4.3838002000000005
+GLP,Guadeloupe,2016,solar_pv,69.863,0.069863,GW,Solar,Latin America & Caribbean,-0.000999999999990564,yoy_decline,9.477199799999998
+GLP,Guadeloupe,2019,solar_pv,83.47200000000001,0.083472,GW,Solar,Latin America & Caribbean,11.25500000000001,implausible_jump,0.7083991999999995
+GLP,Guadeloupe,2025,solar_pv,105.0,0.105,GW,Solar,Latin America & Caribbean,10.0,implausible_jump,2.3055999999999983
+GLP,Guadeloupe,2018,wind,43.335,0.043335,GW,Wind,Latin America & Caribbean,16.0,implausible_jump,0.2990000000000002
+GLP,Guadeloupe,2020,wind,42.105,0.042105,GW,Wind,Latin America & Caribbean,-6.330002999999998,yoy_decline,4.519000599999999
+GLP,Guadeloupe,2021,wind,52.005,0.052005,GW,Wind,Latin America & Caribbean,9.900000000000006,implausible_jump,3.058
+GMB,Gambia,2011,solar_pv,0.18260001,0.00018260001,GW,Solar,Sub-Saharan Africa,0.11080001,implausible_jump,0.001266666666666666
+GMB,Gambia,2014,solar_pv,0.35845,0.00035845,GW,Solar,Sub-Saharan Africa,0.13499999999999998,implausible_jump,0.03109
+GMB,Gambia,2017,solar_pv,1.1748701,0.0011748701,GW,Solar,Sub-Saharan Africa,0.5052200999999998,implausible_jump,0.09740999800000001
+GMB,Gambia,2020,solar_pv,1.8192899,0.0018192899,GW,Solar,Sub-Saharan Africa,-0.009700099999999878,yoy_decline,0.294108
+GMB,Gambia,2021,solar_pv,1.8057099,0.0018057099,GW,Solar,Sub-Saharan Africa,-0.013579999999999925,yoy_decline,0.26296798
+GMB,Gambia,2022,solar_pv,1.7220099,0.0017220099,GW,Solar,Sub-Saharan Africa,-0.08370000000000011,yoy_decline,0.22721198
+GMB,Gambia,2024,solar_pv,24.73822,0.02473822,GW,Solar,Sub-Saharan Africa,23.008000099999997,implausible_jump,0.08253398
+GNB,Guinea-Bissau,2013,solar_pv,0.067714995,6.7714995e-05,GW,Solar,Sub-Saharan Africa,0.052239995,implausible_jump,0.00719000005
+GNB,Guinea-Bissau,2016,solar_pv,0.7007549999999999,0.000700755,GW,Solar,Sub-Saharan Africa,0.5296699999999999,implausible_jump,0.033998000019999995
+GNB,Guinea-Bissau,2018,solar_pv,1.8261451,0.0018261451,GW,Solar,Sub-Saharan Africa,0.8809500699999999,implausible_jump,0.185944006
+GNB,Guinea-Bissau,2019,solar_pv,1.822265,0.001822265,GW,Solar,Sub-Saharan Africa,-0.003880099999999942,yoy_decline,0.351686021
+GNB,Guinea-Bissau,2020,solar_pv,1.761155,0.001761155,GW,Solar,Sub-Saharan Africa,-0.06111,yoy_decline,0.340324
+GNB,Guinea-Bissau,2022,solar_pv,1.8038349999999999,0.001803835,GW,Solar,Sub-Saharan Africa,-0.2483200000000001,yoy_decline,0.27028
+GNB,Guinea-Bissau,2024,solar_pv,2.7472149999999997,0.002747215,GW,Solar,Sub-Saharan Africa,0.7522899999999999,implausible_jump,0.03375598
+GNQ,Equatorial Guinea,2019,solar_pv,0.33565,0.00033565,GW,Solar,Sub-Saharan Africa,-0.018430000000000002,yoy_decline,0.097
+GNQ,Equatorial Guinea,2020,solar_pv,0.32497998,0.00032497998,GW,Solar,Sub-Saharan Africa,-0.010670020000000002,yoy_decline,0.05852333333333334
+GNQ,Equatorial Guinea,2021,solar_pv,0.18918000000000001,0.00018918,GW,Solar,Sub-Saharan Africa,-0.13579998,yoy_decline,0.041224995
+GNQ,Equatorial Guinea,2022,solar_pv,0.00585,5.85e-06,GW,Solar,Sub-Saharan Africa,-0.18333000000000002,yoy_decline,0.005820000000000003
+GRC,Greece,2007,solar_pv,9.0,0.009,GW,Solar,Europe & Central Asia,4.0,implausible_jump,0.8
+GRC,Greece,2009,solar_pv,46.0,0.046,GW,Solar,Europe & Central Asia,34.0,implausible_jump,2.2
+GRC,Greece,2010,solar_pv,202.0,0.202,GW,Solar,Europe & Central Asia,156.0,implausible_jump,9.0
+GRC,Greece,2011,solar_pv,612.0,0.612,GW,Solar,Europe & Central Asia,410.0,implausible_jump,40.2
+GRC,Greece,2012,solar_pv,1536.0,1.536,GW,Solar,Europe & Central Asia,924.0,implausible_jump,121.4
+GRC,Greece,2013,solar_pv,2579.0,2.579,GW,Solar,Europe & Central Asia,1043.0,implausible_jump,305.4
+GRC,Greece,2017,solar_pv,2551.539,2.551539,GW,Solar,Europe & Central Asia,-52.460999999999785,yoy_decline,398.4
+GRC,Greece,2019,solar_pv,2753.803,2.753803,GW,Solar,Europe & Central Asia,162.77289999999994,implausible_jump,2.4060199999999896
+GRC,Greece,2020,solar_pv,3173.7251,3.1737251,GW,Solar,Europe & Central Asia,419.9221000000002,implausible_jump,31.560599999999976
+GRC,Greece,2021,solar_pv,4073.4000000000005,4.0734,GW,Solar,Europe & Central Asia,899.6749000000004,implausible_jump,113.94502000000003
+GRC,Greece,2022,solar_pv,5104.0783,5.1040783,GW,Solar,Europe & Central Asia,1030.6782999999996,implausible_jump,293.8800000000001
+GRC,Greece,2023,solar_pv,6688.703,6.688703,GW,Solar,Europe & Central Asia,1584.6247000000003,implausible_jump,510.50786
+GRC,Greece,2006,wind,749.0,0.749,GW,Wind,Europe & Central Asia,258.0,implausible_jump,53.0
+GRC,Greece,2019,wind,3589.0,3.589,GW,Wind,Europe & Central Asia,711.5049999999997,implausible_jump,213.69900000000007
+GRD,Grenada,2013,solar_pv,0.51499996,0.00051499996,GW,Solar,Latin America & Caribbean,0.20299994,implausible_jump,0.06240000400000001
+GRD,Grenada,2016,solar_pv,2.1849998999999998,0.0021849999,GW,Solar,Latin America & Caribbean,1.1619998999999996,implausible_jump,0.16879999800000003
+GRL,Greenland,2024,wind,0.07100000000000001,7.1e-05,GW,Wind,Europe & Central Asia,0.015000000000000006,implausible_jump,0.0011999996
+GTM,Guatemala,2001,geothermal,24.0,24.0,MW,Geothermal (total),Latin America & Caribbean,-5.0,yoy_decline,
+GTM,Guatemala,2005,geothermal,24.0,24.0,MW,Geothermal (total),Latin America & Caribbean,-2.5,yoy_decline,-0.625
+GTM,Guatemala,2020,geothermal,49.2,49.2,MW,Geothermal (total),Latin America & Caribbean,-2.799999999999997,yoy_decline,0.5599999999999994
+GTM,Guatemala,2015,solar_pv,85.14947000000001,0.08514947,GW,Solar,Latin America & Caribbean,80.00072,implausible_jump,1.67335
+GTM,Guatemala,2021,solar_pv,93.639955,0.093639955,GW,Solar,Latin America & Caribbean,-0.004474999999999341,yoy_decline,1.6989919999999983
+GTM,Guatemala,2023,solar_pv,101.93283,0.10193283,GW,Solar,Latin America & Caribbean,4.887419999999992,implausible_jump,0.819192000000001
+GUF,French Guiana,2008,solar_pv,0.637,0.000637,GW,Solar,Latin America & Caribbean,0.41500000000000004,implausible_jump,0.024399999
+GUF,French Guiana,2009,solar_pv,1.9449999999999998,0.001945,GW,Solar,Latin America & Caribbean,1.3079999999999998,implausible_jump,0.10739999900000001
+GUF,French Guiana,2010,solar_pv,22.615,0.022615,GW,Solar,Latin America & Caribbean,20.669999999999998,implausible_jump,0.36899999899999997
+GUF,French Guiana,2020,solar_pv,56.368,0.056368,GW,Solar,Latin America & Caribbean,10.026000000000003,implausible_jump,1.9843999999999995
+GUM,Guam,2012,solar_pv,0.315,0.000315,GW,Solar,East Asia & Pacific,0.17999999000000003,implausible_jump,0.04500000499999998
+GUM,Guam,2013,solar_pv,0.8099999999999999,0.00081,GW,Solar,East Asia & Pacific,0.49499999999999994,implausible_jump,0.09000000000000001
+GUM,Guam,2014,solar_pv,1.4400000000000002,0.00144,GW,Solar,East Asia & Pacific,0.6300000000000002,implausible_jump,0.19124999999999998
+GUM,Guam,2015,solar_pv,31.95,0.03195,GW,Solar,East Asia & Pacific,30.509999999999998,implausible_jump,0.279
+GUM,Guam,2022,solar_pv,104.67999999999999,0.10468,GW,Solar,East Asia & Pacific,61.65000299999999,implausible_jump,1.6759994000000007
+GUY,Guyana,2005,solar_pv,0.04,4e-05,GW,Solar,Latin America & Caribbean,0.023,implausible_jump,0.0015000000000000005
+GUY,Guyana,2006,solar_pv,0.07100000000000001,7.1e-05,GW,Solar,Latin America & Caribbean,0.031000000000000007,implausible_jump,0.0058000000000000005
+GUY,Guyana,2008,solar_pv,0.15800001,0.00015800001,GW,Solar,Latin America & Caribbean,0.06500001,implausible_jump,0.0164
+GUY,Guyana,2010,solar_pv,0.421,0.000421,GW,Solar,Latin America & Caribbean,0.214,implausible_jump,0.038
+GUY,Guyana,2011,solar_pv,1.296,0.001296,GW,Solar,Latin America & Caribbean,0.875,implausible_jump,0.0762
+GUY,Guyana,2017,solar_pv,3.428,0.003428,GW,Solar,Latin America & Caribbean,1.1019999999999999,implausible_jump,0.20600000000000002
+GUY,Guyana,2018,solar_pv,5.843,0.005843,GW,Solar,Latin America & Caribbean,2.415,implausible_jump,0.39239999999999997
+GUY,Guyana,2021,solar_pv,7.1450000000000005,0.007145,GW,Solar,Latin America & Caribbean,-0.17799999999999905,yoy_decline,1.0884
+GUY,Guyana,2022,solar_pv,12.619,0.012619,GW,Solar,Latin America & Caribbean,5.473999999999999,implausible_jump,0.9638000000000002
+GUY,Guyana,2023,solar_pv,18.466,0.018466,GW,Solar,Latin America & Caribbean,5.847000000000001,implausible_jump,1.8381999999999998
+GUY,Guyana,2025,solar_pv,39.065999999999995,0.039066,GW,Solar,Latin America & Caribbean,17.549999999999994,implausible_jump,2.8810000000000002
+HKG,Hong Kong,2022,solar_pv,184.79999999999998,0.1848,GW,Solar,East Asia & Pacific,89.45899599999998,implausible_jump,23.585251
+HKG,Hong Kong,2023,solar_pv,333.10002,0.33310002,GW,Solar,East Asia & Pacific,148.30002,implausible_jump,36.76
+HKG,Hong Kong,2022,wind,0.80000004,0.00080000004,GW,Wind,East Asia & Pacific,-0.0029999000000000553,yoy_decline,0.0
+HND,Honduras,2011,solar_pv,4.479,0.004479,GW,Solar,Latin America & Caribbean,0.7510000000000003,implausible_jump,0.21200000000000002
+HND,Honduras,2015,solar_pv,396.156,0.396156,GW,Solar,Latin America & Caribbean,391.0,implausible_jump,0.3287999599999999
+HND,Honduras,2024,solar_pv,553.812,0.553812,GW,Solar,Latin America & Caribbean,25.000000000000114,implausible_jump,2.858199999999988
+HND,Honduras,2025,solar_pv,588.91207,0.58891207,GW,Solar,Latin America & Caribbean,35.10006999999996,implausible_jump,7.172005999999987
+HND,Honduras,2017,wind,228.9,0.2289,GW,Wind,Latin America & Caribbean,50.00001,implausible_jump,15.379998
+HRV,Croatia,2013,solar_pv,19.0,0.019,GW,Solar,Europe & Central Asia,15.0,implausible_jump,1.2333333333333334
+HRV,Croatia,2022,solar_pv,222.0,0.222,GW,Solar,Europe & Central Asia,83.69999999999999,implausible_jump,16.500000000000004
+HRV,Croatia,2023,solar_pv,462.5,0.4625,GW,Solar,Europe & Central Asia,240.5,implausible_jump,32.4
+HRV,Croatia,2024,solar_pv,901.8000000000001,0.9018,GW,Solar,Europe & Central Asia,439.30000000000007,implausible_jump,78.96000000000001
+HRV,Croatia,2009,wind,70.0,0.07,GW,Wind,Europe & Central Asia,53.0,implausible_jump,2.75
+HRV,Croatia,2011,wind,130.0,0.13,GW,Wind,Europe & Central Asia,51.0,implausible_jump,14.6
+HTI,Haiti,2009,solar_pv,0.01,1e-05,GW,Solar,Latin America & Caribbean,-0.299,yoy_decline,0.0
+HTI,Haiti,2012,solar_pv,1.158,0.001158,GW,Solar,Latin America & Caribbean,0.57199996,implausible_jump,0.05540000799999999
+HTI,Haiti,2019,solar_pv,2.974,0.002974,GW,Solar,Latin America & Caribbean,-0.1649999999999996,yoy_decline,0.34559999999999996
+HTI,Haiti,2020,solar_pv,2.956,0.002956,GW,Solar,Latin America & Caribbean,-0.018000000000000238,yoy_decline,0.27540000000000003
+HTI,Haiti,2023,solar_pv,3.8779996999999997,0.0038779997,GW,Solar,Latin America & Caribbean,0.6929996999999997,implausible_jump,0.08919999999999992
+HTI,Haiti,2025,solar_pv,7.87,0.00787,GW,Solar,Latin America & Caribbean,3.9920003000000004,implausible_jump,0.18079993999999988
+HUN,Hungary,2010,solar_pv,2.0,0.002,GW,Solar,Europe & Central Asia,1.0,implausible_jump,0.29999999
+HUN,Hungary,2011,solar_pv,4.0,0.004,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.5333333266666667
+HUN,Hungary,2012,solar_pv,12.0,0.012,GW,Solar,Europe & Central Asia,8.0,implausible_jump,0.8999999949999999
+HUN,Hungary,2013,solar_pv,35.0,0.035,GW,Solar,Europe & Central Asia,23.0,implausible_jump,2.319999996
+HUN,Hungary,2014,solar_pv,89.0,0.089,GW,Solar,Europe & Central Asia,54.0,implausible_jump,6.8
+HUN,Hungary,2015,solar_pv,172.0,0.172,GW,Solar,Europe & Central Asia,83.0,implausible_jump,17.6
+HUN,Hungary,2018,solar_pv,728.0,0.728,GW,Solar,Europe & Central Asia,384.0,implausible_jump,66.4
+HUN,Hungary,2019,solar_pv,1400.0,1.4,GW,Solar,Europe & Central Asia,672.0,implausible_jump,138.6
+HUN,Hungary,2005,wind,17.0,0.017,GW,Wind,Europe & Central Asia,14.0,implausible_jump,0.6666666666666666
+HUN,Hungary,2006,wind,33.0,0.033,GW,Wind,Europe & Central Asia,16.0,implausible_jump,4.0
+HUN,Hungary,2007,wind,61.0,0.061,GW,Wind,Europe & Central Asia,28.0,implausible_jump,6.4
+HUN,Hungary,2008,wind,134.0,0.134,GW,Wind,Europe & Central Asia,73.0,implausible_jump,12.0
+HUN,Hungary,2012,wind,325.0,0.325,GW,Wind,Europe & Central Asia,-6.0,yoy_decline,59.6
+HUN,Hungary,2019,wind,323.0,0.323,GW,Wind,Europe & Central Asia,-6.0,yoy_decline,0.0
+IDN,Indonesia,2007,geothermal,980.0,980.0,MW,Geothermal (total),East Asia & Pacific,130.0,implausible_jump,13.0
+IDN,Indonesia,2017,geothermal,1808.3,1808.3,MW,Geothermal (total),East Asia & Pacific,275.0,implausible_jump,61.459999999999994
+IDN,Indonesia,2006,solar_pv,2.216,0.002216,GW,Solar,East Asia & Pacific,0.8299999000000002,implausible_jump,0.20900002399999998
+IDN,Indonesia,2007,solar_pv,5.702,0.005702,GW,Solar,East Asia & Pacific,3.4859999999999998,implausible_jump,0.32060001000000005
+IDN,Indonesia,2008,solar_pv,9.504,0.009504,GW,Solar,East Asia & Pacific,3.8019999999999996,implausible_jump,0.953
+IDN,Indonesia,2012,solar_pv,26.423,0.026423,GW,Solar,East Asia & Pacific,9.433999999999997,implausible_jump,2.9546
+IDN,Indonesia,2015,solar_pv,78.618,0.078618,GW,Solar,East Asia & Pacific,36.97099999999999,implausible_jump,5.642200000000001
+IDN,Indonesia,2018,solar_pv,68.27600000000001,0.068276,GW,Solar,East Asia & Pacific,-29.130999999999986,yoy_decline,14.196800000000001
+IDN,Indonesia,2019,solar_pv,157.802,0.157802,GW,Solar,East Asia & Pacific,89.52599999999998,implausible_jump,5.980000000000002
+IDN,Indonesia,2021,solar_pv,220.93798,0.22093798,GW,Solar,East Asia & Pacific,54.799980000000005,implausible_jump,17.504
+IDN,Indonesia,2022,solar_pv,305.88698,0.30588698,GW,Solar,East Asia & Pacific,84.94899999999998,implausible_jump,26.4907952
+IDN,Indonesia,2023,solar_pv,630.2569500000001,0.63025695,GW,Solar,East Asia & Pacific,324.3699700000001,implausible_jump,41.695996
+IDN,Indonesia,2025,solar_pv,1493.967,1.493967,GW,Solar,East Asia & Pacific,553.0000000000001,implausible_jump,156.63299999999998
+IDN,Indonesia,2010,wind,0.34,0.00034,GW,Wind,East Asia & Pacific,-0.7199998999999999,yoy_decline,0.47999994749999997
+IDN,Indonesia,2011,wind,0.93,0.00093,GW,Wind,East Asia & Pacific,0.5900000000000001,implausible_jump,0.07999999833333334
+IDN,Indonesia,2013,wind,0.63,0.00063,GW,Wind,East Asia & Pacific,-0.30000000000000004,yoy_decline,0.165999999
+IDN,Indonesia,2014,wind,1.1199999999999999,0.00112,GW,Wind,East Asia & Pacific,0.4899999999999999,implausible_jump,0.07400000000000002
+IDN,Indonesia,2015,wind,1.46,0.00146,GW,Wind,East Asia & Pacific,0.3400000000000001,implausible_jump,0.01200002
+IDN,Indonesia,2018,wind,143.51,0.14351,GW,Wind,East Asia & Pacific,142.04999999999998,implausible_jump,0.10599999999999998
+IDN,Indonesia,2023,wind,152.29999999999998,0.1523,GW,Wind,East Asia & Pacific,-2.0100000000000193,yoy_decline,30.57
+IND,India,2004,solar_pv,7.8100000000000005,0.00781,GW,Solar,South Asia,-0.07500100000000032,yoy_decline,1.1750005000000003
+IND,India,2005,solar_pv,13.439001000000001,0.013439001,GW,Solar,South Asia,5.629001000000001,implausible_jump,0.7583333333333334
+IND,India,2006,solar_pv,11.475000000000001,0.011475,GW,Solar,South Asia,-1.9640009999999997,yoy_decline,1.9760002500000002
+IND,India,2007,solar_pv,28.831000999999997,0.028831001,GW,Solar,South Asia,17.356000999999996,implausible_jump,1.1880000000000002
+IND,India,2010,solar_pv,68.83200000000001,0.068832,GW,Solar,South Asia,25.738000000000007,implausible_jump,7.056800000000001
+IND,India,2011,solar_pv,569.28504,0.56928504,GW,Solar,South Asia,500.45304,implausible_jump,11.078599800000001
+IND,India,2012,solar_pv,985.5709700000001,0.98557097,GW,Solar,South Asia,416.2859300000001,implausible_jump,111.56200799999999
+IND,India,2013,solar_pv,1602.82,1.60282,GW,Solar,South Asia,617.2490299999998,implausible_jump,191.34799380000004
+IND,India,2014,solar_pv,3776.0148,3.7760148,GW,Solar,South Asia,2173.1948,implausible_jump,314.2732006
+IND,India,2016,solar_pv,9982.136,9.982136,GW,Solar,South Asia,4285.146,implausible_jump,1125.6316000000002
+IND,India,2017,solar_pv,18256.847,18.256847,GW,Solar,South Asia,8274.711000000001,implausible_jump,1882.570192
+IND,India,2025,solar_pv,135501.5,135.5015,GW,Solar,South Asia,37925.28,implausible_jump,12465.205
+IRL,Ireland,2014,solar_pv,3.1220000000000003,0.003122,GW,Solar,Europe & Central Asia,1.0110000000000001,implausible_jump,0.23325000000000007
+IRL,Ireland,2015,solar_pv,5.059,0.005059,GW,Solar,Europe & Central Asia,1.9369999999999998,implausible_jump,0.3888000000000001
+IRL,Ireland,2016,solar_pv,12.189999,0.012189999,GW,Solar,Europe & Central Asia,7.130999,implausible_jump,0.7472000000000001
+IRL,Ireland,2017,solar_pv,30.296001999999998,0.030296002,GW,Solar,Europe & Central Asia,18.106002999999998,implausible_jump,2.1367998
+IRL,Ireland,2018,solar_pv,55.978,0.055978,GW,Solar,Europe & Central Asia,25.681998000000004,implausible_jump,5.70020042
+IRL,Ireland,2019,solar_pv,102.196,0.102196,GW,Solar,Europe & Central Asia,46.217999999999996,implausible_jump,10.7734
+IRL,Ireland,2020,solar_pv,162.78501,0.16278501,GW,Solar,Europe & Central Asia,60.58901,implausible_jump,19.814799999999998
+IRL,Ireland,2023,solar_pv,919.064,0.919064,GW,Solar,Europe & Central Asia,556.97198,implausible_jump,66.3592036
+IRL,Ireland,2024,solar_pv,1488.673,1.488673,GW,Solar,Europe & Central Asia,569.609,implausible_jump,172.6172
+IRL,Ireland,2025,solar_pv,2493.673,2.493673,GW,Solar,Europe & Central Asia,1004.9999999999998,implausible_jump,277.29540000000003
+IRL,Ireland,2003,wind,210.29999999999998,0.2103,GW,Wind,Europe & Central Asia,75.49999999999997,implausible_jump,9.150000000000006
+IRL,Ireland,2004,wind,336.40003,0.33640003,GW,Wind,Europe & Central Asia,126.10003000000003,implausible_jump,31.266666666666662
+IRN,Iran,2006,solar_pv,0.077,7.7e-05,GW,Solar,Middle East & North Africa,0.042,implausible_jump,0.007499999999999999
+IRN,Iran,2009,solar_pv,0.17300000999999998,0.00017300001,GW,Solar,Middle East & North Africa,0.06300000999999998,implausible_jump,0.021
+IRN,Iran,2010,solar_pv,0.389,0.000389,GW,Solar,Middle East & North Africa,0.21599999000000003,implausible_jump,0.027600001999999995
+IRN,Iran,2013,solar_pv,0.987,0.000987,GW,Solar,Middle East & North Africa,0.53900002,implausible_jump,0.067999996
+IRN,Iran,2014,solar_pv,9.377999999999998,0.009378,GW,Solar,Middle East & North Africa,8.390999999999998,implausible_jump,0.1754
+IRN,Iran,2016,solar_pv,43.208000000000006,0.043208,GW,Solar,Middle East & North Africa,33.830000000000005,implausible_jump,1.7977999999999994
+IRN,Iran,2017,solar_pv,184.47801,0.18447801,GW,Solar,Middle East & North Africa,141.27001,implausible_jump,8.552000004000002
+IRN,Iran,2024,solar_pv,781.638,0.781638,GW,Solar,Middle East & North Africa,186.60996,implausible_jump,61.730008
+IRN,Iran,2025,solar_pv,1781.6380000000001,1.781638,GW,Solar,Middle East & North Africa,1000.0000000000001,implausible_jump,87.152
+IRN,Iran,2003,wind,16.0,0.016,GW,Wind,Middle East & North Africa,4.0,implausible_jump,0.5
+IRN,Iran,2004,wind,24.9,0.0249,GW,Wind,Middle East & North Africa,8.899999999999999,implausible_jump,1.6666666666666667
+IRN,Iran,2005,wind,37.0,0.037,GW,Wind,Middle East & North Africa,12.100000000000001,implausible_jump,3.4749999999999996
+IRN,Iran,2009,wind,92.0,0.092,GW,Wind,Middle East & North Africa,29.0,implausible_jump,9.4
+IRN,Iran,2014,wind,148.78,0.14878,GW,Wind,Middle East & North Africa,41.14999999999999,implausible_jump,8.926000000000002
+IRN,Iran,2016,wind,190.94001,0.19094001,GW,Wind,Middle East & North Africa,37.50001,implausible_jump,11.687999999999999
+IRN,Iran,2017,wind,259.0,0.259,GW,Wind,Middle East & North Africa,68.05999,implausible_jump,18.546001999999998
+IRQ,Iraq,2022,solar_pv,41.576,0.041576,GW,Solar,Middle East & North Africa,4.5,implausible_jump,0.11520000000000011
+IRQ,Iraq,2025,solar_pv,63.57599999999999,0.063576,GW,Solar,Middle East & North Africa,21.999999999999993,implausible_jump,0.9
+ISL,Iceland,2005,geothermal,232.0,232.0,MW,Geothermal (total),Europe & Central Asia,30.0,implausible_jump,7.5
+ISL,Iceland,2006,geothermal,422.0,422.0,MW,Geothermal (total),Europe & Central Asia,190.0,implausible_jump,12.0
+ISL,Iceland,2018,geothermal,755.558,755.558,MW,Geothermal (total),Europe & Central Asia,45.60000000000002,implausible_jump,8.991599999999995
+ISL,Iceland,2023,geothermal,787.58,787.58,MW,Geothermal (total),Europe & Central Asia,30.0,implausible_jump,9.524400000000014
+ISL,Iceland,2015,solar_pv,2.539,0.002539,GW,Solar,Europe & Central Asia,1.4000000000000001,implausible_jump,0.2495
+ISL,Iceland,2017,wind,2.4299999999999997,0.00243,GW,Wind,Europe & Central Asia,-0.5700000000000003,yoy_decline,0.3333333333333333
+ISL,Iceland,2018,wind,2.4,0.0024,GW,Wind,Europe & Central Asia,-0.029999999999999805,yoy_decline,0.10749999999999993
+ISL,Iceland,2020,wind,1.8,0.0018,GW,Wind,Europe & Central Asia,-0.5999999999999999,yoy_decline,-0.12000000000000002
+ISR,Israel,2008,solar_pv,9.0,0.009,GW,Solar,Middle East & North Africa,7.2,implausible_jump,0.4
+ISR,Israel,2009,solar_pv,30.599999999999998,0.0306,GW,Solar,Middle East & North Africa,21.599999999999998,implausible_jump,2.6666666666666665
+ISR,Israel,2010,solar_pv,76.0,0.076,GW,Solar,Middle East & North Africa,45.400000000000006,implausible_jump,7.3999999999999995
+ISR,Israel,2011,solar_pv,195.8,0.1958,GW,Solar,Middle East & North Africa,119.80000000000001,implausible_jump,15.0
+ISR,Israel,2019,solar_pv,2138.1001,2.1381001,GW,Solar,Middle East & North Africa,792.0001,implausible_jump,180.00000000000003
+ISR,Israel,2023,wind,343.25,0.34325,GW,Wind,Middle East & North Africa,207.0,implausible_jump,21.8
+ITA,Italy,2001,geothermal,573.0,573.0,MW,Geothermal (total),Europe & Central Asia,-17.0,yoy_decline,
+ITA,Italy,2004,geothermal,642.0,642.0,MW,Geothermal (total),Europe & Central Asia,-65.0,yoy_decline,39.0
+ITA,Italy,2010,geothermal,728.0,728.0,MW,Geothermal (total),Europe & Central Asia,33.0,implausible_jump,10.6
+ITA,Italy,2014,geothermal,768.0,768.0,MW,Geothermal (total),Europe & Central Asia,39.0,implausible_jump,11.6
+ITA,Italy,2016,geothermal,767.0,767.0,MW,Geothermal (total),Europe & Central Asia,-1.0,yoy_decline,8.0
+ITA,Italy,2006,solar_pv,45.0,0.045,GW,Solar,Europe & Central Asia,11.0,implausible_jump,3.0
+ITA,Italy,2007,solar_pv,110.0,0.11,GW,Solar,Europe & Central Asia,65.0,implausible_jump,5.0
+ITA,Italy,2008,solar_pv,483.0,0.483,GW,Solar,Europe & Central Asia,373.0,implausible_jump,17.6
+ITA,Italy,2009,solar_pv,1264.0,1.264,GW,Solar,Europe & Central Asia,781.0,implausible_jump,91.4
+ITA,Italy,2010,solar_pv,3596.72,3.59672,GW,Solar,Europe & Central Asia,2332.72,implausible_jump,246.6
+ITA,Italy,2011,solar_pv,13041.719000000001,13.041719,GW,Solar,Europe & Central Asia,9444.999000000002,implausible_jump,712.544
+ITA,Italy,2022,solar_pv,24559.967,24.559967,GW,Solar,Europe & Central Asia,2274.2959999999985,implausible_jump,633.9902000000002
+ITA,Italy,2023,solar_pv,29356.114999999998,29.356115,GW,Solar,Europe & Central Asia,4796.147999999997,implausible_jump,1011.1912000000004
+ITA,Italy,2024,solar_pv,35441.868,35.441868,GW,Solar,Europe & Central Asia,6085.753000000004,implausible_jump,1887.9599999999991
+ITA,Italy,2007,wind,2702.0,2.702,GW,Wind,Europe & Central Asia,800.0,implausible_jump,247.6
+JAM,Jamaica,2007,solar_pv,0.40000002,0.00040000002,GW,Solar,Latin America & Caribbean,0.20000001,implausible_jump,0.020000001
+JAM,Jamaica,2008,solar_pv,0.6,0.0006,GW,Solar,Latin America & Caribbean,0.19999997999999997,implausible_jump,0.060000003
+JAM,Jamaica,2010,solar_pv,1.0,0.001,GW,Solar,Latin America & Caribbean,0.30000000000000004,implausible_jump,0.09999999799999999
+JAM,Jamaica,2011,solar_pv,1.5,0.0015,GW,Solar,Latin America & Caribbean,0.5,implausible_jump,0.159999998
+JAM,Jamaica,2014,solar_pv,4.1079996,0.0041079996,GW,Solar,Latin America & Caribbean,2.0019996000000004,implausible_jump,0.30119999999999997
+JAM,Jamaica,2015,solar_pv,6.513,0.006513,GW,Solar,Latin America & Caribbean,2.4050003999999996,implausible_jump,0.68159992
+JAM,Jamaica,2016,solar_pv,27.513001,0.027513001,GW,Solar,Latin America & Caribbean,21.000000999999997,implausible_jump,1.1026
+JAM,Jamaica,2017,solar_pv,55.513002,0.055513002,GW,Solar,Latin America & Caribbean,28.000001,implausible_jump,5.202600199999999
+JAM,Jamaica,2019,solar_pv,107.01299999999999,0.107013,GW,Solar,Latin America & Caribbean,51.49999799999999,implausible_jump,10.6814004
+JOR,Jordan,2012,solar_pv,0.072999996,7.2999996e-05,GW,Solar,Middle East & North Africa,0.029999995999999994,implausible_jump,0.005600000000000001
+JOR,Jordan,2013,solar_pv,0.14100000000000001,0.000141,GW,Solar,Middle East & North Africa,0.06800000400000002,implausible_jump,0.011599999199999999
+JOR,Jordan,2014,solar_pv,0.236,0.000236,GW,Solar,Middle East & North Africa,0.09499999999999997,implausible_jump,0.0252
+JOR,Jordan,2015,solar_pv,56.766998,0.056766998,GW,Solar,Middle East & North Africa,56.530998000000004,implausible_jump,0.044199999999999996
+JOR,Jordan,2016,solar_pv,311.08803,0.31108803,GW,Solar,Middle East & North Africa,254.321032,implausible_jump,11.3503996
+JOR,Jordan,2018,solar_pv,760.193,0.760193,GW,Solar,Middle East & North Africa,342.655,implausible_jump,83.4930000008
+JOR,Jordan,2023,wind,631.1099999999999,0.63111,GW,Wind,Middle East & North Africa,-1.0,yoy_decline,86.74200199999999
+JPN,Japan,2006,geothermal,532.0,532.0,MW,Geothermal (total),East Asia & Pacific,-3.0,yoy_decline,0.4
+JPN,Japan,2012,geothermal,512.0,512.0,MW,Geothermal (total),East Asia & Pacific,-25.0,yoy_decline,1.0
+JPN,Japan,2014,geothermal,508.0,508.0,MW,Geothermal (total),East Asia & Pacific,-4.0,yoy_decline,-4.0
+JPN,Japan,2017,geothermal,471.366,471.366,MW,Geothermal (total),East Asia & Pacific,-54.634000000000015,yoy_decline,-2.2
+JPN,Japan,2021,geothermal,486.814,486.814,MW,Geothermal (total),East Asia & Pacific,-0.18999999999999773,yoy_decline,-5.799199999999996
+JPN,Japan,2022,geothermal,436.814,436.814,MW,Geothermal (total),East Asia & Pacific,-50.0,yoy_decline,-7.837199999999996
+JPN,Japan,2010,solar_pv,3618.0,3.618,GW,Solar,East Asia & Pacific,991.0,implausible_jump,299.0
+JPN,Japan,2013,solar_pv,13599.0,13.599,GW,Solar,East Asia & Pacific,6967.0,implausible_jump,942.6
+JPN,Japan,2014,solar_pv,23339.0,23.339,GW,Solar,East Asia & Pacific,9740.0,implausible_jump,2291.0
+JPN,Japan,2007,wind,1527.0,1.527,GW,Wind,East Asia & Pacific,-278.0,yoy_decline,326.0
+JPN,Japan,2016,wind,3205.0,3.205,GW,Wind,East Asia & Pacific,396.0,implausible_jump,103.0
+JPN,Japan,2023,wind,5369.031,5.369031,GW,Wind,East Asia & Pacific,885.5540000000001,implausible_jump,200.109
+KAZ,Kazakhstan,2018,solar_pv,209.0,0.209,GW,Solar,Europe & Central Asia,150.2,implausible_jump,14.575
+KAZ,Kazakhstan,2019,solar_pv,541.6999999999999,0.5417,GW,Solar,Europe & Central Asia,332.69999999999993,implausible_jump,41.7
+KAZ,Kazakhstan,2020,solar_pv,911.5999999999999,0.9116,GW,Solar,Europe & Central Asia,369.9,implausible_jump,107.332
+KAZ,Kazakhstan,2019,wind,283.79998,0.28379998,GW,Wind,Europe & Central Asia,162.34998000000002,implausible_jump,23.490000000000002
+KAZ,Kazakhstan,2020,wind,486.3,0.4863,GW,Wind,Europe & Central Asia,202.50002,implausible_jump,46.1979956
+KAZ,Kazakhstan,2022,wind,1107.75,1.10775,GW,Wind,Europe & Central Asia,423.80000000000007,implausible_jump,117.1579988
+KEN,Kenya,2010,geothermal,198.0,198.0,MW,Geothermal (total),Sub-Saharan Africa,35.0,implausible_jump,7.0
+KEN,Kenya,2014,geothermal,366.1,366.1,MW,Geothermal (total),Sub-Saharan Africa,160.60000000000002,implausible_jump,15.5
+KEN,Kenya,2015,geothermal,618.9,618.9,MW,Geothermal (total),Sub-Saharan Africa,252.79999999999995,implausible_jump,40.620000000000005
+KEN,Kenya,2024,geothermal,939.73,939.73,MW,Geothermal (total),Sub-Saharan Africa,-45.0,yoy_decline,60.186000000000014
+KEN,Kenya,2025,geothermal,925.42,925.42,MW,Geothermal (total),Sub-Saharan Africa,-14.31000000000006,yoy_decline,51.186000000000014
+KEN,Kenya,2008,solar_pv,0.15944,0.00015944,GW,Solar,Sub-Saharan Africa,0.15789999999999998,implausible_jump,0.0006500000000000001
+KEN,Kenya,2011,solar_pv,1.2513399,0.0012513399,GW,Solar,Sub-Saharan Africa,1.0600199000000001,implausible_jump,0.038216
+KEN,Kenya,2012,solar_pv,2.8353601,0.0028353601,GW,Solar,Sub-Saharan Africa,1.5840201999999999,implausible_jump,0.24995998000000003
+KEN,Kenya,2013,solar_pv,5.8005493999999995,0.0058005494,GW,Solar,Sub-Saharan Africa,2.9651892999999996,implausible_jump,0.56676402
+KEN,Kenya,2014,solar_pv,12.96391,0.01296391,GW,Solar,Sub-Saharan Africa,7.163360600000001,implausible_jump,1.12822188
+KEN,Kenya,2015,solar_pv,26.729368,0.026729368,GW,Solar,Sub-Saharan Africa,13.765458,implausible_jump,2.556954
+KEN,Kenya,2018,solar_pv,92.25198599999999,0.092251986,GW,Solar,Sub-Saharan Africa,55.40825399999999,implausible_jump,6.801674379999999
+KEN,Kenya,2021,solar_pv,173.37838,0.17337838,GW,Solar,Sub-Saharan Africa,63.054919999999996,implausible_jump,16.718818399999996
+KEN,Kenya,2022,solar_pv,267.2135,0.2672135,GW,Solar,Sub-Saharan Africa,93.83512000000002,implausible_jump,28.491747999999994
+KEN,Kenya,2023,solar_pv,474.92906,0.47492906,GW,Solar,Sub-Saharan Africa,207.71555999999998,implausible_jump,46.073953599999996
+KEN,Kenya,2015,wind,26.1,0.0261,GW,Wind,Sub-Saharan Africa,20.249999700000004,implausible_jump,1.0900000559999998
+KEN,Kenya,2018,wind,336.1,0.3361,GW,Wind,Sub-Saharan Africa,309.89000100000004,implausible_jump,4.1119998
+KHM,Cambodia,2007,solar_pv,1.556,0.001556,GW,Solar,East Asia & Pacific,0.86299996,implausible_jump,0.10160000799999999
+KHM,Cambodia,2011,solar_pv,3.899,0.003899,GW,Solar,East Asia & Pacific,1.7029999999999998,implausible_jump,0.3306
+KHM,Cambodia,2014,solar_pv,9.187000000000001,0.009187,GW,Solar,East Asia & Pacific,3.3100000000000005,implausible_jump,0.79500002
+KHM,Cambodia,2016,solar_pv,18.363,0.018363,GW,Solar,East Asia & Pacific,6.174000999999999,implausible_jump,1.9985998000000003
+KHM,Cambodia,2017,solar_pv,32.039,0.032039,GW,Solar,East Asia & Pacific,13.676000000000002,implausible_jump,2.8928
+KHM,Cambodia,2019,solar_pv,139.988,0.139988,GW,Solar,East Asia & Pacific,97.25999999999999,implausible_jump,7.3702
+KHM,Cambodia,2020,solar_pv,333.125,0.333125,GW,Solar,East Asia & Pacific,193.137,implausible_jump,26.160199999999996
+KHM,Cambodia,2024,solar_pv,971.7529999999999,0.971753,GW,Solar,East Asia & Pacific,484.69699999999995,implausible_jump,88.8656
+KHM,Cambodia,2025,solar_pv,1481.7531,1.4817531,GW,Solar,East Asia & Pacific,510.0001,implausible_jump,166.35299999999998
+KIR,Kiribati,2014,solar_pv,0.038000002,3.8000002e-05,GW,Solar,East Asia & Pacific,0.010000002999999997,implausible_jump,0.0019999999999999996
+KIR,Kiribati,2015,solar_pv,0.95500005,0.00095500005,GW,Solar,East Asia & Pacific,0.917000048,implausible_jump,0.004000000599999999
+KIR,Kiribati,2022,solar_pv,1.8159999999999998,0.001816,GW,Solar,East Asia & Pacific,-0.017000000000000126,yoy_decline,0.06600001999999998
+KIR,Kiribati,2023,solar_pv,4.0929997,0.0040929997,GW,Solar,East Asia & Pacific,2.2769997,implausible_jump,0.06260001999999995
+KNA,Saint Kitts and Nevis,2013,solar_pv,1.431,0.001431,GW,Solar,Latin America & Caribbean,1.25199999,implausible_jump,0.05850000500000001
+KNA,Saint Kitts and Nevis,2020,solar_pv,3.0140000000000002,0.003014,GW,Solar,Latin America & Caribbean,1.0,implausible_jump,0.11639998000000004
+KNA,Saint Kitts and Nevis,2024,solar_pv,4.5140004,0.0045140004,GW,Solar,Latin America & Caribbean,1.5000003999999993,implausible_jump,0.21000000000000005
+KOR,South Korea,2004,solar_pv,9.0,0.009,GW,Solar,East Asia & Pacific,3.0,implausible_jump,0.6666666666666666
+KOR,South Korea,2005,solar_pv,14.0,0.014,GW,Solar,East Asia & Pacific,5.0,implausible_jump,1.25
+KOR,South Korea,2006,solar_pv,36.0,0.036,GW,Solar,East Asia & Pacific,22.0,implausible_jump,2.0
+KOR,South Korea,2007,solar_pv,81.0,0.081,GW,Solar,East Asia & Pacific,45.0,implausible_jump,6.2
+KOR,South Korea,2008,solar_pv,357.0,0.357,GW,Solar,East Asia & Pacific,276.0,implausible_jump,15.2
+KOR,South Korea,2014,solar_pv,2731.2,2.7312,GW,Solar,East Asia & Pacific,897.0000999999997,implausible_jump,295.43998
+KOR,South Korea,2004,wind,31.0,0.031,GW,Wind,East Asia & Pacific,-7.0,yoy_decline,8.0
+KOR,South Korea,2005,wind,184.0,0.184,GW,Wind,East Asia & Pacific,153.0,implausible_jump,4.25
+KOR,South Korea,2008,wind,298.0,0.298,GW,Wind,East Asia & Pacific,105.0,implausible_jump,33.4
+KOR,South Korea,2015,wind,853.0,0.853,GW,Wind,East Asia & Pacific,208.0,implausible_jump,62.4
+KWT,Kuwait,2014,solar_pv,3.549,0.003549,GW,Solar,Middle East & North Africa,3.435,implausible_jump,0.0535
+KWT,Kuwait,2016,solar_pv,22.009,0.022009,GW,Solar,Middle East & North Africa,17.3280004,implausible_jump,1.1684999
+KWT,Kuwait,2019,solar_pv,84.259,0.084259,GW,Solar,Middle East & North Africa,50.275,implausible_jump,6.774000000000001
+LAO,Laos,2008,solar_pv,0.107,0.000107,GW,Solar,East Asia & Pacific,0.0050000000000000044,implausible_jump,0.0004999987499999976
+LAO,Laos,2010,solar_pv,0.154,0.000154,GW,Solar,East Asia & Pacific,0.046,implausible_jump,0.001599998999999999
+LAO,Laos,2013,solar_pv,0.608,0.000608,GW,Solar,East Asia & Pacific,0.45299999999999996,implausible_jump,0.010600000000000002
+LAO,Laos,2014,solar_pv,1.657,0.001657,GW,Solar,East Asia & Pacific,1.049,implausible_jump,0.1002
+LAO,Laos,2017,solar_pv,8.762,0.008762,GW,Solar,East Asia & Pacific,6.072000000000001,implausible_jump,0.507
+LAO,Laos,2018,solar_pv,34.244,0.034244,GW,Solar,East Asia & Pacific,25.482,implausible_jump,1.7214000000000003
+LAO,Laos,2019,solar_pv,33.825003,0.033825003,GW,Solar,East Asia & Pacific,-0.4189969999999974,yoy_decline,6.727200000000001
+LAO,Laos,2025,solar_pv,1058.1009,1.0581009,GW,Solar,East Asia & Pacific,999.9998979999999,implausible_jump,4.8551998
+LBN,Lebanon,2013,solar_pv,1.86,0.00186,GW,Solar,Middle East & North Africa,1.07,implausible_jump,0.197
+LBN,Lebanon,2014,solar_pv,4.5,0.0045,GW,Solar,Middle East & North Africa,2.6399999999999997,implausible_jump,0.37160000000000004
+LBN,Lebanon,2015,solar_pv,11.2,0.0112,GW,Solar,Middle East & North Africa,6.699999999999999,implausible_jump,0.8995999999999998
+LBN,Lebanon,2016,solar_pv,24.400000000000002,0.0244,GW,Solar,Middle East & North Africa,13.200000000000003,implausible_jump,2.1733999999999996
+LBN,Lebanon,2021,solar_pv,206.3,0.2063,GW,Solar,Middle East & North Africa,114.00000000000001,implausible_jump,16.22
+LBN,Lebanon,2022,solar_pv,869.3,0.8693,GW,Solar,Middle East & North Africa,663.0,implausible_jump,36.38
+LBR,Liberia,2016,solar_pv,0.36190997,0.00036190997,GW,Solar,Sub-Saharan Africa,0.22907997000000005,implausible_jump,0.028812499749999994
+LBR,Liberia,2017,solar_pv,0.73131,0.00073131,GW,Solar,Sub-Saharan Africa,0.36940003,implausible_jump,0.0688659938
+LBR,Liberia,2020,solar_pv,2.4404700000000004,0.00244047,GW,Solar,Sub-Saharan Africa,0.8877300000000004,implausible_jump,0.28883200000000003
+LBY,Libya,2021,solar_pv,6.333,0.006333,GW,Solar,Middle East & North Africa,1.2220000000000004,implausible_jump,0.04220000000000006
+LBY,Libya,2023,solar_pv,8.333,0.008333,GW,Solar,Middle East & North Africa,2.0,implausible_jump,0.24459994000000015
+LCA,Saint Lucia,2012,solar_pv,0.050000002,5.0000002e-05,GW,Solar,Latin America & Caribbean,0.030000002,implausible_jump,0.005
+LCA,Saint Lucia,2014,solar_pv,0.100000005,0.000100000005,GW,Solar,Latin America & Caribbean,0.040000005,implausible_jump,0.0125
+LCA,Saint Lucia,2015,solar_pv,0.7599999700000001,0.00075999997,GW,Solar,Latin America & Caribbean,0.6599999650000001,implausible_jump,0.018000001
+LCA,Saint Lucia,2018,solar_pv,3.8649999999999998,0.003865,GW,Solar,Latin America & Caribbean,3.0,implausible_jump,0.16299999960000003
+LCA,Saint Lucia,2024,solar_pv,4.98,0.00498,GW,Solar,Latin America & Caribbean,0.7410000000000005,implausible_jump,0.07480000000000002
+LCA,Saint Lucia,2025,solar_pv,5.53,0.00553,GW,Solar,Latin America & Caribbean,0.5499999999999998,implausible_jump,0.17400000000000002
+LKA,Sri Lanka,2011,solar_pv,9.061,0.009061,GW,Solar,South Asia,2.1250003,implausible_jump,0.67499996
+LKA,Sri Lanka,2013,solar_pv,12.503999,0.012503999,GW,Solar,South Asia,3.3609989999999996,implausible_jump,0.8448000000000002
+LKA,Sri Lanka,2014,solar_pv,22.356002,0.022356002,GW,Solar,South Asia,9.852003,implausible_jump,1.3851998
+LKA,Sri Lanka,2015,solar_pv,36.797002,0.036797002,GW,Solar,South Asia,14.440999999999999,implausible_jump,3.2198003999999996
+LKA,Sri Lanka,2016,solar_pv,71.44300000000001,0.071443,GW,Solar,South Asia,34.64599800000001,implausible_jump,5.972200459999999
+LKA,Sri Lanka,2017,solar_pv,154.225,0.154225,GW,Solar,South Asia,82.78199999999998,implausible_jump,12.476400000000002
+LKA,Sri Lanka,2024,solar_pv,1579.25,1.57925,GW,Solar,South Asia,621.4129999999999,implausible_jump,145.93120000000005
+LKA,Sri Lanka,2025,solar_pv,2507.4440999999997,2.5074441,GW,Solar,South Asia,928.1940999999997,implausible_jump,245.93239999999997
+LKA,Sri Lanka,2012,wind,76.64999999999999,0.07665,GW,Wind,South Asia,32.80000299999999,implausible_jump,8.1699994
+LKA,Sri Lanka,2018,wind,128.44998999999999,0.12844999,GW,Wind,South Asia,-3.0000100000000316,yoy_decline,10.960000000000004
+LKA,Sri Lanka,2020,wind,179.0,0.179,GW,Wind,South Asia,50.550010000000015,implausible_jump,1.3999979999999965
+LKA,Sri Lanka,2021,wind,252.0,0.252,GW,Wind,South Asia,73.0,implausible_jump,9.509999999999996
+LSO,Lesotho,2018,solar_pv,0.37357,0.00037357,GW,Solar,Sub-Saharan Africa,-0.065025,yoy_decline,0.00024250250000000528
+LSO,Lesotho,2021,solar_pv,0.56971004,0.00056971004,GW,Solar,Sub-Saharan Africa,-0.03559992000000001,yoy_decline,0.03353699400000001
+LSO,Lesotho,2022,solar_pv,0.73951,0.00073951,GW,Solar,Sub-Saharan Africa,0.16979995999999997,implausible_jump,0.026223008000000003
+LSO,Lesotho,2023,solar_pv,28.79459,0.02879459,GW,Solar,Sub-Saharan Africa,28.05508,implausible_jump,0.060183
+LTU,Lithuania,2012,solar_pv,7.0,0.007,GW,Solar,Europe & Central Asia,6.7,implausible_jump,0.066666665
+LTU,Lithuania,2013,solar_pv,65.65400000000001,0.065654,GW,Solar,Europe & Central Asia,58.65400000000001,implausible_jump,1.72499999875
+LTU,Lithuania,2019,solar_pv,130.01299999999998,0.130013,GW,Solar,Europe & Central Asia,40.926004999999975,implausible_jump,4.686598999999998
+LTU,Lithuania,2020,solar_pv,244.49499,0.24449499,GW,Solar,Europe & Central Asia,114.48199000000002,implausible_jump,12.681399999999996
+LTU,Lithuania,2021,solar_pv,421.88102,0.42188102,GW,Solar,Europe & Central Asia,177.38602999999998,implausible_jump,35.577798
+LTU,Lithuania,2022,solar_pv,738.468,0.738468,GW,Solar,Europe & Central Asia,316.58698,implausible_jump,70.868004
+LTU,Lithuania,2023,solar_pv,1329.558,1.329558,GW,Solar,Europe & Central Asia,591.09,implausible_jump,132.7104
+LTU,Lithuania,2024,solar_pv,2575.0,2.575,GW,Solar,Europe & Central Asia,1245.442,implausible_jump,248.09420100000003
+LTU,Lithuania,2009,wind,98.0,0.098,GW,Wind,Europe & Central Asia,44.0,implausible_jump,13.25
+LTU,Lithuania,2015,wind,436.0,0.436,GW,Wind,Europe & Central Asia,148.0,implausible_jump,38.0
+LTU,Lithuania,2021,wind,671.0,0.671,GW,Wind,Europe & Central Asia,131.0,implausible_jump,20.8
+LTU,Lithuania,2022,wind,946.0,0.946,GW,Wind,Europe & Central Asia,275.0,implausible_jump,32.4
+LTU,Lithuania,2023,wind,1284.0,1.284,GW,Wind,Europe & Central Asia,338.0,implausible_jump,85.6
+LTU,Lithuania,2024,wind,1832.0,1.832,GW,Wind,Europe & Central Asia,548.0,implausible_jump,150.2
+LUX,Luxembourg,2010,solar_pv,29.451,0.029451,GW,Solar,Europe & Central Asia,3.094000000000001,implausible_jump,0.5591999999999999
+LUX,Luxembourg,2011,solar_pv,40.666000000000004,0.040666,GW,Solar,Europe & Central Asia,11.215000000000003,implausible_jump,1.1736000000000004
+LUX,Luxembourg,2012,solar_pv,74.654,0.074654,GW,Solar,Europe & Central Asia,33.98799999999999,implausible_jump,3.394000000000001
+LUX,Luxembourg,2019,solar_pv,159.736,0.159736,GW,Solar,Europe & Central Asia,29.111999999999995,implausible_jump,7.120599999999998
+LUX,Luxembourg,2021,solar_pv,277.161,0.277161,GW,Solar,Europe & Central Asia,90.518,implausible_jump,14.074199999999996
+LUX,Luxembourg,2001,wind,13.899999999999999,0.0139,GW,Wind,Europe & Central Asia,-0.10000000000000142,yoy_decline,
+LUX,Luxembourg,2004,wind,34.900002,0.034900002,GW,Wind,Europe & Central Asia,14.400002,implausible_jump,2.1666666666666665
+LUX,Luxembourg,2012,wind,58.327,0.058327,GW,Wind,Europe & Central Asia,13.800000000000004,implausible_jump,1.9253995999999987
+LUX,Luxembourg,2016,wind,119.69399999999999,0.119694,GW,Wind,Europe & Central Asia,55.899999999999984,implausible_jump,4.0133994
+LUX,Luxembourg,2021,wind,136.44400000000002,0.136444,GW,Wind,Europe & Central Asia,-16.300009999999986,yoy_decline,17.790001999999998
+LUX,Luxembourg,2022,wind,165.334,0.165334,GW,Wind,Europe & Central Asia,28.889999999999986,implausible_jump,3.350000000000006
+LUX,Luxembourg,2023,wind,207.33599999999998,0.207336,GW,Wind,Europe & Central Asia,42.00199999999998,implausible_jump,9.128000000000004
+LVA,Latvia,2022,solar_pv,113.0,0.113,GW,Solar,Europe & Central Asia,105.8450002,implausible_jump,1.29299996
+LVA,Latvia,2023,solar_pv,319.0,0.319,GW,Solar,Europe & Central Asia,206.0,implausible_jump,22.462
+LVA,Latvia,2024,solar_pv,660.4060000000001,0.660406,GW,Solar,Europe & Central Asia,341.40600000000006,implausible_jump,63.4076
+LVA,Latvia,2011,wind,36.0,0.036,GW,Wind,Europe & Central Asia,6.0,implausible_jump,0.8
+LVA,Latvia,2012,wind,59.0,0.059,GW,Wind,Europe & Central Asia,23.0,implausible_jump,2.0
+LVA,Latvia,2015,wind,68.165004,0.068165004,GW,Wind,Europe & Central Asia,-0.7499960000000101,yoy_decline,7.983000000000001
+LVA,Latvia,2021,wind,77.129,0.077129,GW,Wind,Europe & Central Asia,-1.0430000000000064,yoy_decline,2.001399200000003
+LVA,Latvia,2022,wind,82.42600399999999,0.082426004,GW,Wind,Europe & Central Asia,5.297003999999987,implausible_jump,1.4448000000000008
+LVA,Latvia,2023,wind,128.268,0.128268,GW,Wind,Europe & Central Asia,45.84199600000001,implausible_jump,1.0642007999999976
+MAF,Saint Martin (French part),2016,solar_pv,1.8,0.0018,GW,Solar,Latin America & Caribbean,-0.8,yoy_decline,0.6000000000000001
+MAF,Saint Martin (French part),2017,solar_pv,0.100000005,0.000100000005,GW,Solar,Latin America & Caribbean,-1.699999995,yoy_decline,0.1333333333333334
+MAF,Saint Martin (French part),2025,solar_pv,17.1,0.0171,GW,Solar,Latin America & Caribbean,15.000000000000002,implausible_jump,0.32
+MAR,Morocco,2010,solar_pv,33.545,0.033545,GW,Solar,Middle East & North Africa,20.100001000000002,implausible_jump,0.8689997999999999
+MAR,Morocco,2015,solar_pv,199.8,0.1998,GW,Solar,Middle East & North Africa,160.20000000000002,implausible_jump,5.2310002
+MAR,Morocco,2018,solar_pv,733.895,0.733895,GW,Solar,Middle East & North Africa,530.0,implausible_jump,33.7442
+MAR,Morocco,2024,solar_pv,951.0,0.951,GW,Solar,Middle East & North Africa,97.0,implausible_jump,24.021000000000004
+MAR,Morocco,2025,solar_pv,1086.0,1.086,GW,Solar,Middle East & North Africa,135.0,implausible_jump,43.419399999999996
+MAR,Morocco,2009,wind,221.0,0.221,GW,Wind,Middle East & North Africa,107.0,implausible_jump,12.0
+MAR,Morocco,2013,wind,495.0,0.495,GW,Wind,Middle East & North Africa,240.0,implausible_jump,28.2
+MAR,Morocco,2014,wind,797.0,0.797,GW,Wind,Middle East & North Africa,302.0,implausible_jump,76.2
+MAR,Morocco,2023,wind,2076.0,2.076,GW,Wind,Middle East & North Africa,518.0,implausible_jump,107.2
+MDA,Moldova,2019,solar_pv,5.0,0.005,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.5
+MDA,Moldova,2020,solar_pv,4.3,0.0043,GW,Solar,Europe & Central Asia,-0.7000000000000002,yoy_decline,0.8
+MDA,Moldova,2021,solar_pv,14.475999,0.014475999,GW,Solar,Europe & Central Asia,10.175999000000001,implausible_jump,0.6599999999999999
+MDA,Moldova,2022,solar_pv,60.13,0.06013,GW,Solar,Europe & Central Asia,45.654001,implausible_jump,2.4951998000000004
+MDA,Moldova,2023,solar_pv,200.61,0.20061,GW,Solar,Europe & Central Asia,140.48000000000002,implausible_jump,11.626000000000001
+MDA,Moldova,2024,solar_pv,399.70002,0.39970002,GW,Solar,Europe & Central Asia,199.09001999999998,implausible_jump,39.522000000000006
+MDA,Moldova,2025,solar_pv,710.56,0.71056,GW,Solar,Europe & Central Asia,310.85997999999995,implausible_jump,78.940004
+MDA,Moldova,2017,wind,9.19,0.00919,GW,Wind,Europe & Central Asia,7.411999999999999,implausible_jump,0.25933333333333336
+MDA,Moldova,2018,wind,33.0,0.033,GW,Wind,Europe & Central Asia,23.810000000000002,implausible_jump,2.0475
+MDA,Moldova,2021,wind,67.0,0.067,GW,Wind,Europe & Central Asia,26.0,implausible_jump,8.0
+MDA,Moldova,2022,wind,115.1,0.1151,GW,Wind,Europe & Central Asia,48.099999999999994,implausible_jump,13.044400000000001
+MDA,Moldova,2025,wind,246.51999999999998,0.24652,GW,Wind,Europe & Central Asia,88.31999999999996,implausible_jump,24.640000000000004
+MDG,Madagascar,2010,solar_pv,0.008239999,8.239999e-06,GW,Solar,Sub-Saharan Africa,0.0042399989999999995,implausible_jump,0.0006666666666666666
+MDG,Madagascar,2012,solar_pv,0.25823998,0.00025823998,GW,Solar,Sub-Saharan Africa,0.24999998099999998,implausible_jump,0.0012479998
+MDG,Madagascar,2015,solar_pv,0.44242001999999997,0.00044242002,GW,Solar,Sub-Saharan Africa,0.16590003999999997,implausible_jump,0.054503996
+MDG,Madagascar,2016,solar_pv,1.24752,0.00124752,GW,Solar,Sub-Saharan Africa,0.80509998,implausible_jump,0.0868360042
+MDG,Madagascar,2018,solar_pv,22.00355,0.02200355,GW,Solar,Sub-Saharan Africa,20.217600100000002,implausible_jump,0.30554198400000004
+MDG,Madagascar,2021,solar_pv,24.158140000000003,0.02415814,GW,Solar,Sub-Saharan Africa,-0.13122999999999863,yoy_decline,4.769389996
+MDG,Madagascar,2022,solar_pv,52.95892,0.05295892,GW,Solar,Sub-Saharan Africa,28.800779999999996,implausible_jump,4.582124000000001
+MDV,Maldives,2009,solar_pv,0.14399999,0.00014399999,GW,Solar,South Asia,0.06999999,implausible_jump,0.020666666666666663
+MDV,Maldives,2012,solar_pv,1.324,0.001324,GW,Solar,South Asia,1.1400000000000001,implausible_jump,0.0264
+MDV,Maldives,2014,solar_pv,3.882,0.003882,GW,Solar,South Asia,2.1289999,implausible_jump,0.33580002000000003
+MDV,Maldives,2018,solar_pv,16.477999999999998,0.016478,GW,Solar,South Asia,5.686999999999998,implausible_jump,1.8934000000000002
+MDV,Maldives,2019,solar_pv,29.0,0.029,GW,Solar,South Asia,12.522000000000002,implausible_jump,2.9449999799999995
+MEX,Mexico,2003,geothermal,953.0,953.0,MW,Geothermal (total),Latin America & Caribbean,100.0,implausible_jump,5.0
+MEX,Mexico,2010,geothermal,883.0,883.0,MW,Geothermal (total),Latin America & Caribbean,-75.0,yoy_decline,1.0
+MEX,Mexico,2011,geothermal,808.0,808.0,MW,Geothermal (total),Latin America & Caribbean,-75.0,yoy_decline,-14.0
+MEX,Mexico,2016,geothermal,923.5,923.5,MW,Geothermal (total),Latin America & Caribbean,25.5,implausible_jump,3.0
+MEX,Mexico,2007,solar_pv,19.0,0.019,GW,Solar,Latin America & Caribbean,3.0,implausible_jump,0.2
+MEX,Mexico,2009,solar_pv,25.15,0.02515,GW,Solar,Latin America & Caribbean,6.149999999999999,implausible_jump,0.6
+MEX,Mexico,2011,solar_pv,42.400002,0.042400002,GW,Solar,Latin America & Caribbean,12.590002000000002,implausible_jump,2.7619999999999996
+MEX,Mexico,2012,solar_pv,72.8,0.0728,GW,Solar,Latin America & Caribbean,30.399997999999997,implausible_jump,5.2800004000000005
+MEX,Mexico,2013,solar_pv,109.0,0.109,GW,Solar,Latin America & Caribbean,36.2,implausible_jump,10.76
+MEX,Mexico,2014,solar_pv,174.34,0.17434,GW,Solar,Latin America & Caribbean,65.34,implausible_jump,18.0
+MEX,Mexico,2015,solar_pv,295.0,0.295,GW,Solar,Latin America & Caribbean,120.66,implausible_jump,29.838
+MEX,Mexico,2016,solar_pv,606.0,0.606,GW,Solar,Latin America & Caribbean,311.0,implausible_jump,53.038
+MEX,Mexico,2017,solar_pv,1072.0,1.072,GW,Solar,Latin America & Caribbean,466.0,implausible_jump,112.71999960000001
+MEX,Mexico,2018,solar_pv,2769.805,2.769805,GW,Solar,Latin America & Caribbean,1697.8049999999998,implausible_jump,199.84
+MEX,Mexico,2019,solar_pv,6247.084,6.247084,GW,Solar,Latin America & Caribbean,3477.279,implausible_jump,532.161
+MEX,Mexico,2006,wind,101.0,0.101,GW,Wind,Latin America & Caribbean,83.0,implausible_jump,0.2
+MEX,Mexico,2009,wind,425.0,0.425,GW,Wind,Latin America & Caribbean,324.0,implausible_jump,16.6
+MEX,Mexico,2012,wind,1815.1109000000001,1.8151109,GW,Wind,Latin America & Caribbean,1214.0429,implausible_jump,100.01360000000003
+MEX,Mexico,2018,wind,4180.2597,4.1802597,GW,Wind,Latin America & Caribbean,-0.13260000000082073,yoy_decline,473.0562800000001
+MEX,Mexico,2019,wind,6541.26,6.54126,GW,Wind,Latin America & Caribbean,2361.0003000000006,implausible_jump,411.62893999999994
+MEX,Mexico,2023,wind,7317.7204,7.3177204,GW,Wind,Latin America & Caribbean,-315.95989999999983,yoy_decline,690.6575999999999
+MHL,Marshall Islands,2008,solar_pv,0.15,0.00015,GW,Solar,East Asia & Pacific,0.08,implausible_jump,0.005999999999999998
+MHL,Marshall Islands,2009,solar_pv,0.26499998,0.00026499998,GW,Solar,East Asia & Pacific,0.11499998000000003,implausible_jump,0.022
+MHL,Marshall Islands,2014,solar_pv,1.0250000000000001,0.001025,GW,Solar,East Asia & Pacific,0.43300000000000016,implausible_jump,0.0884
+MHL,Marshall Islands,2016,solar_pv,1.625,0.001625,GW,Solar,East Asia & Pacific,0.5999999999999999,implausible_jump,0.14200000000000004
+MHL,Marshall Islands,2022,solar_pv,1.7690001,0.0017690001,GW,Solar,East Asia & Pacific,0.0680000999999999,implausible_jump,0.015200000000000014
+MHL,Marshall Islands,2023,solar_pv,1.8829999000000002,0.0018829999,GW,Solar,East Asia & Pacific,0.1139998000000002,implausible_jump,0.016800039999999995
+MHL,Marshall Islands,2024,solar_pv,3.1830000000000003,0.003183,GW,Solar,East Asia & Pacific,1.3000001,implausible_jump,0.03639998000000002
+MKD,North Macedonia,2014,solar_pv,15.0,0.015,GW,Solar,Europe & Central Asia,8.0,implausible_jump,2.5
+MKD,North Macedonia,2020,solar_pv,29.719999,0.029719999,GW,Solar,Europe & Central Asia,13.007000000000001,implausible_jump,0.3425998
+MKD,North Macedonia,2021,solar_pv,45.199999999999996,0.0452,GW,Solar,Europe & Central Asia,15.480000999999994,implausible_jump,2.6060000000000003
+MKD,North Macedonia,2022,solar_pv,144.0,0.144,GW,Solar,Europe & Central Asia,98.80000000000001,implausible_jump,5.7002
+MKD,North Macedonia,2023,solar_pv,547.742,0.547742,GW,Solar,Europe & Central Asia,403.74199999999996,implausible_jump,25.460200000000004
+MKD,North Macedonia,2024,solar_pv,869.3149999999999,0.869315,GW,Solar,Europe & Central Asia,321.573,implausible_jump,106.2086
+MKD,North Macedonia,2025,wind,102.800004,0.102800004,GW,Wind,Europe & Central Asia,30.000004000000004,implausible_jump,7.2
+MLI,Mali,2010,solar_pv,0.4703,0.0004703,GW,Solar,Sub-Saharan Africa,0.3826,implausible_jump,0.04295
+MLI,Mali,2011,solar_pv,0.9663,0.0009663,GW,Solar,Sub-Saharan Africa,0.49600000000000005,implausible_jump,0.15616666666666668
+MLI,Mali,2013,solar_pv,3.3342,0.0033342,GW,Solar,Sub-Saharan Africa,1.9915,implausible_jump,0.26818
+MLI,Mali,2020,solar_pv,61.54494,0.06154494,GW,Solar,Sub-Saharan Africa,50.466769,implausible_jump,1.35450616
+MLT,Malta,2009,solar_pv,0.9,0.0009,GW,Solar,Middle East & North Africa,0.69999999,implausible_jump,0.033333335
+MLT,Malta,2010,solar_pv,0.80000004,0.00080000004,GW,Solar,Middle East & North Africa,-0.09999996,yoy_decline,0.19999999875000002
+MLT,Malta,2011,solar_pv,5.3000003,0.0053000003,GW,Solar,Middle East & North Africa,4.50000026,implausible_jump,0.140000007
+MLT,Malta,2012,solar_pv,15.7,0.0157,GW,Solar,Middle East & North Africa,10.399999699999999,implausible_jump,1.040000059
+MLT,Malta,2013,solar_pv,27.516998,0.027516998,GW,Solar,Middle East & North Africa,11.816998000000002,implausible_jump,3.119999999
+MLT,Malta,2014,solar_pv,53.608000000000004,0.053608,GW,Solar,Middle East & North Africa,26.091002000000003,implausible_jump,5.4633995980000005
+MLT,Malta,2023,wind,0.057,5.7e-05,GW,Wind,Middle East & North Africa,-0.043000005,yoy_decline,0.0
+MMR,Myanmar,2010,solar_pv,0.40000002,0.00040000002,GW,Solar,East Asia & Pacific,0.20000001,implausible_jump,0.0500000025
+MMR,Myanmar,2011,solar_pv,1.4,0.0014,GW,Solar,East Asia & Pacific,0.9999999799999999,implausible_jump,0.100000005
+MMR,Myanmar,2012,solar_pv,2.8,0.0028,GW,Solar,East Asia & Pacific,1.4,implausible_jump,0.32499999874999996
+MMR,Myanmar,2015,solar_pv,20.819,0.020819,GW,Solar,East Asia & Pacific,14.547999999999998,implausible_jump,1.214199998
+MMR,Myanmar,2019,solar_pv,88.48199,0.08848199,GW,Solar,East Asia & Pacific,40.939989999999995,implausible_jump,8.666599999999999
+MMR,Myanmar,2020,solar_pv,84.496,0.084496,GW,Solar,East Asia & Pacific,-3.985990000000001,yoy_decline,16.442197999999998
+MMR,Myanmar,2022,solar_pv,181.0,0.181,GW,Solar,East Asia & Pacific,70.553,implausible_jump,15.6878
+MNE,Montenegro,2023,solar_pv,17.299999,0.017299999,GW,Solar,Europe & Central Asia,14.429998999999999,implausible_jump,0.15000000000000013
+MNE,Montenegro,2024,solar_pv,63.70000000000001,0.0637,GW,Solar,Europe & Central Asia,46.40000100000001,implausible_jump,4.909999666666667
+MNG,Mongolia,2008,solar_pv,6.4299995999999995,0.0064299996,GW,Solar,East Asia & Pacific,4.1299996,implausible_jump,0.30700000000000005
+MNG,Mongolia,2010,solar_pv,11.584999999999999,0.011585,GW,Solar,East Asia & Pacific,4.869999999999999,implausible_jump,1.048
+MNG,Mongolia,2016,solar_pv,23.596,0.023596,GW,Solar,East Asia & Pacific,10.0,implausible_jump,0.4022000000000002
+MNG,Mongolia,2017,solar_pv,56.296,0.056296,GW,Solar,East Asia & Pacific,32.7,implausible_jump,2.1436
+MNG,Mongolia,2024,solar_pv,143.19799999999998,0.143198,GW,Solar,East Asia & Pacific,34.79999999999998,implausible_jump,7.120400999999998
+MNG,Mongolia,2025,solar_pv,189.198,0.189198,GW,Solar,East Asia & Pacific,46.00000000000003,implausible_jump,9.080397999999994
+MNG,Mongolia,2007,wind,0.4732,0.0004732,GW,Wind,East Asia & Pacific,0.45,implausible_jump,0.0022599998000000002
+MNG,Mongolia,2013,wind,50.605700000000006,0.0506057,GW,Wind,East Asia & Pacific,49.60000000000001,implausible_jump,0.1065
+MNG,Mongolia,2017,wind,101.005696,0.101005696,GW,Wind,East Asia & Pacific,50.399995999999994,implausible_jump,9.986500000000001
+MNG,Mongolia,2020,wind,156.0,0.156,GW,Wind,East Asia & Pacific,-0.0057099999999934425,yoy_decline,21.080001999999997
+MNG,Mongolia,2021,wind,155.9943,0.1559943,GW,Wind,East Asia & Pacific,-0.005699999999990268,yoy_decline,21.07886
+MNG,Mongolia,2022,wind,155.9886,0.1559886,GW,Wind,East Asia & Pacific,-0.00570000000001869,yoy_decline,21.07772
+MNG,Mongolia,2023,wind,154.58861,0.15458861,GW,Wind,East Asia & Pacific,-1.3999900000000025,yoy_decline,10.996580799999998
+MNG,Mongolia,2025,wind,155.0,0.155,GW,Wind,East Asia & Pacific,-0.988599999999991,yoy_decline,-0.00342200000000048
+MOZ,Mozambique,2019,solar_pv,47.89557,0.04789557,GW,Solar,Sub-Saharan Africa,43.084161,implausible_jump,0.417914
+MOZ,Mozambique,2022,solar_pv,114.87756,0.11487756,GW,Solar,Sub-Saharan Africa,51.52563,implausible_jump,11.8639702
+MRT,Mauritania,2016,solar_pv,34.766,0.034766,GW,Solar,Sub-Saharan Africa,16.599999999999998,implausible_jump,0.08300000000000018
+MRT,Mauritania,2018,solar_pv,86.846,0.086846,GW,Solar,Sub-Saharan Africa,52.080000000000005,implausible_jump,4.1915
+MRT,Mauritania,2023,solar_pv,123.009,0.123009,GW,Solar,Sub-Saharan Africa,34.0,implausible_jump,10.848600000000001
+MRT,Mauritania,2024,solar_pv,157.00900000000001,0.157009,GW,Solar,Sub-Saharan Africa,34.000000000000014,implausible_jump,7.2326
+MTQ,Martinique,2010,solar_pv,26.4,0.0264,GW,Solar,Latin America & Caribbean,12.199999999999998,implausible_jump,3.9000000000000004
+MTQ,Martinique,2011,solar_pv,48.0,0.048,GW,Solar,Latin America & Caribbean,21.6,implausible_jump,5.975
+MTQ,Martinique,2021,solar_pv,89.39999999999999,0.0894,GW,Solar,Latin America & Caribbean,12.76599499999999,implausible_jump,2.2468002000000014
+MTQ,Martinique,2021,wind,14.0,0.014,GW,Wind,Latin America & Caribbean,-1.1000000000000014,yoy_decline,2.8000000000000003
+MUS,Mauritius,2018,solar_pv,73.17999999999999,0.07318,GW,Solar,Sub-Saharan Africa,43.709999999999994,implausible_jump,5.603999979999999
+MUS,Mauritius,2010,wind,1.28,0.00128,GW,Wind,Sub-Saharan Africa,0.55,implausible_jump,0.10999999999999999
+MWI,Malawi,2005,solar_pv,0.07050000000000001,7.05e-05,GW,Solar,Sub-Saharan Africa,-0.14775,yoy_decline,0.0
+MWI,Malawi,2012,solar_pv,0.0855,8.55e-05,GW,Solar,Sub-Saharan Africa,0.00724000000000001,implausible_jump,0.0015519999999999978
+MWI,Malawi,2013,solar_pv,0.929025,0.000929025,GW,Solar,Sub-Saharan Africa,0.843525,implausible_jump,0.003
+MWI,Malawi,2020,solar_pv,3.346235,0.003346235,GW,Solar,Sub-Saharan Africa,1.49967,implausible_jump,0.180313
+MWI,Malawi,2021,solar_pv,63.40127,0.06340127,GW,Solar,Sub-Saharan Africa,60.055035,implausible_jump,0.45879402
+MWI,Malawi,2022,solar_pv,104.72776999999999,0.10472777,GW,Solar,Sub-Saharan Africa,41.326499999999996,implausible_jump,12.438966019999999
+MYS,Malaysia,2012,solar_pv,26.324,0.026324,GW,Solar,East Asia & Pacific,25.78,implausible_jump,0.023500000000000007
+MYS,Malaysia,2013,solar_pv,115.563996,0.115563996,GW,Solar,East Asia & Pacific,89.239996,implausible_jump,5.1748
+MYS,Malaysia,2019,solar_pv,829.27,0.82927,GW,Solar,East Asia & Pacific,348.111,implausible_jump,73.11900080000001
+MYS,Malaysia,2020,solar_pv,1482.9460000000001,1.482946,GW,Solar,East Asia & Pacific,653.6760000000002,implausible_jump,131.5724
+MYT,Mayotte,2017,solar_pv,15.145999999999999,0.015146,GW,Solar,Sub-Saharan Africa,1.8200000000000003,implausible_jump,0.1766001000000001
+MYT,Mayotte,2021,solar_pv,30.034000000000002,0.030034,GW,Solar,Sub-Saharan Africa,11.467000000000002,implausible_jump,1.0482000000000005
+NAM,Namibia,2011,solar_pv,1.0413,0.0010413,GW,Solar,Sub-Saharan Africa,0.23849999999999993,implausible_jump,0.05399999199999998
+NAM,Namibia,2012,solar_pv,1.4389100000000001,0.00143891,GW,Solar,Sub-Saharan Africa,0.39761000000000024,implausible_jump,0.047699999999999985
+NAM,Namibia,2013,solar_pv,2.2559098,0.0022559098,GW,Solar,Sub-Saharan Africa,0.8169997999999998,implausible_jump,0.12722200000000003
+NAM,Namibia,2014,solar_pv,3.7179098,0.0037179098,GW,Solar,Sub-Saharan Africa,1.4620000000000002,implausible_jump,0.29062196
+NAM,Namibia,2015,solar_pv,14.644910000000001,0.01464491,GW,Solar,Sub-Saharan Africa,10.927000200000002,implausible_jump,0.5830219600000001
+NAM,Namibia,2016,solar_pv,26.95964,0.02695964,GW,Solar,Sub-Saharan Africa,12.314729999999999,implausible_jump,2.768422
+NAM,Namibia,2017,solar_pv,66.76089999999999,0.0667609,GW,Solar,Sub-Saharan Africa,39.80125999999999,implausible_jump,5.183668
+NAM,Namibia,2018,solar_pv,123.03466,0.12303466,GW,Solar,Sub-Saharan Africa,56.27376000000001,implausible_jump,13.064398
+NAM,Namibia,2023,solar_pv,239.56646,0.23956646,GW,Solar,Sub-Saharan Africa,-5.9329899999999895,yoy_decline,35.74771
+NAM,Namibia,2025,solar_pv,388.90964,0.38890964,GW,Solar,Sub-Saharan Africa,149.28399000000002,implausible_jump,10.529906
+NAM,Namibia,2017,wind,6.2309997,0.0062309997,GW,Wind,Sub-Saharan Africa,6.0089996999999995,implausible_jump,0.00040000000000000034
+NCL,New Caledonia,2015,solar_pv,6.293,0.006293,GW,Solar,East Asia & Pacific,3.3570002,implausible_jump,0.5759999600000001
+NCL,New Caledonia,2016,solar_pv,9.589,0.009589,GW,Solar,East Asia & Pacific,3.2960000000000003,implausible_jump,0.8274000000000001
+NCL,New Caledonia,2017,solar_pv,26.734,0.026734,GW,Solar,East Asia & Pacific,17.145000000000003,implausible_jump,1.3802
+NCL,New Caledonia,2018,solar_pv,59.954,0.059954,GW,Solar,East Asia & Pacific,33.22,implausible_jump,4.809200000000001
+NCL,New Caledonia,2019,solar_pv,103.55399999999999,0.103554,GW,Solar,East Asia & Pacific,43.59999999999999,implausible_jump,11.4532
+NCL,New Caledonia,2003,wind,11.185001,0.011185001,GW,Wind,East Asia & Pacific,4.620001,implausible_jump,1.3699999999999999
+NCL,New Caledonia,2004,wind,22.735002,0.022735002,GW,Wind,East Asia & Pacific,11.550001000000002,implausible_jump,2.453333666666667
+NER,Niger,2013,solar_pv,6.41075,0.00641075,GW,Solar,Sub-Saharan Africa,0.00525020000000076,implausible_jump,0.0010998999999998205
+NER,Niger,2014,solar_pv,6.4528,0.0064528,GW,Solar,Sub-Saharan Africa,0.0420499999999997,implausible_jump,0.0021499399999999726
+NER,Niger,2016,solar_pv,6.62573,0.00662573,GW,Solar,Sub-Saharan Africa,0.1690303000000002,implausible_jump,0.01023998000000006
+NER,Niger,2017,solar_pv,6.84655,0.00684655,GW,Solar,Sub-Saharan Africa,0.2208199999999998,implausible_jump,0.0440460400000001
+NER,Niger,2018,solar_pv,13.945119,0.013945119,GW,Solar,Sub-Saharan Africa,7.098569,implausible_jump,0.08821004000000006
+NER,Niger,2021,solar_pv,14.55505,0.01455505,GW,Solar,Sub-Saharan Africa,-0.13579900000000045,yoy_decline,1.64682986
+NER,Niger,2022,solar_pv,49.95372,0.04995372,GW,Solar,Sub-Saharan Africa,35.398669999999996,implausible_jump,1.5858639999999997
+NER,Niger,2023,solar_pv,82.89762,0.08289762,GW,Solar,Sub-Saharan Africa,32.943900000000006,implausible_jump,8.621433999999999
+NGA,Nigeria,2012,solar_pv,1.7206201,0.0017206201,GW,Solar,Sub-Saharan Africa,1.1252901,implausible_jump,0.08536600000000001
+NGA,Nigeria,2014,solar_pv,4.1553997,0.0041553997,GW,Solar,Sub-Saharan Africa,1.6820496,implausible_jump,0.4609700200000001
+NGA,Nigeria,2015,solar_pv,15.68181,0.01568181,GW,Solar,Sub-Saharan Africa,11.5264103,implausible_jump,0.7237639400000001
+NGA,Nigeria,2019,solar_pv,50.35915,0.05035915,GW,Solar,Sub-Saharan Africa,19.227349999999998,implausible_jump,5.7316899800000005
+NIC,Nicaragua,2005,geothermal,87.5,87.5,MW,Geothermal (total),Latin America & Caribbean,10.0,implausible_jump,1.875
+NIC,Nicaragua,2013,geothermal,154.5,154.5,MW,Geothermal (total),Latin America & Caribbean,-10.0,yoy_decline,15.4
+NIC,Nicaragua,2019,geothermal,153.24,153.24,MW,Geothermal (total),Latin America & Caribbean,-1.259999999999991,yoy_decline,0.0
+NIC,Nicaragua,2017,solar_pv,13.96,0.01396,GW,Solar,Latin America & Caribbean,12.580000000000002,implausible_jump,0.45999999999999996
+NIC,Nicaragua,2021,solar_pv,16.290002,0.016290002,GW,Solar,Latin America & Caribbean,-0.06999799999999823,yoy_decline,2.996
+NIC,Nicaragua,2024,solar_pv,41.879,0.041879,GW,Solar,Latin America & Caribbean,23.39,implausible_jump,0.9057999999999993
+NIC,Nicaragua,2025,solar_pv,110.879,0.110879,GW,Solar,Latin America & Caribbean,69.0,implausible_jump,5.1038
+NIC,Nicaragua,2012,wind,145.72999000000002,0.14572999,GW,Wind,Latin America & Caribbean,82.72999000000002,implausible_jump,11.55
+NIU,Niue,2019,solar_pv,0.941,0.000941,GW,Solar,East Asia & Pacific,0.60000002,implausible_jump,0.05719999600000001
+NIU,Niue,2024,solar_pv,1.8150001,0.0018150001,GW,Solar,East Asia & Pacific,0.8740001000000001,implausible_jump,0.120000004
+NLD,Netherlands,2003,solar_pv,46.0,0.046,GW,Solar,Europe & Central Asia,20.0,implausible_jump,6.5
+NLD,Netherlands,2009,solar_pv,69.0,0.069,GW,Solar,Europe & Central Asia,10.0,implausible_jump,2.6
+NLD,Netherlands,2010,solar_pv,90.0,0.09,GW,Solar,Europe & Central Asia,21.0,implausible_jump,3.8
+NLD,Netherlands,2011,solar_pv,149.0,0.149,GW,Solar,Europe & Central Asia,59.0,implausible_jump,7.8
+NLD,Netherlands,2012,solar_pv,287.0,0.287,GW,Solar,Europe & Central Asia,138.0,implausible_jump,19.2
+NLD,Netherlands,2013,solar_pv,650.0,0.65,GW,Solar,Europe & Central Asia,363.0,implausible_jump,46.6
+NLD,Netherlands,2014,solar_pv,1006.9999999999999,1.007,GW,Solar,Europe & Central Asia,356.9999999999999,implausible_jump,118.2
+NLD,Netherlands,2018,solar_pv,4608.0,4.608,GW,Solar,Europe & Central Asia,1697.1080000000002,implausible_jump,524.7783999999999
+NLD,Netherlands,2019,solar_pv,7227.5953,7.2275953,GW,Solar,Europe & Central Asia,2619.5953,implausible_jump,791.6
+NLD,Netherlands,2020,solar_pv,11110.023,11.110023,GW,Solar,Europe & Central Asia,3882.4276999999993,implausible_jump,1244.11906
+NLD,Netherlands,2015,wind,3390.8399999999997,3.39084,GW,Wind,Europe & Central Asia,525.8399999999997,implausible_jump,128.6
+NLD,Netherlands,2016,wind,4257.12,4.25712,GW,Wind,Europe & Central Asia,866.2800000000002,implausible_jump,230.76799999999994
+NLD,Netherlands,2017,wind,4202.0,4.202,GW,Wind,Europe & Central Asia,-55.11999999999989,yoy_decline,388.224
+NLD,Netherlands,2020,wind,6647.875,6.647875,GW,Wind,Europe & Central Asia,2163.7170000000006,implausible_jump,323.83159999999987
+NOR,Norway,2014,solar_pv,13.0,0.013,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.5399999999999998
+NOR,Norway,2016,solar_pv,26.700001,0.026700001,GW,Solar,Europe & Central Asia,11.700001,implausible_jump,1.1800000000000002
+NOR,Norway,2017,solar_pv,44.900000000000006,0.0449,GW,Solar,Europe & Central Asia,18.199999000000005,implausible_jump,3.4400002
+NOR,Norway,2018,solar_pv,83.69699999999999,0.083697,GW,Solar,Europe & Central Asia,38.79699999999998,implausible_jump,6.980000000000001
+NOR,Norway,2019,solar_pv,137.118,0.137118,GW,Solar,Europe & Central Asia,53.42100000000001,implausible_jump,14.539399999999997
+NOR,Norway,2022,solar_pv,341.02702,0.34102702,GW,Solar,Europe & Central Asia,156.29402,implausible_jump,31.606599800000005
+NOR,Norway,2023,solar_pv,633.75103,0.63375103,GW,Solar,Europe & Central Asia,292.72401,implausible_jump,59.225404000000005
+NOR,Norway,2005,wind,265.0,0.265,GW,Wind,Europe & Central Asia,113.0,implausible_jump,34.75
+NOR,Norway,2012,wind,705.0,0.705,GW,Wind,Europe & Central Asia,193.0,implausible_jump,45.6
+NOR,Norway,2017,wind,1207.0,1.207,GW,Wind,Europe & Central Asia,324.0,implausible_jump,74.2
+NOR,Norway,2018,wind,1710.0,1.71,GW,Wind,Europe & Central Asia,503.0,implausible_jump,100.4
+NOR,Norway,2019,wind,2914.0,2.914,GW,Wind,Europe & Central Asia,1204.0,implausible_jump,178.4
+NPL,Nepal,2006,solar_pv,1.752,0.001752,GW,Solar,South Asia,-0.09800000000000009,yoy_decline,0.3644
+NPL,Nepal,2007,solar_pv,1.568,0.001568,GW,Solar,South Asia,-0.18399999999999994,yoy_decline,0.2922
+NPL,Nepal,2009,solar_pv,3.7739999,0.0037739999,GW,Solar,South Asia,1.7659999000000002,implausible_jump,0.19360000000000005
+NPL,Nepal,2011,solar_pv,8.475999999999999,0.008476,GW,Solar,South Asia,4.1840003999999995,implausible_jump,0.4883999199999999
+NPL,Nepal,2017,solar_pv,54.817001999999995,0.054817002,GW,Solar,South Asia,41.133002,implausible_jump,1.0416
+NPL,Nepal,2019,solar_pv,54.515,0.054515,GW,Solar,South Asia,-1.3340000000000032,yoy_decline,9.003399900000002
+NPL,Nepal,2024,solar_pv,171.04,0.17104,GW,Solar,South Asia,56.02200499999999,implausible_jump,11.833798999999999
+NRU,Nauru,2013,solar_pv,0.21000001,0.00021000001,GW,Solar,East Asia & Pacific,0.14000001,implausible_jump,0.005999999999999998
+NRU,Nauru,2016,solar_pv,0.71000005,0.00071000005,GW,Solar,East Asia & Pacific,0.50000004,implausible_jump,0.034000002
+NRU,Nauru,2019,solar_pv,2.476,0.002476,GW,Solar,East Asia & Pacific,1.6529999599999998,implausible_jump,0.12260000600000001
+NRU,Nauru,2025,solar_pv,9.162999999999998,0.009163,GW,Solar,East Asia & Pacific,5.999999999999998,implausible_jump,0.13739999999999997
+NZL,New Zealand,2001,geothermal,417.0,417.0,MW,Geothermal (total),East Asia & Pacific,-1.0,yoy_decline,
+NZL,New Zealand,2002,geothermal,372.0,372.0,MW,Geothermal (total),East Asia & Pacific,-45.0,yoy_decline,
+NZL,New Zealand,2007,geothermal,456.0,456.0,MW,Geothermal (total),East Asia & Pacific,19.0,implausible_jump,4.0
+NZL,New Zealand,2008,geothermal,578.0,578.0,MW,Geothermal (total),East Asia & Pacific,122.0,implausible_jump,16.8
+NZL,New Zealand,2016,geothermal,985.0,985.0,MW,Geothermal (total),East Asia & Pacific,-5.0,yoy_decline,48.2
+NZL,New Zealand,2020,geothermal,1062.0,1062.0,MW,Geothermal (total),East Asia & Pacific,53.0,implausible_jump,8.6
+NZL,New Zealand,2021,geothermal,1060.0,1060.0,MW,Geothermal (total),East Asia & Pacific,-2.0,yoy_decline,14.4
+NZL,New Zealand,2024,geothermal,1283.0,1283.0,MW,Geothermal (total),East Asia & Pacific,223.0,implausible_jump,10.2
+NZL,New Zealand,2013,solar_pv,9.0,0.009,GW,Solar,East Asia & Pacific,5.0,implausible_jump,0.2
+NZL,New Zealand,2014,solar_pv,22.0,0.022,GW,Solar,East Asia & Pacific,13.0,implausible_jump,1.2
+NZL,New Zealand,2015,solar_pv,37.0,0.037,GW,Solar,East Asia & Pacific,15.0,implausible_jump,3.8
+NZL,New Zealand,2024,solar_pv,567.871,0.567871,GW,Solar,East Asia & Pacific,192.87999999999994,implausible_jump,56.73660000000001
+NZL,New Zealand,2004,wind,166.0,0.166,GW,Wind,East Asia & Pacific,94.0,implausible_jump,12.0
+NZL,New Zealand,2007,wind,320.0,0.32,GW,Wind,East Asia & Pacific,151.0,implausible_jump,26.6
+NZL,New Zealand,2009,wind,513.0,0.513,GW,Wind,East Asia & Pacific,191.0,implausible_jump,50.0
+NZL,New Zealand,2020,wind,688.0,0.688,GW,Wind,East Asia & Pacific,-3.0,yoy_decline,1.8
+NZL,New Zealand,2023,wind,1146.0,1.146,GW,Wind,East Asia & Pacific,202.0,implausible_jump,50.6
+OMN,Oman,2017,solar_pv,8.215,0.008215,GW,Solar,Middle East & North Africa,6.0099997,implausible_jump,0.5016667666666667
+OMN,Oman,2018,solar_pv,25.794999999999998,0.025795,GW,Solar,Middle East & North Africa,17.58,implausible_jump,1.87875
+OMN,Oman,2020,solar_pv,129.09,0.12909,GW,Solar,Middle East & North Africa,102.85000000000001,implausible_jump,5.108
+OMN,Oman,2022,solar_pv,655.09003,0.65509003,GW,Solar,Middle East & North Africa,500.00003999999996,implausible_jump,30.576997940000002
+OMN,Oman,2025,solar_pv,1672.0899,1.6720899,GW,Solar,Middle East & North Africa,999.9998499999999,implausible_jump,129.17001
+PAK,Pakistan,2011,solar_pv,18.6065,0.0186065,GW,Solar,South Asia,9.3505,implausible_jump,3.0386666666666664
+PAK,Pakistan,2012,solar_pv,45.57844,0.04557844,GW,Solar,South Asia,26.97194,implausible_jump,4.616625
+PAK,Pakistan,2013,solar_pv,100.39491000000001,0.10039491,GW,Solar,South Asia,54.81647000000001,implausible_jump,9.087688
+PAK,Pakistan,2014,solar_pv,165.02905,0.16502905,GW,Solar,South Asia,64.63414,implausible_jump,19.850982000000002
+PAK,Pakistan,2015,solar_pv,265.06954,0.26506954,GW,Solar,South Asia,100.04049,implausible_jump,31.671810000000004
+PAK,Pakistan,2016,solar_pv,589.19173,0.58919173,GW,Solar,South Asia,324.12219,implausible_jump,51.162707999999995
+PAK,Pakistan,2022,solar_pv,2182.0896,2.1820896,GW,Solar,South Asia,748.5043999999998,implausible_jump,168.878694
+PAK,Pakistan,2023,solar_pv,3209.6969999999997,3.209697,GW,Solar,South Asia,1027.6073999999999,implausible_jump,305.5225079999999
+PAK,Pakistan,2013,wind,106.05499999999999,0.106055,GW,Wind,South Asia,49.9,implausible_jump,12.538749999999999
+PAK,Pakistan,2014,wind,205.55499,0.20555499,GW,Wind,South Asia,99.49999000000001,implausible_jump,20.011
+PAK,Pakistan,2016,wind,590.6550000000001,0.590655,GW,Wind,South Asia,282.30000000000007,implausible_jump,60.471000000000004
+PAK,Pakistan,2022,wind,1845.1550000000002,1.845155,GW,Wind,South Asia,510.0,implausible_jump,148.90000000000003
+PAN,Panama,2021,solar_pv,498.466,0.498466,GW,Solar,Latin America & Caribbean,263.39601,implausible_jump,38.473998
+PER,Peru,2011,solar_pv,17.538999999999998,0.017539,GW,Solar,Latin America & Caribbean,5.027999999999999,implausible_jump,1.5109999999999997
+PER,Peru,2012,solar_pv,102.566004,0.102566004,GW,Solar,Latin America & Caribbean,85.027004,implausible_jump,2.3388000799999995
+PER,Peru,2017,solar_pv,297.863,0.297863,GW,Solar,Latin America & Caribbean,151.716,implausible_jump,25.721600000000002
+PER,Peru,2021,solar_pv,332.286,0.332286,GW,Solar,Latin America & Caribbean,-2.484999999999957,yoy_decline,39.971399999999996
+PER,Peru,2022,solar_pv,332.246,0.332246,GW,Solar,Latin America & Caribbean,-0.040000000000020464,yoy_decline,37.2278
+PER,Peru,2023,solar_pv,447.17699999999996,0.447177,GW,Solar,Latin America & Caribbean,114.93099999999998,implausible_jump,6.876599999999996
+PER,Peru,2024,solar_pv,527.7420000000001,0.527742,GW,Solar,Latin America & Caribbean,80.56500000000011,implausible_jump,24.603599999999993
+PER,Peru,2025,solar_pv,1015.7420999999999,1.0157421,GW,Solar,Latin America & Caribbean,488.00009999999986,implausible_jump,38.59420000000002
+PER,Peru,2015,wind,239.8,0.2398,GW,Wind,Latin America & Caribbean,97.10000000000002,implausible_jump,28.4
+PER,Peru,2022,wind,538.98996,0.53898996,GW,Wind,Latin America & Caribbean,129.99993,implausible_jump,33.808006
+PER,Peru,2023,wind,1015.6899999999999,1.01569,GW,Wind,Latin America & Caribbean,476.70003999999994,implausible_jump,59.807992
+PHL,Philippines,2023,geothermal,1951.8,1951.8,MW,Geothermal (total),East Asia & Pacific,19.799999999999955,implausible_jump,3.1800000000000184
+PHL,Philippines,2025,geothermal,2057.4,2057.4,MW,Geothermal (total),East Asia & Pacific,105.60000000000014,implausible_jump,4.740000000000009
+PHL,Philippines,2012,solar_pv,1.7200001,0.0017200001,GW,Solar,East Asia & Pacific,0.6000001000000001,implausible_jump,0.019999999999999973
+PHL,Philippines,2013,solar_pv,2.8409997000000002,0.0028409997,GW,Solar,East Asia & Pacific,1.1209996000000002,implausible_jump,0.14000002
+PHL,Philippines,2014,solar_pv,29.241001,0.029241001,GW,Solar,East Asia & Pacific,26.4000013,implausible_jump,0.36419994000000006
+PHL,Philippines,2015,solar_pv,174.84199999999998,0.174842,GW,Solar,East Asia & Pacific,145.60099899999997,implausible_jump,5.6442002
+PHL,Philippines,2016,solar_pv,790.67,0.79067,GW,Solar,East Asia & Pacific,615.828,implausible_jump,34.764399999999995
+PHL,Philippines,2024,solar_pv,2989.7999999999997,2.9898,GW,Solar,East Asia & Pacific,1188.7259999999997,implausible_jump,174.31160000000003
+PLW,Palau,2008,solar_pv,0.28200000000000003,0.000282,GW,Solar,East Asia & Pacific,0.25,implausible_jump,0.0056
+PLW,Palau,2011,solar_pv,0.5770000000000001,0.000577,GW,Solar,East Asia & Pacific,0.28500002,implausible_jump,0.05199999600000001
+PLW,Palau,2014,solar_pv,1.131,0.001131,GW,Solar,East Asia & Pacific,0.386,implausible_jump,0.09259999999999999
+PLW,Palau,2016,solar_pv,2.4699999999999998,0.00247,GW,Solar,East Asia & Pacific,1.3389999999999997,implausible_jump,0.167800004
+PLW,Palau,2019,solar_pv,2.6179997,0.0026179997,GW,Solar,East Asia & Pacific,-0.25200049999999985,yoy_decline,0.4250000399999999
+PLW,Palau,2021,solar_pv,4.338,0.004338,GW,Solar,East Asia & Pacific,1.4170000000000003,implausible_jump,0.35799999999999993
+PLW,Palau,2023,solar_pv,19.618,0.019618,GW,Solar,East Asia & Pacific,15.279999999999998,implausible_jump,0.37360000000000004
+PNG,Papua New Guinea,2009,geothermal,50.0,50.0,MW,Geothermal (total),East Asia & Pacific,-6.0,yoy_decline,10.0
+PNG,Papua New Guinea,2021,solar_pv,4.061,0.004061,GW,Solar,East Asia & Pacific,1.6589999999999998,implausible_jump,0.30479999
+PNG,Papua New Guinea,2022,solar_pv,3.887,0.003887,GW,Solar,East Asia & Pacific,-0.17399999999999993,yoy_decline,0.6048
+POL,Poland,2014,solar_pv,25.772997999999998,0.025772998,GW,Solar,Europe & Central Asia,23.415998199999997,implausible_jump,0.6234998500000001
+POL,Poland,2015,solar_pv,101.505,0.101505,GW,Solar,Europe & Central Asia,75.732002,implausible_jump,8.220999299999999
+POL,Poland,2018,solar_pv,526.372,0.526372,GW,Solar,Europe & Central Asia,256.01501999999994,implausible_jump,53.81219599999999
+POL,Poland,2019,solar_pv,1428.1889,1.4281889,GW,Solar,Europe & Central Asia,901.8169000000001,implausible_jump,104.80300003999999
+POL,Poland,2020,solar_pv,3656.3089999999997,3.656309,GW,Solar,Europe & Central Asia,2228.1200999999996,implausible_jump,280.48318040000004
+POL,Poland,2021,solar_pv,7090.54,7.09054,GW,Solar,Europe & Central Asia,3434.231,implausible_jump,710.9608000000001
+POL,Poland,2005,wind,121.0,0.121,GW,Wind,Europe & Central Asia,81.0,implausible_jump,9.0
+POL,Poland,2007,wind,306.0,0.306,GW,Wind,Europe & Central Asia,134.0,implausible_jump,30.6
+POL,Poland,2008,wind,526.0,0.526,GW,Wind,Europe & Central Asia,220.0,implausible_jump,54.8
+POL,Poland,2011,wind,1800.0,1.8,GW,Wind,Europe & Central Asia,692.0,implausible_jump,197.4
+POL,Poland,2022,wind,8150.235000000001,8.150235,GW,Wind,Europe & Central Asia,1182.8960000000006,implausible_jump,244.06779999999998
+PRI,Puerto Rico,2015,solar_pv,208.95,0.20895,GW,Solar,Latin America & Caribbean,130.25300399999998,implausible_jump,18.539248999999998
+PRI,Puerto Rico,2021,solar_pv,487.568,0.487568,GW,Solar,Latin America & Caribbean,106.52697999999998,implausible_jump,34.418204
+PRI,Puerto Rico,2022,solar_pv,639.385,0.639385,GW,Solar,Latin America & Caribbean,151.817,implausible_jump,48.793001999999994
+PRI,Puerto Rico,2023,solar_pv,955.195,0.955195,GW,Solar,Latin America & Caribbean,315.81000000000006,implausible_jump,67.384396
+PRI,Puerto Rico,2025,solar_pv,1361.7419,1.3617419,GW,Solar,Latin America & Caribbean,399.0969,implausible_jump,125.12280000000001
+PRK,North Korea,2009,solar_pv,0.637,0.000637,GW,Solar,East Asia & Pacific,0.14300000000000002,implausible_jump,0.0474
+PRK,North Korea,2010,solar_pv,0.95099997,0.00095099997,GW,Solar,East Asia & Pacific,0.31399997,implausible_jump,0.060399996
+PRK,North Korea,2011,solar_pv,1.6900001,0.0016900001,GW,Solar,East Asia & Pacific,0.73900013,implausible_jump,0.11739999400000001
+PRK,North Korea,2013,solar_pv,6.139,0.006139,GW,Solar,East Asia & Pacific,3.845,implausible_jump,0.36700000000000005
+PRK,North Korea,2014,solar_pv,10.958,0.010958,GW,Solar,East Asia & Pacific,4.819,implausible_jump,1.129
+PRK,North Korea,2015,solar_pv,22.859002,0.022859002,GW,Solar,East Asia & Pacific,11.901002,implausible_jump,2.0642
+PRK,North Korea,2011,wind,0.27999999999999997,0.00028,GW,Wind,East Asia & Pacific,0.03999999999999995,implausible_jump,0.010000000000000009
+PRK,North Korea,2012,wind,0.5400000399999999,0.00054000004,GW,Wind,East Asia & Pacific,0.26000003999999993,implausible_jump,0.01999999999999999
+PRK,North Korea,2014,wind,0.75,0.00075,GW,Wind,East Asia & Pacific,0.19999999999999996,implausible_jump,0.066
+PRT,Portugal,2006,solar_pv,3.0,0.003,GW,Solar,Europe & Central Asia,1.0,implausible_jump,0.2
+PRT,Portugal,2007,solar_pv,24.0,0.024,GW,Solar,Europe & Central Asia,21.0,implausible_jump,0.4
+PRT,Portugal,2008,solar_pv,59.0,0.059,GW,Solar,Europe & Central Asia,35.0,implausible_jump,4.6
+PRT,Portugal,2009,solar_pv,115.0,0.115,GW,Solar,Europe & Central Asia,56.0,implausible_jump,11.4
+PRT,Portugal,2019,solar_pv,970.14004,0.97014004,GW,Solar,Europe & Central Asia,253.12404000000004,implausible_jump,83.72320399999998
+PRT,Portugal,2021,solar_pv,1817.204,1.817204,GW,Solar,Europe & Central Asia,626.6899000000001,implausible_jump,147.65241999999998
+PRT,Portugal,2022,solar_pv,2817.467,2.817467,GW,Solar,Europe & Central Asia,1000.2630000000001,implausible_jump,256.9212
+PRT,Portugal,2004,wind,553.0,0.553,GW,Wind,Europe & Central Asia,285.0,implausible_jump,61.666666666666664
+PRT,Portugal,2005,wind,1064.0,1.064,GW,Wind,Europe & Central Asia,511.0,implausible_jump,117.5
+PRT,Portugal,2006,wind,1681.0,1.681,GW,Wind,Europe & Central Asia,617.0,implausible_jump,196.2
+PRT,Portugal,2020,wind,5122.258699999999,5.1222587,GW,Wind,Europe & Central Asia,-100.48630000000048,yoy_decline,73.23779999999988
+PRT,Portugal,2021,wind,5427.326,5.427326,GW,Wind,Europe & Central Asia,305.0673000000006,implausible_jump,37.084199999999875
+PRY,Paraguay,2013,solar_pv,0.057,5.7e-05,GW,Solar,Latin America & Caribbean,0.052000000000000005,implausible_jump,0.0013333333333333333
+PRY,Paraguay,2022,solar_pv,1.166,0.001166,GW,Solar,Latin America & Caribbean,1.016,implausible_jump,0.0186
+PRY,Paraguay,2025,solar_pv,3.1159999999999997,0.003116,GW,Solar,Latin America & Caribbean,1.9499999999999997,implausible_jump,0.2218
+PSE,Palestine,2014,solar_pv,3.076,0.003076,GW,Solar,Middle East & North Africa,2.4000000000000004,implausible_jump,0.16599999999999998
+PSE,Palestine,2015,solar_pv,12.786000000000001,0.012786,GW,Solar,Middle East & North Africa,9.71,implausible_jump,0.6128
+PSE,Palestine,2016,solar_pv,25.816,0.025816,GW,Solar,Middle East & North Africa,13.029999999999998,implausible_jump,2.5548
+PSE,Palestine,2019,solar_pv,82.915,0.082915,GW,Solar,Middle East & North Africa,42.083000000000006,implausible_jump,8.0312
+PYF,French Polynesia,2011,solar_pv,11.0,0.011,GW,Solar,East Asia & Pacific,8.099999799999999,implausible_jump,0.2738000400000001
+PYF,French Polynesia,2024,solar_pv,80.572,0.080572,GW,Solar,East Asia & Pacific,27.704003,implausible_jump,2.9535994000000003
+PYF,French Polynesia,2007,wind,0.15800001,0.00015800001,GW,Wind,East Asia & Pacific,0.02300000000000002,implausible_jump,0.0030000019999999934
+PYF,French Polynesia,2008,wind,0.368,0.000368,GW,Wind,East Asia & Pacific,0.20999999,implausible_jump,0.007600001999999997
+PYF,French Polynesia,2010,wind,0.248,0.000248,GW,Wind,East Asia & Pacific,-0.12,yoy_decline,0.046599998000000004
+QAT,Qatar,2025,solar_pv,1680.1,1.6801,GW,Solar,Middle East & North Africa,875.00004,implausible_jump,159.99999205999998
+REU,Reunion,2009,solar_pv,42.336999999999996,0.042337,GW,Solar,Sub-Saharan Africa,32.336999999999996,implausible_jump,2.434249995
+REU,Reunion,2010,solar_pv,89.29999,0.08929999,GW,Solar,Sub-Saharan Africa,46.96299,implausible_jump,8.414799996
+REU,Reunion,2020,solar_pv,211.791,0.211791,GW,Solar,Sub-Saharan Africa,16.892989999999998,implausible_jump,4.3616019999999995
+REU,Reunion,2022,wind,15.100000000000001,0.0151,GW,Wind,Sub-Saharan Africa,-1.3999999999999986,yoy_decline,0.0
+REU,Reunion,2023,wind,8.8,0.0088,GW,Wind,Sub-Saharan Africa,-6.300000000000001,yoy_decline,-0.2799999999999997
+ROU,Romania,2012,solar_pv,41.0,0.041,GW,Solar,Europe & Central Asia,40.0,implausible_jump,0.2999999983333333
+ROU,Romania,2013,solar_pv,761.0,0.761,GW,Solar,Europe & Central Asia,720.0,implausible_jump,10.22499999875
+ROU,Romania,2014,solar_pv,1293.0,1.293,GW,Solar,Europe & Central Asia,532.0,implausible_jump,152.17999999900002
+ROU,Romania,2020,solar_pv,1382.6299,1.3826299,GW,Solar,Europe & Central Asia,-15.166000000000167,yoy_decline,20.959180000000014
+ROU,Romania,2022,solar_pv,1809.0199,1.8090199,GW,Solar,Europe & Central Asia,415.00699999999983,implausible_jump,4.402580000000034
+ROU,Romania,2023,solar_pv,2988.068,2.988068,GW,Solar,Europe & Central Asia,1179.0481000000002,implausible_jump,86.96418000000003
+ROU,Romania,2024,solar_pv,4257.505,4.257505,GW,Solar,Europe & Central Asia,1269.437,implausible_jump,320.43142
+ROU,Romania,2025,solar_pv,6237.504999999999,6.237505,GW,Solar,Europe & Central Asia,1979.999999999999,implausible_jump,571.94182
+ROU,Romania,2009,wind,15.0,0.015,GW,Wind,Europe & Central Asia,10.0,implausible_jump,1.3333333333333333
+ROU,Romania,2010,wind,389.0,0.389,GW,Wind,Europe & Central Asia,374.0,implausible_jump,3.5
+ROU,Romania,2011,wind,988.0,0.988,GW,Wind,Europe & Central Asia,599.0,implausible_jump,77.6
+ROU,Romania,2012,wind,1822.0,1.822,GW,Wind,Europe & Central Asia,834.0,implausible_jump,197.4
+ROU,Romania,2015,wind,3130.0,3.13,GW,Wind,Europe & Central Asia,-114.0,yoy_decline,645.8
+ROU,Romania,2016,wind,3025.0,3.025,GW,Wind,Europe & Central Asia,-105.0,yoy_decline,548.2
+ROU,Romania,2020,wind,3012.527,3.012527,GW,Wind,Europe & Central Asia,-24.98799999999983,yoy_decline,-41.297000000000025
+ROU,Romania,2025,wind,3283.4332,3.2834332,GW,Wind,Europe & Central Asia,188.00019999999995,implausible_jump,11.583600000000024
+RUS,Russia,2001,geothermal,21.0,21.0,MW,Geothermal (total),Europe & Central Asia,-2.0,yoy_decline,
+RUS,Russia,2004,geothermal,56.0,56.0,MW,Geothermal (total),Europe & Central Asia,-14.0,yoy_decline,15.666666666666666
+RUS,Russia,2008,geothermal,80.0,80.0,MW,Geothermal (total),Europe & Central Asia,-10.0,yoy_decline,4.0
+RUS,Russia,2013,geothermal,79.0,79.0,MW,Geothermal (total),Europe & Central Asia,-2.0,yoy_decline,-1.8
+RUS,Russia,2014,geothermal,74.0,74.0,MW,Geothermal (total),Europe & Central Asia,-5.0,yoy_decline,-0.2
+RUS,Russia,2013,solar_pv,1.2589999,0.0012589999,GW,Solar,Europe & Central Asia,1.1659999,implausible_jump,0.0415
+RUS,Russia,2014,solar_pv,306.4,0.3064,GW,Solar,Europe & Central Asia,305.1410001,implausible_jump,0.4163333
+RUS,Russia,2019,solar_pv,1425.0100000000002,1.42501,GW,Solar,Europe & Central Asia,597.1100000000002,implausible_jump,165.32820002
+RUS,Russia,2023,solar_pv,1899.05,1.89905,GW,Solar,Europe & Central Asia,-249.16000000000008,yoy_decline,322.082
+RUS,Russia,2020,wind,1040.5,1.0405,GW,Wind,Europe & Central Asia,843.39999,implausible_jump,19.640001
+RUS,Russia,2021,wind,2049.5,2.0495,GW,Wind,Europe & Central Asia,1009.0,implausible_jump,187.439999
+RWA,Rwanda,2010,solar_pv,0.47840900000000003,0.000478409,GW,Solar,Sub-Saharan Africa,-0.027225,yoy_decline,0.08415500000000001
+RWA,Rwanda,2011,solar_pv,0.463713,0.000463713,GW,Solar,Sub-Saharan Africa,-0.014696000000000042,yoy_decline,0.04702833333333334
+RWA,Rwanda,2013,solar_pv,0.40068,0.00040068,GW,Solar,Sub-Saharan Africa,-0.07960300000000003,yoy_decline,0.0285918
+RWA,Rwanda,2024,solar_pv,15.427301,0.015427301,GW,Solar,Sub-Saharan Africa,-0.23788899999999913,yoy_decline,0.5116779999999999
+SAU,Saudi Arabia,2012,solar_pv,13.549999999999999,0.01355,GW,Solar,Middle East & North Africa,10.700000199999998,implausible_jump,0.49999995999999997
+SAU,Saudi Arabia,2013,solar_pv,22.450000000000003,0.02245,GW,Solar,Middle East & North Africa,8.900000000000004,implausible_jump,2.6399999999999997
+SAU,Saudi Arabia,2018,solar_pv,84.369995,0.084369995,GW,Solar,Middle East & North Africa,49.99999700000001,implausible_jump,4.1639995999999995
+SAU,Saudi Arabia,2020,solar_pv,409.37,0.40937,GW,Solar,Middle East & North Africa,300.00001,implausible_jump,17.023998
+SAU,Saudi Arabia,2023,solar_pv,2439.87,2.43987,GW,Solar,Middle East & North Africa,2000.0,implausible_jump,81.1000004
+SAU,Saudi Arabia,2024,solar_pv,6201.0,6.201,GW,Solar,Middle East & North Africa,3761.13,implausible_jump,471.10000099999996
+SAU,Saudi Arabia,2025,solar_pv,11932.0,11.932,GW,Solar,Middle East & North Africa,5731.0,implausible_jump,1218.326002
+SDN,Sudan,2007,solar_pv,0.40299998000000004,0.00040299998,GW,Solar,Sub-Saharan Africa,0.19099998000000004,implausible_jump,0.050750000249999996
+SDN,Sudan,2009,solar_pv,0.882,0.000882,GW,Solar,Sub-Saharan Africa,0.36,implausible_jump,0.1026000002
+SDN,Sudan,2010,solar_pv,2.27,0.00227,GW,Solar,Sub-Saharan Africa,1.388,implausible_jump,0.15539999999999998
+SDN,Sudan,2012,solar_pv,8.107999,0.008107999,GW,Solar,Sub-Saharan Africa,4.6019988,implausible_jump,0.6588000399999998
+SDN,Sudan,2013,solar_pv,14.723999999999998,0.014724,GW,Solar,Sub-Saharan Africa,6.616000999999999,implausible_jump,1.5409998039999997
+SDN,Sudan,2018,solar_pv,59.919,0.059919,GW,Solar,Sub-Saharan Africa,23.75,implausible_jump,5.612200199999999
+SEN,Senegal,2015,solar_pv,7.444575,0.007444575,GW,Solar,Sub-Saharan Africa,0.2509603000000009,implausible_jump,0.04840367499999987
+SEN,Senegal,2016,solar_pv,51.747333,0.051747333,GW,Solar,Sub-Saharan Africa,44.302758,implausible_jump,0.08891500000000008
+SEN,Senegal,2017,solar_pv,93.48321,0.09348321,GW,Solar,Sub-Saharan Africa,41.735877,implausible_jump,8.9494666
+SEN,Senegal,2025,wind,158.70000000000002,0.1587,GW,Wind,Sub-Saharan Africa,-0.29999999999998295,yoy_decline,20.76
+SGP,Singapore,2014,solar_pv,27.0,0.027,GW,Solar,East Asia & Pacific,14.3,implausible_jump,2.499999998
+SGP,Singapore,2015,solar_pv,48.7,0.0487,GW,Solar,East Asia & Pacific,21.700000000000003,implausible_jump,5.1
+SGP,Singapore,2016,solar_pv,99.8,0.0998,GW,Solar,East Asia & Pacific,51.099999999999994,implausible_jump,9.20000004
+SGP,Singapore,2019,solar_pv,281.5,0.2815,GW,Solar,East Asia & Pacific,112.6,implausible_jump,31.24
+SLB,Solomon Islands,2012,solar_pv,0.80000004,0.00080000004,GW,Solar,East Asia & Pacific,-0.0029999000000000553,yoy_decline,0.39999997000000004
+SLB,Solomon Islands,2016,solar_pv,2.1570001000000003,0.0021570001,GW,Solar,East Asia & Pacific,1.0310001000000002,implausible_jump,0.22460000000000005
+SLB,Solomon Islands,2019,solar_pv,2.419,0.002419,GW,Solar,East Asia & Pacific,-0.11299999999999999,yoy_decline,0.34639999199999993
+SLB,Solomon Islands,2022,solar_pv,4.129,0.004129,GW,Solar,East Asia & Pacific,1.7099999999999995,implausible_jump,0.0523999799999999
+SLB,Solomon Islands,2023,solar_pv,6.1890003,0.0061890003,GW,Solar,East Asia & Pacific,2.0600003000000005,implausible_jump,0.31939999999999985
+SLE,Sierra Leone,2007,solar_pv,0.032189997,3.2189997e-05,GW,Solar,Sub-Saharan Africa,0.027749997,implausible_jump,0.0007400000999999996
+SLE,Sierra Leone,2011,solar_pv,0.008280000000000001,8.28e-06,GW,Solar,Sub-Saharan Africa,-0.085295,yoy_decline,0.01790100006
+SLE,Sierra Leone,2012,solar_pv,0.04876,4.876e-05,GW,Solar,Sub-Saharan Africa,0.040479999999999995,implausible_jump,0.0007679999999999993
+SLE,Sierra Leone,2013,solar_pv,0.06436,6.436e-05,GW,Solar,Sub-Saharan Africa,0.015600000000000003,implausible_jump,0.0033140005999999986
+SLE,Sierra Leone,2016,solar_pv,0.59297,0.00059297,GW,Solar,Sub-Saharan Africa,0.3996,implausible_jump,0.019958999999999998
+SLE,Sierra Leone,2017,solar_pv,0.95961,0.00095961,GW,Solar,Sub-Saharan Africa,0.36663999999999997,implausible_jump,0.11693799999999999
+SLE,Sierra Leone,2019,solar_pv,3.12113,0.00312113,GW,Solar,Sub-Saharan Africa,1.8597500999999999,implausible_jump,0.23940398000000002
+SLE,Sierra Leone,2021,solar_pv,11.23021,0.01123021,GW,Solar,Sub-Saharan Africa,7.276249999999999,implausible_jump,0.7521180000000001
+SLE,Sierra Leone,2024,solar_pv,16.42672,0.01642672,GW,Solar,Sub-Saharan Africa,-0.40079000000000065,yoy_decline,3.11322602
+SLV,El Salvador,2004,geothermal,151.24,151.24,MW,Geothermal (total),Latin America & Caribbean,-10.0,yoy_decline,0.0
+SLV,El Salvador,2013,solar_pv,0.15079998,0.00015079998,GW,Solar,Latin America & Caribbean,0.09799998,implausible_jump,0.0017279995999999991
+SLV,El Salvador,2015,solar_pv,10.9928,0.0109928,GW,Solar,Latin America & Caribbean,10.84200002,implausible_jump,0.0213279956
+SLV,El Salvador,2017,solar_pv,109.7193,0.1097193,GW,Solar,Latin America & Caribbean,97.60000000000001,implausible_jump,2.4133
+SLV,El Salvador,2019,solar_pv,410.41893,0.41041893,GW,Solar,Latin America & Caribbean,243.82303,implausible_jump,33.289020004
+SOM,Somalia,2016,solar_pv,1.105,0.001105,GW,Solar,Sub-Saharan Africa,0.942,implausible_jump,0.028600000000000004
+SOM,Somalia,2020,solar_pv,10.909,0.010909,GW,Solar,Sub-Saharan Africa,8.47,implausible_jump,0.46159999999999995
+SOM,Somalia,2021,solar_pv,18.909,0.018909,GW,Solar,Sub-Saharan Africa,7.999999999999998,implausible_jump,2.1492
+SOM,Somalia,2022,solar_pv,42.409,0.042409,GW,Solar,Sub-Saharan Africa,23.5,implausible_jump,3.5607999999999995
+SOM,Somalia,2017,wind,3.5500000000000003,0.00355,GW,Wind,Sub-Saharan Africa,0.7500000000000004,implausible_jump,0.1499999999999999
+SRB,Serbia,2008,solar_pv,2.326,0.002326,GW,Solar,Europe & Central Asia,1.4000000000000001,implausible_jump,0.12649996999999996
+SRB,Serbia,2012,solar_pv,7.068,0.007068,GW,Solar,Europe & Central Asia,3.4,implausible_jump,0.5484
+SRB,Serbia,2020,solar_pv,30.507999,0.030507999,GW,Solar,Europe & Central Asia,7.059999000000001,implausible_jump,2.004
+SRB,Serbia,2021,solar_pv,51.837996,0.051837996,GW,Solar,Europe & Central Asia,21.329996999999995,implausible_jump,2.9351998000000004
+SRB,Serbia,2022,solar_pv,136.99800000000002,0.136998,GW,Solar,Europe & Central Asia,85.16000400000001,implausible_jump,6.919399
+SRB,Serbia,2018,wind,227.0,0.227,GW,Wind,Europe & Central Asia,202.0,implausible_jump,4.9
+SRB,Serbia,2019,wind,398.0,0.398,GW,Wind,Europe & Central Asia,171.0,implausible_jump,45.3
+SRB,Serbia,2025,wind,803.0,0.803,GW,Wind,Europe & Central Asia,199.0,implausible_jump,41.2
+SSD,South Sudan,2016,solar_pv,1.237,0.001237,GW,Solar,Sub-Saharan Africa,1.1300000000000001,implausible_jump,0.01925
+SSD,South Sudan,2021,solar_pv,3.533,0.003533,GW,Solar,Sub-Saharan Africa,-0.1990000000000003,yoy_decline,0.725
+SSD,South Sudan,2023,solar_pv,16.739,0.016739,GW,Solar,Sub-Saharan Africa,12.756,implausible_jump,0.406
+SSD,South Sudan,2024,solar_pv,30.738999999999997,0.030739,GW,Solar,Sub-Saharan Africa,13.999999999999996,implausible_jump,2.9022
+STP,Sao Tome and Principe,2020,solar_pv,0.33853000000000005,0.00033853,GW,Solar,Sub-Saharan Africa,-0.010669999999999902,yoy_decline,0.06498999999999999
+STP,Sao Tome and Principe,2021,solar_pv,0.20273,0.00020273,GW,Solar,Sub-Saharan Africa,-0.13580000000000006,yoy_decline,0.04607500000000002
+STP,Sao Tome and Principe,2022,solar_pv,0.012609999,1.2609999e-05,GW,Solar,Sub-Saharan Africa,-0.19012000099999998,yoy_decline,0.009700000000000004
+STP,Sao Tome and Principe,2025,solar_pv,1.71261,0.00171261,GW,Solar,Sub-Saharan Africa,1.2,implausible_jump,0.032682
+SUR,Suriname,2020,solar_pv,6.2620000000000005,0.006262,GW,Solar,Latin America & Caribbean,0.6500000000000004,implausible_jump,0.11839999999999992
+SUR,Suriname,2021,solar_pv,7.2620000000000005,0.007262,GW,Solar,Latin America & Caribbean,1.0,implausible_jump,0.2484
+SUR,Suriname,2022,solar_pv,9.562001,0.009562001,GW,Solar,Latin America & Caribbean,2.300001,implausible_jump,0.4484
+SUR,Suriname,2025,solar_pv,35.817,0.035817,GW,Solar,Latin America & Caribbean,23.265,implausible_jump,1.3880000000000003
+SVK,Slovakia,2017,solar_pv,528.0,0.528,GW,Solar,Europe & Central Asia,-5.0,yoy_decline,7.4
+SVK,Slovakia,2018,solar_pv,471.0,0.471,GW,Solar,Europe & Central Asia,-57.0,yoy_decline,3.0
+SVK,Slovakia,2020,solar_pv,535.0,0.535,GW,Solar,Europe & Central Asia,-55.0,yoy_decline,11.4
+SVK,Slovakia,2021,solar_pv,537.0,0.537,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.4
+SVK,Slovakia,2022,solar_pv,549.0,0.549,GW,Solar,Europe & Central Asia,12.0,implausible_jump,0.8
+SVK,Slovakia,2023,solar_pv,594.0,0.594,GW,Solar,Europe & Central Asia,45.0,implausible_jump,4.2
+SVK,Slovakia,2024,solar_pv,728.0,0.728,GW,Solar,Europe & Central Asia,134.0,implausible_jump,24.6
+SVK,Slovakia,2025,solar_pv,1028.0,1.028,GW,Solar,Europe & Central Asia,300.0,implausible_jump,27.6
+SVK,Slovakia,2009,wind,3.0,0.003,GW,Wind,Europe & Central Asia,-2.0,yoy_decline,0.4
+SVK,Slovakia,2014,wind,3.0,0.003,GW,Wind,Europe & Central Asia,-2.0,yoy_decline,0.0
+SVN,Slovenia,2010,solar_pv,12.0,0.012,GW,Solar,Europe & Central Asia,8.0,implausible_jump,0.6
+SVN,Slovenia,2011,solar_pv,57.0,0.057,GW,Solar,Europe & Central Asia,45.0,implausible_jump,2.2
+SVN,Slovenia,2012,solar_pv,142.0,0.142,GW,Solar,Europe & Central Asia,85.0,implausible_jump,11.2
+SVN,Slovenia,2016,solar_pv,233.0,0.233,GW,Solar,Europe & Central Asia,-5.0,yoy_decline,45.2
+SVN,Slovenia,2020,solar_pv,369.78,0.36978,GW,Solar,Europe & Central Asia,91.90299999999996,implausible_jump,10.975400000000002
+SVN,Slovenia,2021,solar_pv,461.16400000000004,0.461164,GW,Solar,Europe & Central Asia,91.38400000000007,implausible_jump,26.355999999999995
+SVN,Slovenia,2022,solar_pv,626.1640000000001,0.626164,GW,Solar,Europe & Central Asia,165.00000000000006,implausible_jump,45.63280000000001
+SVN,Slovenia,2023,solar_pv,1031.1999,1.0311999,GW,Solar,Europe & Central Asia,405.03589999999997,implausible_jump,75.87280000000003
+SVN,Slovenia,2024,wind,3.403,0.003403,GW,Wind,Europe & Central Asia,0.07500000000000018,implausible_jump,0.005600000000000005
+SVN,Slovenia,2025,wind,4.183,0.004183,GW,Wind,Europe & Central Asia,0.7799999999999998,implausible_jump,0.020600000000000042
+SWE,Sweden,2006,solar_pv,5.0,0.005,GW,Solar,Europe & Central Asia,1.0,implausible_jump,0.2
+SWE,Sweden,2008,solar_pv,8.0,0.008,GW,Solar,Europe & Central Asia,2.0,implausible_jump,0.6
+SWE,Sweden,2012,solar_pv,24.0,0.024,GW,Solar,Europe & Central Asia,12.0,implausible_jump,1.4
+SWE,Sweden,2013,solar_pv,43.0,0.043,GW,Solar,Europe & Central Asia,19.0,implausible_jump,3.6
+SWE,Sweden,2015,solar_pv,104.0,0.104,GW,Solar,Europe & Central Asia,44.0,implausible_jump,10.2
+SWE,Sweden,2017,solar_pv,244.0,0.244,GW,Solar,Europe & Central Asia,91.0,implausible_jump,28.2
+SWE,Sweden,2018,solar_pv,428.0,0.428,GW,Solar,Europe & Central Asia,184.0,implausible_jump,44.0
+SWE,Sweden,2019,solar_pv,730.0,0.73,GW,Solar,Europe & Central Asia,302.0,implausible_jump,77.0
+SWE,Sweden,2023,solar_pv,4011.9999999999995,4.012,GW,Solar,Europe & Central Asia,1604.9999999999995,implausible_jump,432.6
+SWE,Sweden,2007,wind,823.0,0.823,GW,Wind,Europe & Central Asia,238.0,implausible_jump,58.0
+SWZ,Eswatini,2021,solar_pv,10.163999,0.010163999,GW,Solar,Sub-Saharan Africa,9.999999,implausible_jump,0.027600000000000003
+SWZ,Eswatini,2023,solar_pv,27.935999,0.027935999,GW,Solar,Sub-Saharan Africa,17.772,implausible_jump,2.0069997980000003
+SYC,Seychelles,2020,solar_pv,6.802,0.006802,GW,Solar,Sub-Saharan Africa,2.7859999999999996,implausible_jump,0.611400006
+SYC,Seychelles,2021,solar_pv,16.452,0.016452,GW,Solar,Sub-Saharan Africa,9.650000000000002,implausible_jump,1.0776000199999998
+SYR,Syria,2020,solar_pv,11.522001000000001,0.011522001,GW,Solar,Middle East & North Africa,9.055001,implausible_jump,1.17
+SYR,Syria,2021,solar_pv,33.0,0.033,GW,Solar,Middle East & North Africa,21.477998999999997,implausible_jump,3.7983336666666667
+SYR,Syria,2022,solar_pv,307.0,0.307,GW,Solar,Middle East & North Africa,274.0,implausible_jump,8.21825
+SYR,Syria,2023,solar_pv,1022.0,1.022,GW,Solar,Middle East & North Africa,715.0,implausible_jump,61.3746
+TCA,Turks and Caicos Islands,2018,solar_pv,0.44,0.00044,GW,Solar,Latin America & Caribbean,0.25000001,implausible_jump,0.079999995
+TCA,Turks and Caicos Islands,2019,solar_pv,0.94,0.00094,GW,Solar,Latin America & Caribbean,0.49999999999999994,implausible_jump,0.1366666666666667
+TCA,Turks and Caicos Islands,2021,solar_pv,2.572,0.002572,GW,Solar,Latin America & Caribbean,1.6320000000000001,implausible_jump,0.182
+TCD,Chad,2013,solar_pv,0.045425,4.5425e-05,GW,Solar,Sub-Saharan Africa,0.042925,implausible_jump,0.00025
+TCD,Chad,2015,solar_pv,0.171925,0.000171925,GW,Solar,Sub-Saharan Africa,0.1217,implausible_jump,0.01205625
+TCD,Chad,2018,solar_pv,0.56215504,0.00056215504,GW,Solar,Sub-Saharan Africa,0.37202004000000005,implausible_jump,0.037527
+TCD,Chad,2019,solar_pv,0.557305,0.000557305,GW,Solar,Sub-Saharan Africa,-0.00485004,yoy_decline,0.10334600800000002
+TCD,Chad,2020,solar_pv,1.1058049,0.0011058049,GW,Solar,Sub-Saharan Africa,0.5484999,implausible_jump,0.10141599999999999
+TCD,Chad,2025,solar_pv,110.96235999999999,0.11096236,GW,Solar,Sub-Saharan Africa,109.30029499999999,implausible_jump,0.22095199999999998
+TGO,Togo,2015,solar_pv,0.07047500000000001,7.0475e-05,GW,Solar,Sub-Saharan Africa,0.04100000100000001,implausible_jump,0.0112374995
+TGO,Togo,2017,solar_pv,0.585845,0.000585845,GW,Solar,Sub-Saharan Africa,0.48990999999999996,implausible_jump,0.022233749999999997
+TGO,Togo,2018,solar_pv,3.7958848,0.0037958848,GW,Solar,Sub-Saharan Africa,3.2100398,implausible_jump,0.11576899999999998
+TGO,Togo,2019,solar_pv,6.6516446,0.0066516446,GW,Solar,Sub-Saharan Africa,2.8557598,implausible_jump,0.75628196
+TGO,Togo,2021,solar_pv,63.575309999999995,0.06357531,GW,Solar,Sub-Saharan Africa,53.410864999999994,implausible_jump,2.0187939999999998
+THA,Thailand,2009,solar_pv,37.0,0.037,GW,Solar,East Asia & Pacific,4.650000000000006,implausible_jump,0.9699999999999971
+THA,Thailand,2010,solar_pv,48.604,0.048604,GW,Solar,East Asia & Pacific,11.604,implausible_jump,2.1966666666666668
+THA,Thailand,2011,solar_pv,78.70399,0.07870399,GW,Solar,East Asia & Pacific,30.099990000000005,implausible_jump,4.5485
+THA,Thailand,2012,solar_pv,381.704,0.381704,GW,Solar,East Asia & Pacific,303.00001,implausible_jump,9.658798
+THA,Thailand,2013,solar_pv,828.52197,0.82852197,GW,Solar,East Asia & Pacific,446.81797,implausible_jump,69.89079999999998
+THA,Thailand,2016,solar_pv,2451.5643,2.4515643,GW,Solar,East Asia & Pacific,1026.8553,implausible_jump,275.221
+THA,Thailand,2020,solar_pv,2984.24,2.98424,GW,Solar,East Asia & Pacific,-4.248000000000047,yoy_decline,336.98499999999996
+THA,Thailand,2025,solar_pv,6842.222,6.842222,GW,Solar,East Asia & Pacific,3454.6109999999994,implausible_jump,79.8246000000001
+THA,Thailand,2009,wind,5.0999997,0.0050999997,GW,Wind,East Asia & Pacific,4.019999599999999,implausible_jump,0.37000005
+THA,Thailand,2012,wind,111.69999999999999,0.1117,GW,Wind,East Asia & Pacific,104.39999999999999,implausible_jump,1.392
+THA,Thailand,2013,wind,222.70000000000002,0.2227,GW,Wind,East Asia & Pacific,111.00000000000003,implausible_jump,22.151999999999997
+THA,Thailand,2016,wind,507.04,0.50704,GW,Wind,East Asia & Pacific,273.14,implausible_jump,45.660000000000004
+THA,Thailand,2018,wind,1102.8199,1.1028199,GW,Wind,East Asia & Pacific,474.9998999999999,implausible_jump,103.22400000000002
+THA,Thailand,2020,wind,1506.7299999999998,1.50673,GW,Wind,East Asia & Pacific,-0.09000000000014552,yoy_decline,256.464
+THA,Thailand,2023,wind,1543.56,1.54356,GW,Wind,East Asia & Pacific,-1.769900000000007,yoy_decline,183.50197999999997
+TLS,East Timor,2008,solar_pv,0.060000000000000005,6e-05,GW,Solar,East Asia & Pacific,0.044000000000000004,implausible_jump,0.004
+TLS,East Timor,2011,solar_pv,0.44499998,0.00044499998,GW,Solar,East Asia & Pacific,0.30499998000000006,implausible_jump,0.026399999999999996
+TLS,East Timor,2012,solar_pv,0.75,0.00075,GW,Solar,East Asia & Pacific,0.30500002,implausible_jump,0.08659999600000001
+TLS,East Timor,2017,solar_pv,1.0220000999999999,0.0010220001,GW,Solar,East Asia & Pacific,-0.30600000000000005,yoy_decline,0.176600024
+TLS,East Timor,2018,solar_pv,0.80300006,0.00080300006,GW,Solar,East Asia & Pacific,-0.21900003999999984,yoy_decline,0.05440001999999996
+TLS,East Timor,2019,solar_pv,0.58500003,0.00058500003,GW,Solar,East Asia & Pacific,-0.21800003,yoy_decline,-0.027599987999999985
+TLS,East Timor,2020,solar_pv,0.35500003,0.00035500003,GW,Solar,East Asia & Pacific,-0.22999999999999998,yoy_decline,-0.11059999399999998
+TLS,East Timor,2021,solar_pv,0.35000002,0.00035000002,GW,Solar,East Asia & Pacific,-0.005000009999999999,yoy_decline,-0.193799994
+TON,Tonga,2006,solar_pv,0.111,0.000111,GW,Solar,East Asia & Pacific,0.02700000000000001,implausible_jump,0.005399999999999998
+TON,Tonga,2011,solar_pv,0.31099998,0.00031099998,GW,Solar,East Asia & Pacific,0.17999998,implausible_jump,0.009400000000000002
+TON,Tonga,2012,solar_pv,2.002,0.002002,GW,Solar,East Asia & Pacific,1.6910000199999997,implausible_jump,0.039999996
+TON,Tonga,2022,solar_pv,14.299001,0.014299001,GW,Solar,East Asia & Pacific,7.2900005000000005,implausible_jump,0.49460017999999994
+TON,Tonga,2019,wind,1.3969999,0.0013969999,GW,Wind,East Asia & Pacific,1.3749999,implausible_jump,0.0021999999999999997
+TTO,Trinidad and Tobago,2012,solar_pv,4.0,0.004,GW,Solar,Latin America & Caribbean,1.1689999000000002,implausible_jump,0.16920001999999998
+TTO,Trinidad and Tobago,2024,solar_pv,4.623,0.004623,GW,Solar,Latin America & Caribbean,0.5170000000000003,implausible_jump,0.020999999999999908
+TTO,Trinidad and Tobago,2025,solar_pv,96.623,0.096623,GW,Solar,Latin America & Caribbean,92.0,implausible_jump,0.12439999999999998
+TUN,Tunisia,2008,solar_pv,1.3159999999999998,0.001316,GW,Solar,Middle East & North Africa,0.09999999999999987,implausible_jump,0.026400000000000024
+TUN,Tunisia,2010,solar_pv,1.813,0.001813,GW,Solar,Middle East & North Africa,0.4169999999999998,implausible_jump,0.042400000000000035
+TUN,Tunisia,2011,solar_pv,2.8910001,0.0028910001,GW,Solar,Middle East & North Africa,1.0780001,implausible_jump,0.1238
+TUN,Tunisia,2012,solar_pv,5.562,0.005562,GW,Solar,Middle East & North Africa,2.6709999000000004,implausible_jump,0.33700001999999996
+TUN,Tunisia,2013,solar_pv,9.528,0.009528,GW,Solar,Middle East & North Africa,3.966,implausible_jump,0.8692
+TUN,Tunisia,2014,solar_pv,17.063,0.017063,GW,Solar,Middle East & North Africa,7.534999999999998,implausible_jump,1.6424000000000003
+TUN,Tunisia,2015,solar_pv,27.542999,0.027542999,GW,Solar,Middle East & North Africa,10.479999,implausible_jump,3.1334
+TUN,Tunisia,2022,solar_pv,198.92000000000002,0.19892,GW,Solar,Middle East & North Africa,102.39200000000001,implausible_jump,11.690000000000001
+TUN,Tunisia,2023,solar_pv,507.92,0.50792,GW,Solar,Middle East & North Africa,309.0,implausible_jump,30.3658
+TUN,Tunisia,2024,solar_pv,774.9200000000001,0.77492,GW,Solar,Middle East & North Africa,267.00000000000006,implausible_jump,88.8312
+TUN,Tunisia,2012,wind,173.0,0.173,GW,Wind,Middle East & North Africa,119.310002,implausible_jump,6.863999600000001
+TUR,Turkey,2003,geothermal,15.0,15.0,MW,Geothermal (total),Middle East & North Africa,-3.0,yoy_decline,0.0
+TUR,Turkey,2008,geothermal,30.0,30.0,MW,Geothermal (total),Middle East & North Africa,7.0,implausible_jump,1.0
+TUR,Turkey,2009,geothermal,77.0,77.0,MW,Geothermal (total),Middle East & North Africa,47.0,implausible_jump,3.0
+TUR,Turkey,2013,geothermal,311.0,311.0,MW,Geothermal (total),Middle East & North Africa,149.0,implausible_jump,27.8
+TUR,Turkey,2015,geothermal,624.0,624.0,MW,Geothermal (total),Middle East & North Africa,219.0,implausible_jump,65.6
+TUR,Turkey,2012,solar_pv,11.700000000000001,0.0117,GW,Solar,Middle East & North Africa,5.000000000000001,implausible_jump,0.8400000000000001
+TUR,Turkey,2013,solar_pv,18.700000000000003,0.0187,GW,Solar,Middle East & North Africa,7.000000000000002,implausible_jump,1.7400000000000002
+TUR,Turkey,2014,solar_pv,41.0,0.041,GW,Solar,Middle East & North Africa,22.299999999999997,implausible_jump,3.0000000000000004
+TUR,Turkey,2015,solar_pv,250.0,0.25,GW,Solar,Middle East & North Africa,209.0,implausible_jump,7.26
+TUR,Turkey,2016,solar_pv,834.0,0.834,GW,Solar,Middle East & North Africa,584.0,implausible_jump,48.86000008
+TUR,Turkey,2017,solar_pv,3421.7,3.4217,GW,Solar,Middle East & North Africa,2587.7,implausible_jump,165.45999999999998
+TUR,Turkey,2023,solar_pv,15614.368,15.614368,GW,Solar,Middle East & North Africa,6187.929,implausible_jump,1200.9478000000001
+TUR,Turkey,2006,wind,59.0,0.059,GW,Wind,Middle East & North Africa,38.0,implausible_jump,0.4
+TUR,Turkey,2007,wind,146.0,0.146,GW,Wind,Middle East & North Africa,87.0,implausible_jump,8.0
+TUR,Turkey,2008,wind,364.0,0.364,GW,Wind,Middle East & North Africa,218.0,implausible_jump,25.4
+TUR,Turkey,2009,wind,792.0,0.792,GW,Wind,Middle East & North Africa,428.0,implausible_jump,69.0
+TUR,Turkey,2010,wind,1320.0,1.32,GW,Wind,Middle East & North Africa,528.0,implausible_jump,154.6
+TUV,Tuvalu,2009,solar_pv,0.275,0.000275,GW,Solar,East Asia & Pacific,0.22900000000000004,implausible_jump,0.008
+TUV,Tuvalu,2015,solar_pv,3.6229999999999998,0.003623,GW,Solar,East Asia & Pacific,3.2790000299999997,implausible_jump,0.013799994000000005
+TUV,Tuvalu,2023,solar_pv,3.8289999999999997,0.003829,GW,Solar,East Asia & Pacific,0.09999999999999964,implausible_jump,0.016999999999999994
+TUV,Tuvalu,2024,solar_pv,4.553,0.004553,GW,Solar,East Asia & Pacific,0.7240000000000002,implausible_jump,0.034799999999999984
+TWN,Taiwan,2021,geothermal,4.5,4.5,MW,Geothermal (total),East Asia & Pacific,4.2,implausible_jump,0.135
+TWN,Taiwan,2005,solar_pv,1.0399999999999998,0.00104,GW,Solar,East Asia & Pacific,0.46999999999999986,implausible_jump,0.11749999874999999
+TWN,Taiwan,2007,solar_pv,2.44,0.00244,GW,Solar,East Asia & Pacific,1.0300000999999999,implausible_jump,0.241999978
+TWN,Taiwan,2008,solar_pv,5.58,0.00558,GW,Solar,East Asia & Pacific,3.14,implausible_jump,0.422
+TWN,Taiwan,2009,solar_pv,9.51,0.00951,GW,Solar,East Asia & Pacific,3.9299999999999997,implausible_jump,1.026
+TWN,Taiwan,2010,solar_pv,34.555,0.034555,GW,Solar,East Asia & Pacific,25.045,implausible_jump,1.7879999999999998
+TWN,Taiwan,2011,solar_pv,129.912,0.129912,GW,Solar,East Asia & Pacific,95.357,implausible_jump,6.703
+TWN,Taiwan,2012,solar_pv,231.28101,0.23128101,GW,Solar,East Asia & Pacific,101.36901,implausible_jump,25.70040002
+TWN,Taiwan,2013,solar_pv,409.93798,0.40993798,GW,Solar,East Asia & Pacific,178.65696999999997,implausible_jump,45.768202
+TWN,Taiwan,2018,solar_pv,2738.119,2.738119,GW,Solar,East Asia & Pacific,970.4170000000001,implausible_jump,307.284198
+TWN,Taiwan,2019,solar_pv,4149.539,4.149539,GW,Solar,East Asia & Pacific,1411.4199999999996,implausible_jump,465.636204
+TWN,Taiwan,2005,wind,23.939999999999998,0.02394,GW,Wind,East Asia & Pacific,15.399999999999997,implausible_jump,1.4850000000000003
+TWN,Taiwan,2006,wind,101.99,0.10199,GW,Wind,East Asia & Pacific,78.05,implausible_jump,4.267999999999999
+TWN,Taiwan,2007,wind,185.98999999999998,0.18599,GW,Wind,East Asia & Pacific,83.99999999999999,implausible_jump,19.398
+TWN,Taiwan,2019,wind,845.159,0.845159,GW,Wind,East Asia & Pacific,132.00800000000004,implausible_jump,19.79219999999998
+TWN,Taiwan,2022,wind,1581.055,1.581055,GW,Wind,East Asia & Pacific,486.88699999999994,implausible_jump,82.41559200000003
+TWN,Taiwan,2023,wind,2677.4218,2.6774218,GW,Wind,East Asia & Pacific,1096.3668,implausible_jump,177.733
+TWN,Taiwan,2024,wind,3905.047,3.905047,GW,Wind,East Asia & Pacific,1227.6252,implausible_jump,392.85416000000004
+TZA,Tanzania,2013,solar_pv,1.3429199,0.0013429199,GW,Solar,Sub-Saharan Africa,1.13077991,implausible_jump,0.094579995
+TZA,Tanzania,2014,solar_pv,7.5177248,0.0075177248,GW,Solar,Sub-Saharan Africa,6.1748049,implausible_jump,0.43997996666666667
+TZA,Tanzania,2016,solar_pv,8.7347645,0.0087347645,GW,Solar,Sub-Saharan Africa,-0.00522099999999881,yoy_decline,1.7434010999999998
+TZA,Tanzania,2019,solar_pv,5.952509,0.005952509,GW,Solar,Sub-Saharan Africa,-4.035425000000001,yoy_decline,1.7290028200000003
+TZA,Tanzania,2021,solar_pv,5.960619,0.005960619,GW,Solar,Sub-Saharan Africa,-0.14933999999999958,yoy_decline,-0.5260052999999999
+TZA,Tanzania,2022,solar_pv,5.514418999999999,0.005514419,GW,Solar,Sub-Saharan Africa,-0.44620000000000104,yoy_decline,-0.5548291000000001
+UGA,Uganda,2012,solar_pv,0.95888606,0.00095888606,GW,Solar,Sub-Saharan Africa,0.85528606,implausible_jump,0.05160000001
+UGA,Uganda,2015,solar_pv,4.656234,0.004656234,GW,Solar,Sub-Saharan Africa,1.8999460000000004,implausible_jump,0.5511776000040001
+UGA,Uganda,2016,solar_pv,15.07415,0.01507415,GW,Solar,Sub-Saharan Africa,10.417915999999998,implausible_jump,0.9257908002
+UGA,Uganda,2017,solar_pv,26.08465,0.02608465,GW,Solar,Sub-Saharan Africa,11.0105,implausible_jump,2.99411
+UGA,Uganda,2018,solar_pv,51.977402999999995,0.051977403,GW,Solar,Sub-Saharan Africa,25.892752999999995,implausible_jump,5.025152788
+UGA,Uganda,2022,solar_pv,76.43845,0.07643845,GW,Solar,Sub-Saharan Africa,-0.04561999999999955,yoy_decline,12.281984000000003
+UGA,Uganda,2025,solar_pv,95.83074599999999,0.095830746,GW,Solar,Sub-Saharan Africa,-0.8432340000000096,yoy_decline,6.431554
+UKR,Ukraine,2018,solar_pv,2002.688,2.002688,GW,Solar,Europe & Central Asia,802.6880000000001,implausible_jump,165.68
+UKR,Ukraine,2019,solar_pv,5935.688,5.935688,GW,Solar,Europe & Central Asia,3933.0,implausible_jump,250.857594
+UKR,Ukraine,2024,solar_pv,5500.0,5.5,GW,Solar,Europe & Central Asia,-2561.999999999999,yoy_decline,1211.8624
+UKR,Ukraine,2011,wind,146.0,0.146,GW,Wind,Europe & Central Asia,58.0,implausible_jump,2.280000000000001
+UKR,Ukraine,2012,wind,248.0,0.248,GW,Wind,Europe & Central Asia,102.0,implausible_jump,13.88
+UKR,Ukraine,2013,wind,362.0,0.362,GW,Wind,Europe & Central Asia,114.0,implausible_jump,33.2
+UKR,Ukraine,2019,wind,1257.7701,1.2577701,GW,Wind,Europe & Central Asia,637.00006,implausible_jump,51.754008
+URY,Uruguay,2011,solar_pv,0.389,0.000389,GW,Solar,Latin America & Caribbean,0.24599999000000003,implausible_jump,0.03450000499999999
+URY,Uruguay,2013,solar_pv,1.589,0.001589,GW,Solar,Latin America & Caribbean,0.981,implausible_jump,0.1335
+URY,Uruguay,2014,solar_pv,3.707,0.003707,GW,Solar,Latin America & Caribbean,2.118,implausible_jump,0.30300000000000005
+URY,Uruguay,2015,solar_pv,64.49401,0.06449401,GW,Solar,Latin America & Caribbean,60.78701,implausible_jump,0.7194
+URY,Uruguay,2017,solar_pv,242.70199,0.24270199,GW,Solar,Latin America & Caribbean,153.70898999999997,implausible_jump,17.720800000000004
+URY,Uruguay,2024,solar_pv,336.233,0.336233,GW,Solar,Latin America & Caribbean,35.66799999999995,implausible_jump,10.43280000000001
+URY,Uruguay,2009,wind,30.599999999999998,0.0306,GW,Wind,Latin America & Caribbean,15.999999999999998,implausible_jump,2.8799999979999997
+URY,Uruguay,2014,wind,481.3,0.4813,GW,Wind,Latin America & Caribbean,421.90000000000003,implausible_jump,8.959999999999999
+URY,Uruguay,2015,wind,856.79996,0.85679996,GW,Wind,Latin America & Caribbean,375.49996000000004,implausible_jump,90.14000000000001
+URY,Uruguay,2020,wind,1516.338,1.516338,GW,Wind,Latin America & Caribbean,-0.15009999999983847,yoy_decline,207.03761999999992
+URY,Uruguay,2023,wind,1516.329,1.516329,GW,Wind,Latin America & Caribbean,-0.01110000000016953,yoy_decline,0.6344200000000001
+USA,United States,2001,geothermal,2216.0,2216.0,MW,Geothermal (total),North America,-577.0,yoy_decline,
+USA,United States,2003,geothermal,2133.0,2133.0,MW,Geothermal (total),North America,-119.0,yoy_decline,-270.5
+USA,United States,2006,geothermal,2274.0,2274.0,MW,Geothermal (total),North America,-11.0,yoy_decline,-101.6
+USA,United States,2007,geothermal,2214.0,2214.0,MW,Geothermal (total),North America,-60.0,yoy_decline,11.6
+USA,United States,2009,geothermal,2382.0,2382.0,MW,Geothermal (total),North America,153.0,implausible_jump,19.2
+USA,United States,2012,geothermal,2592.0,2592.0,MW,Geothermal (total),North America,183.0,implausible_jump,27.0
+USA,United States,2014,geothermal,2514.0,2514.0,MW,Geothermal (total),North America,-93.0,yoy_decline,75.6
+USA,United States,2016,geothermal,2517.0,2517.0,MW,Geothermal (total),North America,-25.0,yoy_decline,27.4
+USA,United States,2017,geothermal,2483.3,2483.3,MW,Geothermal (total),North America,-33.69999999999982,yoy_decline,21.6
+USA,United States,2018,geothermal,2444.3,2444.3,MW,Geothermal (total),North America,-39.0,yoy_decline,-21.739999999999963
+USA,United States,2021,geothermal,2596.7,2596.7,MW,Geothermal (total),North America,24.799999999999727,implausible_jump,5.980000000000018
+USA,United States,2022,geothermal,2648.6,2648.6,MW,Geothermal (total),North America,51.90000000000009,implausible_jump,15.939999999999964
+USA,United States,2024,geothermal,2695.5,2695.5,MW,Geothermal (total),North America,-0.3000000000001819,yoy_decline,50.3
+USA,United States,2001,solar_pv,459.0,0.459,GW,Solar,North America,-136.0,yoy_decline,
+USA,United States,2002,solar_pv,457.0,0.457,GW,Solar,North America,-2.0,yoy_decline,
+USA,United States,2005,solar_pv,881.0,0.881,GW,Solar,North America,130.0,implausible_jump,39.0
+USA,United States,2006,solar_pv,1099.0,1.099,GW,Solar,North America,218.0,implausible_jump,57.2
+USA,United States,2010,solar_pv,3382.0,3.382,GW,Solar,North America,1296.0,implausible_jump,267.0
+USA,United States,2011,solar_pv,5644.0,5.644,GW,Solar,North America,2262.0,implausible_jump,500.2
+USA,United States,2012,solar_pv,8613.0,8.613,GW,Solar,North America,2969.0,implausible_jump,909.0
+USA,United States,2013,solar_pv,13045.0,13.045,GW,Solar,North America,4432.0,implausible_jump,1434.8
+USA,United States,2007,wind,16515.0,16.515,GW,Wind,North America,5186.0,implausible_jump,1493.0
+USA,United States,2008,wind,24651.0,24.651,GW,Wind,North America,8136.0,implausible_jump,2419.6
+UZB,Uzbekistan,2016,solar_pv,2.3299998,0.0023299998,GW,Solar,Europe & Central Asia,1.1999998,implausible_jump,0.06499999999999995
+UZB,Uzbekistan,2022,solar_pv,203.5,0.2035,GW,Solar,Europe & Central Asia,200.0,implausible_jump,0.23400004000000002
+UZB,Uzbekistan,2023,solar_pv,867.3,0.8673,GW,Solar,Europe & Central Asia,663.8,implausible_jump,40.05999996
+UZB,Uzbekistan,2024,solar_pv,3187.57,3.18757,GW,Solar,Europe & Central Asia,2320.2700000000004,implausible_jump,172.76
+UZB,Uzbekistan,2025,solar_pv,5933.5,5.9335,GW,Solar,Europe & Central Asia,2745.93,implausible_jump,636.8140000000001
+UZB,Uzbekistan,2025,wind,1652.0,1.652,GW,Wind,Europe & Central Asia,1151.25,implausible_jump,100.0
+VCT,Saint Vincent and the Grenadines,2014,solar_pv,0.824,0.000824,GW,Solar,Latin America & Caribbean,0.5609999999999999,implausible_jump,0.0935
+VCT,Saint Vincent and the Grenadines,2015,solar_pv,2.523,0.002523,GW,Solar,Latin America & Caribbean,1.6990000000000003,implausible_jump,0.24933333333333332
+VCT,Saint Vincent and the Grenadines,2023,solar_pv,5.6029996,0.0056029996,GW,Solar,Latin America & Caribbean,1.2999995999999996,implausible_jump,0.32420000000000015
+VEN,Venezuela,2024,solar_pv,4.305,0.004305,GW,Solar,Latin America & Caribbean,1.1900002999999995,implausible_jump,0.04899994000000003
+VGB,British Virgin Islands,2014,solar_pv,0.051,5.1e-05,GW,Solar,Latin America & Caribbean,0.028999999999999998,implausible_jump,0.0009999999999999998
+VGB,British Virgin Islands,2015,solar_pv,0.763,0.000763,GW,Solar,Latin America & Caribbean,0.712,implausible_jump,0.008
+VGB,British Virgin Islands,2023,solar_pv,2.5259997,0.0025259997,GW,Solar,Latin America & Caribbean,1.0099996999999998,implausible_jump,0.11800000000000002
+VGB,British Virgin Islands,2025,solar_pv,3.778,0.003778,GW,Solar,Latin America & Caribbean,1.2520003000000002,implausible_jump,0.30719993999999995
+VIR,United States Virgin Islands,2014,solar_pv,4.951,0.004951,GW,Solar,Latin America & Caribbean,4.09,implausible_jump,0.19249998999999998
+VIR,United States Virgin Islands,2017,solar_pv,4.993,0.004993,GW,Solar,Latin America & Caribbean,-4.199999,yoy_decline,1.7433997959999998
+VIR,United States Virgin Islands,2018,solar_pv,9.993,0.009993,GW,Solar,Latin America & Caribbean,5.0,implausible_jump,0.8766
+VIR,United States Virgin Islands,2025,solar_pv,52.893,0.052893,GW,Solar,Latin America & Caribbean,22.400000000000002,implausible_jump,4.1
+VNM,Vietnam,2005,solar_pv,1.885,0.001885,GW,Solar,East Asia & Pacific,1.138,implausible_jump,0.18625
+VNM,Vietnam,2006,solar_pv,3.424,0.003424,GW,Solar,East Asia & Pacific,1.539,implausible_jump,0.3766
+VNM,Vietnam,2014,solar_pv,5.228,0.005228,GW,Solar,East Asia & Pacific,0.7999999999999998,implausible_jump,0.20080000000000003
+VNM,Vietnam,2017,solar_pv,7.93,0.00793,GW,Solar,East Asia & Pacific,2.702,implausible_jump,0.16
+VNM,Vietnam,2018,solar_pv,104.92999999999999,0.10493,GW,Solar,East Asia & Pacific,97.0,implausible_jump,0.7003999999999999
+VNM,Vietnam,2019,solar_pv,4993.428,4.993428,GW,Solar,East Asia & Pacific,4888.498,implausible_jump,20.1004
+VNM,Vietnam,2020,solar_pv,16660.427,16.660427,GW,Solar,East Asia & Pacific,11666.999,implausible_jump,997.64
+VNM,Vietnam,2015,wind,136.0,0.136,GW,Wind,East Asia & Pacific,83.0,implausible_jump,8.84
+VNM,Vietnam,2019,wind,374.54998,0.37454998,GW,Wind,East Asia & Pacific,137.84998000000002,implausible_jump,36.739999999999995
+VNM,Vietnam,2021,wind,4118.0,4.118,GW,Wind,East Asia & Pacific,3600.0,implausible_jump,76.4
+VUT,Vanuatu,2015,solar_pv,0.43400002,0.00043400002,GW,Solar,East Asia & Pacific,0.16100001999999997,implausible_jump,0.0466
+VUT,Vanuatu,2016,solar_pv,1.7510001,0.0017510001,GW,Solar,East Asia & Pacific,1.31700008,implausible_jump,0.078800004
+VUT,Vanuatu,2017,wind,3.3,0.0033,GW,Wind,East Asia & Pacific,-0.27500000000000036,yoy_decline,0.11000000000000006
+VUT,Vanuatu,2022,wind,3.13,0.00313,GW,Wind,East Asia & Pacific,-0.27,yoy_decline,-0.03500000000000005
+WSM,Samoa,2012,solar_pv,0.314,0.000314,GW,Solar,East Asia & Pacific,0.3,implausible_jump,0.0028
+WSM,Samoa,2014,solar_pv,3.154,0.003154,GW,Solar,East Asia & Pacific,2.84,implausible_jump,0.06
+WSM,Samoa,2015,solar_pv,7.854,0.007854,GW,Solar,East Asia & Pacific,4.7,implausible_jump,0.6279999999999999
+WSM,Samoa,2016,solar_pv,13.934000000000001,0.013934,GW,Solar,East Asia & Pacific,6.080000000000001,implausible_jump,1.568
+WSM,Samoa,2020,solar_pv,15.892,0.015892,GW,Solar,East Asia & Pacific,-0.025000000000000355,yoy_decline,2.5525999999999995
+WSM,Samoa,2022,solar_pv,15.734000000000002,0.015734,GW,Solar,East Asia & Pacific,-0.1579999999999977,yoy_decline,0.39159999999999967
+XKX,Kosovo,2024,solar_pv,23.733,0.023733,GW,Solar,Europe & Central Asia,9.584999999999999,implausible_jump,1.5091999200000001
+XKX,Kosovo,2022,wind,68.220004,0.068220004,GW,Wind,Europe & Central Asia,34.470004,implausible_jump,6.55
+XKX,Kosovo,2024,wind,89.22,0.08922,GW,Wind,Europe & Central Asia,20.999995999999996,implausible_jump,6.894000800000001
+YEM,Yemen,2011,solar_pv,1.286,0.001286,GW,Solar,Middle East & North Africa,0.2789999999999999,implausible_jump,0.030500000000000027
+YEM,Yemen,2013,solar_pv,2.3689999,0.0023689999,GW,Solar,Middle East & North Africa,1.002,implausible_jump,0.10524997499999997
+YEM,Yemen,2014,solar_pv,5.453,0.005453,GW,Solar,Middle East & North Africa,3.0840001000000004,implausible_jump,0.28459998
+YEM,Yemen,2015,solar_pv,60.248999999999995,0.060249,GW,Solar,Middle East & North Africa,54.79599999999999,implausible_jump,0.8912000000000001
+YEM,Yemen,2018,solar_pv,253.34099999999998,0.253341,GW,Solar,Middle East & North Africa,150.257,implausible_jump,20.343400019999997
+YEM,Yemen,2024,solar_pv,402.74242,0.40274242,GW,Solar,Middle East & North Africa,119.25841999999994,implausible_jump,6.0286000000000115
+ZAF,South Africa,2013,solar_pv,262.30636000000004,0.26230636,GW,Solar,Sub-Saharan Africa,250.74496000000005,implausible_jump,4.797699999999999
+ZAF,South Africa,2014,solar_pv,1163.7286,1.1637286,GW,Solar,Sub-Saharan Africa,901.4222399999999,implausible_jump,86.78012000000001
+ZAF,South Africa,2022,solar_pv,5705.117,5.705117,GW,Solar,Sub-Saharan Africa,1499.9273000000003,implausible_jump,460.54080000000005
+ZAF,South Africa,2023,solar_pv,8005.782999999999,8.005783,GW,Solar,Sub-Saharan Africa,2300.6659999999993,implausible_jump,699.9738800000001
+ZAF,South Africa,2013,wind,257.0,0.257,GW,Wind,Sub-Saharan Africa,246.84,implausible_jump,1.4
+ZAF,South Africa,2014,wind,569.0,0.569,GW,Wind,Sub-Saharan Africa,312.0,implausible_jump,49.728000200000004
+ZAF,South Africa,2015,wind,1079.0,1.079,GW,Wind,Sub-Saharan Africa,510.0,implausible_jump,112.1280002
+ZAF,South Africa,2021,wind,2495.0,2.495,GW,Wind,Sub-Saharan Africa,-21.0,yoy_decline,287.4
+ZAF,South Africa,2022,wind,3163.0,3.163,GW,Wind,Sub-Saharan Africa,668.0,implausible_jump,204.4
+ZAF,South Africa,2025,wind,4326.0,4.326,GW,Wind,Sub-Saharan Africa,884.0,implausible_jump,269.6
+ZMB,Zambia,2016,solar_pv,1.14711,0.00114711,GW,Solar,Sub-Saharan Africa,0.7081000000000001,implausible_jump,0.219025
+ZMB,Zambia,2018,solar_pv,4.00869,0.00400869,GW,Solar,Sub-Saharan Africa,2.5042099999999996,implausible_jump,0.37588
+ZMB,Zambia,2019,solar_pv,93.36171,0.09336171,GW,Solar,Sub-Saharan Africa,89.35302,implausible_jump,0.8015459999999999
+ZMB,Zambia,2025,solar_pv,333.31782,0.33331782,GW,Solar,Sub-Saharan Africa,140.20001,implausible_jump,19.95122
+ZWE,Zimbabwe,2012,solar_pv,0.6932699999999999,0.00069327,GW,Solar,Sub-Saharan Africa,0.5583799899999999,implausible_jump,0.0332225025
+ZWE,Zimbabwe,2013,solar_pv,1.4922901000000002,0.0014922901,GW,Solar,Sub-Saharan Africa,0.7990201000000002,implausible_jump,0.138254
+ZWE,Zimbabwe,2015,solar_pv,2.0360502,0.0020360502,GW,Solar,Sub-Saharan Africa,-0.1505597999999999,yoy_decline,0.43692200000000003
+ZWE,Zimbabwe,2017,solar_pv,4.180765200000001,0.0041807652,GW,Solar,Sub-Saharan Africa,1.9535002000000006,implausible_jump,0.41847499799999993
+ZWE,Zimbabwe,2018,solar_pv,7.820775,0.007820775,GW,Solar,Sub-Saharan Africa,3.6400097999999996,implausible_jump,0.6974990400000001
+ZWE,Zimbabwe,2021,solar_pv,26.854675,0.026854675,GW,Solar,Sub-Saharan Africa,13.5495,implausible_jump,2.25382496
+ZWE,Zimbabwe,2024,solar_pv,104.8019,0.1048019,GW,Solar,Sub-Saharan Africa,59.45687,implausible_jump,7.5048509999999995

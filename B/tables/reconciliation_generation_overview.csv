@@ -1,0 +1,24 @@
+pair_kind,left_series,right_series,attribution,n_years,mean_rel_diff_pct,max_abs_rel_diff_pct
+ember_vs_ei,Africa (Ember),Africa (EI),consistent,18,0.47970945456733344,0.9169417591738227
+ember_vs_ei,Africa (Ember),Africa (EI),definition_or_calendar_effect,8,1.4936980487459333,2.0511496287604523
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),consistent,16,-0.1514531829747955,0.9944162422901699
+ember_vs_ei,Asia (Ember),Asia Pacific (EI),definition_or_calendar_effect,10,-0.3251379366535182,1.6203652130945905
+ember_vs_ei,Europe (Ember),Europe (EI),unresolved_discrepancy,26,28.675957385630912,33.51066227744896
+ember_vs_ei,Latin America and Caribbean (Ember),South and Central America (EI),unresolved_discrepancy,26,24.35544099479004,27.15288197127275
+ember_vs_ei,Middle East (Ember),Middle East (EI),consistent,23,-0.24969800112823287,0.9863069367623686
+ember_vs_ei,Middle East (Ember),Middle East (EI),definition_or_calendar_effect,3,0.3480678211278197,1.3052589945048272
+ember_vs_ei,North America (Ember),North America (EI),scope_vintage_candidate,6,-9.537964934511521,9.886808836121057
+ember_vs_ei,North America (Ember),North America (EI),unresolved_discrepancy,20,-10.65060034125079,11.24938759048332
+ember_vs_ei,OECD (Ember),OECD (EI),definition_or_calendar_effect,26,-1.8420158881333473,2.216345067174401
+plain_vs_ei,Africa,Africa (EI),consistent,53,0.15424890601142818,0.9044234906084282
+plain_vs_ei,Africa,Africa (EI),definition_or_calendar_effect,7,1.5206471862339446,2.0412016146944376
+plain_vs_ei,Asia,Asia Pacific (EI),definition_or_calendar_effect,7,-3.28706744015662,4.3830981786183
+plain_vs_ei,Asia,Asia Pacific (EI),scope_vintage_candidate,12,-8.645471179011297,9.93772516253273
+plain_vs_ei,Asia,Asia Pacific (EI),unresolved_discrepancy,41,13.335510118325542,19.541046463196047
+plain_vs_ei,Europe,Europe (EI),unresolved_discrepancy,61,23.55785527672175,34.60257043989902
+plain_vs_ei,North America,North America (EI),consistent,18,0.7367323741187721,0.9965857441636712
+plain_vs_ei,North America,North America (EI),definition_or_calendar_effect,35,-2.6496794622365516,4.913601691301639
+plain_vs_ei,North America,North America (EI),scope_vintage_candidate,7,-5.739939214619063,6.682915027099287
+plain_vs_ei,South America,South and Central America (EI),definition_or_calendar_effect,18,-4.281161848647325,4.8900416884602995
+plain_vs_ei,South America,South and Central America (EI),scope_vintage_candidate,2,-5.564120644165812,5.847366804273458
+plain_vs_ei,South America,South and Central America (EI),unresolved_discrepancy,40,-11.789389270669384,13.671888046965583

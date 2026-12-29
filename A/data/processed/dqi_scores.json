@@ -1,0 +1,33 @@
+{
+  "file": "dqi_scores.csv",
+  "description": "\"Descriptive data-quality scoring, shared uncertainty and backtests\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:45",
+  "inputs": [
+    "offgrid_renewable_capacity_panel.parquet",
+    "offgrid_master.parquet",
+    "offgrid_validation_flags.csv",
+    "revision_cells.csv",
+    "reconciliation_attribution.csv",
+    "reconciliation_fusion.csv"
+  ],
+  "outputs": [
+    "dqi_scores.csv",
+    "sdg7_b1_with_ci.csv",
+    "global_covariance_summary.csv",
+    "global_covariance_matrix.csv",
+    "imputation_masking_summary.csv",
+    "fusion_masking_summary.csv",
+    "synthetic_truth_coverage.csv"
+  ],
+  "cleaning_ops": [
+    "[\"the five-dimension DQI is a descriptive audit score only; the missingness dimension does not raise the score\",",
+    "\"PCA describes collinearity only; it does not validate equal weighting\",",
+    "\"off-grid capacity and validation flags come from the authoritative panel; the 2024 end of revision rates comes from the authoritative panel\",",
+    "\"shared shocks: independent country-year + shared region-year-version + shared version + population\",",
+    "\"masking backtests and synthetic-truth coverage are internal diagnostics, not external calibration\"],"
+  ],
+  "rows": 3528,
+  "mc_draws": 4000,
+  "external_calibration": false
+}

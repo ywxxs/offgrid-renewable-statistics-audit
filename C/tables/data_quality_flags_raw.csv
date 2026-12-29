@@ -1,0 +1,4 @@
+iso3,country,year,flow,tech_group,subtech,value,flag_negative,flag_year_range,flag_missing_unit,flag_duplicate
+KIR,Kiribati,2009,Off-grid energy access,Solar energy,Solar home systems,-2.21354,True,False,False,False
+KIR,Kiribati,2009,Off-grid capacity,Solar energy,Solar lights and SHS,-0.035696,True,False,False,False
+KIR,Kiribati,2009,Off-grid capacity,Solar energy,Solar home systems,-0.035696,True,False,False,False

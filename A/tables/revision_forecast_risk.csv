@@ -1,0 +1,102 @@
+iso3,irena_name,region,model,prob_high_revision,actual,hit
+TCD,Chad,Africa,"Logistic regression (baseline, interpretable)",0.7598291251556696,0,False
+BDI,Burundi,Africa,"Logistic regression (baseline, interpretable)",0.7541479174596748,0,False
+LSO,Lesotho,Africa,"Logistic regression (baseline, interpretable)",0.734322851481845,0,False
+GNB,Guinea-Bissau,Africa,"Logistic regression (baseline, interpretable)",0.7330734362897341,1,True
+LBR,Liberia,Africa,"Logistic regression (baseline, interpretable)",0.6973258615222189,1,True
+MOZ,Mozambique,Africa,"Logistic regression (baseline, interpretable)",0.665714872393421,1,True
+STP,Sao Tome and Principe,Africa,"Logistic regression (baseline, interpretable)",0.6633035276673083,0,False
+BEN,Benin,Africa,"Logistic regression (baseline, interpretable)",0.6613852466697139,1,True
+KIR,Kiribati,Oceania,"Logistic regression (baseline, interpretable)",0.658807844542088,1,True
+DJI,Djibouti,Africa,"Logistic regression (baseline, interpretable)",0.646158310594119,1,True
+DMA,Dominica,Americas,"Logistic regression (baseline, interpretable)",0.6441903973686367,0,False
+MDG,Madagascar,Africa,"Logistic regression (baseline, interpretable)",0.6426040579366049,0,False
+JOR,Jordan,Asia,"Logistic regression (baseline, interpretable)",0.6388075398092513,1,True
+VUT,Vanuatu,Oceania,"Logistic regression (baseline, interpretable)",0.6334882044110581,0,False
+WSM,Samoa,Oceania,"Logistic regression (baseline, interpretable)",0.632112106380352,1,True
+GIN,Guinea,Africa,"Logistic regression (baseline, interpretable)",0.6307289171094941,0,False
+CPV,Cabo Verde,Africa,"Logistic regression (baseline, interpretable)",0.6296983996961777,1,True
+GNQ,Equatorial Guinea,Africa,"Logistic regression (baseline, interpretable)",0.6209549760828793,1,True
+UZB,Uzbekistan,Asia,"Logistic regression (baseline, interpretable)",0.6150048993663746,0,False
+PAK,Pakistan,Asia,"Logistic regression (baseline, interpretable)",0.6127365069754972,0,False
+LBN,Lebanon,Asia,"Logistic regression (baseline, interpretable)",0.6090069251253946,0,False
+SWZ,Eswatini,Africa,"Logistic regression (baseline, interpretable)",0.5972699232357934,0,False
+OMN,Oman,Asia,"Logistic regression (baseline, interpretable)",0.5956842255143735,1,True
+SLE,Sierra Leone,Africa,"Logistic regression (baseline, interpretable)",0.594125789771836,1,True
+TGO,Togo,Africa,"Logistic regression (baseline, interpretable)",0.5919245980900427,1,True
+HTI,Haiti,Americas,"Logistic regression (baseline, interpretable)",0.5817614855256094,1,True
+ZWE,Zimbabwe,Africa,"Logistic regression (baseline, interpretable)",0.580655292434162,1,True
+BFA,Burkina Faso,Africa,"Logistic regression (baseline, interpretable)",0.577906373988383,1,True
+HND,Honduras,Americas,"Logistic regression (baseline, interpretable)",0.5770845182614143,1,True
+GAB,Gabon,Africa,"Logistic regression (baseline, interpretable)",0.5722585537551338,1,True
+TUN,Tunisia,Africa,"Logistic regression (baseline, interpretable)",0.5693999267500388,0,False
+FSM,Micronesia (Federated States of),Oceania,"Logistic regression (baseline, interpretable)",0.5686361064453848,1,True
+BRA,Brazil,Americas,"Logistic regression (baseline, interpretable)",0.5653332338832802,0,False
+ZMB,Zambia,Africa,"Logistic regression (baseline, interpretable)",0.5640720980187061,1,True
+TON,Tonga,Oceania,"Logistic regression (baseline, interpretable)",0.5616991657709557,1,True
+LBY,Libya,Africa,"Logistic regression (baseline, interpretable)",0.5590000917892581,0,False
+SUR,Suriname,Americas,"Logistic regression (baseline, interpretable)",0.5587392569711492,1,True
+BLZ,Belize,Americas,"Logistic regression (baseline, interpretable)",0.5568434630166192,1,True
+GTM,Guatemala,Americas,"Logistic regression (baseline, interpretable)",0.5550721603767123,1,True
+PLW,Palau,Oceania,"Logistic regression (baseline, interpretable)",0.5511124800181136,0,False
+BTN,Bhutan,Asia,"Logistic regression (baseline, interpretable)",0.5506214415986191,0,False
+SYC,Seychelles,Africa,"Logistic regression (baseline, interpretable)",0.548878494568174,1,True
+RWA,Rwanda,Africa,"Logistic regression (baseline, interpretable)",0.543996276671359,1,True
+VIR,United States Virgin Islands,Americas,"Logistic regression (baseline, interpretable)",0.5426814275335357,0,False
+CRI,Costa Rica,Americas,"Logistic regression (baseline, interpretable)",0.540986075425921,1,True
+SLV,El Salvador,Americas,"Logistic regression (baseline, interpretable)",0.53106143424769,1,True
+ZAF,South Africa,Africa,"Logistic regression (baseline, interpretable)",0.5260123883961204,0,False
+IRQ,Iraq,Asia,"Logistic regression (baseline, interpretable)",0.5255636461801354,0,False
+ETH,Ethiopia,Africa,"Logistic regression (baseline, interpretable)",0.5196188885696249,0,False
+UGA,Uganda,Africa,"Logistic regression (baseline, interpretable)",0.519510208864048,1,True
+TJK,Tajikistan,Asia,"Logistic regression (baseline, interpretable)",0.5193378815748445,1,True
+NIC,Nicaragua,Americas,"Logistic regression (baseline, interpretable)",0.5188701591754962,1,True
+CMR,Cameroon,Africa,"Logistic regression (baseline, interpretable)",0.5131233661125009,1,True
+MNG,Mongolia,Asia,"Logistic regression (baseline, interpretable)",0.5077664188427883,1,True
+URY,Uruguay,Americas,"Logistic regression (baseline, interpretable)",0.5068942837184579,0,False
+MWI,Malawi,Africa,"Logistic regression (baseline, interpretable)",0.5059440898977001,1,True
+GHA,Ghana,Africa,"Logistic regression (baseline, interpretable)",0.5058140344520401,0,False
+MRT,Mauritania,Africa,"Logistic regression (baseline, interpretable)",0.505691680088199,0,False
+CHL,Chile,Americas,"Logistic regression (baseline, interpretable)",0.49649244534540166,0,True
+ASM,American Samoa,Oceania,"Logistic regression (baseline, interpretable)",0.48223723542995817,0,True
+MMR,Myanmar,Asia,"Logistic regression (baseline, interpretable)",0.4803426217434421,0,True
+NGA,Nigeria,Africa,"Logistic regression (baseline, interpretable)",0.4731065952142107,0,True
+SAU,Saudi Arabia,Asia,"Logistic regression (baseline, interpretable)",0.47174310615121723,1,False
+PRI,Puerto Rico,Americas,"Logistic regression (baseline, interpretable)",0.46597267522914365,1,False
+NPL,Nepal,Asia,"Logistic regression (baseline, interpretable)",0.46560045278309287,1,False
+MAR,Morocco,Africa,"Logistic regression (baseline, interpretable)",0.45333070385243757,0,True
+KHM,Cambodia,Asia,"Logistic regression (baseline, interpretable)",0.44912907773175403,0,True
+NAM,Namibia,Africa,"Logistic regression (baseline, interpretable)",0.44903920287042676,1,False
+AFG,Afghanistan,Asia,"Logistic regression (baseline, interpretable)",0.44011183156948763,0,True
+SLB,Solomon Islands,Oceania,"Logistic regression (baseline, interpretable)",0.4338422757032122,0,True
+FJI,Fiji,Oceania,"Logistic regression (baseline, interpretable)",0.4292814687301046,0,True
+TLS,Timor-Leste,Asia,"Logistic regression (baseline, interpretable)",0.42869416636725066,1,False
+LKA,Sri Lanka,Asia,"Logistic regression (baseline, interpretable)",0.4282141137414818,0,True
+NRU,Nauru,Oceania,"Logistic regression (baseline, interpretable)",0.42597433848593164,1,False
+PRY,Paraguay,Americas,"Logistic regression (baseline, interpretable)",0.42528086432757306,1,False
+NCL,New Caledonia,Oceania,"Logistic regression (baseline, interpretable)",0.42521585310512666,0,True
+SOM,Somalia,Africa,"Logistic regression (baseline, interpretable)",0.42376047952387647,0,True
+KEN,Kenya,Africa,"Logistic regression (baseline, interpretable)",0.4175515569749589,1,False
+SEN,Senegal,Africa,"Logistic regression (baseline, interpretable)",0.4162034905030848,1,False
+VEN,Venezuela (Bolivarian Republic of),Americas,"Logistic regression (baseline, interpretable)",0.3983539054940802,1,False
+KWT,Kuwait,Asia,"Logistic regression (baseline, interpretable)",0.3941925011555585,0,True
+DZA,Algeria,Africa,"Logistic regression (baseline, interpretable)",0.3906094998904456,1,False
+MDV,Maldives,Asia,"Logistic regression (baseline, interpretable)",0.3641589172483484,0,True
+MLI,Mali,Africa,"Logistic regression (baseline, interpretable)",0.3305451224998714,1,False
+IDN,Indonesia,Asia,"Logistic regression (baseline, interpretable)",0.32797472716467957,0,True
+IND,India,Asia,"Logistic regression (baseline, interpretable)",0.3242689789855749,0,True
+AGO,Angola,Africa,"Logistic regression (baseline, interpretable)",0.30856581903934466,1,False
+COL,Colombia,Americas,"Logistic regression (baseline, interpretable)",0.30056765830297444,0,True
+BWA,Botswana,Africa,"Logistic regression (baseline, interpretable)",0.29950904052442107,0,True
+VNM,Viet Nam,Asia,"Logistic regression (baseline, interpretable)",0.29726446703735226,0,True
+PYF,French Polynesia,Oceania,"Logistic regression (baseline, interpretable)",0.2685309244628414,0,True
+ECU,Ecuador,Americas,"Logistic regression (baseline, interpretable)",0.2583027807889227,0,True
+EGY,Egypt,Africa,"Logistic regression (baseline, interpretable)",0.2573341091224016,0,True
+BOL,Bolivia (Plurinational State of),Americas,"Logistic regression (baseline, interpretable)",0.2538611123333913,0,True
+GUY,Guyana,Americas,"Logistic regression (baseline, interpretable)",0.24883055441617574,1,False
+BGD,Bangladesh,Asia,"Logistic regression (baseline, interpretable)",0.24124080885559013,0,True
+PNG,Papua New Guinea,Oceania,"Logistic regression (baseline, interpretable)",0.23420796858105739,0,True
+PAN,Panama,Americas,"Logistic regression (baseline, interpretable)",0.21459603467408284,1,False
+MYS,Malaysia,Asia,"Logistic regression (baseline, interpretable)",0.18232315698642595,0,True
+PER,Peru,Americas,"Logistic regression (baseline, interpretable)",0.15357258048116915,0,True
+ARG,Argentina,Americas,"Logistic regression (baseline, interpretable)",0.10982144360455418,1,False

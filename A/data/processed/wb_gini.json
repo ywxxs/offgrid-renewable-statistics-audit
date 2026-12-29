@@ -1,0 +1,20 @@
+{
+  "file": "wb_gini.parquet",
+  "description": "\"Gini coefficient (World Bank SI.POV.GINI)\"),",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/wb_gini.csv"
+  ],
+  "outputs": [
+    "wb_gini.parquet"
+  ],
+  "cleaning_ops": [
+    "Parse World Bank API JSON (17556 records)",
+    "\"Drop income-group/region aggregates (High income, Euro area etc.)\",",
+    "ISO3 length check (= 3)",
+    "Drop rows missing gini",
+    "17556 → 2434 rows"
+  ],
+  "rows": 2434
+}

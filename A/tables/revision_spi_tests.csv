@@ -1,0 +1,4 @@
+model,coef,p_value,n,verdict
+H1a: SPI → relative revision magnitude,-0.001615,0.4164345143579919,97,not significant (p≥0.05)
+"H1b: log GDP → relative revision magnitude (H1 replication, same subsample)",-0.031298,0.21499770144572009,95,not significant (p≥0.05)
+H1c: SPI + log GDP (joint),-0.001158,0.5869382731695925,95,SPI conditionally not significant

@@ -1,0 +1,2 @@
+iso3,irena_name,L1_nameplate_mw,L3_generation_gwh,layer,code,reason
+KWT,Kuwait,114.062,1901.171,L1→L3,generation_exceeds_nameplate,"L3 generation exceeds L1 nameplate × 8760 × 0.95: physically inconsistent within the ladder, suspected capacity/generation row scope mismatch"

@@ -1,0 +1,11 @@
+technology,family,authoritative_2023_mw,pdf_official_2023_mw,authoritative_minus_pdf,legacy_buggy_2023_mw
+Solar lights (<11 W),lights,68.259,68.259,-0.0,562.016
+Solar home systems (SHS 11-50 W),shs_mid,110.019,110.019,-0.0,425.499
+Solar home systems (SHS >50 W),shs_large,315.48,315.48,-0.0,425.499
+Solar mini-grids,minigrid,723.805,723.805,-0.0,723.805
+Solar pumps,pumps,1338.529,1338.529,-0.0,2503.951
+Other off-grid solar PV,other_pv,1595.515,1595.515,-0.0,3189.337
+Hydropower,hydro,1671.016,1671.016,-0.0,1671.016
+Onshore wind energy,wind,193.265,,,193.265
+Biogas (electricity),biogas,38.211,38.211,0.0,38.211
+Other solid biofuels (electricity),biofuels,5089.072,5089.0,0.072,5089.072

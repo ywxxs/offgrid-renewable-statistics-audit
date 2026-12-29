@@ -1,0 +1,31 @@
+{
+  "protocol": "rolling_origin",
+  "origins": [
+    2013,
+    2015,
+    2017,
+    2019
+  ],
+  "horizon": 4,
+  "best_baseline_median_MAPE_pct": 16.633405406445142,
+  "headline_models": [
+    "naive_last",
+    "naive_drift",
+    "arima",
+    "damped_trend"
+  ],
+  "tft_selected": [],
+  "excluded_models": [
+    {
+      "model": "tft",
+      "median_MAPE_pct": 30.09614286810995,
+      "reason": "did_not_beat_best_simple_baseline_by_5pct"
+    },
+    {
+      "model": "tft_covariates",
+      "median_MAPE_pct": 32.28281785500206,
+      "reason": "did_not_beat_best_simple_baseline_by_5pct"
+    }
+  ],
+  "tft_status": "negative_result_excluded"
+}

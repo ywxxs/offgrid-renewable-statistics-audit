@@ -1,0 +1,20 @@
+{
+  "file": "mirror_integrity_summary.json",
+  "description": "\"2021 mirror integrity and artefact audit\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:14",
+  "inputs": [
+    "irena_2021_clean.parquet",
+    "offgrid_renewable_capacity_panel.parquet"
+  ],
+  "outputs": [
+    "mirror_integrity_audit.csv",
+    "mirror_integrity_summary.json"
+  ],
+  "cleaning_ops": [
+    "[\"the 2021 mirror is a third-party public mirror (Korean-processed edition), not an IRENA official release\",",
+    "\"the zero-fill artefact is excluded from revision statistics by revision.py's new_reporting class\",",
+    "\"yearly total differences mix classification scope with genuine revision and are reported as coverage differences only\",",
+    "\"revision-history conclusions are conditional on the mirror provenance disclosure and official PDF cross-validation\"],"
+  ]
+}

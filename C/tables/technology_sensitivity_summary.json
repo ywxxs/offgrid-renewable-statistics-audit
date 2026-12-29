@@ -1,0 +1,95 @@
+{
+  "module": "35_technology_sensitivity",
+  "biofuels_family": "biofuels",
+  "year": 2023,
+  "world_2023_with_biofuels_mw": 11143.169341147259,
+  "world_2023_without_biofuels_mw": 6054.097341147259,
+  "biofuels_share_of_2023_world": 0.45669879405027947,
+  "biofuels_concentration": {
+    "biofuels_2023_mw": 5089.072000000001,
+    "n_countries_with_biofuels": 30,
+    "top5_countries": [
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "biofuels_mw": 3033.6299999999997
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "biofuels_mw": 1013.1450000000001
+      },
+      {
+        "iso3": "MYS",
+        "country": "Malaysia",
+        "biofuels_mw": 531.64
+      },
+      {
+        "iso3": "BOL",
+        "country": "Bolivia (Plurinational State of)",
+        "biofuels_mw": 132.63
+      },
+      {
+        "iso3": "PER",
+        "country": "Peru",
+        "biofuels_mw": 72.55
+      }
+    ],
+    "top5_share": 0.9399739284490374
+  },
+  "active_capacity_bounds": [
+    {
+      "scope": "with_biofuels",
+      "reported_mw": 11143.16934114726,
+      "functioning_lower_mw": 4623.329582048017,
+      "functioning_upper_mw": 14658.02014939983,
+      "parameter_status": "not_externally_identified"
+    },
+    {
+      "scope": "without_biofuels",
+      "reported_mw": 6054.09734114726,
+      "functioning_lower_mw": 2973.771288017089,
+      "functioning_upper_mw": 7872.590816066497,
+      "parameter_status": "not_externally_identified"
+    }
+  ],
+  "forecast_2030": [
+    {
+      "scope": "with_biofuels",
+      "n_countries": 146,
+      "forecast_2030_mw": 14045.674959042362
+    },
+    {
+      "scope": "without_biofuels",
+      "n_countries": 145,
+      "forecast_2030_mw": 8009.186445996941
+    }
+  ],
+  "metric_sensitivity": [
+    {
+      "metric": "reported_2023_mw",
+      "with_biofuels": 11143.169341147259,
+      "without_biofuels": 6054.097341147259,
+      "relative_change": -0.45669879405027947
+    },
+    {
+      "metric": "functioning_lower_mw",
+      "with_biofuels": 4623.329582048017,
+      "without_biofuels": 2973.771288017089,
+      "relative_change": -0.35679011516635506
+    },
+    {
+      "metric": "functioning_upper_mw",
+      "with_biofuels": 14658.02014939983,
+      "without_biofuels": 7872.590816066497,
+      "relative_change": -0.4629158142896373
+    },
+    {
+      "metric": "forecast_2030_mw",
+      "with_biofuels": 14045.674959042362,
+      "without_biofuels": 8009.186445996941,
+      "relative_change": -0.4297756092639204
+    }
+  ],
+  "interpretation": "Biofuels is the largest single family; headline totals, rankings, active-capacity bounds and the 2030 baseline forecast are materially dependent on it. Results are reported with and without the family; neither view is a revised official estimate."
+}

@@ -1,0 +1,6 @@
+technology,capex,charge_efficiency,discharge_efficiency,cycles_per_year,cycles_life,calendar_life_years,annual_degradation,opex_kwh_yr,rte,lcos_usd_kwh,replacement_interval_years,charging_cost_usd_kwh,status
+THES packed-bed,45,0.75,0.75,100,10000,30,0.005,2.0,0.5625,0.11066360449682779,30.0,0.03,conditional_parameter_scenario
+Li-ion LFP,280,0.96,0.96,300,8000,15,0.02,4.0,0.9216,0.17735256002156422,11.045230117287458,0.03,conditional_parameter_scenario
+VRFB flow,420,0.9,0.9,330,14000,20,0.01,6.0,0.81,0.18808344442546204,20.0,0.03,conditional_parameter_scenario
+Lead-acid,150,0.9,0.9,150,1500,6,0.05,5.0,0.81,0.34008149540271543,4.350345478460222,0.03,conditional_parameter_scenario
+LAES,550,0.75,0.75,200,10000,30,0.01,3.0,0.5625,0.34725358139433204,22.20259646710895,0.03,conditional_parameter_scenario

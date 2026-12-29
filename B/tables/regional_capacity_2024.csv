@@ -1,0 +1,21 @@
+region,technology,capacity_mw,n_countries,capacity_gw
+East Asia & Pacific,geothermal,6419.110000000001,9,6.419110000000001
+East Asia & Pacific,solar_pv,1092081.6649965,39,1092.0816649965
+East Asia & Pacific,wind,556968.203900045,26,556.9682039000451
+Europe & Central Asia,geothermal,1747.27,9,1.7472699999999999
+Europe & Central Asia,solar_pv,353615.55589015,51,353.61555589015
+Europe & Central Asia,wind,276383.4769752,46,276.3834769752
+Latin America & Caribbean,geothermal,1822.28,8,1.82228
+Latin America & Caribbean,solar_pv,86115.1416067,50,86.11514160669999
+Latin America & Caribbean,wind,54496.595695054995,40,54.49659569505499
+Middle East & North Africa,geothermal,1733.505,1,1.733505
+Middle East & North Africa,solar_pv,51582.31142998,22,51.58231142998
+Middle East & North Africa,wind,19737.3324789,17,19.7373324789
+North America,geothermal,2695.5,1,2.6955
+North America,solar_pv,182133.29,2,182.13329000000002
+North America,wind,170003.88,2,170.00388
+South Asia,solar_pv,104025.5372998,8,104.02553729979999
+South Asia,wind,50340.82100002,8,50.34082100002
+Sub-Saharan Africa,geothermal,947.03,2,0.9470299999999999
+Sub-Saharan Africa,solar_pv,13624.125506,50,13.624125506
+Sub-Saharan Africa,wind,4656.6279896,17,4.6566279896

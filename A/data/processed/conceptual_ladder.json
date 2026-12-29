@@ -1,0 +1,28 @@
+{
+  "file": "conceptual_ladder.csv",
+  "description": "\"SDG 7 conceptual ladder L1–L6 (per-country snapshot)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:47",
+  "inputs": [
+    "irena_2024_clean.parquet",
+    "owid_population.parquet",
+    "owid_access.parquet",
+    "wb_gdp.parquet",
+    "country_ghi.csv",
+    "offgrid_renewable_capacity_panel.parquet"
+  ],
+  "outputs": [
+    "conceptual_ladder.csv",
+    "tech_capacity_factors.csv",
+    "capacity_access_association_by_region.csv",
+    "ladder_consistency.csv"
+  ],
+  "cleaning_ops": [
+    "L1 nameplate → L2 effective (data-driven CF) → L3 generation → L4 available (−8% line losses) → L5 affordable ($0.10/kWh × GDP) → L6 services (access proxy)",
+    "\"CF estimated from IRENA 2019–2022 global generation/capacity ratios; PV augmented with PV-GIS GHI physical derivation\",",
+    "constants: GRID_LOSS=0.08, PRICE=0.1 $/kWh, YEAR=2022"
+  ],
+  "rows": 220,
+  "generic_scope": "generic_irena_generation_total_renewable_sdg_cross_vintage",
+  "offgrid_scope": "canonical_offgrid_renewable_capacity_panel"
+}

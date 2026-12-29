@@ -1,0 +1,53 @@
+{
+  "data_contract_version": 3,
+  "authoritative": true,
+  "source": "A/data/processed/offgrid_renewable_capacity_panel.parquet",
+  "upstream_path": "../A/data/processed/offgrid_renewable_capacity_panel.parquet",
+  "upstream_sha256": "fbf307dff93f8730636e4faa20aa7d6c1d0f94213d3f0e7760200c922336e0ae",
+  "source_sha256": "fbf307dff93f8730636e4faa20aa7d6c1d0f94213d3f0e7760200c922336e0ae",
+  "materialisation": "metadata-enriched view; capacity values copied without re-cleaning",
+  "rows": 17471,
+  "countries": 147,
+  "years": [
+    2000,
+    2023
+  ],
+  "flows_included": "Off-grid capacity",
+  "data_types_included": [
+    "ELECCAP"
+  ],
+  "energy_scope": "renewable",
+  "grid_scope": "off_grid",
+  "supply_scope": "offgrid electricity",
+  "stock_type": "reported_gross",
+  "stock_flow": "stock",
+  "source_vintage": "IRENA Off-grid Renewable Energy Statistics 2024",
+  "included_in_total": true,
+  "units": "capacity_mw (MW)",
+  "leaf_technologies": [
+    "Biogas (electricity)",
+    "Hydropower",
+    "Onshore wind energy",
+    "Other off-grid solar PV",
+    "Other solid biofuels (electricity)",
+    "Solar home systems (SHS 11-50 W)",
+    "Solar home systems (SHS >50 W)",
+    "Solar lights (<11 W)",
+    "Solar mini-grids",
+    "Solar pumps"
+  ],
+  "excluded": [
+    "THECAP",
+    "THEACC",
+    "BIOACC",
+    "Ethanol cookers",
+    "parent combined lights/SHS",
+    "of-which children"
+  ],
+  "legacy_archived": false,
+  "cleaning_ops": [
+    "capacity values consumed from A authority without re-cleaning",
+    "metadata joined from the dedicated extract by iso3/year/technology_leaf",
+    "root-contract fields validated before materialisation"
+  ]
+}

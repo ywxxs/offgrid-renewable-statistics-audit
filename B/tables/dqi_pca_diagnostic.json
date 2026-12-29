@@ -1,0 +1,20 @@
+{
+  "n_countries": 215,
+  "explained_variance_ratio": [
+    0.4331622433751386,
+    0.25762308812923107,
+    0.18404407478763576,
+    0.1185128043468903,
+    0.0066577893611044145
+  ],
+  "pc1_share": 0.4331622433751386,
+  "pc1_loadings": {
+    "completeness": 0.032,
+    "cross_source": 0.965,
+    "anomaly": -0.195,
+    "volatility": -0.075,
+    "timeliness": 0.156
+  },
+  "pc1_max_abs_loading": 0.964913688266934,
+  "verdict": "pc1_below_80pct_but_loading_concentrated"
+}

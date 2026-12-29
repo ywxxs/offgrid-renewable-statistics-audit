@@ -1,0 +1,18 @@
+{
+  "file": "owid_lcoe.parquet",
+  "description": "Renewable LCOE (IRENA, USD/kWh)",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/levelized-cost-of-energy.csv"
+  ],
+  "outputs": [
+    "owid_lcoe.parquet"
+  ],
+  "cleaning_ops": [
+    "Read CSV",
+    "Normalise column names",
+    "Drop OWID_ aggregate codes"
+  ],
+  "rows": 884
+}

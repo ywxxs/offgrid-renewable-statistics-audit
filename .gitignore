@@ -1,0 +1,20 @@
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mimocode/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local logs
+.env
+.env.*
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local screenshots
+.screenshots/

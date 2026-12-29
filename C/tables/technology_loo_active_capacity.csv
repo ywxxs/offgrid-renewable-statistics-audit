@@ -1,0 +1,3 @@
+scope,reported_mw,functioning_lower_mw,functioning_upper_mw,parameter_status
+with_biofuels,11143.16934114726,4623.329582048017,14658.02014939983,not_externally_identified
+without_biofuels,6054.09734114726,2973.771288017089,7872.590816066497,not_externally_identified

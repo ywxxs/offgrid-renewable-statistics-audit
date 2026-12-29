@@ -1,0 +1,20 @@
+{
+  "file": "wb_tnd_loss.parquet",
+  "description": "Transmission and distribution losses (World Bank EG.ELC.LOSS.ZS, % of output) — the country-level empirical calibration of conceptual-ladder L4 line losses",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/wb_tnd_loss.csv"
+  ],
+  "outputs": [
+    "wb_tnd_loss.parquet"
+  ],
+  "cleaning_ops": [
+    "Parse World Bank API JSON (17556 records)",
+    "\"Drop income-group/region aggregates (High income, Euro area etc.)\",",
+    "ISO3 length check (= 3)",
+    "Drop rows missing tnd_loss_pct",
+    "17556 → 7045 rows"
+  ],
+  "rows": 7045
+}

@@ -1,0 +1,4 @@
+iso3,check,value,bound,interpretation
+GMB,solar_lights_w_per_person_out_of_range,0.1,"[0.2, 15.0]",implied per-person wattage of <11 W solar lights inconsistent with rating
+NPL,solar_lights_w_per_person_out_of_range,0.0,"[0.2, 15.0]",implied per-person wattage of <11 W solar lights inconsistent with rating
+VUT,beneficiaries_exceed_population,374207.0,320422,claimed Number of people using solar lights (<11 W) exceeds headcount

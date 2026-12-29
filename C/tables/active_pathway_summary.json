@@ -1,0 +1,23 @@
+{
+ "module": "37_active_pathway",
+ "method": "forecast_gross_stock x weibull_retirement_scenarios (module 22 params)",
+ "world": {
+  "gross_2030_mw": 14045.7,
+  "functioning_2030_regular_mw": 9847.1,
+  "functioning_2030_early_mw": 6524.2,
+  "functioning_2030_envelope_mw": [
+   5329.8,
+   16217.4
+  ],
+  "functioning_2024_regular_mw": 9740.6,
+  "functioning_share_of_gross_2030_regular": 0.7011,
+  "functioning_share_of_gross_2030_early": 0.4645
+ },
+ "interpretation": "The 2030 gross forecast (14,046 MW) is not functioning capacity. Under the regular retirement scenario about 30% of the gross stock is retired by 2030; under the early-loss scenario more. The pathway is a compound scenario (forecast x retirement), conditional on both, and the envelope is not a probability interval.",
+ "boundaries": [
+  "Retirement parameters are scenario extrapolations, not estimated service lives.",
+  "The 2030 gross forecast carries no aggregate interval (documented negative result); the functioning envelope is a monotone propagation of the gross conformal band.",
+  "Forecast increments are allocated to leaves by 2023 shares; leaf-specific deployment shifts after 2023 are not modelled.",
+  "Scope drift of the off-grid classification (module A/25) can move the official denominator; the pathway is on the 2024-extract scope."
+ ]
+}

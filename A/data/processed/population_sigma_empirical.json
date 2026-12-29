@@ -1,0 +1,27 @@
+{
+  "file": "population_sigma_empirical.csv",
+  "description": "\"RePipeline reuse: empirical population σ and the non-same-progeny generation check\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:57",
+  "inputs": [
+    "../B/tables/population_cross_source_sigma.csv",
+    "../B/data/processed/generation_long.parquet",
+    "../B/tables/implied_capacity_factors.csv",
+    "sdg7_b1_with_ci.csv",
+    "reconciliation_fusion.csv"
+  ],
+  "outputs": [
+    "population_sigma_empirical.csv",
+    "sdg7_b1_with_ci_empirical.csv",
+    "ember_vs_irena_generation.csv",
+    "cf_cross_validation.csv"
+  ],
+  "cleaning_ops": [
+    "[\"reuses RePipeline's UN WPP vs World Bank population reconciliation residual σ (sensitivity comparator)\",",
+    "\"the production Monte Carlo uses the documented population σ; this module provides a per-country empirical σ comparator\",",
+    "\"Ember (cleaned by B) vs generic IRENA generation reconciliation as an out-of-lineage check candidate\",",
+    "\"B's implied CF (Ember/IRENA) cross-validated against the ladder CF\"],"
+  ],
+  "source": "RePipeline (same-portfolio pipeline base, MIT)",
+  "generic_scope": "generic_irena_generation_total_renewable_sdg_cross_vintage"
+}

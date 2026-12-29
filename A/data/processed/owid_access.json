@@ -1,0 +1,20 @@
+{
+  "file": "owid_access.parquet",
+  "description": "\"Electrification rate (World Bank/WHO, OWID-hosted)\")",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/share-of-the-population-with-access-to-electricity.csv"
+  ],
+  "outputs": [
+    "owid_access.parquet"
+  ],
+  "cleaning_ops": [
+    "Read share-of-the-population-with-access-to-electricity.csv",
+    "Normalise Entity/Code/Year",
+    "Drop OWID_ regional aggregate codes",
+    "Drop rows missing Share of the population with access to electricity",
+    "7140 → 6916 rows"
+  ],
+  "rows": 6916
+}

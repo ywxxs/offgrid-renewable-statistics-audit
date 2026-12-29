@@ -1,0 +1,21 @@
+{
+  "file": "source_notes_summary.json",
+  "description": "\"Official PDF publication-transparency audit (the Source Notes negative result)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:35",
+  "inputs": [
+    "irena_offgrid_statistics_2021.pdf",
+    "irena_offgrid_statistics_2022.pdf",
+    "irena_offgrid_statistics_2023.pdf",
+    "irena_offgrid_statistics_2024.pdf"
+  ],
+  "outputs": [
+    "source_notes_scan.csv",
+    "source_notes_summary.json"
+  ],
+  "cleaning_ops": [
+    "[\"pdfplumber page-by-page full-text scan of the four official off-grid statistics PDFs (2021–2024)\",",
+    "\"patterns: source/notes/sources/data source/references\",",
+    "\"negative result: 0 source annotations — no country–data point–source triplet at the publication level\"],"
+  ]
+}

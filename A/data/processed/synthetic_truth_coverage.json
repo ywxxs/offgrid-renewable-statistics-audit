@@ -1,0 +1,39 @@
+{
+  "seed": 9091,
+  "n_draws": 2000,
+  "n_cells": 1152,
+  "sigma_country": 0.1,
+  "sigma_region_year_vintage": 0.04,
+  "sigma_vintage_common": 0.02,
+  "coverage": [
+    {
+      "level": "country",
+      "n_groups": 1152,
+      "n_covered": 1098,
+      "coverage_rate": 0.953125
+    },
+    {
+      "level": "global",
+      "n_groups": 1,
+      "n_covered": 1,
+      "coverage_rate": 1.0
+    },
+    {
+      "level": "region_year_vintage",
+      "n_groups": 144,
+      "n_covered": 138,
+      "coverage_rate": 0.9583333333333334
+    },
+    {
+      "level": "vintage",
+      "n_groups": 6,
+      "n_covered": 6,
+      "coverage_rate": 1.0
+    }
+  ],
+  "mean_within_region_year_vintage_covariance_mw2": 26.21414660736553,
+  "mean_cross_year_same_country_vintage_covariance_mw2": 5.200547662453811,
+  "mean_cross_region_same_year_vintage_covariance_mw2": 8.440243761367936,
+  "independent_country_error_covariance_assumption": 0.0,
+  "interpretation": "synthetic coverage and covariance diagnostic; not external calibration"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "country_reference.parquet",
+  "description": "Country reference table",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/IRENA_Stats_extract_2024_H2.xlsx"
+  ],
+  "outputs": [
+    "country_reference.parquet"
+  ],
+  "cleaning_ops": [
+    "[\"Unique-ify (ISO3, M49, IRENA name, Region, Sub-region) extracted from IRENA 2024\",",
+    "\"The country-key reference for all cross-source joins\"],"
+  ],
+  "rows": 235
+}

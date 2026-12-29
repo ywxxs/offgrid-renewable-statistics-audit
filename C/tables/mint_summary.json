@@ -1,0 +1,87 @@
+{
+ "module": "26_mint_reconciliation",
+ "hierarchy": {
+  "countries": 146,
+  "regions": 6,
+  "world": 1,
+  "nodes": 153
+ },
+ "incoherence_before": {
+  "2024": {
+   "countries_sum": 11565.0,
+   "world_direct": 11361.1,
+   "gap_gw": -0.204,
+   "gap_pct": -1.76
+  },
+  "2025": {
+   "countries_sum": 11974.2,
+   "world_direct": 11808.5,
+   "gap_gw": -0.166,
+   "gap_pct": -1.38
+  },
+  "2026": {
+   "countries_sum": 12384.8,
+   "world_direct": 12188.7,
+   "gap_gw": -0.196,
+   "gap_pct": -1.58
+  },
+  "2027": {
+   "countries_sum": 12797.7,
+   "world_direct": 12512.0,
+   "gap_gw": -0.286,
+   "gap_pct": -2.23
+  },
+  "2028": {
+   "countries_sum": 13210.9,
+   "world_direct": 12786.7,
+   "gap_gw": -0.424,
+   "gap_pct": -3.21
+  },
+  "2029": {
+   "countries_sum": 13627.2,
+   "world_direct": 13020.2,
+   "gap_gw": -0.607,
+   "gap_pct": -4.45
+  },
+  "2030": {
+   "countries_sum": 14045.7,
+   "world_direct": 13218.7,
+   "gap_gw": -0.827,
+   "gap_pct": -5.89
+  }
+ },
+ "coherence_after": {
+  "2024": 0.0,
+  "2025": 0.0,
+  "2026": -0.0,
+  "2027": -0.0,
+  "2028": 0.0,
+  "2029": 0.0,
+  "2030": 0.0
+ },
+ "world_2030": {
+  "base_direct_gw": 13.22,
+  "reconciled_gw": 13.54,
+  "sum_countries_reconciled_gw": 13.54
+ },
+ "country_revisions_2030_pct": {
+  "median_abs": 0.08,
+  "p90_abs": 3.75
+ },
+ "backtest_validation_2019_2023": {
+  "world_direct_base": {
+   "rmse_mw": 1775.2,
+   "mape_pct": 15.64
+  },
+  "countries_sum_base": {
+   "rmse_mw": 1429.6,
+   "mape_pct": 11.77
+  },
+  "mint_reconciled": {
+   "rmse_mw": 1511.4,
+   "mape_pct": 12.7
+  }
+ },
+ "backtest_note": "Diagonal W (rho=0) is retained as a transparent screening choice; the table reports the actual forward scores. No claim of universal accuracy gain is made.",
+ "method": "MinT / MinT-diag (Wickramasuriya et al. 2019); W is diagonal from a 2014-2018 damped-trend backtest. All base forecasts are generated from the authoritative panel; no scope-ratio rescaling."
+}

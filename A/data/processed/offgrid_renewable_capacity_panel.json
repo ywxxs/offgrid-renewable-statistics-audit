@@ -1,0 +1,24 @@
+{
+  "file": "offgrid_renewable_capacity_panel.parquet",
+  "description": "\"Authoritative off-grid renewable capacity panel (dedicated-extract leaf nodes)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:34",
+  "inputs": [
+    "data/raw/irena_offgrid_extract_2024.xlsx"
+  ],
+  "outputs": [
+    "offgrid_renewable_capacity_panel.parquet"
+  ],
+  "cleaning_ops": [
+    "[\"Read the IRENA Off-grid Renewable Energy Statistics 2024 dedicated extract\",",
+    "\"Keep only ELECCAP/MW and renewable electricity technology leaf nodes\",",
+    "\"Exclude parent totals, of-which subclasses, solar cookers and ethanol cookers\",",
+    "\"Move missing and negative capacities out of the authoritative panel into offgrid_renewable_capacity_excluded.csv; true zeros stay\",",
+    "\"Capacity uniformly MW; generation is provided separately by the generic statistics extract\"],"
+  ],
+  "rows": 17471,
+  "years": "2000–2023",
+  "energy_scope": "renewable",
+  "grid_scope": "off_grid",
+  "stock_type": "reported_gross"
+}

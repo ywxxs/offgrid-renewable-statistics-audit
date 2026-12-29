@@ -1,0 +1,6 @@
+region,ghi_tercile,n,n_low_access_baseline,group_difference_log_growth,ci_low,ci_high,interpretation
+Africa,low,13,12,1.5064557040487756,0.8266235529458029,2.1500708309529006,descriptive_subgroup_difference_not_causal
+Africa,mid,11,8,0.29295557703722663,-0.7033618412616773,1.4032837445253639,descriptive_subgroup_difference_not_causal
+Africa,high,30,27,0.6355428563668355,-0.9056662055686582,1.7679576370714931,descriptive_subgroup_difference_not_causal
+Asia,low,14,7,0.19827536045848934,-1.2424132297059995,1.6050570218015512,descriptive_subgroup_difference_not_causal
+Oceania,mid,10,2,-0.14452640303176237,-0.701323817800035,0.1863606273309915,descriptive_subgroup_difference_not_causal

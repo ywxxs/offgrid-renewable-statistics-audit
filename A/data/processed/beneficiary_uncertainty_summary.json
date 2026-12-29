@@ -1,0 +1,21 @@
+{
+  "file": "beneficiary_uncertainty_summary.json",
+  "description": "\"Capacity-implied intervals for beneficiary counts (ELECACC single vintage, no revision history)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:41",
+  "inputs": [
+    "offgrid_renewable_beneficiaries_panel.parquet (C)",
+    "beneficiaries_frontier_country_year.csv (C)",
+    "sdg7_b1_with_ci.csv",
+    "offgrid_renewable_capacity_panel.parquet"
+  ],
+  "outputs": [
+    "beneficiary_uncertainty_country_year.csv",
+    "beneficiary_uncertainty_summary.json"
+  ],
+  "cleaning_ops": [
+    "[\"capacity ~ LogNormal(reported, country off-grid revision σ) (same convention as the layer-05 MC)\",",
+    "\"people per MW bootstrapped from the frontier country empirical distribution (implausible excluded)\",",
+    "\"consistency audit of the implied interval against reported counts\"],"
+  ]
+}

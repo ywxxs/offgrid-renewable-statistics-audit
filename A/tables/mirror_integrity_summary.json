@@ -1,0 +1,81 @@
+{
+  "module": "21_mirror_audit",
+  "mirror_source": "https://raw.githubusercontent.com/hsl38/IRENA-Renewable-Energy-Statistics-2021/HEAD/irena_renewable_stats_2021/data/irena_elec_2021_01.xlsx",
+  "mirror_sha256": "59ef27d56e2a15a74ea170ea0c2ace31d92ed0f83bb30ad98c882b323183e38e",
+  "mirror_status": "third_party_public_mirror_not_official_irena_release",
+  "zero_fill_artifact": {
+    "mirror_offgrid_rows": 97902,
+    "mirror_exact_zero_rows": 91728,
+    "mirror_zero_share": 0.9369369369369369,
+    "revision_class_counts": {
+      "absent_both": 24071,
+      "revised": 2875,
+      "new_reporting": 1107,
+      "disappeared": 528
+    },
+    "revised_cells_used": 2875,
+    "new_reporting_cells_excluded": 1107,
+    "note": "The mirror fills absent combinations with 0. revision.py defines revision_rate only where cap_2021 > 0 and classes 0->positive as new_reporting, so zero-fill is excluded from revision statistics by construction."
+  },
+  "family_coverage": {
+    "mirror_renewable_families": [
+      "Bioenergy",
+      "CSP",
+      "Geothermal",
+      "Hydropower",
+      "Marine",
+      "Solar PV",
+      "Wind"
+    ],
+    "official_families": [
+      "Bioenergy",
+      "Hydropower",
+      "Solar PV",
+      "Wind"
+    ],
+    "shared_renewable_families": [
+      "Bioenergy",
+      "Hydropower",
+      "Solar PV",
+      "Wind"
+    ],
+    "mirror_only_renewable_families": [
+      "CSP",
+      "Geothermal",
+      "Marine"
+    ]
+  },
+  "level_comparison_years": 24,
+  "level_comparison_2020_all": [
+    {
+      "year": 2020,
+      "mirror_2021_mw": 11442.98,
+      "official_2024_mw": 8655.94484173275,
+      "difference_mw": -2787.03515826725,
+      "difference_share": -0.24355850995695616,
+      "family_scope": "all_renewable"
+    }
+  ],
+  "level_comparison_2020_shared": [
+    {
+      "year": 2020,
+      "mirror_2021_mw": 11386.98,
+      "official_2024_mw": 8655.94484173275,
+      "difference_mw": -2731.03515826725,
+      "difference_share": -0.23983840827570174,
+      "family_scope": "shared_families"
+    }
+  ],
+  "family_scope_decomposition": {
+    "all_family_difference_share_2020": -0.24355850995695616,
+    "shared_family_difference_share_2020": -0.23983840827570174,
+    "family_scope_explained_percentage_points": -0.37201016812544174,
+    "note": "The family-scope component is the difference between the all-renewable and shared-family comparisons; the remaining difference is within-family taxonomy and revision."
+  },
+  "conclusions": [
+    "Mirror zero-fill is excluded from revision statistics by construction (0->positive is classed new_reporting).",
+    "Family scope explains only a small part of the yearly level difference; the remaining difference is within-family taxonomy and revision.",
+    "Revision-history conclusions are conditional on the mirror provenance and must be read with the official-PDF cross-checks in C."
+  ],
+  "table": "mirror_integrity_audit.csv"
+}

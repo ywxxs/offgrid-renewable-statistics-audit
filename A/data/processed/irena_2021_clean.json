@@ -1,0 +1,22 @@
+{
+  "file": "irena_2021_clean.parquet",
+  "description": "IRENA 2021 historical-edition unified long table (revision-history meta-science input)",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/irena_elec_2021_01.xlsx"
+  ],
+  "outputs": [
+    "irena_2021_clean.parquet"
+  ],
+  "cleaning_ops": [
+    "\"Read sheet='data' (195,804 rows × 7 columns; Korean-processed mirror, original source IRENA 2021 statistics)\",",
+    "\"Normalise columns: grid → producer_type (On-grid/Off-grid electricity)\",",
+    "\"'Strip the 'On-grid '/'Off-grid ' prefix from technology names (the prefix duplicates the grid column's encoding of the same dimension)\",",
+    "\"Capacity/generation to numeric (0 is a legitimate zero; the source fills missing combinations with 0, kept to distinguish from missing)\",",
+    "\"Years to int; country names kept as-is (mapped to ISO3 downstream via the name table)\","
+  ],
+  "rows": 195804,
+  "years": "2000–2020",
+  "note": "the grid column is the true on/off-grid dimension; technology-name prefixes stripped; 0 = reported as zero, NaN = originally missing (this mirror filled missing combinations with 0)"
+}

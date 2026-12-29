@@ -1,0 +1,12 @@
+{
+  "alpha": 0.05,
+  "n_top5_countries": 5,
+  "n_pairs": 10,
+  "n_significant_unadjusted_95": 7,
+  "n_significant_bonferroni_top5": 7,
+  "all_pairwise_differences_include_zero": false,
+  "max_abs_point_diff_w_per_capita": 1052.648128857228,
+  "max_abs_point_diff_pair": "ISL vs PRT",
+  "conclusion": "at_least_one_top5_pairwise_difference_resolved_at_familywise_5pct",
+  "interpretation": "At least one Top-5 paired difference excludes zero after Bonferroni control within the ten Top-5 comparisons."
+}

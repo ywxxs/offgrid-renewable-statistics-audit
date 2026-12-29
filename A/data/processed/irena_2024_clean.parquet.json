@@ -1,0 +1,3 @@
+{
+  "ops": "39_capacity_factor: implied off-grid capacity factor (generation_gwh x1000 / capacity_mw / 8760), 2015-2022, cf>1 flagged as physically implausible"
+}

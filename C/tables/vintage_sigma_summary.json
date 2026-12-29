@@ -1,0 +1,76 @@
+{
+  "module": "36_vintage_sigma",
+  "source_table": "tables/revision_dataset_vintages.csv",
+  "vintages": [
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "definition": "For each adjacent vintage pair, log(v_next/v_prev) over cells with both values > 0. robust_sigma = 1.4826 * MAD; this is the total year-to-year revision dispersion, not a pure common measurement error.",
+  "overall_pairs": [
+    {
+      "vintage_pair": "2021->2022",
+      "scope": "all",
+      "family": "all",
+      "n": 5025,
+      "changed_n": 2922,
+      "changed_share": 0.5814925373134329,
+      "median_log_ratio": 0.0,
+      "robust_sigma": 0.12252632588723691,
+      "robust_sigma_changed": 0.603556275294584,
+      "iqr_sigma": 0.3005717344038891,
+      "p90_abs_log_ratio": 1.6142188142236094
+    },
+    {
+      "vintage_pair": "2022->2023",
+      "scope": "all",
+      "family": "all",
+      "n": 5763,
+      "changed_n": 1574,
+      "changed_share": 0.2731216380357453,
+      "median_log_ratio": 0.0,
+      "robust_sigma": 0.0,
+      "robust_sigma_changed": 0.8032288359826099,
+      "iqr_sigma": 0.0,
+      "p90_abs_log_ratio": 0.9019810562360584
+    },
+    {
+      "vintage_pair": "2023->2024",
+      "scope": "all",
+      "family": "all",
+      "n": 9458,
+      "changed_n": 1497,
+      "changed_share": 0.15827870585747517,
+      "median_log_ratio": 0.0,
+      "robust_sigma": 0.0,
+      "robust_sigma_changed": 0.8011060123117989,
+      "iqr_sigma": 0.0,
+      "p90_abs_log_ratio": 0.2479822026050963
+    }
+  ],
+  "pooled_median_robust_sigma": 0.0,
+  "pooled_median_robust_sigma_changed_cells": 0.8011060123117989,
+  "changed_share_by_pair": {
+    "2021->2022": 0.5814925373134329,
+    "2022->2023": 0.2731216380357453,
+    "2023->2024": 0.15827870585747517
+  },
+  "family_median_robust_sigma_changed": {
+    "solar_pv": 0.9117580646293636,
+    "biofuels": 0.6899065449550572,
+    "biogas": 0.5852117821004061,
+    "hydro": 0.4265174406170104
+  },
+  "a_assumptions": {
+    "region_common_log_sigma": 0.02,
+    "vintage_common_log_sigma": 0.01
+  },
+  "comparison": "Most cells are carried forward unchanged between adjacent vintages, so the all-cell robust sigma is zero; revisions concentrate in a minority of cells. Among changed cells the dispersion is one to two orders of magnitude larger than A's 0.01 shared-vintage assumption. The hierarchical stack carries revision uncertainty in the country-specific term; the common-vintage term is not the dominant uncertainty source.",
+  "interpretation": "This is a consistency check, not a recalibration: replacing the common-vintage assumption with the changed-cell dispersion would conflate revision with measurement error and double-count the country term.",
+  "caveats": [
+    "The 2021 official PDF is the Spanish edition and its automated extraction has the lowest recall of the four vintages (module 07); part of the 2021->2022 changed share and dispersion is extraction noise rather than IRENA revision.",
+    "Cells with a missing value in either vintage are excluded; 0-to-positive entries are not treated as revisions here because both values must be strictly positive."
+  ],
+  "table": "vintage_sigma_empirical.csv"
+}

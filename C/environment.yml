@@ -1,0 +1,21 @@
+name: irena-offgrid-c
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - geopandas
+  - rasterio
+  - rasterstats
+  - ruptures
+  - openpyxl
+  - pip
+  - pip:
+      - pdfplumber
+      - pyarrow
+      - playwright

@@ -1,0 +1,58 @@
+{
+  "irena_offgrid_extract_2024.xlsx": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Dec/IRENA_OFGStats_Extract_2024.xlsx",
+    "note": "IRENA Off-grid Renewable Energy Statistics 2024 data extract (52,343 rows)"
+  },
+  "IRENA_DAT_RE_Capacity_Statistics_2025.xlsx": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Mar/IRENA_DAT_RE_Capacity_Statistics_2025.xlsx",
+    "note": "IRENA Renewable Capacity Statistics 2025 data extract"
+  },
+  "IRENA_Renewable_power_generation_costs_in_2023.xlsx": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Sep/IRENA_Renewable_power_generation_costs_in_2023.xlsx",
+    "note": "IRENA Renewable Power Generation Costs in 2023 (LCOE database)"
+  },
+  "IRENA_Renewable_power_generation_costs_in_2022.xlsx": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Aug/IRENA_Renewable_power_generation_costs_in_2022.xlsx",
+    "note": "IRENA Renewable Power Generation Costs in 2022 (LCOE database, prior vintage)"
+  },
+  "irena_offgrid_statistics_2023.pdf": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Dec/Off-grid_Renewable_Energy_Statistics_2023.pdf",
+    "bytes": 1568532
+  },
+  "irena_offgrid_statistics_2022.pdf": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2022/Dec/IRENA_Off-grid_Renewable_Energy_Statistics_2022.pdf",
+    "bytes": 1356722
+  },
+  "irena_offgrid_statistics_2021.pdf": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2021/Dec/Off-grid_Renewable_Energy_Statistics_2021.pdf",
+    "bytes": 1344225
+  },
+  "irena_offgrid_statistics_2024.pdf": {
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Dec/Off-grid_Renewable_Energy_Statistics_2024.pdf",
+    "bytes": 3636397
+  },
+  "owid_population.csv": {
+    "url": "https://ourworldindata.org/grapher/population.csv?tab=chart",
+    "bytes": 1594182
+  },
+  "ne_110m_admin_0_countries.geojson": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    "bytes": 838726
+  },
+  "wb_gdp_per_capita.json": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD",
+    "indicator": "NY.GDP.PCAP.CD"
+  },
+  "wb_gini.json": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI",
+    "indicator": "SI.POV.GINI"
+  },
+  "wb_access_electricity.json": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS",
+    "indicator": "EG.ELC.ACCS.ZS"
+  },
+  "wb_access_clean_fuels.json": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/EG.CFT.ACCS.ZS",
+    "indicator": "EG.CFT.ACCS.ZS"
+  }
+}

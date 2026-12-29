@@ -1,0 +1,4 @@
+test,coef,p,n,verdict
+H4: missingness ~ log(GDP per capita),0.05840631038551024,2.162979021400178e-07,134,"direction reversed (empirical): high-income countries miss more — consistent with the 'delayed reporting onset' explanation, but this alone cannot prove the causal mechanism. High-income group off-grid reporting onset median 2013, low-income group 2000 (onset test: significant)"
+"H5: after controlling for income, Africa misses more",0.05642049651647062,0.08330170970450004,134,not supported (p≥0.05)
+"H5b: Africa vs non-Africa missingness (Mann-Whitney U, one-sided)",0.0,0.8308443727376833,134,not supported

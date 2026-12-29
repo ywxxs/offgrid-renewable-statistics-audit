@@ -1,0 +1,3 @@
+scenario,cap_2030_gw,ci_low_gw,ci_high_gw,vs_cop28_target,target_above_95pct,gap_pct
+Historical-growth bootstrap (2015-2022),6692.834234828502,6411.028406397919,7029.673373793699,-4307.165765171498,True,0.6435488485218497
+"COP28 target (11,000 GW)",11000.0,,,0.0,False,0.6435488485218497

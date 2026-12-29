@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Off-Grid Renewable Energy Statistics: Measurement, Provenance and Uncertainty"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - name: "OffGrid-SDG7 contributors"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/ywxxs/offgrid-renewable-statistics-audit"
+abstract: "A reproducible audit of IRENA off-grid renewable electricity statistics: an authoritative technology-leaf capacity panel reconciled to official totals, revision meta-science, provenance-aware uncertainty fusion, PXWeb scope-drift decomposition, functioning-capacity scenarios, reliable-capacity simulation and storage economics. Four self-contained manuscripts (umbrella audit plus three companion papers) and three analysis packages with 215 passing tests."
+keywords:
+  - "off-grid renewable energy"
+  - "SDG 7"
+  - "data audit"
+  - "uncertainty quantification"

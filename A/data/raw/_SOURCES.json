@@ -1,0 +1,242 @@
+{
+  "project": "A · off-grid renewable energy statistics cleaning and SDG 7.b.1 accounting",
+  "download_date": "2026-12-28",
+  "tool": "src/01_download.py",
+  "note": "irena.org is unreachable in this environment (403); IRENA statistics are fetched via public GitHub mirrors; the files themselves are IRENA official publications (see each entry's manual_note). World Bank / UN SDG / OWID are official or official-data-hosting public endpoints.",
+  "sources": [
+    {
+      "fname": "IRENA_Stats_extract_2024_H2.xlsx",
+      "url": "https://raw.githubusercontent.com/AakankshaLanghani/IRENA-Renewable-Energy-Statistics-2024-PowerBI/HEAD/IRENA_Stats_extract_2024%20H2.xlsx",
+      "channel": "IRENA official statistics 2024 extract (public GitHub mirror; About page notes: IRENA (2024), Renewable energy statistics 2024, Abu Dhabi)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "b36feee94cc0618e3e30a02d52a747d603179a49c17eb43fef46ee711f9e7009",
+      "bytes": 11771131,
+      "status": "ok",
+      "cache_status": "reused_hash_verified",
+      "manual_note": "irena.org returns 403 in this network environment, so a public GitHub mirror is used; the file is IRENA's officially published statistics extract, unmodified."
+    },
+    {
+      "fname": "irena_offgrid_extract_2024.xlsx",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Dec/IRENA_OFGStats_Extract_2024.xlsx",
+      "channel": "IRENA Off-grid Renewable Energy Statistics 2024 dedicated extract (the off-grid capacity authority)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "10ba9721130ef96c1f71af2f82121aa88752390c85f4641c4087178681461916",
+      "bytes": 3628852,
+      "status": "ok",
+      "cache_status": "reused_hash_verified",
+      "manual_note": "The off-grid dedicated extract; used to build the renewable off-grid leaf-node capacity panel and reconciled against the official PDF Total rows."
+    },
+    {
+      "fname": "irena_elec_2021_01.xlsx",
+      "url": "https://raw.githubusercontent.com/hsl38/IRENA-Renewable-Energy-Statistics-2021/HEAD/irena_renewable_stats_2021/data/irena_elec_2021_01.xlsx",
+      "channel": "IRENA 2021 statistics historical edition (public GitHub mirror; the comparison vintage for revision-history meta-science)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "59ef27d56e2a15a74ea170ea0c2ace31d92ed0f83bb30ad98c882b323183e38e",
+      "bytes": 6856398,
+      "status": "ok",
+      "cache_status": "reused_hash_verified",
+      "manual_note": "The 2021 edition snapshot, used for same-cell revision-rate comparison against the 2024 edition."
+    },
+    {
+      "fname": "population.csv",
+      "url": "https://ourworldindata.org/grapher/population.csv",
+      "channel": "OWID Grapher — population (UN World Population Prospects)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "6e72d4ffe8f0e940df60c90b13c8ad6eda85043b995b244e8b3e20b1e833b541",
+      "bytes": 1594182,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "share-of-the-population-with-access-to-electricity.csv",
+      "url": "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity.csv",
+      "channel": "OWID Grapher — electrification rate (World Bank / WHO)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "6cd126be44ace07600f782018bab8dc6079f6ae35ce134480ec474d315d615e1",
+      "bytes": 179348,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "number-of-people-with-and-without-electricity-access.csv",
+      "url": "https://ourworldindata.org/grapher/number-of-people-with-and-without-electricity-access.csv",
+      "channel": "OWID Grapher — population with/without electricity (World Bank / WHO)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "2dd096430519ef161781afaa3ffec85abdf721f559d9282e6445d81311842de0",
+      "bytes": 251573,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "installed-solar-pv-capacity.csv",
+      "url": "https://ourworldindata.org/grapher/installed-solar-pv-capacity.csv",
+      "channel": "OWID Grapher — solar installations (IRENA Renewable Capacity Statistics, cross-source reconciliation reference)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "b67451e97291c42cd655f8658e785b980216f26fdfb0725aaf7bc5e846ae8c95",
+      "bytes": 130425,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "installed-global-renewable-energy-capacity-by-technology.csv",
+      "url": "https://ourworldindata.org/grapher/installed-global-renewable-energy-capacity-by-technology.csv",
+      "channel": "OWID Grapher — global renewable installations by technology (IRENA, global context)",
+      "required": false,
+      "download_date": "2026-12-19",
+      "sha256": "fa9f1a0ee00f4ee6622e3ebafbe53b5c5020f43282a317d99e2d4ed28d85bdef",
+      "bytes": 15382,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "levelized-cost-of-energy.csv",
+      "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy.csv",
+      "channel": "OWID Grapher — renewable energy LCOE (IRENA, capacity-value economics reference)",
+      "required": false,
+      "download_date": "2026-12-19",
+      "sha256": "817fc89fb277806c15dd26b88e54ef93d61a6367e20a70888c25b2e7d82d3302",
+      "bytes": 36059,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "modern-renewable-prod.csv",
+      "url": "https://ourworldindata.org/grapher/modern-renewable-prod.csv",
+      "channel": "OWID Grapher — renewable generation by source (IRENA, generation/capacity-ratio check)",
+      "required": false,
+      "download_date": "2026-12-19",
+      "sha256": "48ed124ccdb37d7d5e02452e344002ce479656ace7014fbf759f148dc270e650",
+      "bytes": 342924,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "cumulative-installed-wind-energy-capacity-gigawatts.csv",
+      "url": "https://ourworldindata.org/grapher/cumulative-installed-wind-energy-capacity-gigawatts.csv",
+      "channel": "OWID Grapher — wind installations (IRENA construct, cross-source check extension)",
+      "required": false,
+      "download_date": "2026-12-19",
+      "sha256": "63899819a07fd41c8255361029ad451228dad3439be65033924fe36db868c977",
+      "bytes": 93065,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "installed-geothermal-capacity.csv",
+      "url": "https://ourworldindata.org/grapher/installed-geothermal-capacity.csv",
+      "channel": "OWID Grapher — geothermal installations (IRENA construct, cross-source check extension)",
+      "required": false,
+      "download_date": "2026-12-19",
+      "sha256": "1277a33ba8259845abb4fcc9d7b4830f48b3e3b900add8140cc8a3bb120cae21",
+      "bytes": 27123,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "hydropower-consumption.csv",
+      "url": "https://ourworldindata.org/grapher/hydropower-consumption.csv",
+      "channel": "OWID Grapher — hydro primary energy (energy construct, cross-source reference)",
+      "required": false,
+      "download_date": "2026-12-19",
+      "sha256": "c2e5d48fa990e9c9b2f87d591e29c18010281be8a72927202a299b6021e739ed",
+      "bytes": 235174,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "gdp-per-capita-worldbank.csv",
+      "url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank.csv",
+      "channel": "OWID Grapher — GDP per capita (World Bank)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "18018aea4360d625b274c8a773ebd7a54b7e22e1d79e19587d5af4f0eedac111",
+      "bytes": 276698,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "countries.geo.json",
+      "url": "https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json",
+      "channel": "World country boundaries GeoJSON (johan/world.geo.json, derived from Natural Earth)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "bc2356a26a2976f98e4aaf1b24c5693d5a4dc9b6178aeb952dbafbcd42c73bcd",
+      "bytes": 256950,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "external/owid-datasets.tar.gz",
+      "url": "https://github.com/owid/owid-datasets",
+      "channel": "OWID datasets fixed archive (multi-version revision history; shipped with the repo for reproducibility)",
+      "required": true,
+      "download_date": "2026-12-28",
+      "sha256": "7f3566e962d233ddea2c507539b95f50dc4b9fb91ce612b4ab6b05ac12c4498a",
+      "bytes": 77791936,
+      "status": "ok",
+      "cache_status": "bundled_archive_verified_existing_extract"
+    },
+    {
+      "fname": "wb_access_electricity.csv",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000",
+      "channel": "World Bank API — Access to electricity (% of population)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "677da72ab359c44e5fa2c4697a5eee678374e206efc26a2a6a78b060f482d30e",
+      "bytes": 3925800,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "wb_gdp_per_capita.csv",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000",
+      "channel": "World Bank API — GDP per capita (current US$)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "db261cc00cf014d9441b9834d5382dc47d83188b59473cf492b267f4b4553cc6",
+      "bytes": 3891731,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "wb_gini.csv",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI?format=json&per_page=20000",
+      "channel": "World Bank API — Gini index",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "ff284dac0d2b322516464b71f82659ad7a992e4b9bd2b836035eb811bdad0681",
+      "bytes": 3346665,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "wb_tnd_loss.csv",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.LOSS.ZS?format=json&per_page=20000",
+      "channel": "World Bank API — Electric power transmission and distribution losses (% of output)",
+      "required": true,
+      "download_date": "2026-12-19",
+      "sha256": "2ee4c98a1890194961e53747149a19cdd055fe685e271d1cbd67b545a68e652d",
+      "bytes": 4458372,
+      "status": "ok",
+      "cache_status": "reused_hash_verified"
+    },
+    {
+      "fname": "un_sdg_7b1.json",
+      "url": "https://unstats.un.org/sdgapi/v1/sdg/Indicator/Data?indicator=7.b.1",
+      "channel": "UN SDG Global Database API — SDG 7.b.1 (fed by IRENA: renewable electricity generating capacity per capita, W/capita)",
+      "required": true,
+      "download_date": "2026-11-08",
+      "sha256": "dbdc594cb87150ad64f597f246c4cc559ec9eff06691287f715832119895af65",
+      "bytes": 38904715,
+      "status": "ok",
+      "records": 44800
+    }
+  ]
+}

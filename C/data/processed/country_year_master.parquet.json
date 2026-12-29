@@ -1,0 +1,11 @@
+{
+  "data_contract_version": 3,
+  "sources": [
+    "owid_population.csv (UN WPP via OWID)",
+    "wb_gdp_per_capita.json",
+    "wb_gini.json",
+    "wb_access_electricity.json",
+    "wb_access_clean_fuels.json"
+  ],
+  "rows": 6188
+}

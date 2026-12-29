@@ -1,0 +1,6 @@
+test,coefficient,p_value,ci_low,ci_high,n,verdict
+H1: GDP per capita (log) → relative revision magnitude,-0.03150151182238487,0.15485721362881816,-0.07510221629548196,0.012099192650712215,102,not supported (p≥0.05)
+"H2: off-grid revision magnitude > on-grid (Mann-Whitney U, one-sided)",0.042481598582387675,2.421149043462431e-98,,,16013,supported (off-grid revision heavier)
+"H2b-a: same-system off-grid revision magnitude > same-system on-grid (Mann-Whitney U, one-sided)",0.04752214485199565,7.047889589261872e-126,,,17290,supported (off-grid still heavier within the same system)
+"H2b-b: cross-system off-grid > same-system off-grid (2021→2024 product-switch increment, one-sided)",-0.005040546269607975,0.061893493102121555,,,7027,product-switch increment not significant (p≥0.05)
+H3: revision magnitude differs across regions (one-way ANOVA),2.977155275014402,0.034962268546028054,,,108,supported (regions differ significantly)

@@ -1,0 +1,20 @@
+{
+  "file": "owid_solar_capacity.parquet",
+  "description": "\"Solar installations (IRENA Renewable Capacity Statistics, cross-source reconciliation reference, GW)\")",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/installed-solar-pv-capacity.csv"
+  ],
+  "outputs": [
+    "owid_solar_capacity.parquet"
+  ],
+  "cleaning_ops": [
+    "Read installed-solar-pv-capacity.csv",
+    "Normalise Entity/Code/Year",
+    "Drop OWID_ regional aggregate codes",
+    "Drop rows missing Solar",
+    "4494 → 4171 rows"
+  ],
+  "rows": 4171
+}

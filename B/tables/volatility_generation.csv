@@ -1,0 +1,430 @@
+iso3,entity,region,technology,growth_mean_pct,growth_cv,n_years
+ABW,Aruba,Latin America & Caribbean,solar_pv,15.0,2.1343747458109497,10
+ABW,Aruba,Latin America & Caribbean,wind,2.2794152626085387,4.560199265534338,14
+AFG,Afghanistan,South Asia,hydropower,1.1039483957274228,13.649739065768454,14
+AFG,Afghanistan,South Asia,solar_pv,12.417328042328043,1.250368340467009,12
+AGO,Angola,Sub-Saharan Africa,hydropower,9.036937463705405,1.6058201245552228,14
+AGO,Angola,Sub-Saharan Africa,solar_pv,29.487179487179485,2.6885801844184467,14
+ALB,Albania,Europe & Central Asia,hydropower,8.235901066628857,4.977351203770583,14
+ALB,Albania,Europe & Central Asia,solar_pv,96.83333333333333,1.078782592198426,5
+ARE,United Arab Emirates,Middle East & North Africa,solar_pv,80.35416011347033,1.2141185597056834,14
+ARG,Argentina,Latin America & Caribbean,hydropower,0.07770335678102594,182.00140951675317,14
+ARG,Argentina,Latin America & Caribbean,solar_pv,78.99305661084745,1.3575829709440899,12
+ARG,Argentina,Latin America & Caribbean,wind,63.82286864073644,1.4893698155138464,14
+ARM,Armenia,Europe & Central Asia,hydropower,0.16663032833521768,108.61487195797733,14
+ARM,Armenia,Europe & Central Asia,solar_pv,97.02486211106903,0.6181122579858447,6
+ATG,Antigua and Barbuda,Latin America & Caribbean,solar_pv,6.25,8.426149773176359,8
+AUS,Australia,East Asia & Pacific,hydropower,1.3672227660401273,14.435878697989473,14
+AUS,Australia,East Asia & Pacific,solar_pv,34.23757874462508,0.7005028545068587,14
+AUS,Australia,East Asia & Pacific,wind,14.669947423431626,0.5510939593116027,14
+AUT,Austria,Europe & Central Asia,hydropower,1.8447628902723192,6.069654101906189,14
+AUT,Austria,Europe & Central Asia,solar_pv,41.070275519328966,0.7601401588068256,14
+AUT,Austria,Europe & Central Asia,wind,12.03767539572323,1.0994694657945963,14
+AZE,Azerbaijan,Europe & Central Asia,hydropower,2.7415285695208316,10.702370816421201,14
+AZE,Azerbaijan,Europe & Central Asia,solar_pv,9.494047619047619,1.0438777334904588,8
+AZE,Azerbaijan,Europe & Central Asia,wind,39.548611111111114,2.5045884459460948,8
+BDI,Burundi,Sub-Saharan Africa,hydropower,7.904307058442398,1.8821925998779676,14
+BEL,Belgium,Europe & Central Asia,hydropower,9.405383991398006,3.633137721188295,14
+BEL,Belgium,Europe & Central Asia,solar_pv,23.935486597072273,1.2328955245400874,14
+BEL,Belgium,Europe & Central Asia,wind,20.243664362960853,1.040029120838764,14
+BEN,Benin,Sub-Saharan Africa,solar_pv,36.666666666666664,1.0123207932418221,5
+BFA,Burkina Faso,Sub-Saharan Africa,hydropower,0.6238008023722327,37.1076737048378,14
+BFA,Burkina Faso,Sub-Saharan Africa,solar_pv,26.58730158730159,2.0868319179502453,14
+BGD,Bangladesh,South Asia,hydropower,1.810348199251134,13.059051151244736,14
+BGD,Bangladesh,South Asia,solar_pv,23.69928740812687,0.6582455676252117,14
+BGD,Bangladesh,South Asia,wind,-12.5,2.6457513110645907,8
+BGR,Bulgaria,Europe & Central Asia,hydropower,2.1225857335003213,17.616203278907754,14
+BGR,Bulgaria,Europe & Central Asia,solar_pv,60.827848291734654,1.6681940666990334,14
+BGR,Bulgaria,Europe & Central Asia,wind,6.405011160188421,2.114610968212625,14
+BHR,Bahrain,Middle East & North Africa,solar_pv,32.361111111111114,1.3752736553659493,10
+BIH,Bosnia and Herzegovina,Europe & Central Asia,hydropower,3.4078106498332184,10.974272949419255,14
+BIH,Bosnia and Herzegovina,Europe & Central Asia,solar_pv,49.70822510822511,0.8155618051045731,10
+BIH,Bosnia and Herzegovina,Europe & Central Asia,wind,32.97848253111411,1.669797747380486,6
+BLR,Belarus,Europe & Central Asia,hydropower,24.940367897300668,2.2360601913219607,14
+BLR,Belarus,Europe & Central Asia,solar_pv,59.914883827927305,1.3425151143794514,9
+BLR,Belarus,Europe & Central Asia,wind,40.28308106868477,1.6892228118420831,12
+BLZ,Belize,Latin America & Caribbean,hydropower,1.176316385675992,16.353749388471797,14
+BLZ,Belize,Latin America & Caribbean,solar_pv,0.0,,5
+BOL,Bolivia,Latin America & Caribbean,hydropower,4.290599827936417,3.5782672762308185,14
+BOL,Bolivia,Latin America & Caribbean,solar_pv,37.79826411405358,2.7172901759885635,9
+BOL,Bolivia,Latin America & Caribbean,wind,71.66000666000666,1.4780743194514445,10
+BRA,Brazil,Latin America & Caribbean,hydropower,0.3706654262843541,17.35228539826594,14
+BRA,Brazil,Latin America & Caribbean,solar_pv,124.84488172108385,0.7796197952539468,10
+BRA,Brazil,Latin America & Caribbean,wind,34.80639628955173,0.8013995181937286,14
+BRB,Barbados,Latin America & Caribbean,solar_pv,29.623015873015873,1.1167913497301998,10
+BTN,Bhutan,South Asia,hydropower,3.604045119072007,3.202227294216593,14
+BWA,Botswana,Sub-Saharan Africa,solar_pv,0.0,,6
+CAF,Central African Republic,Sub-Saharan Africa,hydropower,0.9011651998077327,9.2975070649233,13
+CAN,Canada,North America,hydropower,-0.09368349484550263,40.87637923699211,14
+CAN,Canada,North America,solar_pv,32.402254568372484,0.9703860215666217,14
+CAN,Canada,North America,wind,14.994432720185353,1.8095300084783237,14
+CHE,Switzerland,Europe & Central Asia,hydropower,2.265977170168706,5.252526097147026,14
+CHE,Switzerland,Europe & Central Asia,solar_pv,36.63598756288299,0.7004766432881683,14
+CHE,Switzerland,Europe & Central Asia,wind,12.847423351625036,1.5673417974777062,14
+CHL,Chile,Latin America & Caribbean,hydropower,1.670442226532511,5.057552227712293,14
+CHL,Chile,Latin America & Caribbean,solar_pv,73.37413062075642,1.1358890196438696,11
+CHL,Chile,Latin America & Caribbean,wind,32.02211937689218,1.2122486044980139,14
+CHN,China,East Asia & Pacific,hydropower,4.981807314200782,1.5678225409543174,14
+CHN,China,East Asia & Pacific,solar_pv,76.25397460267483,0.9171805918728451,14
+CHN,China,East Asia & Pacific,wind,24.48338222624948,0.4846352097067313,14
+CIV,Cote d'Ivoire,Sub-Saharan Africa,hydropower,6.572066438402475,3.094014411278588,14
+CIV,Cote d'Ivoire,Sub-Saharan Africa,solar_pv,14.285714285714286,2.449489742783178,7
+CMR,Cameroon,Sub-Saharan Africa,hydropower,1.636056797144633,2.7269902563721673,14
+CMR,Cameroon,Sub-Saharan Africa,solar_pv,20.0,2.0,10
+COD,Democratic Republic of Congo,Sub-Saharan Africa,hydropower,4.090926116810393,1.079720836820249,14
+COD,Democratic Republic of Congo,Sub-Saharan Africa,solar_pv,74.18695612669886,1.3659478092301687,7
+COG,Congo,Sub-Saharan Africa,hydropower,8.74726213851543,2.559687638467152,14
+COK,Cook Islands,East Asia & Pacific,solar_pv,21.428571428571427,2.4494897427831783,7
+COL,Colombia,Latin America & Caribbean,hydropower,2.1116545776398725,5.735553193658153,14
+COL,Colombia,Latin America & Caribbean,solar_pv,62.79335256778865,1.3284670247978398,14
+COL,Colombia,Latin America & Caribbean,wind,30.684315684315685,3.4600188987111333,13
+CPV,Cape Verde,Sub-Saharan Africa,solar_pv,24.175824175824175,3.297256560604025,13
+CPV,Cape Verde,Sub-Saharan Africa,wind,18.406593406593405,2.933777736238445,13
+CRI,Costa Rica,Latin America & Caribbean,hydropower,1.0619776246109944,7.444500061995567,14
+CRI,Costa Rica,Latin America & Caribbean,solar_pv,23.06547619047619,1.274184020653095,12
+CRI,Costa Rica,Latin America & Caribbean,wind,11.332410635465958,1.931852778920224,14
+CUB,Cuba,Latin America & Caribbean,hydropower,5.07861186432615,5.463862201297103,14
+CUB,Cuba,Latin America & Caribbean,solar_pv,35.88332963332963,2.3745574631946704,12
+CUB,Cuba,Latin America & Caribbean,wind,22.61904761904762,2.453444635959298,14
+CYM,Cayman Islands,Latin America & Caribbean,solar_pv,21.428571428571427,1.699673171197595,7
+CYP,Cyprus,Europe & Central Asia,solar_pv,44.401654152302555,0.8751017437811635,14
+CYP,Cyprus,Europe & Central Asia,wind,25.929671133414185,2.703609673806371,14
+CZE,Czechia,Europe & Central Asia,hydropower,1.280109279179767,13.63696293097364,14
+CZE,Czechia,Europe & Central Asia,solar_pv,21.911504443670076,2.931359398814321,14
+CZE,Czechia,Europe & Central Asia,wind,5.501159879944723,1.8985574083650036,14
+DEU,Germany,Europe & Central Asia,hydropower,1.6538878207702505,7.381632310970908,14
+DEU,Germany,Europe & Central Asia,solar_pv,15.011011731657238,1.1408682483824295,14
+DEU,Germany,Europe & Central Asia,wind,10.551284503359964,1.2893437533303802,14
+DMA,Dominica,Latin America & Caribbean,hydropower,7.05128205128205,6.164414002968978,13
+DNK,Denmark,Europe & Central Asia,hydropower,10.714285714285714,4.725815626252609,14
+DNK,Denmark,Europe & Central Asia,solar_pv,60.032986041195166,1.6732359893078705,14
+DNK,Denmark,Europe & Central Asia,wind,7.541601215027575,1.2851317704165817,14
+DOM,Dominican Republic,Latin America & Caribbean,hydropower,3.1467586147645963,8.070952026428865,14
+DOM,Dominican Republic,Latin America & Caribbean,solar_pv,62.74373959362821,0.6523774331944091,11
+DOM,Dominican Republic,Latin America & Caribbean,wind,48.88608414844886,1.656559611001003,13
+DZA,Algeria,Middle East & North Africa,hydropower,11.846424786923567,6.421958143950214,14
+DZA,Algeria,Middle East & North Africa,solar_pv,45.49569724007202,2.0040288606338215,9
+DZA,Algeria,Middle East & North Africa,wind,9.25925925925926,4.578209256903839,9
+ECU,Ecuador,Latin America & Caribbean,hydropower,8.01721508511105,1.5311022237777263,14
+ECU,Ecuador,Latin America & Caribbean,solar_pv,10.0,3.0,10
+ECU,Ecuador,Latin America & Caribbean,wind,25.093795093795094,2.920135696903427,11
+EGY,Egypt,Middle East & North Africa,hydropower,0.7959039025376862,3.9954700423822005,14
+EGY,Egypt,Middle East & North Africa,solar_pv,99.9300392899319,1.340358763995233,14
+EGY,Egypt,Middle East & North Africa,wind,14.775240797287706,2.0415630094883697,14
+ERI,Eritrea,Sub-Saharan Africa,solar_pv,42.857142857142854,2.449489742783178,7
+ESP,Spain,Europe & Central Asia,hydropower,6.849230846056201,6.2314257523993986,14
+ESP,Spain,Europe & Central Asia,solar_pv,17.14547073541402,0.8863388664890729,14
+ESP,Spain,Europe & Central Asia,wind,2.6594865314575418,2.4368501169102745,14
+EST,Estonia,Europe & Central Asia,hydropower,8.333333333333332,4.869731585445519,14
+EST,Estonia,Europe & Central Asia,solar_pv,96.31448412698413,0.8927986244339218,8
+EST,Estonia,Europe & Central Asia,wind,11.52276163111741,1.659449922966668,14
+ETH,Ethiopia,Sub-Saharan Africa,hydropower,12.688987202733744,0.8688014400757562,14
+ETH,Ethiopia,Sub-Saharan Africa,solar_pv,16.666666666666664,1.8586407545691706,11
+ETH,Ethiopia,Sub-Saharan Africa,wind,39.29260360026512,2.1227854345180703,13
+FIN,Finland,Europe & Central Asia,hydropower,2.0042296628223517,8.257729678215815,14
+FIN,Finland,Europe & Central Asia,solar_pv,48.06676229753153,0.9268615972690056,13
+FIN,Finland,Europe & Central Asia,wind,38.16959256798124,0.7299259143376401,14
+FJI,Fiji,East Asia & Pacific,hydropower,3.308974223608369,3.1412404007743477,14
+FJI,Fiji,East Asia & Pacific,solar_pv,0.0,,8
+FLK,Falkland Islands,Latin America & Caribbean,wind,-16.666666666666668,2.2360679774997894,6
+FRA,France,Europe & Central Asia,hydropower,3.0278284418989267,6.586752865816578,14
+FRA,France,Europe & Central Asia,solar_pv,39.590724803993616,1.7322248487785212,14
+FRA,France,Europe & Central Asia,wind,12.149294815448291,1.0035497778482483,14
+FRO,Faroe Islands,Europe & Central Asia,hydropower,5.951014797168645,2.512256293391877,13
+FRO,Faroe Islands,Europe & Central Asia,wind,24.358974358974358,1.6942464148191148,13
+GAB,Gabon,Sub-Saharan Africa,hydropower,1.7069462643314388,10.187843886426768,14
+GBR,United Kingdom,Europe & Central Asia,hydropower,4.9962692118436305,3.8314928907754755,14
+GBR,United Kingdom,Europe & Central Asia,solar_pv,65.10754599384124,1.5500045097683706,14
+GBR,United Kingdom,Europe & Central Asia,wind,17.530700977601118,1.0422614409375708,14
+GEO,Georgia,Europe & Central Asia,hydropower,1.7136885116977751,5.824567642762021,14
+GEO,Georgia,Europe & Central Asia,wind,37.847222222222214,2.627299334445618,8
+GHA,Ghana,Sub-Saharan Africa,hydropower,2.247644222027756,4.952611736194081,14
+GHA,Ghana,Sub-Saharan Africa,solar_pv,29.186698717948723,1.3483612582697837,8
+GIN,Guinea,Sub-Saharan Africa,hydropower,17.682075503721855,1.878433144718233,14
+GIN,Guinea,Sub-Saharan Africa,solar_pv,5.555555555555555,2.82842712474619,9
+GLP,Guadeloupe,Latin America & Caribbean,hydropower,4.487179487179487,9.680613912055668,13
+GLP,Guadeloupe,Latin America & Caribbean,solar_pv,20.940170940170944,2.5561776441146558,13
+GLP,Guadeloupe,Latin America & Caribbean,wind,8.696303696303696,2.102360161276273,13
+GNQ,Equatorial Guinea,Sub-Saharan Africa,hydropower,31.77699446464158,2.1134663401435954,14
+GRC,Greece,Europe & Central Asia,hydropower,0.6931205551300501,51.17877115997653,14
+GRC,Greece,Europe & Central Asia,solar_pv,50.055816443947656,1.620248814100387,14
+GRC,Greece,Europe & Central Asia,wind,12.008157841248918,0.8090452878816958,14
+GRL,Greenland,Europe & Central Asia,hydropower,3.697912933532645,1.703280128919456,14
+GTM,Guatemala,Latin America & Caribbean,hydropower,5.0700726096047335,3.444972371651976,14
+GTM,Guatemala,Latin America & Caribbean,solar_pv,36.0225279106858,2.451171292624682,10
+GTM,Guatemala,Latin America & Caribbean,wind,17.902299401350636,1.8071414680389062,9
+GUF,French Guiana,Latin America & Caribbean,hydropower,2.1788146629214324,7.422385860475257,13
+GUF,French Guiana,Latin America & Caribbean,solar_pv,4.444444444444444,3.241575619972485,12
+GUM,Guam,East Asia & Pacific,solar_pv,26.587301587301585,1.6788225302255364,9
+GUY,Guyana,Latin America & Caribbean,solar_pv,21.428571428571427,2.4494897427831783,7
+HKG,Hong Kong,East Asia & Pacific,solar_pv,66.5873015873016,0.8777318253078559,7
+HND,Honduras,Latin America & Caribbean,hydropower,2.6783470174084067,5.818687875558617,14
+HND,Honduras,Latin America & Caribbean,solar_pv,43.27934452124519,2.095062546116496,10
+HND,Honduras,Latin America & Caribbean,wind,23.036016048112476,2.3029270837975138,13
+HRV,Croatia,Europe & Central Asia,hydropower,2.9900610873085576,11.316157268031928,14
+HRV,Croatia,Europe & Central Asia,solar_pv,66.46103896103897,1.3452095009825884,11
+HRV,Croatia,Europe & Central Asia,wind,24.785519849340766,0.756465790773116,14
+HTI,Haiti,Latin America & Caribbean,hydropower,6.082057715737501,6.59123760017413,14
+HUN,Hungary,Europe & Central Asia,hydropower,2.678540222263661,6.243138518726636,14
+HUN,Hungary,Europe & Central Asia,solar_pv,83.96417770385216,0.7001497455144693,12
+HUN,Hungary,Europe & Central Asia,wind,2.6267502919708687,4.6216299516023005,14
+IDN,Indonesia,East Asia & Pacific,hydropower,4.594166740632163,3.63036727670474,14
+IDN,Indonesia,East Asia & Pacific,solar_pv,65.44073951680299,0.8931946568357951,11
+IDN,Indonesia,East Asia & Pacific,wind,8.176206958401805,8.563867774051653,7
+IND,India,South Asia,hydropower,3.102703857594747,3.144277071230025,14
+IND,India,South Asia,solar_pv,70.17900253209368,1.0387177822863385,14
+IND,India,South Asia,wind,11.234530756767532,0.9032252522495609,14
+IRL,Ireland,Europe & Central Asia,hydropower,3.3933876686738063,5.304905425256596,14
+IRL,Ireland,Europe & Central Asia,solar_pv,105.503663003663,0.7843289628065577,7
+IRL,Ireland,Europe & Central Asia,wind,11.75696310992679,1.4471299857325846,14
+IRN,Iran,Middle East & North Africa,hydropower,16.65830758299624,4.108012649115647,14
+IRN,Iran,Middle East & North Africa,solar_pv,48.41643267345029,1.189247603312417,7
+IRN,Iran,Middle East & North Africa,wind,22.023846746455963,2.0268249330246424,14
+IRQ,Iraq,Middle East & North Africa,hydropower,3.626882727335014,14.905660735134386,14
+IRQ,Iraq,Middle East & North Africa,solar_pv,30.287081339712916,2.824214230468587,11
+ISL,Iceland,Europe & Central Asia,hydropower,0.595719965401271,6.407422729473519,14
+ISL,Iceland,Europe & Central Asia,wind,-11.11111111111111,2.82842712474619,9
+ISR,Israel,Middle East & North Africa,hydropower,-18.51851851851852,3.187475490101846,9
+ISR,Israel,Middle East & North Africa,solar_pv,48.84567835765362,0.9341401844181882,14
+ISR,Israel,Middle East & North Africa,wind,48.61075101546971,1.9963630042465383,14
+ITA,Italy,Europe & Central Asia,hydropower,2.7471351656913066,8.188052719895909,14
+ITA,Italy,Europe & Central Asia,solar_pv,31.699676573669908,2.4213537088297863,14
+ITA,Italy,Europe & Central Asia,wind,7.137519221343311,1.5910915347392975,14
+JAM,Jamaica,Latin America & Caribbean,hydropower,-0.7903802546659681,16.17443378194331,14
+JAM,Jamaica,Latin America & Caribbean,solar_pv,46.2051282051282,1.9002799416882337,10
+JAM,Jamaica,Latin America & Caribbean,wind,15.574782360496645,1.5759149389661342,14
+JOR,Jordan,Middle East & North Africa,hydropower,-5.714285714285714,2.9860788111948184,14
+JOR,Jordan,Middle East & North Africa,solar_pv,64.94318068680433,1.371091488531252,9
+JOR,Jordan,Middle East & North Africa,wind,44.915696215323685,1.4877242787413587,9
+JPN,Japan,East Asia & Pacific,hydropower,-0.6299550700655924,8.261588059818783,14
+JPN,Japan,East Asia & Pacific,solar_pv,27.701979613562653,0.884086695499653,14
+JPN,Japan,East Asia & Pacific,wind,8.203294429102547,0.8111899328037152,14
+KAZ,Kazakhstan,Europe & Central Asia,hydropower,2.968169847982128,3.6437481179234537,14
+KAZ,Kazakhstan,Europe & Central Asia,solar_pv,64.19622106091853,1.1940329557095168,9
+KAZ,Kazakhstan,Europe & Central Asia,wind,77.08792767095709,1.0270016574695138,10
+KEN,Kenya,Sub-Saharan Africa,hydropower,0.7933830187255612,21.887438296264143,14
+KEN,Kenya,Sub-Saharan Africa,solar_pv,47.672370451275114,1.2688096956025245,13
+KEN,Kenya,Sub-Saharan Africa,wind,63.8788279642023,1.7662208397830435,14
+KGZ,Kyrgyzstan,Europe & Central Asia,hydropower,2.420902906606421,5.006577744788596,14
+KHM,Cambodia,East Asia & Pacific,hydropower,47.21756067785413,1.6720660728668821,14
+KHM,Cambodia,East Asia & Pacific,solar_pv,115.82530169833177,0.949096097390181,6
+KIR,Kiribati,East Asia & Pacific,solar_pv,0.0,,5
+KNA,Saint Kitts and Nevis,Latin America & Caribbean,wind,-9.090909090909092,3.1622776601683786,11
+KOR,South Korea,East Asia & Pacific,hydropower,3.559324818576101,6.1501760032626045,14
+KOR,South Korea,East Asia & Pacific,solar_pv,31.791809942620006,0.524248595168072,14
+KOR,South Korea,East Asia & Pacific,wind,11.0433833363406,0.9110363986686641,14
+KWT,Kuwait,Middle East & North Africa,solar_pv,62.248329156223896,1.5876526631416616,8
+KWT,Kuwait,Middle East & North Africa,wind,59.07329105003524,1.7019745823637356,11
+LAO,Laos,East Asia & Pacific,hydropower,13.181343446115301,1.367450405325302,14
+LAO,Laos,East Asia & Pacific,solar_pv,43.11224489795918,0.9986160375271862,7
+LBN,Lebanon,Middle East & North Africa,hydropower,17.563797640946053,3.7863134951105257,14
+LBN,Lebanon,Middle East & North Africa,solar_pv,79.68253968253968,1.0346414877657957,10
+LBN,Lebanon,Middle East & North Africa,wind,0.0,,10
+LBR,Liberia,Sub-Saharan Africa,hydropower,25.82417582417583,2.4916640865141,6
+LBY,Libya,Middle East & North Africa,solar_pv,0.0,,14
+LCA,Saint Lucia,Latin America & Caribbean,solar_pv,0.0,,6
+LKA,Sri Lanka,South Asia,hydropower,7.739146432993796,5.131511993319592,14
+LKA,Sri Lanka,South Asia,solar_pv,47.51911614448151,1.0194309800801928,14
+LKA,Sri Lanka,South Asia,wind,26.362406745548345,1.2350220136945917,14
+LSO,Lesotho,Sub-Saharan Africa,hydropower,-9.51431490162658,3.0684159159193407,13
+LTU,Lithuania,Europe & Central Asia,hydropower,0.6161225517376253,33.52892387004759,14
+LTU,Lithuania,Europe & Central Asia,solar_pv,40.359710435090705,0.9456002801709077,11
+LTU,Lithuania,Europe & Central Asia,wind,25.2057350847163,1.2774150723598452,14
+LUX,Luxembourg,Europe & Central Asia,hydropower,5.12987012987013,6.185847802737106,14
+LUX,Luxembourg,Europe & Central Asia,solar_pv,24.591568119893243,0.8648199037821132,14
+LUX,Luxembourg,Europe & Central Asia,wind,19.706481189951432,1.8192940281728616,14
+LVA,Latvia,Europe & Central Asia,hydropower,3.833135470038758,8.086350659104754,14
+LVA,Latvia,Europe & Central Asia,wind,15.45682874630243,1.4800912846545182,14
+MAR,Morocco,Middle East & North Africa,hydropower,-5.272417245625257,6.157711337838672,14
+MAR,Morocco,Middle East & North Africa,solar_pv,31.98350760325009,1.426747658759605,8
+MAR,Morocco,Middle East & North Africa,wind,20.195733492770085,1.091501986933211,14
+MDA,Moldova,Europe & Central Asia,hydropower,-0.695521067818358,18.97617837669244,14
+MDA,Moldova,Europe & Central Asia,wind,58.0343716433942,0.570021569002992,7
+MDG,Madagascar,Sub-Saharan Africa,hydropower,2.3364601709570745,4.498713036790467,14
+MDG,Madagascar,Sub-Saharan Africa,solar_pv,29.545454545454547,1.4796449278208725,11
+MDV,Maldives,South Asia,solar_pv,22.833333333333332,1.3443543484529195,10
+MEX,Mexico,Latin America & Caribbean,hydropower,-0.9316737720836173,22.264920183941868,14
+MEX,Mexico,Latin America & Caribbean,solar_pv,76.68579366437497,1.1345359779466244,14
+MEX,Mexico,Latin America & Caribbean,wind,25.059643271688053,1.2704412679966166,14
+MKD,North Macedonia,Europe & Central Asia,hydropower,1.5724505457441171,21.70927955654285,14
+MKD,North Macedonia,Europe & Central Asia,solar_pv,68.83838383838383,1.2361227465324727,11
+MKD,North Macedonia,Europe & Central Asia,wind,11.904220779220779,2.1776248028340617,10
+MLI,Mali,Sub-Saharan Africa,hydropower,0.49371653056174675,36.54575165832389,14
+MLI,Mali,Sub-Saharan Africa,solar_pv,31.700680272108848,1.9718671488416815,14
+MLT,Malta,Middle East & North Africa,solar_pv,29.72160390166874,1.1521865350153497,12
+MMR,Myanmar,East Asia & Pacific,hydropower,3.987879467540915,2.5045056500972827,14
+MMR,Myanmar,East Asia & Pacific,solar_pv,35.35566706021252,1.696538849780839,11
+MNE,Montenegro,Europe & Central Asia,hydropower,6.227575054950431,7.3443048300071885,14
+MNE,Montenegro,Europe & Central Asia,wind,20.70345073513276,1.9899576626316018,7
+MNG,Mongolia,East Asia & Pacific,hydropower,4.475623582766439,4.117549101563746,14
+MNG,Mongolia,East Asia & Pacific,solar_pv,33.13983488132095,1.7411029655826544,14
+MNG,Mongolia,East Asia & Pacific,wind,31.978911892704993,1.6832578835866905,11
+MOZ,Mozambique,Sub-Saharan Africa,hydropower,0.03710922129396997,164.60312186825888,14
+MOZ,Mozambique,Sub-Saharan Africa,solar_pv,29.523809523809526,1.7680244652960933,5
+MRT,Mauritania,Sub-Saharan Africa,hydropower,5.007876294917425,2.634706038873823,14
+MRT,Mauritania,Sub-Saharan Africa,solar_pv,23.419913419913424,2.104247684264834,11
+MRT,Mauritania,Sub-Saharan Africa,wind,27.575757575757574,3.1369728977914493,11
+MTQ,Martinique,Latin America & Caribbean,solar_pv,18.162393162393162,1.9699296528988648,13
+MTQ,Martinique,Latin America & Caribbean,wind,52.0,2.4100688688630294,5
+MUS,Mauritius,Sub-Saharan Africa,hydropower,4.514731300445585,5.845096699494944,14
+MUS,Mauritius,Sub-Saharan Africa,solar_pv,24.74679487179487,1.882831215975913,10
+MUS,Mauritius,Sub-Saharan Africa,wind,6.25,9.327379053088816,8
+MWI,Malawi,Sub-Saharan Africa,hydropower,0.1290156547588677,61.85405483866212,14
+MWI,Malawi,Sub-Saharan Africa,solar_pv,9.027777777777777,4.320722052302652,12
+MYS,Malaysia,East Asia & Pacific,hydropower,13.62552556436199,1.005634305045346,14
+MYS,Malaysia,East Asia & Pacific,solar_pv,61.90740315760021,1.298881545317781,12
+NAM,Namibia,Sub-Saharan Africa,hydropower,2.4605686219623872,12.311298643972858,14
+NAM,Namibia,Sub-Saharan Africa,solar_pv,38.08096652652513,0.9556919803264597,14
+NAM,Namibia,Sub-Saharan Africa,wind,0.0,,6
+NCL,New Caledonia,East Asia & Pacific,hydropower,8.661693093738977,3.004599944908144,14
+NCL,New Caledonia,East Asia & Pacific,solar_pv,54.720880300590444,1.2039316903118769,9
+NCL,New Caledonia,East Asia & Pacific,wind,-0.7142857142857143,18.43004792903878,14
+NER,Niger,Sub-Saharan Africa,solar_pv,15.0,2.1343747458109497,10
+NGA,Nigeria,Sub-Saharan Africa,hydropower,3.170923947710608,3.330395000253615,14
+NGA,Nigeria,Sub-Saharan Africa,solar_pv,18.45959595959596,1.0837417900517412,12
+NIC,Nicaragua,Latin America & Caribbean,hydropower,8.197660434374244,5.327044069520299,14
+NIC,Nicaragua,Latin America & Caribbean,solar_pv,21.428571428571427,1.699673171197595,7
+NIC,Nicaragua,Latin America & Caribbean,wind,12.918783980576668,2.2604843035228597,14
+NLD,Netherlands,Europe & Central Asia,hydropower,5.844155844155847,6.403381376430524,14
+NLD,Netherlands,Europe & Central Asia,solar_pv,54.66873344190187,0.49383293350995705,14
+NLD,Netherlands,Europe & Central Asia,wind,17.060785856856615,0.7219397931134202,14
+NOR,Norway,Europe & Central Asia,hydropower,1.591710542417413,4.981032985115035,14
+NOR,Norway,Europe & Central Asia,solar_pv,110.20647653000594,0.8925246025353936,5
+NOR,Norway,Europe & Central Asia,wind,24.39391569131056,0.9399620637167546,14
+NPL,Nepal,South Asia,hydropower,10.255783065112057,1.5186054608307886,14
+NPL,Nepal,South Asia,solar_pv,31.68650793650794,2.482440018353709,14
+NPL,Nepal,South Asia,wind,0.0,,10
+NZL,New Zealand,East Asia & Pacific,hydropower,-0.16989923880294913,30.471953172519676,14
+NZL,New Zealand,East Asia & Pacific,solar_pv,41.64876789876789,0.7133151607625408,11
+NZL,New Zealand,East Asia & Pacific,wind,7.66172679389227,1.2384401748423624,14
+OMN,Oman,Middle East & North Africa,solar_pv,110.8843537414966,0.944635873774044,7
+PAK,Pakistan,South Asia,hydropower,1.6866820772829012,5.098732964421879,14
+PAK,Pakistan,South Asia,solar_pv,79.60055187481058,0.6934731993028197,14
+PAK,Pakistan,South Asia,wind,49.59879631686153,1.6501544726993254,14
+PAN,Panama,Latin America & Caribbean,hydropower,5.875565714755418,3.3911900835285937,14
+PAN,Panama,Latin America & Caribbean,solar_pv,69.9851098209975,1.0204196318317267,10
+PAN,Panama,Latin America & Caribbean,wind,36.29021119140976,2.0746670572543695,10
+PER,Peru,Latin America & Caribbean,hydropower,3.5782117640143776,1.7289410546233788,14
+PER,Peru,Latin America & Caribbean,solar_pv,38.06485788090792,1.9051938566948634,12
+PER,Peru,Latin America & Caribbean,wind,28.314977691934853,1.450856505653389,10
+PHL,Philippines,East Asia & Pacific,hydropower,2.5899266124898355,4.857433354477392,14
+PHL,Philippines,East Asia & Pacific,solar_pv,66.82520839258066,1.7474457771930456,10
+PHL,Philippines,East Asia & Pacific,wind,37.364109805546555,2.1368042501241074,14
+PNG,Papua New Guinea,East Asia & Pacific,hydropower,1.735624471671289,6.0645346527049595,14
+POL,Poland,Europe & Central Asia,hydropower,-1.0091179654124336,15.860765032851138,14
+POL,Poland,Europe & Central Asia,solar_pv,113.54710851110357,0.6558795263541618,10
+POL,Poland,Europe & Central Asia,wind,23.83293014756485,1.0254701843606566,14
+PRI,Puerto Rico,Latin America & Caribbean,hydropower,-5.6023242630385495,3.7474396733371895,14
+PRI,Puerto Rico,Latin America & Caribbean,solar_pv,41.50639476220596,0.7780564682315101,12
+PRI,Puerto Rico,Latin America & Caribbean,wind,27.474191829841985,3.0823863169365917,12
+PRK,North Korea,East Asia & Pacific,hydropower,2.6536150314082465,5.038687527300859,14
+PRK,North Korea,East Asia & Pacific,solar_pv,35.94405594405594,1.476324919951494,11
+PRT,Portugal,Europe & Central Asia,hydropower,16.568562984255177,3.854146214416417,14
+PRT,Portugal,Europe & Central Asia,solar_pv,29.349593184216218,0.475248451744191,14
+PRT,Portugal,Europe & Central Asia,wind,3.465634666247965,1.9825382024526836,14
+PRY,Paraguay,Latin America & Caribbean,hydropower,-1.1363292441324275,9.754272239075236,14
+PSE,Palestine,Middle East & North Africa,solar_pv,65.16372879117978,1.3436213113476216,9
+PYF,French Polynesia,East Asia & Pacific,hydropower,-1.520754766553086,9.275807051679829,14
+PYF,French Polynesia,East Asia & Pacific,solar_pv,17.564102564102562,1.6277208601186985,13
+QAT,Qatar,Middle East & North Africa,solar_pv,53.300576992426976,1.964161858256644,10
+REU,Reunion,Sub-Saharan Africa,hydropower,1.7465469780939955,17.614120177637396,13
+REU,Reunion,Sub-Saharan Africa,solar_pv,11.948877633088161,1.7286299954726319,13
+REU,Reunion,Sub-Saharan Africa,wind,-9.090909090909092,5.1478150704934995,11
+ROU,Romania,Europe & Central Asia,hydropower,-0.4867785744339444,40.1836154087333,14
+ROU,Romania,Europe & Central Asia,solar_pv,56.30991875447572,1.9007349624035061,12
+ROU,Romania,Europe & Central Asia,wind,36.22259241272544,2.178626750677235,14
+RUS,Russia,Europe & Central Asia,hydropower,1.82695646199683,2.882685036935864,14
+RUS,Russia,Europe & Central Asia,solar_pv,61.5181395248619,1.342495155364392,11
+RUS,Russia,Europe & Central Asia,wind,42.506896539297735,2.0212976950388035,12
+RWA,Rwanda,Sub-Saharan Africa,hydropower,13.187894163917985,1.3645931436947834,14
+RWA,Rwanda,Sub-Saharan Africa,solar_pv,20.370370370370367,1.626231256363484,9
+SAU,Saudi Arabia,Middle East & North Africa,solar_pv,85.35961293092883,1.0667972051995822,13
+SAU,Saudi Arabia,Middle East & North Africa,wind,80.25316455696202,1.4536940267054705,5
+SDN,Sudan,Sub-Saharan Africa,hydropower,4.867533605079137,1.6244498731784531,14
+SDN,Sudan,Sub-Saharan Africa,solar_pv,39.33150183150183,2.129727247203046,12
+SEN,Senegal,Sub-Saharan Africa,hydropower,1.7535846306702791,3.663137387648672,14
+SEN,Senegal,Sub-Saharan Africa,solar_pv,73.94350657932281,1.3625614735233456,8
+SEN,Senegal,Sub-Saharan Africa,wind,76.94258373205741,1.506505113234127,5
+SGP,Singapore,East Asia & Pacific,solar_pv,40.11388451479604,0.36794860905040977,8
+SLE,Sierra Leone,Sub-Saharan Africa,hydropower,3.808446455505279,3.5440648243838297,14
+SLE,Sierra Leone,Sub-Saharan Africa,solar_pv,14.285714285714286,2.449489742783178,7
+SLV,El Salvador,Latin America & Caribbean,hydropower,2.0336639622416963,10.360830620286592,14
+SLV,El Salvador,Latin America & Caribbean,solar_pv,77.3952379281306,1.1652365711267505,9
+SOM,Somalia,Sub-Saharan Africa,solar_pv,37.20238095238095,1.3240181267641318,8
+SOM,Somalia,Sub-Saharan Africa,wind,0.0,,7
+SRB,Serbia,Europe & Central Asia,hydropower,0.5996917394299004,31.924399352678435,14
+SRB,Serbia,Europe & Central Asia,solar_pv,47.0,1.6316527293649228,10
+SRB,Serbia,Europe & Central Asia,wind,75.39707612563525,1.4047108121936953,8
+STP,Sao Tome and Principe,Sub-Saharan Africa,hydropower,-10.0,3.0,10
+SUR,Suriname,Latin America & Caribbean,hydropower,0.05578977087231553,394.38412983165847,14
+SUR,Suriname,Latin America & Caribbean,solar_pv,0.0,,9
+SVK,Slovakia,Europe & Central Asia,hydropower,0.5983661796392991,25.78673980995637,14
+SVK,Slovakia,Europe & Central Asia,solar_pv,26.080293513699473,2.951450787751313,14
+SVK,Slovakia,Europe & Central Asia,wind,-22.22222222222222,1.8708286933869707,9
+SVN,Slovenia,Europe & Central Asia,hydropower,4.300126441461208,5.836432519453958,14
+SVN,Slovenia,Europe & Central Asia,solar_pv,47.917806106581615,1.6078817171794757,14
+SVN,Slovenia,Europe & Central Asia,wind,0.0,,9
+SWE,Sweden,Europe & Central Asia,hydropower,0.45067917768555926,24.84747471735024,14
+SWE,Sweden,Europe & Central Asia,solar_pv,56.69791589014913,0.5190806381474568,14
+SWE,Sweden,Europe & Central Asia,wind,20.878150023243812,1.0246089267320604,14
+SWZ,Eswatini,Sub-Saharan Africa,hydropower,6.852365800973295,4.266032547162054,14
+SYC,Seychelles,Sub-Saharan Africa,solar_pv,18.69047619047619,0.8925382958269228,5
+SYC,Seychelles,Sub-Saharan Africa,wind,-10.0,3.0,10
+SYR,Syria,Middle East & North Africa,hydropower,1.3459950680362045,30.745343100070585,14
+TCD,Chad,Sub-Saharan Africa,wind,0.0,,8
+TGO,Togo,Sub-Saharan Africa,hydropower,18.370181405895693,4.56763324026486,14
+TGO,Togo,Sub-Saharan Africa,solar_pv,61.83982683982685,1.738171720239344,6
+THA,Thailand,East Asia & Pacific,hydropower,5.221501680048178,5.631526700493619,14
+THA,Thailand,East Asia & Pacific,solar_pv,48.17706829090972,1.6633092460468681,14
+THA,Thailand,East Asia & Pacific,wind,56.09141417706932,1.6967083917319583,12
+TJK,Tajikistan,Europe & Central Asia,hydropower,1.8698373437586828,2.2463712501465656,14
+TON,Tonga,East Asia & Pacific,solar_pv,0.0,,7
+TTO,Trinidad and Tobago,Latin America & Caribbean,solar_pv,0.0,,9
+TUN,Tunisia,Middle East & North Africa,hydropower,8.86209029066172,9.098540932427529,14
+TUN,Tunisia,Middle East & North Africa,solar_pv,54.32595813277632,1.0630198946399063,11
+TUN,Tunisia,Middle East & North Africa,wind,11.183807381828474,2.899140838317738,14
+TUR,Turkey,Middle East & North Africa,hydropower,5.531741340099782,4.622619988449093,14
+TUR,Turkey,Middle East & North Africa,solar_pv,108.11164660479506,1.0423657614495898,10
+TUR,Turkey,Middle East & North Africa,wind,20.699962816477747,0.7472602509244599,14
+TWN,Taiwan,East Asia & Pacific,hydropower,4.536826535189928,6.793765985705575,14
+TWN,Taiwan,East Asia & Pacific,solar_pv,66.91905862384496,0.779769604723571,14
+TWN,Taiwan,East Asia & Pacific,wind,20.73506668672908,1.3170084731734286,14
+TZA,Tanzania,Sub-Saharan Africa,hydropower,1.7989989124177403,10.294321163517077,14
+TZA,Tanzania,Sub-Saharan Africa,solar_pv,13.690476190476188,2.2019925673218435,14
+UGA,Uganda,Sub-Saharan Africa,hydropower,9.850709438944008,1.5054759272070029,14
+UGA,Uganda,Sub-Saharan Africa,solar_pv,18.927263212977497,1.3577008872845933,14
+UKR,Ukraine,Europe & Central Asia,hydropower,-5.13169232269369,7.4988728533322435,13
+UKR,Ukraine,Europe & Central Asia,solar_pv,50.784970239603496,1.9272853514152823,12
+UKR,Ukraine,Europe & Central Asia,wind,37.929519578078086,2.0813221133134188,13
+URY,Uruguay,Latin America & Caribbean,hydropower,-0.43249875419026623,62.717671590679515,14
+URY,Uruguay,Latin America & Caribbean,solar_pv,40.51276586724919,1.531753719855141,9
+URY,Uruguay,Latin America & Caribbean,wind,48.18564306157386,1.7443435329480514,14
+USA,United States,North America,hydropower,-0.13431789356041027,66.34110836949084,14
+USA,United States,North America,solar_pv,56.0810704931422,1.0186056172348668,14
+USA,United States,North America,wind,12.041183925574487,0.5918576526515503,14
+UZB,Uzbekistan,Europe & Central Asia,hydropower,1.7269829498792266,10.465946009998621,14
+UZB,Uzbekistan,Europe & Central Asia,solar_pv,128.89610389610388,1.1496250361461562,7
+VCT,Saint Vincent and the Grenadines,Latin America & Caribbean,hydropower,1.1904761904761898,26.172504656604815,14
+VEN,Venezuela,Latin America & Caribbean,hydropower,0.4454132620231649,28.405520931475145,14
+VEN,Venezuela,Latin America & Caribbean,solar_pv,0.0,,9
+VEN,Venezuela,Latin America & Caribbean,wind,0.6481481481481476,57.08193180661914,12
+VIR,United States Virgin Islands,Latin America & Caribbean,solar_pv,11.11111111111111,2.82842712474619,9
+VNM,Vietnam,East Asia & Pacific,hydropower,9.917631235598515,1.803673952863035,14
+VNM,Vietnam,East Asia & Pacific,solar_pv,47.51181028313098,1.814444509526413,14
+VNM,Vietnam,East Asia & Pacific,wind,61.54489416233171,1.0757025025209381,14
+VUT,Vanuatu,East Asia & Pacific,hydropower,0.0,,5
+VUT,Vanuatu,East Asia & Pacific,solar_pv,0.0,,5
+VUT,Vanuatu,East Asia & Pacific,wind,-33.333333333333336,1.414213562373095,6
+WSM,Samoa,East Asia & Pacific,hydropower,-2.261904761904762,7.201300282710951,14
+WSM,Samoa,East Asia & Pacific,solar_pv,16.666666666666668,1.9999999999999996,9
+XKX,Kosovo,Europe & Central Asia,hydropower,7.454692133263559,4.550270898953096,14
+XKX,Kosovo,Europe & Central Asia,solar_pv,10.0,4.898979485566356,5
+XKX,Kosovo,Europe & Central Asia,wind,73.6894586894587,1.270978221185836,6
+YEM,Yemen,Middle East & North Africa,solar_pv,52.626138471582955,1.7750472164608049,10
+ZAF,South Africa,Sub-Saharan Africa,hydropower,17.27648995530534,3.6997196567017228,14
+ZAF,South Africa,Sub-Saharan Africa,solar_pv,54.966030247997956,1.342081293094099,14
+ZAF,South Africa,Sub-Saharan Africa,wind,48.42246094998342,1.7534334405018115,14
+ZMB,Zambia,Sub-Saharan Africa,hydropower,4.029854736659152,2.4781811912406515,14
+ZMB,Zambia,Sub-Saharan Africa,solar_pv,7.761904761904761,1.4077849825043895,5
+ZWE,Zimbabwe,Sub-Saharan Africa,hydropower,2.3363569541492657,9.738512972458148,14
+ZWE,Zimbabwe,Sub-Saharan Africa,solar_pv,20.370370370370367,1.626231256363484,9

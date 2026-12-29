@@ -1,0 +1,79 @@
+{
+  "claim": "Capacity-factor cells above the technology envelope are candidate data inconsistencies or coverage/definition artefacts (282 above envelope, 124 above the hard screening ceiling, of 6618 matched cells).",
+  "design1_naive_quantiles": {
+    "result": "INVALID",
+    "note": "quantiles of the full distribution are contaminated by the outliers under investigation (solar q99.5 reaches ~5), so a naive empirical envelope cannot serve as the sensitivity baseline"
+  },
+  "design2_robust_quantiles": {
+    "mean_jaccard_eng_vs_robust": 0.972,
+    "per_technology": {
+      "solar_pv": 0.963,
+      "wind": 0.981
+    },
+    "result": "ROBUST"
+  },
+  "design3_constant_perturbation": {
+    "n_eng_above": 282,
+    "n_above_hi_plus20pct": 227,
+    "n_above_hi_minus20pct": 505,
+    "result": "ROBUST",
+    "note": "loosening/tightening the envelope by 20% moves the above-envelope count 282 -> 505-227: the *count* is threshold-sensitive (as expected for a distribution), but every position in that range still flags hundreds of cells, so the existence of the anomaly mass is not threshold-dependent"
+  },
+  "design4_hard_physical_ceiling": {
+    "n_above_cf_0.95": 124,
+    "result": "ROBUST",
+    "note": "the cells above CF=0.95 are invariant to the chosen technology envelope, but remain candidate inconsistencies because end-year capacity is not a time-weighted annual average and source definitions may differ"
+  },
+  "per_technology": [
+    {
+      "technology": "solar_pv",
+      "n_cells": 3808,
+      "eng_envelope": [
+        0.03,
+        0.3
+      ],
+      "naive_q005_q995_of_all": [
+        0.0,
+        5.3856
+      ],
+      "robust_q005_q995_of_clean": [
+        0.038,
+        0.2937
+      ],
+      "n_clean": 1973,
+      "n_eng_above": 231,
+      "n_rob_above": 240,
+      "n_eng_impossible": 86,
+      "jaccard_eng_vs_robust": 0.963,
+      "n_hi_plus20": 182,
+      "n_hi_minus20": 379,
+      "median_cf_clean": 0.138
+    },
+    {
+      "technology": "wind",
+      "n_cells": 2810,
+      "eng_envelope": [
+        0.05,
+        0.6
+      ],
+      "naive_q005_q995_of_all": [
+        0.0,
+        15.8344
+      ],
+      "robust_q005_q995_of_clean": [
+        0.0596,
+        0.5708
+      ],
+      "n_clean": 1949,
+      "n_eng_above": 51,
+      "n_rob_above": 52,
+      "n_eng_impossible": 38,
+      "jaccard_eng_vs_robust": 0.981,
+      "n_hi_plus20": 45,
+      "n_hi_minus20": 126,
+      "median_cf_clean": 0.25
+    }
+  ],
+  "verdict": "ROBUST",
+  "caveat": "robustness is established against envelope *width*, not against the artefact mechanism itself. The flags are candidate inconsistencies, not proof of source error: end-year capacity is not a time-weighted annual average, and capacity/generation definitions or coverage may differ. The exact count above the envelope is threshold-sensitive; the anomaly mass and the CF>0.95 sub-set are not."
+}

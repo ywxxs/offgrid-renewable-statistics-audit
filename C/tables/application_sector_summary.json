@@ -1,0 +1,191 @@
+{
+ "module": "24_application_sectors",
+ "world_2023_gw": {
+  "residential": 0.523,
+  "productive": 1.766,
+  "social": 0.098,
+  "public": 0.11,
+  "minigrid": 0.724,
+  "unspecified": 0.756
+ },
+ "world_2023_share_pct": {
+  "residential": 13.2,
+  "productive": 44.4,
+  "social": 2.5,
+  "public": 2.8,
+  "minigrid": 18.2,
+  "unspecified": 19.0
+ },
+ "growth_decomposition": [
+  {
+   "period": "2000-2010",
+   "sector": "residential",
+   "share_of_growth_pct": 41.6
+  },
+  {
+   "period": "2000-2010",
+   "sector": "productive",
+   "share_of_growth_pct": 10.7
+  },
+  {
+   "period": "2000-2010",
+   "sector": "social",
+   "share_of_growth_pct": 1.6
+  },
+  {
+   "period": "2000-2010",
+   "sector": "public",
+   "share_of_growth_pct": 3.9
+  },
+  {
+   "period": "2000-2010",
+   "sector": "minigrid",
+   "share_of_growth_pct": 23.5
+  },
+  {
+   "period": "2000-2010",
+   "sector": "unspecified",
+   "share_of_growth_pct": 18.7
+  },
+  {
+   "period": "2010-2019",
+   "sector": "residential",
+   "share_of_growth_pct": 18.6
+  },
+  {
+   "period": "2010-2019",
+   "sector": "productive",
+   "share_of_growth_pct": 42.8
+  },
+  {
+   "period": "2010-2019",
+   "sector": "social",
+   "share_of_growth_pct": 2.7
+  },
+  {
+   "period": "2010-2019",
+   "sector": "public",
+   "share_of_growth_pct": 2.4
+  },
+  {
+   "period": "2010-2019",
+   "sector": "minigrid",
+   "share_of_growth_pct": 9.3
+  },
+  {
+   "period": "2010-2019",
+   "sector": "unspecified",
+   "share_of_growth_pct": 24.2
+  },
+  {
+   "period": "2019-2023",
+   "sector": "residential",
+   "share_of_growth_pct": -0.8
+  },
+  {
+   "period": "2019-2023",
+   "sector": "productive",
+   "share_of_growth_pct": 51.7
+  },
+  {
+   "period": "2019-2023",
+   "sector": "social",
+   "share_of_growth_pct": 2.2
+  },
+  {
+   "period": "2019-2023",
+   "sector": "public",
+   "share_of_growth_pct": 3.4
+  },
+  {
+   "period": "2019-2023",
+   "sector": "minigrid",
+   "share_of_growth_pct": 34.8
+  },
+  {
+   "period": "2019-2023",
+   "sector": "unspecified",
+   "share_of_growth_pct": 8.7
+  }
+ ],
+ "productive_top5_2023": [
+  {
+   "country": [
+    "REU",
+    "Réunion"
+   ],
+   "share_pct": 100.0,
+   "productive_mw": 1.5
+  },
+  {
+   "country": [
+    "IRQ",
+    "Iraq"
+   ],
+   "share_pct": 99.5,
+   "productive_mw": 40.1
+  },
+  {
+   "country": [
+    "URY",
+    "Uruguay"
+   ],
+   "share_pct": 99.4,
+   "productive_mw": 12.1
+  },
+  {
+   "country": [
+    "SLV",
+    "El Salvador"
+   ],
+   "share_pct": 98.9,
+   "productive_mw": 4.1
+  },
+  {
+   "country": [
+    "CUB",
+    "Cuba"
+   ],
+   "share_pct": 95.2,
+   "productive_mw": 7.3
+  }
+ ],
+ "social_top5_2023": [
+  {
+   "country": [
+    "NGA",
+    "Nigeria"
+   ],
+   "social_mw": 28.8
+  },
+  {
+   "country": [
+    "KEN",
+    "Kenya"
+   ],
+   "social_mw": 11.7
+  },
+  {
+   "country": [
+    "ETH",
+    "Ethiopia"
+   ],
+   "social_mw": 10.7
+  },
+  {
+   "country": [
+    "COD",
+    "Democratic Republic of the Congo (the)"
+   ],
+   "social_mw": 5.9
+  },
+  {
+   "country": [
+    "YEM",
+    "Yemen"
+   ],
+   "social_mw": 5.5
+  }
+ ],
+ "note": "Solar applications only (lights, SHS, mini-grids, pumps, Other off-grid solar PV of-which children); hydro/wind/biogas are generation, not end-use, and are excluded."
+}

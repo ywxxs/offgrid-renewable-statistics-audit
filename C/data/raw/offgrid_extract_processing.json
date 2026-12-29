@@ -1,0 +1,6 @@
+{
+  "source": "C/data/raw/irena_offgrid_extract_2024.xlsx",
+  "source_sha256": "10ba9721130ef96c1f71af2f82121aa88752390c85f4641c4087178681461916",
+  "rows_raw": 52343,
+  "renamed_to_snake_case": true
+}

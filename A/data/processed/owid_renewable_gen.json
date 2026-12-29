@@ -1,0 +1,20 @@
+{
+  "file": "owid_renewable_gen.parquet",
+  "description": "Renewable generation by source (IRENA construct, TWh)",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/modern-renewable-prod.csv"
+  ],
+  "outputs": [
+    "owid_renewable_gen.parquet"
+  ],
+  "cleaning_ops": [
+    "Read modern-renewable-prod.csv",
+    "Normalise Entity/Code/Year",
+    "Drop OWID_ regional aggregate codes",
+    "Drop rows missing Solar",
+    "9525 → 7018 rows"
+  ],
+  "rows": 7018
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=8.000&latitude=9.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+  "final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=8.000&latitude=9.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+  "sha256": "f5b5e14601ea4466040a9146f5030ecfd630095b295ef977dcb7fd0117db335e",
+  "bytes": 156992,
+  "downloaded_at_utc": "2026-12-19T09:52:48.765835+00:00"
+}

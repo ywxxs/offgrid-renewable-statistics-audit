@@ -1,0 +1,225 @@
+scope,scope_value,n1,n2,n11,n_union,n_population_lower,n_population_upper,n_population_feasible,n_unseen_lower,n_unseen_upper,dependence_rho,dependence_rho_lower,dependence_rho_upper,capture_probability_lower,capture_probability_upper,bound_status
+pooled,all,1596,1746,1316,2026,2026,3544,1519,0,1518,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+pooled,all,1596,1746,1316,2026,2026,2070,45,0,44,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+pooled,all,1596,1746,1316,2026,2026,2086,61,0,60,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+pooled,all,1596,1746,1316,2026,2026,2123,98,0,97,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+pooled,all,1596,1746,1316,2026,2052,2192,141,26,166,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+pooled,all,1596,1746,1316,2026,2125,2320,196,99,294,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+pooled,all,1596,1746,1316,2026,2272,2594,323,246,568,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+pooled,all,1596,1746,1316,2026,2714,3544,831,688,1518,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,84,47,0,46,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2000,33,21,16,38,38,45,8,0,7,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,49,12,0,11,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,55,18,0,17,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,67,30,0,29,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,84,47,0,46,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,84,47,0,46,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2000,33,21,16,38,38,84,47,0,46,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,92,49,0,48,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2001,39,23,18,44,44,51,8,0,7,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,55,12,0,11,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,63,20,0,19,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,75,32,0,31,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,92,49,0,48,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,92,49,0,48,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2001,39,23,18,44,44,92,49,0,48,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,104,59,0,58,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2002,41,26,21,46,46,53,8,0,7,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,57,12,0,11,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,63,18,0,17,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,74,29,0,28,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,97,52,0,51,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,104,59,0,58,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2002,41,26,21,46,46,104,59,0,58,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,124,74,0,73,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2003,46,31,26,51,51,58,8,0,7,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,62,12,0,11,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,67,17,0,16,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,76,26,0,25,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,95,45,0,44,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,124,74,0,73,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2003,46,31,26,51,51,124,74,0,73,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,144,89,0,88,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2004,48,36,28,56,56,64,9,0,8,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,68,13,0,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,74,19,0,18,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,85,30,0,29,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,106,51,0,50,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,144,89,0,88,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2004,48,36,28,56,56,144,89,0,88,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,64,168,105,0,104,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2005,53,42,31,64,64,73,10,0,9,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,64,77,14,0,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,64,84,21,0,20,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,64,97,34,0,33,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,64,123,60,0,59,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,64,168,105,0,104,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2005,53,42,31,64,70,168,99,6,104,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,65,176,112,0,111,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2006,54,44,33,65,65,74,10,0,9,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,65,78,14,0,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,65,84,20,0,19,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,65,96,32,0,31,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,65,119,55,0,54,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,65,176,112,0,111,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2006,54,44,33,65,70,176,107,5,111,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,69,192,124,0,123,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2007,57,48,36,69,69,78,10,0,9,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,69,82,14,0,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,69,88,20,0,19,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,69,100,32,0,31,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,69,122,54,0,53,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,69,183,115,0,114,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2007,57,48,36,69,75,192,118,6,123,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,77,212,136,0,135,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2008,62,53,38,77,77,87,11,0,10,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,77,91,15,0,14,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,77,99,23,0,22,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,77,113,37,0,36,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,77,141,65,0,64,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,79,212,134,2,135,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2008,62,53,38,77,90,212,123,13,135,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,88,268,181,0,180,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2009,67,68,47,88,88,98,11,0,10,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,88,102,15,0,14,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,88,110,23,0,22,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,88,123,36,0,35,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,88,147,60,0,59,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,90,211,122,2,123,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2009,67,68,47,88,102,268,167,14,180,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,102,300,199,0,198,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2010,75,85,58,102,102,113,12,0,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,102,116,15,0,14,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,102,123,22,0,21,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,102,135,34,0,33,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,102,157,56,0,55,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,103,212,110,1,110,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2010,75,85,58,102,114,300,187,12,198,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,328,220,0,219,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2011,82,98,71,109,109,120,12,0,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,122,14,0,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,126,18,0,17,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,134,26,0,25,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,149,41,0,40,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,184,76,0,75,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2011,82,98,71,109,109,328,220,0,219,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,342,229,0,228,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2012,86,103,75,114,114,125,12,0,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,127,14,0,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,131,18,0,17,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,139,26,0,25,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,154,41,0,40,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,189,76,0,75,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2012,86,103,75,114,114,342,229,0,228,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,268,144,1,144,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2013,97,118,91,124,125,135,11,1,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,136,12,1,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,139,15,1,15,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,144,20,1,20,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,154,30,1,30,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,177,53,1,53,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2013,97,118,91,124,125,268,144,1,144,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,283,152,1,152,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2014,101,125,95,131,132,142,11,1,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,143,12,1,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,146,15,1,15,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,152,21,1,21,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,162,31,1,31,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,186,55,1,55,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2014,101,125,95,131,132,283,152,1,152,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,287,153,1,153,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2015,103,128,97,134,135,145,11,1,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,146,12,1,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,149,15,1,15,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,155,21,1,21,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,165,31,1,31,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,190,56,1,56,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2015,103,128,97,134,135,287,153,1,153,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,275,133,4,136,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2016,107,135,103,139,143,150,8,4,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,151,9,4,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,154,12,4,15,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,159,17,4,20,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,168,26,4,29,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,190,48,4,51,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2016,107,135,103,139,143,275,133,4,136,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,284,138,4,141,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2017,109,139,105,143,147,155,9,4,12,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,156,10,4,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,158,12,4,15,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,163,17,4,20,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,173,27,4,30,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,195,49,4,52,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2017,109,139,105,143,147,284,138,4,141,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,280,132,5,136,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2018,109,141,106,144,149,156,8,5,12,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,156,8,5,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,159,11,5,15,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,164,16,5,20,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,173,25,5,29,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,195,47,5,51,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2018,109,141,106,144,149,280,132,5,136,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,263,115,5,119,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2019,113,141,110,144,149,155,7,5,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,156,8,5,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,158,10,5,14,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,163,15,5,19,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,171,23,5,27,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,190,42,5,46,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2019,113,141,110,144,149,263,115,5,119,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,260,112,5,116,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+year,2020,114,141,111,144,149,155,7,5,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,156,8,5,12,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,158,10,5,14,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,162,14,5,18,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,170,22,5,26,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,189,41,5,45,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+year,2020,114,141,111,144,149,260,112,5,116,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,785,1405,621,0,620,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+region,Africa,657,661,533,785,785,812,28,0,27,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,785,818,34,0,33,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,785,833,49,0,48,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,785,860,76,0,75,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,799,910,112,14,125,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,840,1019,180,55,234,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+region,Africa,657,661,533,785,954,1405,452,169,620,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,342,569,228,0,227,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+region,Asia,283,314,255,342,342,359,18,0,17,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,342,361,20,0,19,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,342,366,25,0,24,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,342,375,34,0,33,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,342,393,52,0,51,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,342,431,90,0,89,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+region,Asia,283,314,255,342,358,569,212,16,227,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,249,552,304,0,303,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+region,Central America and the Caribbean,138,206,95,249,249,269,21,0,20,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,249,284,36,0,35,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,249,311,63,0,62,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,258,357,100,9,108,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,279,449,171,30,200,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,326,552,227,77,303,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+region,Central America and the Caribbean,138,206,95,249,490,552,63,241,303,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,284,147,7,153,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+region,Middle East,71,131,71,131,138,142,5,7,11,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,144,7,7,13,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,149,12,7,18,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,157,20,7,26,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,173,36,7,42,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,214,77,7,83,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+region,Middle East,71,131,71,131,138,284,147,7,153,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,247,493,247,0,246,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+region,Oceania,194,226,173,247,247,262,16,0,15,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,247,264,18,0,17,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,247,270,24,0,23,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,247,279,33,0,32,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,247,297,51,0,50,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,247,338,92,0,91,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+region,Oceania,194,226,173,247,258,493,236,11,246,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,230,348,119,0,118,,-0.75,0.75,0.25,0.95,conditional_partial_identification_over_dependence_range
+region,South America,211,208,189,230,230,243,14,0,13,-0.75,-0.75,-0.75,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,230,244,15,0,14,-0.5,-0.5,-0.5,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,230,246,17,0,16,-0.25,-0.25,-0.25,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,230,251,22,0,21,0.0,0.0,0.0,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,230,260,31,0,30,0.25,0.25,0.25,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,230,279,50,0,49,0.5,0.5,0.5,0.25,0.95,conditional_partial_identification
+region,South America,211,208,189,230,231,348,118,1,118,0.75,0.75,0.75,0.25,0.95,conditional_partial_identification

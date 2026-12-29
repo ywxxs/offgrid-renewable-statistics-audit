@@ -1,0 +1,25 @@
+{
+  "file": "irena_2024_validated.parquet",
+  "description": "\"IRENA 2024 generic validated long table (generation/total-renewable/SDG scopes)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:37",
+  "inputs": [
+    "irena_2024_clean.parquet",
+    "offgrid_renewable_capacity_panel.parquet"
+  ],
+  "outputs": [
+    "irena_2024_validated.parquet",
+    "offgrid_validation_flags.csv"
+  ],
+  "cleaning_ops": [
+    "[\"Five-layer validation (L1 types / L2 cross-table+summation / L3 cross-source / L4 physics / L5 logic)\",",
+    "\"generic IRENA is used only for generation, total renewable, SDG 7.b.1 and cross-source audit\",",
+    "\"off-grid capacity validation reads offgrid_renewable_capacity_panel.parquet separately\",",
+    "\"all flags are kept as in-row boolean columns; details in tables/validation_flags.csv\",",
+    "\"Benford forensics results in tables/benford_test.csv\"],"
+  ],
+  "rows": 90552,
+  "n_flags": 9586,
+  "generic_scope": "generic_irena_generation_total_renewable_sdg_cross_vintage",
+  "offgrid_scope": "canonical_offgrid_renewable_capacity_panel"
+}

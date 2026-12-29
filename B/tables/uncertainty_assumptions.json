@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0",
+  "status": "scenario_assumptions_not_empirical_capacity_errors",
+  "default_scenario": "central",
+  "scenarios": {
+    "low": {
+      "capacity_reporting_independent_rel_sigma": 1.0,
+      "capacity_reporting_region_common_rel_sigma": 0.5,
+      "population_independent_rel_sigma_floor": 0.2,
+      "population_global_common_rel_sigma": 0.2,
+      "coverage_rel_sigma": 2.0,
+      "classification_version_rel_sigma": 0.5
+    },
+    "central": {
+      "capacity_reporting_independent_rel_sigma": 3.0,
+      "capacity_reporting_region_common_rel_sigma": 2.0,
+      "population_independent_rel_sigma_floor": 0.5,
+      "population_global_common_rel_sigma": 0.5,
+      "coverage_rel_sigma": 10.0,
+      "classification_version_rel_sigma": 2.0
+    },
+    "high": {
+      "capacity_reporting_independent_rel_sigma": 10.0,
+      "capacity_reporting_region_common_rel_sigma": 5.0,
+      "population_independent_rel_sigma_floor": 1.5,
+      "population_global_common_rel_sigma": 1.5,
+      "coverage_rel_sigma": 25.0,
+      "classification_version_rel_sigma": 5.0
+    }
+  },
+  "fixed_country_set": {
+    "definition": "Countries with non-missing solar PV, wind and geothermal capacity and fused population in every year 2000-2024.",
+    "n_countries": 9,
+    "iso3": [
+      "AUS",
+      "CHN",
+      "CRI",
+      "ITA",
+      "JPN",
+      "MEX",
+      "PRT",
+      "TUR",
+      "USA"
+    ]
+  },
+  "cross_sectional_ranking_definition": "Countries with non-missing solar PV, wind and geothermal capacity and fused population in the requested year.",
+  "limitations": [
+    "No direct country-level capacity uncertainty is published by the input source.",
+    "Coverage and classification/version errors are scenario assumptions, not calibrated probabilities.",
+    "The coverage multiplier is a symmetric sensitivity assumption around the reported numerator; it does not impute missing global capacity.",
+    "UN WPP and World Bank population agreement is a lower bound because the sources share ancestry.",
+    "Failure to resolve a rank difference is not evidence that the underlying quantities are equal."
+  ]
+}

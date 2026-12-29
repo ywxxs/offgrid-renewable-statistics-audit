@@ -1,0 +1,58 @@
+{
+  "cleaning_date": "2026-12-28T07:03:38+00:00",
+  "operations": {
+    "generation": [
+      "read 10582 rows x 9 source columns",
+      "aggregate: 4977 tidy rows over 8 series",
+      "cross_source_region: 7839 tidy rows over 21 series"
+    ],
+    "io": [
+      "wrote aggregates_long: 4977 rows -> data/processed/aggregates_long.parquet/.csv",
+      "wrote cross_source_regions: 7839 rows -> data/processed/cross_source_regions.parquet/.csv",
+      "wrote generation_long: 79704 rows -> data/processed/generation_long.parquet/.csv",
+      "wrote capacity_long: 7910 rows -> data/processed/capacity_long.parquet/.csv",
+      "wrote population_long: 11340 rows -> data/processed/population_long.parquet/.csv"
+    ],
+    "capacity_solar_pv": [
+      "installed-solar-pv-capacity.csv: 4182 rows, unit GW -> MW (safety check: 0..1202)"
+    ],
+    "capacity_wind": [
+      "cumulative-installed-wind-energy-capacity-gigawatts.csv: 3038 rows, unit GW -> MW (safety check: 0..640.6)"
+    ],
+    "capacity_geothermal": [
+      "installed-geothermal-capacity.csv: 690 rows, unit MW -> MW (safety check: 0.03..2793)"
+    ],
+    "population": [
+      "UN WPP (via OWID): kept 5915 rows after code audit",
+      "UN WPP (via OWID): 5915 rows, years 2000-2023",
+      "World Bank WDI: 5425 rows, years 2000-2024"
+    ]
+  },
+  "summary": {
+    "generation_rows": 79704,
+    "generation_countries": 215,
+    "generation_technologies": [
+      "bioenergy",
+      "coal",
+      "gas",
+      "hydropower",
+      "nuclear",
+      "oil",
+      "other_renewables",
+      "solar_pv",
+      "wind"
+    ],
+    "capacity_rows": 7910,
+    "capacity_countries": 224,
+    "capacity_technologies": [
+      "geothermal",
+      "solar_pv",
+      "wind"
+    ],
+    "population_rows": 11340,
+    "population_sources": [
+      "un_wpp_owid",
+      "world_bank_wdi"
+    ]
+  }
+}

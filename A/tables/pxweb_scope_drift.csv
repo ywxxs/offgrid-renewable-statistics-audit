@@ -1,0 +1,1570 @@
+country,family,pxweb_mw,extract_mw,diff_mw,drift_class
+SYR,Solar PV,931.0,2.2513499999999995,928.749,restate
+CHN,Wind,554.95,0.0,554.95,scope_expansion
+CHN,Solar PV,430.8,0.0,430.8,scope_expansion
+THA,Bioenergy,379.15999999999997,0.0,379.16,scope_expansion
+FRA,Solar PV,373.41,0.0,373.41,scope_expansion
+PRT,Solar PV,171.21,0.0,171.21,scope_expansion
+LTU,Solar PV,171.0,0.0,171.0,scope_expansion
+IRL,Solar PV,135.27,0.0,135.27,scope_expansion
+IDN,Bioenergy,3152.57,3033.6299999999997,118.94,restate
+SRB,Solar PV,114.56,0.0,114.56,scope_expansion
+ARG,Bioenergy,90.45,6.417999999999999,84.032,restate
+MMR,Solar PV,88.1,35.84439,52.256,restate
+PNG,Geothermal,50.0,0.0,50.0,scope_expansion
+VEN,Bioenergy,46.0,0.0,46.0,scope_expansion
+MOZ,Solar PV,61.65,20.210079,41.44,restate
+ESP,Solar PV,36.8,0.0,36.8,scope_expansion
+MRT,Solar PV,55.21,21.26535,33.945,restate
+DOM,Bioenergy,53.39,21.980999999999998,31.409,restate
+KHM,Bioenergy,24.7,3.5,21.2,restate
+SWE,Solar PV,19.0,0.0,19.0,scope_expansion
+NOR,Solar PV,18.79,0.0,18.79,scope_expansion
+MDV,Solar PV,55.0,37.105000000000004,17.895,restate
+PHL,Bioenergy,22.58,5.0,17.58,restate
+DZA,Solar PV,47.85,38.19988,9.65,restate
+AUT,Solar PV,8.7,0.0,8.7,scope_expansion
+MEX,Solar PV,8.57,0.0,8.57,scope_expansion
+ISL,Solar PV,7.0,0.0,7.0,scope_expansion
+HND,Hydropower,6.63,0.12918000000000002,6.501,restate
+BOL,Bioenergy,139.92,134.63,5.29,restate
+PER,Solar PV,45.75,40.478159999999995,5.272,restate
+COL,Bioenergy,5.58,1.109,4.471,restate
+SUR,Solar PV,4.54,0.52,4.02,restate
+GUY,Solar PV,8.52,4.57285,3.947,restate
+KHM,Solar PV,5.42,1.53603,3.884,restate
+PNG,Bioenergy,18.31,14.5,3.81,restate
+VNM,Solar PV,4.43,1.0036519999999998,3.426,restate
+SLB,Solar PV,3.08,0.010074999999999999,3.07,scope_expansion
+THA,Solar PV,3.97,0.915535,3.054,restate
+AFG,Solar PV,22.26,19.22853,3.031,restate
+BTN,Hydropower,8.34,5.59,2.75,restate
+PYF,Solar PV,3.3,0.7000000000000002,2.6,restate
+THA,Hydropower,3.09,0.498,2.592,restate
+VGB,Solar PV,2.2,0.16019999999999998,2.04,restate
+ARE,Solar PV,6.2,4.16045,2.04,restate
+KIR,Solar PV,2.28,0.36026,1.92,restate
+SEN,Solar PV,8.61,6.7315000000000005,1.878,restate
+TUN,Solar PV,8.92,7.41962,1.5,restate
+IRQ,Hydropower,1.34,0.0,1.34,scope_expansion
+TUV,Solar PV,1.33,0.0,1.33,scope_expansion
+FJI,Solar PV,7.17,5.925715,1.244,restate
+NPL,Bioenergy,1.11,0.0,1.11,scope_expansion
+LBY,Solar PV,6.33,5.24198,1.088,restate
+DOM,Solar PV,19.09,18.036029999999997,1.054,restate
+GUF,Hydropower,1.05,0.0010500000000000002,1.049,scope_expansion
+NAM,Solar PV,8.48,7.47363,1.006,restate
+URY,Solar PV,13.19,12.314268799999999,0.876,restate
+URY,Bioenergy,7.0,6.2,0.8,restate
+VUT,Solar PV,2.14,1.4033200000000001,0.737,restate
+BHS,Solar PV,5.74,5.0203,0.72,restate
+PRY,Solar PV,1.17,0.47565000000000013,0.694,restate
+JOR,Solar PV,3.33,2.64506,0.685,restate
+GEO,Solar PV,0.66,0.0,0.66,scope_expansion
+MHL,Solar PV,0.73,0.0742,0.656,restate
+GRL,Solar PV,0.62,0.0,0.62,scope_expansion
+MDG,Hydropower,6.12,5.5565,0.564,restate
+PHL,Wind,16.56,16.0,0.56,restate
+SOM,Solar PV,45.91,45.352019999999996,0.558,restate
+CUB,Wind,0.45,0.0,0.45,scope_expansion
+TON,Solar PV,0.44,0.022090000000000002,0.418,scope_expansion
+BOL,Hydropower,1.2,0.8,0.4,restate
+LAO,Bioenergy,0.29,0.0,0.29,scope_expansion
+SGS,Hydropower,0.25,0.0,0.25,scope_expansion
+BTN,Solar PV,0.33,0.08,0.25,restate
+PLW,Solar PV,0.54,0.30266000000000004,0.237,restate
+TZA,Bioenergy,26.290000000000003,26.1,0.19,restate
+COK,Solar PV,2.61,2.434075,0.176,restate
+DOM,Hydropower,1.86,1.6937,0.166,restate
+NRU,Solar PV,0.16,0.0,0.16,scope_expansion
+BFA,Bioenergy,0.15,0.0,0.15,scope_expansion
+BLZ,Hydropower,0.15,0.0,0.15,scope_expansion
+AFG,Hydropower,38.14,37.993,0.147,restate
+BES,Solar PV,0.13,0.0,0.13,scope_expansion
+CHL,Solar PV,0.67,0.5674750000000001,0.103,restate
+COL,Hydropower,4.64,4.543,0.097,restate
+CMR,Solar PV,26.74,26.651625,0.088,restate
+PER,Hydropower,112.81,112.733,0.077,restate
+GRL,Wind,0.06,0.0,0.06,scope_expansion
+TLS,Bioenergy,0.05,0.0,0.05,consistent
+ZAF,Solar PV,5.78,5.73344,0.047,consistent
+LBR,Bioenergy,0.21000000000000002,0.165,0.045,consistent
+ARG,Hydropower,4.1,4.055,0.045,consistent
+GTM,Solar PV,0.63,0.59639,0.034,consistent
+ARG,Wind,0.91,0.884,0.026,consistent
+CHL,Hydropower,2.25,2.225,0.025,consistent
+TLS,Hydropower,0.35,0.325,0.025,consistent
+FJI,Bioenergy,0.02,0.0,0.02,consistent
+PRI,Solar PV,0.04,0.02169999999999999,0.018,consistent
+CAF,Solar PV,0.44,0.42319500000000004,0.017,consistent
+MLI,Bioenergy,40.37,40.358,0.012,consistent
+GNB,Solar PV,1.99,1.979793,0.01,consistent
+MYS,Hydropower,0.77,0.7654,0.005,consistent
+ERI,Wind,0.83,0.825,0.005,consistent
+TZA,Hydropower,24.86,24.855,0.005,consistent
+CMR,Hydropower,0.52,0.5155,0.005,consistent
+ERI,Solar PV,24.79,24.785135999999998,0.005,consistent
+SLV,Hydropower,0.01,0.005,0.005,consistent
+IND,Hydropower,84.68,84.675,0.005,consistent
+AGO,Solar PV,1.48,1.475395,0.005,consistent
+PSE,Solar PV,3.04,3.035028,0.005,consistent
+GHA,Hydropower,0.05,0.045,0.005,consistent
+UZB,Solar PV,3.33,3.3250000000000006,0.005,consistent
+PAK,Wind,0.16,0.155,0.005,consistent
+YEM,Bioenergy,0.01,0.005,0.005,consistent
+SLV,Solar PV,4.14,4.1357800000000005,0.004,consistent
+SGS,Wind,0.01,0.006,0.004,consistent
+GNQ,Solar PV,0.01,0.005849999999999999,0.004,consistent
+LCA,Bioenergy,0.18,0.176,0.004,consistent
+GTM,Hydropower,0.65,0.646,0.004,consistent
+MMR,Wind,0.01,0.006,0.004,consistent
+PAK,Hydropower,23.67,23.666,0.004,consistent
+ETH,Wind,0.01,0.006,0.004,consistent
+MNG,Solar PV,13.2,13.196845,0.003,consistent
+MDG,Wind,0.18,0.177,0.003,consistent
+MDV,Wind,1.41,1.407,0.003,consistent
+FSM,Solar PV,0.14,0.137475,0.003,consistent
+LKA,Hydropower,4.45,4.4465,0.003,consistent
+NPL,Solar PV,53.51,53.50745700000001,0.003,consistent
+BGD,Solar PV,151.69,151.68763099999998,0.002,consistent
+MOZ,Hydropower,1.38,1.3777,0.002,consistent
+VUT,Hydropower,0.08,0.078,0.002,consistent
+PYF,Wind,0.25,0.248,0.002,consistent
+BEN,Solar PV,8.86,8.85774,0.002,consistent
+TJK,Hydropower,18.85,18.848,0.002,consistent
+SSD,Solar PV,3.74,3.73916,0.001,consistent
+BLZ,Solar PV,1.06,1.058835,0.001,consistent
+AGO,Hydropower,35.28,35.279,0.001,consistent
+MNG,Wind,0.99,0.989,0.001,consistent
+IND,Bioenergy,1020.37,1020.3685,0.001,consistent
+DJI,Solar PV,0.43,0.42910000000000004,0.001,consistent
+LKA,Solar PV,7.66,7.65916,0.001,consistent
+MWI,Hydropower,2.47,2.469,0.001,consistent
+ATG,CSP,0.0,0.0,0.0,consistent
+ATG,Geothermal,0.0,0.0,0.0,consistent
+ATG,Hydropower,0.0,0.0,0.0,consistent
+BDI,Wind,0.0,0.0,0.0,consistent
+BEL,Bioenergy,0.0,0.0,0.0,consistent
+BEL,CSP,0.0,0.0,0.0,consistent
+BEL,Geothermal,0.0,0.0,0.0,consistent
+BEL,Hydropower,0.0,0.0,0.0,consistent
+BEL,Marine,0.0,0.0,0.0,consistent
+BEL,Solar PV,0.0,0.0,0.0,consistent
+BEL,Wind,0.0,0.0,0.0,consistent
+BEN,Bioenergy,0.0,0.0,0.0,consistent
+AUS,Marine,0.0,0.0,0.0,consistent
+AUS,Wind,0.0,0.0,0.0,consistent
+AUT,Bioenergy,0.0,0.0,0.0,consistent
+AUT,CSP,0.0,0.0,0.0,consistent
+AUT,Geothermal,0.0,0.0,0.0,consistent
+AUT,Hydropower,0.0,0.0,0.0,consistent
+AUT,Marine,0.0,0.0,0.0,consistent
+BEN,Wind,0.0,0.0,0.0,consistent
+BES,Bioenergy,0.0,0.0,0.0,consistent
+BES,CSP,0.0,0.0,0.0,consistent
+BES,Geothermal,0.0,0.0,0.0,consistent
+BES,Hydropower,0.0,0.0,0.0,consistent
+BES,Marine,0.0,0.0,0.0,consistent
+BES,Wind,0.0,0.0,0.0,consistent
+BFA,CSP,0.0,0.0,0.0,consistent
+BFA,Geothermal,0.0,0.0,0.0,consistent
+AZE,Wind,0.0,0.0,0.0,consistent
+BDI,Bioenergy,4.0,4.0,0.0,consistent
+BDI,CSP,0.0,0.0,0.0,consistent
+BDI,Geothermal,0.0,0.0,0.0,consistent
+BDI,Marine,0.0,0.0,0.0,consistent
+BGD,CSP,0.0,0.0,0.0,consistent
+BGD,Geothermal,0.0,0.0,0.0,consistent
+BGD,Hydropower,0.0,0.0,0.0,consistent
+BGD,Marine,0.0,0.0,0.0,consistent
+BGD,Wind,2.0,2.0,0.0,consistent
+BGR,Bioenergy,0.0,0.0,0.0,consistent
+BGR,CSP,0.0,0.0,0.0,consistent
+BGR,Geothermal,0.0,0.0,0.0,consistent
+BGR,Hydropower,0.0,0.0,0.0,consistent
+BGR,Marine,0.0,0.0,0.0,consistent
+BEN,CSP,0.0,0.0,0.0,consistent
+BEN,Geothermal,0.0,0.0,0.0,consistent
+BEN,Hydropower,0.0,0.0,0.0,consistent
+BEN,Marine,0.0,0.0,0.0,consistent
+BHR,CSP,0.0,0.0,0.0,consistent
+BHR,Geothermal,0.0,0.0,0.0,consistent
+BHR,Hydropower,0.0,0.0,0.0,consistent
+BHR,Marine,0.0,0.0,0.0,consistent
+BHR,Wind,0.0,0.0,0.0,consistent
+BHS,Bioenergy,0.0,0.0,0.0,consistent
+BHS,CSP,0.0,0.0,0.0,consistent
+BHS,Geothermal,0.0,0.0,0.0,consistent
+BHS,Hydropower,0.0,0.0,0.0,consistent
+BHS,Marine,0.0,0.0,0.0,consistent
+BHS,Wind,0.3,0.3,0.0,consistent
+BFA,Hydropower,0.0,0.0,0.0,consistent
+BFA,Marine,0.0,0.0,0.0,consistent
+BFA,Wind,0.0,0.0,0.0,consistent
+BGD,Bioenergy,5.3500000000000005,5.3500000000000005,0.0,consistent
+BIH,Hydropower,0.0,0.0,0.0,consistent
+BIH,Marine,0.0,0.0,0.0,consistent
+BIH,Solar PV,0.0,0.0,0.0,consistent
+BIH,Wind,0.0,0.0,0.0,consistent
+BLM,Bioenergy,0.0,0.0,0.0,consistent
+BLM,CSP,0.0,0.0,0.0,consistent
+BLM,Geothermal,0.0,0.0,0.0,consistent
+BLM,Hydropower,0.0,0.0,0.0,consistent
+BLM,Marine,0.0,0.0,0.0,consistent
+BLM,Solar PV,0.0,0.0,0.0,consistent
+BLM,Wind,0.0,0.0,0.0,consistent
+BLR,Bioenergy,0.0,0.0,0.0,consistent
+BLR,CSP,0.0,0.0,0.0,consistent
+BGR,Solar PV,0.0,0.0,0.0,consistent
+BGR,Wind,0.0,0.0,0.0,consistent
+BHR,Bioenergy,0.0,0.0,0.0,consistent
+BLR,Solar PV,0.0,0.0,0.0,consistent
+BLR,Wind,0.0,0.0,0.0,consistent
+BLZ,Bioenergy,0.0,0.0,0.0,consistent
+BLZ,CSP,0.0,0.0,0.0,consistent
+BLZ,Geothermal,0.0,0.0,0.0,consistent
+BLZ,Marine,0.0,0.0,0.0,consistent
+BLZ,Wind,0.02,0.02,0.0,consistent
+BOL,CSP,0.0,0.0,0.0,consistent
+BOL,Geothermal,0.0,0.0,0.0,consistent
+BIH,Bioenergy,0.0,0.0,0.0,consistent
+BIH,CSP,0.0,0.0,0.0,consistent
+BIH,Geothermal,0.0,0.0,0.0,consistent
+BOL,Wind,0.0,0.0,0.0,consistent
+BRA,Bioenergy,0.0,0.0,0.0,consistent
+BRA,CSP,0.0,0.0,0.0,consistent
+BRA,Geothermal,0.0,0.0,0.0,consistent
+BRA,Hydropower,0.02,0.02,0.0,consistent
+BRA,Marine,0.0,0.0,0.0,consistent
+BRA,Wind,0.0,0.0,0.0,consistent
+BRB,Bioenergy,0.0,0.0,0.0,consistent
+BRB,CSP,0.0,0.0,0.0,consistent
+BRB,Geothermal,0.0,0.0,0.0,consistent
+BRB,Hydropower,0.0,0.0,0.0,consistent
+BRB,Marine,0.0,0.0,0.0,consistent
+BRB,Solar PV,0.0,0.0005,-0.0,consistent
+BLR,Geothermal,0.0,0.0,0.0,consistent
+BLR,Hydropower,0.0,0.0,0.0,consistent
+BLR,Marine,0.0,0.0,0.0,consistent
+BRN,Bioenergy,0.0,0.0,0.0,consistent
+BRN,CSP,0.0,0.0,0.0,consistent
+BRN,Geothermal,0.0,0.0,0.0,consistent
+BRN,Hydropower,0.0,0.0,0.0,consistent
+BRN,Marine,0.0,0.0,0.0,consistent
+BRN,Wind,0.0,0.0,0.0,consistent
+BTN,Bioenergy,0.0,0.0,0.0,consistent
+BTN,CSP,0.0,0.0,0.0,consistent
+BTN,Geothermal,0.0,0.0,0.0,consistent
+BTN,Marine,0.0,0.0,0.0,consistent
+BTN,Wind,0.0,0.0,0.0,consistent
+BWA,Bioenergy,0.0,0.0,0.0,consistent
+BOL,Marine,0.0,0.0,0.0,consistent
+BOL,Solar PV,6.66,6.659995,0.0,consistent
+BWA,CSP,0.0,0.0,0.0,consistent
+BWA,Geothermal,0.0,0.0,0.0,consistent
+BWA,Hydropower,0.0,0.0,0.0,consistent
+BWA,Marine,0.0,0.0,0.0,consistent
+BWA,Wind,0.0,0.0,0.0,consistent
+CAF,Bioenergy,0.0,0.0,0.0,consistent
+CAF,CSP,0.0,0.0,0.0,consistent
+CAF,Geothermal,0.0,0.0,0.0,consistent
+CAF,Hydropower,0.2,0.2,0.0,consistent
+CAF,Marine,0.0,0.0,0.0,consistent
+CAF,Wind,0.0,0.0,0.0,consistent
+CAN,Bioenergy,0.0,0.0,0.0,consistent
+CAN,CSP,0.0,0.0,0.0,consistent
+CAN,Geothermal,0.0,0.0,0.0,consistent
+BRB,Wind,0.0,0.0,0.0,consistent
+CAN,Hydropower,0.0,0.0,0.0,consistent
+CAN,Marine,0.0,0.0,0.0,consistent
+CAN,Solar PV,0.0,0.0,0.0,consistent
+CAN,Wind,0.0,0.0,0.0,consistent
+CHE,Bioenergy,0.0,0.0,0.0,consistent
+CHE,CSP,0.0,0.0,0.0,consistent
+CHE,Geothermal,0.0,0.0,0.0,consistent
+CHE,Hydropower,0.0,0.0,0.0,consistent
+CHE,Marine,0.0,0.0,0.0,consistent
+CHE,Solar PV,0.0,0.0,0.0,consistent
+CHE,Wind,0.0,0.0,0.0,consistent
+CHL,Bioenergy,0.0,0.0,0.0,consistent
+CHL,CSP,0.0,0.0,0.0,consistent
+CHL,Geothermal,0.0,0.0,0.0,consistent
+CHL,Marine,0.0,0.0,0.0,consistent
+COG,CSP,0.0,0.0,0.0,consistent
+CHL,Wind,0.0,0.0,0.0,consistent
+CHN,Bioenergy,0.0,0.0,0.0,consistent
+CHN,CSP,0.0,0.0,0.0,consistent
+CHN,Geothermal,0.0,0.0,0.0,consistent
+CHN,Hydropower,0.0,0.0,0.0,consistent
+CHN,Marine,0.0,0.0,0.0,consistent
+CIV,Bioenergy,0.0,0.0,0.0,consistent
+CIV,CSP,0.0,0.0,0.0,consistent
+CIV,Geothermal,0.0,0.0,0.0,consistent
+CIV,Hydropower,0.0,0.0,0.0,consistent
+CIV,Marine,0.0,0.0,0.0,consistent
+CIV,Wind,0.0,0.0,0.0,consistent
+COL,Geothermal,0.0,0.0,0.0,consistent
+CMR,Bioenergy,0.0,0.0,0.0,consistent
+CMR,CSP,0.0,0.0,0.0,consistent
+CMR,Geothermal,0.0,0.0,0.0,consistent
+CMR,Marine,0.0,0.0,0.0,consistent
+CMR,Wind,0.0,0.0,0.0,consistent
+COD,Bioenergy,2.96,2.96,0.0,consistent
+COD,CSP,0.0,0.0,0.0,consistent
+COD,Geothermal,0.0,0.0,0.0,consistent
+COD,Hydropower,30.7,30.7,0.0,consistent
+COD,Marine,0.0,0.0,0.0,consistent
+COD,Wind,0.0,0.0,0.0,consistent
+COG,Bioenergy,0.0,0.0,0.0,consistent
+XKX,Bioenergy,0.0,0.0,0.0,consistent
+XKX,CSP,0.0,0.0,0.0,consistent
+XKX,Geothermal,0.0,0.0,0.0,consistent
+COG,Geothermal,0.0,0.0,0.0,consistent
+COG,Hydropower,0.0,0.0,0.0,consistent
+COG,Marine,0.0,0.0,0.0,consistent
+COG,Wind,0.0,0.0,0.0,consistent
+COK,Bioenergy,0.0,0.0,0.0,consistent
+COK,CSP,0.0,0.0,0.0,consistent
+COK,Geothermal,0.0,0.0,0.0,consistent
+COK,Hydropower,0.0,0.0,0.0,consistent
+COK,Marine,0.0,0.0,0.0,consistent
+COK,Wind,0.0,0.0,0.0,consistent
+COL,CSP,0.0,0.0,0.0,consistent
+CPV,CSP,0.0,0.0,0.0,consistent
+CPV,Geothermal,0.0,0.0,0.0,consistent
+CPV,Hydropower,0.0,0.0,0.0,consistent
+CPV,Marine,0.0,0.0,0.0,consistent
+VUT,CSP,0.0,0.0,0.0,consistent
+VUT,Geothermal,0.0,0.0,0.0,consistent
+VUT,Marine,0.0,0.0,0.0,consistent
+VUT,Wind,0.0,0.0,0.0,consistent
+WSM,Bioenergy,0.0,0.0,0.0,consistent
+WSM,CSP,0.0,0.0,0.0,consistent
+WSM,Geothermal,0.0,0.0,0.0,consistent
+WSM,Hydropower,0.0,0.0,0.0,consistent
+WSM,Marine,0.0,0.0,0.0,consistent
+WSM,Wind,0.0,0.0,0.0,consistent
+CUB,Bioenergy,0.0,0.0,0.0,consistent
+CUB,CSP,0.0,0.0,0.0,consistent
+CUB,Geothermal,0.0,0.0,0.0,consistent
+CUB,Marine,0.0,0.0,0.0,consistent
+CUW,Bioenergy,0.0,0.0,0.0,consistent
+COL,Marine,0.0,0.0,0.0,consistent
+COL,Wind,0.0,0.0,0.0,consistent
+COM,Bioenergy,0.0,0.0,0.0,consistent
+COM,CSP,0.0,0.0,0.0,consistent
+COM,Geothermal,0.0,0.0,0.0,consistent
+COM,Hydropower,0.0,0.0,0.0,consistent
+COM,Marine,0.0,0.0,0.0,consistent
+COM,Solar PV,0.07,0.06989000000000001,0.0,consistent
+COM,Wind,0.0,0.0,0.0,consistent
+CPV,Bioenergy,0.0,0.0,0.0,consistent
+CYM,Bioenergy,0.0,0.0,0.0,consistent
+CYM,CSP,0.0,0.0,0.0,consistent
+CYM,Geothermal,0.0,0.0,0.0,consistent
+CYM,Hydropower,0.0,0.0,0.0,consistent
+CYM,Marine,0.0,0.0,0.0,consistent
+CYM,Solar PV,0.0,0.00041999999999999996,-0.0,consistent
+CYM,Wind,0.0,0.0,0.0,consistent
+CYP,Bioenergy,0.0,0.0,0.0,consistent
+CYP,CSP,0.0,0.0,0.0,consistent
+CPV,Wind,0.0,0.0,0.0,consistent
+CRI,CSP,0.0,0.0,0.0,consistent
+CRI,Geothermal,0.0,0.0,0.0,consistent
+CRI,Hydropower,0.0,0.0,0.0,consistent
+CRI,Marine,0.0,0.0,0.0,consistent
+CRI,Solar PV,0.45,0.450182,-0.0,consistent
+CRI,Wind,0.0,0.0,0.0,consistent
+CZE,CSP,0.0,0.0,0.0,consistent
+CZE,Geothermal,0.0,0.0,0.0,consistent
+CZE,Hydropower,0.0,0.0,0.0,consistent
+CZE,Marine,0.0,0.0,0.0,consistent
+CZE,Solar PV,0.0,0.0,0.0,consistent
+CZE,Wind,0.0,0.0,0.0,consistent
+DEU,Bioenergy,0.0,0.0,0.0,consistent
+DEU,CSP,0.0,0.0,0.0,consistent
+DEU,Geothermal,0.0,0.0,0.0,consistent
+DEU,Hydropower,0.0,0.0,0.0,consistent
+CUW,CSP,0.0,0.0,0.0,consistent
+CUW,Geothermal,0.0,0.0,0.0,consistent
+CUW,Hydropower,0.0,0.0,0.0,consistent
+CUW,Marine,0.0,0.0,0.0,consistent
+CUW,Solar PV,0.0,0.0,0.0,consistent
+CUW,Wind,0.0,0.0,0.0,consistent
+DJI,Hydropower,0.0,0.0,0.0,consistent
+DJI,Marine,0.0,0.0,0.0,consistent
+DJI,Wind,20.0,20.0,0.0,consistent
+DMA,Bioenergy,0.0,0.0,0.0,consistent
+DMA,CSP,0.0,0.0,0.0,consistent
+DMA,Geothermal,0.0,0.0,0.0,consistent
+DMA,Hydropower,0.0,0.0,0.0,consistent
+DMA,Marine,0.0,0.0,0.0,consistent
+DMA,Solar PV,0.0,0.0,0.0,consistent
+CYP,Geothermal,0.0,0.0,0.0,consistent
+CYP,Hydropower,0.0,0.0,0.0,consistent
+CYP,Marine,0.0,0.0,0.0,consistent
+CYP,Solar PV,0.0,0.0,0.0,consistent
+CYP,Wind,0.0,0.0,0.0,consistent
+CZE,Bioenergy,0.0,0.0,0.0,consistent
+DNK,Solar PV,0.0,0.0,0.0,consistent
+DNK,Wind,0.0,0.0,0.0,consistent
+DOM,CSP,0.0,0.0,0.0,consistent
+DOM,Geothermal,0.0,0.0,0.0,consistent
+DOM,Marine,0.0,0.0,0.0,consistent
+DOM,Wind,0.0,0.0,0.0,consistent
+DZA,Bioenergy,0.0,0.0,0.0,consistent
+DEU,Marine,0.0,0.0,0.0,consistent
+DEU,Solar PV,0.0,0.0,0.0,consistent
+DEU,Wind,0.0,0.0,0.0,consistent
+DJI,Bioenergy,0.0,0.0,0.0,consistent
+DJI,CSP,0.0,0.0,0.0,consistent
+DJI,Geothermal,0.0,0.0,0.0,consistent
+DZA,Hydropower,0.0,0.0,0.0,consistent
+DZA,Marine,0.0,0.0,0.0,consistent
+ECU,CSP,0.0,0.0,0.0,consistent
+ECU,Geothermal,0.0,0.0,0.0,consistent
+ECU,Hydropower,6.06,6.06,0.0,consistent
+ECU,Marine,0.0,0.0,0.0,consistent
+ECU,Wind,4.65,4.65,0.0,consistent
+EGY,Bioenergy,0.0,0.0,0.0,consistent
+EGY,CSP,0.0,0.0,0.0,consistent
+EGY,Geothermal,0.0,0.0,0.0,consistent
+DNK,Bioenergy,0.0,0.0,0.0,consistent
+DNK,CSP,0.0,0.0,0.0,consistent
+DNK,Geothermal,0.0,0.0,0.0,consistent
+DNK,Hydropower,0.0,0.0,0.0,consistent
+DNK,Marine,0.0,0.0,0.0,consistent
+EGY,Marine,0.0,0.0,0.0,consistent
+EGY,Wind,5.0,5.0,0.0,consistent
+ERI,Bioenergy,0.0,0.0,0.0,consistent
+ERI,CSP,0.0,0.0,0.0,consistent
+ERI,Geothermal,0.0,0.0,0.0,consistent
+ERI,Hydropower,0.0,0.0,0.0,consistent
+ERI,Marine,0.0,0.0,0.0,consistent
+ESP,Bioenergy,0.0,0.0,0.0,consistent
+ESP,CSP,0.0,0.0,0.0,consistent
+ESP,Geothermal,0.0,0.0,0.0,consistent
+ESP,Hydropower,0.0,0.0,0.0,consistent
+ESP,Marine,0.0,0.0,0.0,consistent
+DZA,CSP,0.0,0.0,0.0,consistent
+DZA,Geothermal,0.0,0.0,0.0,consistent
+FLK,CSP,0.0,0.0,0.0,consistent
+ESP,Wind,0.0,0.0,0.0,consistent
+EST,Bioenergy,0.0,0.0,0.0,consistent
+EST,CSP,0.0,0.0,0.0,consistent
+EST,Geothermal,0.0,0.0,0.0,consistent
+EST,Hydropower,0.0,0.0,0.0,consistent
+EST,Marine,0.0,0.0,0.0,consistent
+EST,Solar PV,0.0,0.0,0.0,consistent
+EST,Wind,0.0,0.0,0.0,consistent
+ETH,Bioenergy,0.0,0.0,0.0,consistent
+ETH,CSP,0.0,0.0,0.0,consistent
+ETH,Geothermal,0.0,0.0,0.0,consistent
+ETH,Marine,0.0,0.0,0.0,consistent
+EGY,Hydropower,0.0,0.0,0.0,consistent
+FRO,Hydropower,0.0,0.0,0.0,consistent
+FIN,Bioenergy,0.0,0.0,0.0,consistent
+FIN,CSP,0.0,0.0,0.0,consistent
+FIN,Geothermal,0.0,0.0,0.0,consistent
+FIN,Hydropower,0.0,0.0,0.0,consistent
+FIN,Marine,0.0,0.0,0.0,consistent
+FIN,Solar PV,0.0,0.0,0.0,consistent
+FIN,Wind,0.0,0.0,0.0,consistent
+FJI,CSP,0.0,0.0,0.0,consistent
+FJI,Geothermal,0.0,0.0,0.0,consistent
+FJI,Hydropower,0.13,0.13,0.0,consistent
+FJI,Marine,0.0,0.0,0.0,consistent
+FJI,Wind,0.0,0.0,0.0,consistent
+FLK,Bioenergy,0.0,0.0,0.0,consistent
+GAB,Marine,0.0,0.0,0.0,consistent
+FLK,Geothermal,0.0,0.0,0.0,consistent
+FLK,Hydropower,0.0,0.0,0.0,consistent
+FLK,Marine,0.0,0.0,0.0,consistent
+FLK,Solar PV,0.07,0.07,0.0,consistent
+FLK,Wind,0.34,0.34,0.0,consistent
+FRA,Bioenergy,0.0,0.0,0.0,consistent
+FRA,CSP,0.0,0.0,0.0,consistent
+FRA,Geothermal,0.0,0.0,0.0,consistent
+FRA,Hydropower,0.0,0.0,0.0,consistent
+FRA,Marine,0.0,0.0,0.0,consistent
+FRA,Wind,0.0,0.0,0.0,consistent
+FRO,Bioenergy,0.0,0.0,0.0,consistent
+FRO,CSP,0.0,0.0,0.0,consistent
+FRO,Geothermal,0.0,0.0,0.0,consistent
+GEO,Wind,0.0,0.0,0.0,consistent
+FRO,Marine,0.0,0.0,0.0,consistent
+FRO,Solar PV,0.0,0.0,0.0,consistent
+FRO,Wind,0.0,0.0,0.0,consistent
+FSM,Bioenergy,0.0,0.0,0.0,consistent
+FSM,CSP,0.0,0.0,0.0,consistent
+FSM,Geothermal,0.0,0.0,0.0,consistent
+FSM,Hydropower,0.0,0.0,0.0,consistent
+FSM,Marine,0.0,0.0,0.0,consistent
+FSM,Wind,0.0,0.0,0.0,consistent
+GAB,Bioenergy,1.2,1.2,0.0,consistent
+GAB,CSP,0.0,0.0,0.0,consistent
+GAB,Geothermal,0.0,0.0,0.0,consistent
+GAB,Hydropower,0.58,0.58,0.0,consistent
+VNM,Wind,6.0,6.0,0.0,consistent
+VUT,Bioenergy,0.0,0.0,0.0,consistent
+GAB,Wind,0.0,0.0,0.0,consistent
+GBR,Bioenergy,0.0,0.0,0.0,consistent
+GBR,CSP,0.0,0.0,0.0,consistent
+GBR,Geothermal,0.0,0.0,0.0,consistent
+GBR,Hydropower,0.0,0.0,0.0,consistent
+GBR,Marine,0.0,0.0,0.0,consistent
+GBR,Solar PV,0.0,0.0,0.0,consistent
+GBR,Wind,0.0,0.0,0.0,consistent
+GEO,Bioenergy,0.0,0.0,0.0,consistent
+GEO,CSP,0.0,0.0,0.0,consistent
+GEO,Geothermal,0.0,0.0,0.0,consistent
+GEO,Hydropower,0.0,0.0,0.0,consistent
+GEO,Marine,0.0,0.0,0.0,consistent
+GIN,Wind,0.0,0.0,0.0,consistent
+GLP,Bioenergy,0.0,0.0,0.0,consistent
+GLP,CSP,0.0,0.0,0.0,consistent
+GLP,Geothermal,0.0,0.0,0.0,consistent
+VIR,Bioenergy,0.0,0.0,0.0,consistent
+VIR,CSP,0.0,0.0,0.0,consistent
+VIR,Geothermal,0.0,0.0,0.0,consistent
+VIR,Hydropower,0.0,0.0,0.0,consistent
+VIR,Marine,0.0,0.0,0.0,consistent
+VIR,Solar PV,0.0,0.00011999999999999999,-0.0,consistent
+VIR,Wind,0.1,0.1,0.0,consistent
+VNM,Bioenergy,13.0,13.0,0.0,consistent
+VNM,CSP,0.0,0.0,0.0,consistent
+VNM,Geothermal,0.0,0.0,0.0,consistent
+VNM,Hydropower,43.0,43.0,0.0,consistent
+VNM,Marine,0.0,0.0,0.0,consistent
+GMB,Marine,0.0,0.0,0.0,consistent
+GMB,Wind,0.0,0.0,0.0,consistent
+GNB,Bioenergy,0.0,0.0,0.0,consistent
+GNB,CSP,0.0,0.0,0.0,consistent
+GNB,Geothermal,0.0,0.0,0.0,consistent
+GNB,Hydropower,0.0,0.0,0.0,consistent
+GNB,Marine,0.0,0.0,0.0,consistent
+GHA,CSP,0.0,0.0,0.0,consistent
+GHA,Geothermal,0.0,0.0,0.0,consistent
+GHA,Marine,0.0,0.0,0.0,consistent
+GIN,Bioenergy,0.0,0.0,0.0,consistent
+GIN,CSP,0.0,0.0,0.0,consistent
+GIN,Geothermal,0.0,0.0,0.0,consistent
+GIN,Hydropower,2.22,2.22,0.0,consistent
+GIN,Marine,0.0,0.0,0.0,consistent
+GNQ,Wind,0.0,0.0,0.0,consistent
+GRC,Bioenergy,0.0,0.0,0.0,consistent
+GRC,CSP,0.0,0.0,0.0,consistent
+GRC,Geothermal,0.0,0.0,0.0,consistent
+GRC,Hydropower,0.0,0.0,0.0,consistent
+GRC,Marine,0.0,0.0,0.0,consistent
+GRC,Solar PV,0.0,0.0,0.0,consistent
+GRC,Wind,0.0,0.0,0.0,consistent
+GLP,Hydropower,0.0,0.0,0.0,consistent
+GLP,Solar PV,0.0,0.0,0.0,consistent
+GLP,Wind,0.0,0.0,0.0,consistent
+GMB,Bioenergy,0.0,0.0,0.0,consistent
+GMB,CSP,0.0,0.0,0.0,consistent
+GMB,Geothermal,0.0,0.0,0.0,consistent
+GMB,Hydropower,0.0,0.0,0.0,consistent
+GRL,CSP,0.0,0.0,0.0,consistent
+GRL,Geothermal,0.0,0.0,0.0,consistent
+GRL,Hydropower,0.0,0.0,0.0,consistent
+GRL,Marine,0.0,0.0,0.0,consistent
+GTM,Bioenergy,0.0,0.0,0.0,consistent
+GTM,CSP,0.0,0.0,0.0,consistent
+GNB,Wind,0.0,0.0,0.0,consistent
+GNQ,Bioenergy,0.0,0.0,0.0,consistent
+GNQ,CSP,0.0,0.0,0.0,consistent
+GNQ,Geothermal,0.0,0.0,0.0,consistent
+GNQ,Hydropower,0.0,0.0,0.0,consistent
+GNQ,Marine,0.0,0.0,0.0,consistent
+GUF,Geothermal,0.0,0.0,0.0,consistent
+GUF,Marine,0.0,0.0,0.0,consistent
+GUF,Wind,0.0,0.0,0.0,consistent
+GUM,Bioenergy,0.0,0.0,0.0,consistent
+GUM,CSP,0.0,0.0,0.0,consistent
+GUM,Geothermal,0.0,0.0,0.0,consistent
+GUM,Hydropower,0.0,0.0,0.0,consistent
+GRD,Bioenergy,0.0,0.0,0.0,consistent
+GRD,CSP,0.0,0.0,0.0,consistent
+GRD,Geothermal,0.0,0.0,0.0,consistent
+GRD,Hydropower,0.0,0.0,0.0,consistent
+GRD,Marine,0.0,0.0,0.0,consistent
+GRD,Solar PV,0.0,0.0,0.0,consistent
+GRD,Wind,0.0,0.0,0.0,consistent
+GRL,Bioenergy,0.0,0.0,0.0,consistent
+GUY,Geothermal,0.0,0.0,0.0,consistent
+GUY,Hydropower,2.35,2.3500000000000005,-0.0,consistent
+GUY,Marine,0.0,0.0,0.0,consistent
+HKG,Bioenergy,0.0,0.0,0.0,consistent
+HKG,CSP,0.0,0.0,0.0,consistent
+HKG,Geothermal,0.0,0.0,0.0,consistent
+HKG,Hydropower,0.0,0.0,0.0,consistent
+HKG,Marine,0.0,0.0,0.0,consistent
+HKG,Solar PV,0.0,0.0,0.0,consistent
+GTM,Geothermal,0.0,0.0,0.0,consistent
+GTM,Marine,0.0,0.0,0.0,consistent
+GTM,Wind,0.0,0.0,0.0,consistent
+GUF,CSP,0.0,0.0,0.0,consistent
+HND,Geothermal,0.0,0.0,0.0,consistent
+HND,Marine,0.0,0.0,0.0,consistent
+HND,Wind,3.9,3.9,0.0,consistent
+HRV,Bioenergy,0.0,0.0,0.0,consistent
+HRV,CSP,0.0,0.0,0.0,consistent
+HRV,Geothermal,0.0,0.0,0.0,consistent
+HRV,Hydropower,0.0,0.0,0.0,consistent
+HRV,Marine,0.0,0.0,0.0,consistent
+HRV,Solar PV,0.0,0.0,0.0,consistent
+HRV,Wind,0.0,0.0,0.0,consistent
+HTI,Bioenergy,0.0,0.0,0.0,consistent
+GUM,Marine,0.0,0.0,0.0,consistent
+GUM,Solar PV,0.0,0.0,0.0,consistent
+GUM,Wind,0.0,0.0,0.0,consistent
+GUY,CSP,0.0,0.0,0.0,consistent
+IRL,Marine,0.0,0.0,0.0,consistent
+HTI,CSP,0.0,0.0,0.0,consistent
+HTI,Geothermal,0.0,0.0,0.0,consistent
+HTI,Marine,0.0,0.0,0.0,consistent
+HUN,Bioenergy,0.0,0.0,0.0,consistent
+HUN,CSP,0.0,0.0,0.0,consistent
+HUN,Geothermal,0.0,0.0,0.0,consistent
+HUN,Hydropower,0.0,0.0,0.0,consistent
+HUN,Marine,0.0,0.0,0.0,consistent
+HUN,Solar PV,0.0,0.0,0.0,consistent
+HUN,Wind,0.0,0.0,0.0,consistent
+IDN,CSP,0.0,0.0,0.0,consistent
+IDN,Geothermal,0.0,0.0,0.0,consistent
+HKG,Wind,0.0,0.0,0.0,consistent
+HND,CSP,0.0,0.0,0.0,consistent
+VGB,Geothermal,0.0,0.0,0.0,consistent
+VGB,Hydropower,0.0,0.0,0.0,consistent
+VGB,Marine,0.0,0.0,0.0,consistent
+IDN,Hydropower,968.0,968.0004,-0.0,consistent
+IDN,Marine,0.0,0.0,0.0,consistent
+IND,CSP,0.0,0.0,0.0,consistent
+IND,Geothermal,0.0,0.0,0.0,consistent
+IND,Marine,0.0,0.0,0.0,consistent
+IND,Wind,0.0,0.0,0.0,consistent
+IRL,Bioenergy,0.0,0.0,0.0,consistent
+IRL,CSP,0.0,0.0,0.0,consistent
+IRL,Geothermal,0.0,0.0,0.0,consistent
+IRL,Hydropower,0.0,0.0,0.0,consistent
+IRN,Wind,0.0,0.0,0.0,consistent
+IRQ,Bioenergy,0.0,0.0,0.0,consistent
+IRQ,CSP,0.0,0.0,0.0,consistent
+IRQ,Geothermal,0.0,0.0,0.0,consistent
+IRQ,Marine,0.0,0.0,0.0,consistent
+IRQ,Wind,0.0,0.0,0.0,consistent
+VCT,Marine,0.0,0.0,0.0,consistent
+VCT,Solar PV,0.0,0.0,0.0,consistent
+VCT,Wind,0.0,0.0,0.0,consistent
+VEN,CSP,0.0,0.0,0.0,consistent
+VEN,Geothermal,0.0,0.0,0.0,consistent
+VEN,Marine,0.0,0.0,0.0,consistent
+VGB,Bioenergy,0.0,0.0,0.0,consistent
+VGB,CSP,0.0,0.0,0.0,consistent
+ISL,Wind,0.0,0.0,0.0,consistent
+ISR,Bioenergy,0.0,0.0,0.0,consistent
+ISR,CSP,0.0,0.0,0.0,consistent
+ISR,Geothermal,0.0,0.0,0.0,consistent
+ISR,Hydropower,0.0,0.0,0.0,consistent
+ISR,Marine,0.0,0.0,0.0,consistent
+ISR,Wind,0.0,0.0,0.0,consistent
+ITA,Bioenergy,0.0,0.0,0.0,consistent
+ITA,CSP,0.0,0.0,0.0,consistent
+IRL,Wind,0.0,0.0,0.0,consistent
+IRN,Bioenergy,0.0,0.0,0.0,consistent
+IRN,CSP,0.0,0.0,0.0,consistent
+IRN,Geothermal,0.0,0.0,0.0,consistent
+IRN,Hydropower,0.0,0.0,0.0,consistent
+IRN,Marine,0.0,0.0,0.0,consistent
+JAM,Bioenergy,0.0,0.0,0.0,consistent
+JAM,CSP,0.0,0.0,0.0,consistent
+JAM,Geothermal,0.0,0.0,0.0,consistent
+JAM,Hydropower,0.0,0.0,0.0,consistent
+JAM,Marine,0.0,0.0,0.0,consistent
+JAM,Wind,0.0,0.0,0.0,consistent
+JOR,Bioenergy,0.0,0.0,0.0,consistent
+JOR,CSP,0.0,0.0,0.0,consistent
+JOR,Geothermal,0.0,0.0,0.0,consistent
+JOR,Hydropower,0.0,0.0,0.0,consistent
+ISL,Bioenergy,0.0,0.0,0.0,consistent
+ISL,CSP,0.0,0.0,0.0,consistent
+ISL,Geothermal,0.0,0.0,0.0,consistent
+ISL,Hydropower,0.0,0.0,0.0,consistent
+ISL,Marine,0.0,0.0,0.0,consistent
+JPN,Geothermal,0.0,0.0,0.0,consistent
+JPN,Hydropower,0.0,0.0,0.0,consistent
+JPN,Marine,0.0,0.0,0.0,consistent
+JPN,Solar PV,0.0,0.0,0.0,consistent
+JPN,Wind,0.0,0.0,0.0,consistent
+KAZ,Bioenergy,0.0,0.0,0.0,consistent
+KAZ,CSP,0.0,0.0,0.0,consistent
+KAZ,Geothermal,0.0,0.0,0.0,consistent
+KAZ,Hydropower,0.0,0.0,0.0,consistent
+KAZ,Marine,0.0,0.0,0.0,consistent
+KAZ,Solar PV,0.0,0.0,0.0,consistent
+ITA,Geothermal,0.0,0.0,0.0,consistent
+ITA,Hydropower,0.0,0.0,0.0,consistent
+ITA,Marine,0.0,0.0,0.0,consistent
+ITA,Solar PV,0.0,0.0,0.0,consistent
+ITA,Wind,0.0,0.0,0.0,consistent
+KEN,CSP,0.0,0.0,0.0,consistent
+KEN,Geothermal,0.0,0.0,0.0,consistent
+KEN,Marine,0.0,0.0,0.0,consistent
+KGZ,Bioenergy,0.0,0.0,0.0,consistent
+KGZ,CSP,0.0,0.0,0.0,consistent
+KGZ,Geothermal,0.0,0.0,0.0,consistent
+KGZ,Hydropower,0.0,0.0,0.0,consistent
+KGZ,Marine,0.0,0.0,0.0,consistent
+KGZ,Solar PV,0.0,0.0,0.0,consistent
+KGZ,Wind,0.0,0.0,0.0,consistent
+JOR,Marine,0.0,0.0,0.0,consistent
+GLP,Marine,0.0,0.0,0.0,consistent
+JPN,Bioenergy,0.0,0.0,0.0,consistent
+JPN,CSP,0.0,0.0,0.0,consistent
+KHM,CSP,0.0,0.0,0.0,consistent
+KHM,Geothermal,0.0,0.0,0.0,consistent
+KHM,Marine,0.0,0.0,0.0,consistent
+ZAF,Marine,0.0,0.0,0.0,consistent
+KHM,Wind,0.25,0.25,0.0,consistent
+KIR,Bioenergy,0.0,0.0,0.0,consistent
+KIR,CSP,0.0,0.0,0.0,consistent
+KIR,Geothermal,0.0,0.0,0.0,consistent
+KIR,Hydropower,0.0,0.0,0.0,consistent
+KIR,Marine,0.0,0.0,0.0,consistent
+ZAF,Geothermal,0.0,0.0,0.0,consistent
+KIR,Wind,0.0,0.0,0.0,consistent
+KNA,Bioenergy,0.0,0.0,0.0,consistent
+KNA,CSP,0.0,0.0,0.0,consistent
+KNA,Geothermal,0.0,0.0,0.0,consistent
+KAZ,Wind,0.0,0.0,0.0,consistent
+LBN,Wind,3.0,3.0,0.0,consistent
+KNA,Hydropower,0.0,0.0,0.0,consistent
+KNA,Marine,0.0,0.0,0.0,consistent
+KNA,Solar PV,0.0,0.0005,-0.0,consistent
+KNA,Wind,0.0,0.0,0.0,consistent
+KOR,Bioenergy,0.0,0.0,0.0,consistent
+KOR,CSP,0.0,0.0,0.0,consistent
+KOR,Geothermal,0.0,0.0,0.0,consistent
+KOR,Hydropower,0.0,0.0,0.0,consistent
+KOR,Marine,0.0,0.0,0.0,consistent
+KOR,Wind,0.0,0.0,0.0,consistent
+KWT,Bioenergy,0.0,0.0,0.0,consistent
+KWT,CSP,0.0,0.0,0.0,consistent
+KWT,Geothermal,0.0,0.0,0.0,consistent
+KWT,Hydropower,0.0,0.0,0.0,consistent
+KWT,Marine,0.0,0.0,0.0,consistent
+UZB,Wind,0.0,0.0,0.0,consistent
+VCT,Bioenergy,0.0,0.0,0.0,consistent
+VCT,CSP,0.0,0.0,0.0,consistent
+VCT,Geothermal,0.0,0.0,0.0,consistent
+VCT,Hydropower,0.0,0.0,0.0,consistent
+KWT,Wind,2.4,2.4,0.0,consistent
+ZAF,CSP,0.0,0.0,0.0,consistent
+LAO,CSP,0.0,0.0,0.0,consistent
+LAO,Geothermal,0.0,0.0,0.0,consistent
+LAO,Marine,0.0,0.0,0.0,consistent
+LAO,Wind,0.0,0.0,0.0,consistent
+LBN,Bioenergy,0.0,0.0,0.0,consistent
+LBN,CSP,0.0,0.0,0.0,consistent
+LBN,Geothermal,0.0,0.0,0.0,consistent
+LBN,Hydropower,0.0,0.0,0.0,consistent
+LBN,Marine,0.0,0.0,0.0,consistent
+LBY,Marine,0.0,0.0,0.0,consistent
+TTO,Wind,0.0,0.0,0.0,consistent
+LBY,Wind,0.0,0.0,0.0,consistent
+ABW,CSP,0.0,0.0,0.0,consistent
+LCA,CSP,0.0,0.0,0.0,consistent
+USA,Geothermal,0.0,0.0,0.0,consistent
+USA,Hydropower,0.0,0.0,0.0,consistent
+USA,Marine,0.0,0.0,0.0,consistent
+USA,Solar PV,0.0,0.0,0.0,consistent
+USA,Wind,0.0,0.0,0.0,consistent
+UZB,Bioenergy,0.0,0.0,0.0,consistent
+UZB,CSP,0.0,0.0,0.0,consistent
+UZB,Geothermal,0.0,0.0,0.0,consistent
+UZB,Hydropower,0.0,0.0,0.0,consistent
+UZB,Marine,0.0,0.0,0.0,consistent
+ZMB,Bioenergy,0.0,0.0,0.0,consistent
+ZMB,CSP,0.0,0.0,0.0,consistent
+LKA,Wind,0.0,0.0,0.0,consistent
+LSO,Bioenergy,0.0,0.0,0.0,consistent
+LSO,CSP,0.0,0.0,0.0,consistent
+LSO,Geothermal,0.0,0.0,0.0,consistent
+LSO,Hydropower,0.18,0.18,0.0,consistent
+ZMB,Geothermal,0.0,0.0,0.0,consistent
+LBR,CSP,0.0,0.0,0.0,consistent
+LBR,Geothermal,0.0,0.0,0.0,consistent
+LBR,Hydropower,4.86,4.86,0.0,consistent
+LBR,Marine,0.0,0.0,0.0,consistent
+LBR,Wind,0.0,0.0,0.0,consistent
+LBY,Bioenergy,0.0,0.0,0.0,consistent
+LBY,CSP,0.0,0.0,0.0,consistent
+LBY,Geothermal,0.0,0.0,0.0,consistent
+LBY,Hydropower,0.0,0.0,0.0,consistent
+LUX,Bioenergy,0.0,0.0,0.0,consistent
+LUX,CSP,0.0,0.0,0.0,consistent
+LUX,Geothermal,0.0,0.0,0.0,consistent
+LUX,Hydropower,0.0,0.0,0.0,consistent
+LUX,Marine,0.0,0.0,0.0,consistent
+LUX,Solar PV,0.0,0.0,0.0,consistent
+LCA,Geothermal,0.0,0.0,0.0,consistent
+LCA,Hydropower,0.0,0.0,0.0,consistent
+LCA,Marine,0.0,0.0,0.0,consistent
+LCA,Solar PV,0.0,0.0,0.0,consistent
+LCA,Wind,0.0,0.0,0.0,consistent
+LKA,Bioenergy,0.0,0.0,0.0,consistent
+LKA,CSP,0.0,0.0,0.0,consistent
+LKA,Geothermal,0.0,0.0,0.0,consistent
+ZMB,Marine,0.0,0.0,0.0,consistent
+LKA,Marine,0.0,0.0,0.0,consistent
+MAF,CSP,0.0,0.0,0.0,consistent
+MAF,Geothermal,0.0,0.0,0.0,consistent
+MAF,Hydropower,0.0,0.0,0.0,consistent
+MAF,Marine,0.0,0.0,0.0,consistent
+MAF,Solar PV,0.0,0.0,0.0,consistent
+MAF,Wind,0.0,0.0,0.0,consistent
+MAR,Bioenergy,0.0,0.0,0.0,consistent
+LSO,Marine,0.0,0.0,0.0,consistent
+LSO,Wind,0.0,0.0,0.0,consistent
+LTU,Bioenergy,0.0,0.0,0.0,consistent
+LTU,CSP,0.0,0.0,0.0,consistent
+LTU,Geothermal,0.0,0.0,0.0,consistent
+LTU,Hydropower,0.0,0.0,0.0,consistent
+LTU,Marine,0.0,0.0,0.0,consistent
+ZMB,Wind,0.0,0.0,0.0,consistent
+LTU,Wind,0.0,0.0,0.0,consistent
+MDA,Geothermal,0.0,0.0,0.0,consistent
+MDA,Hydropower,0.0,0.0,0.0,consistent
+MDA,Marine,0.0,0.0,0.0,consistent
+MDA,Solar PV,0.0,0.0,0.0,consistent
+MDA,Wind,0.0,0.0,0.0,consistent
+MDG,CSP,0.0,0.0,0.0,consistent
+MDG,Geothermal,0.0,0.0,0.0,consistent
+LUX,Wind,0.0,0.0,0.0,consistent
+LVA,Bioenergy,0.0,0.0,0.0,consistent
+LVA,CSP,0.0,0.0,0.0,consistent
+LVA,Geothermal,0.0,0.0,0.0,consistent
+LVA,Hydropower,0.0,0.0,0.0,consistent
+LVA,Marine,0.0,0.0,0.0,consistent
+LVA,Solar PV,0.0,0.0,0.0,consistent
+LVA,Wind,0.0,0.0,0.0,consistent
+MAF,Bioenergy,0.0,0.0,0.0,consistent
+MDV,Marine,0.0,0.0,0.0,consistent
+ZWE,Bioenergy,0.0,0.0,0.0,consistent
+ZWE,CSP,0.0,0.0,0.0,consistent
+MEX,Bioenergy,0.0,0.0,0.0,consistent
+MEX,CSP,0.0,0.0,0.0,consistent
+MEX,Geothermal,0.0,0.0,0.0,consistent
+MEX,Hydropower,0.0,0.0,0.0,consistent
+MEX,Marine,0.0,0.0,0.0,consistent
+MAR,CSP,0.0,0.0,0.0,consistent
+MAR,Geothermal,0.0,0.0,0.0,consistent
+MAR,Hydropower,0.0,0.0,0.0,consistent
+MAR,Marine,0.0,0.0,0.0,consistent
+MAR,Solar PV,23.0,23.0,0.0,consistent
+MAR,Wind,5.0,5.0,0.0,consistent
+MDA,Bioenergy,0.0,0.0,0.0,consistent
+MDA,CSP,0.0,0.0,0.0,consistent
+MHL,Marine,0.0,0.0,0.0,consistent
+ZWE,Geothermal,0.0,0.0,0.0,consistent
+MKD,Bioenergy,0.0,0.0,0.0,consistent
+MKD,CSP,0.0,0.0,0.0,consistent
+MKD,Geothermal,0.0,0.0,0.0,consistent
+MKD,Hydropower,0.0,0.0,0.0,consistent
+MKD,Marine,0.0,0.0,0.0,consistent
+MKD,Solar PV,0.0,0.0,0.0,consistent
+MKD,Wind,0.0,0.0,0.0,consistent
+ZWE,Marine,0.0,0.0,0.0,consistent
+MDG,Marine,0.0,0.0,0.0,consistent
+ABW,Bioenergy,0.0,0.0,0.0,consistent
+MDV,Bioenergy,0.0,0.0,0.0,consistent
+MDV,CSP,0.0,0.0,0.0,consistent
+MDV,Geothermal,0.0,0.0,0.0,consistent
+MDV,Hydropower,0.0,0.0,0.0,consistent
+MLI,Marine,0.0,0.0,0.0,consistent
+MLI,Wind,0.0,0.0,0.0,consistent
+MLT,Bioenergy,0.0,0.0,0.0,consistent
+MLT,CSP,0.0,0.0,0.0,consistent
+MLT,Geothermal,0.0,0.0,0.0,consistent
+MLT,Hydropower,0.0,0.0,0.0,consistent
+MLT,Marine,0.0,0.0,0.0,consistent
+MLT,Solar PV,0.0,0.0,0.0,consistent
+MLT,Wind,0.0,0.0,0.0,consistent
+MMR,CSP,0.0,0.0,0.0,consistent
+TTO,CSP,0.0,0.0,0.0,consistent
+MEX,Wind,0.0,0.0,0.0,consistent
+MHL,Bioenergy,0.0,0.0,0.0,consistent
+MHL,CSP,0.0,0.0,0.0,consistent
+MHL,Geothermal,0.0,0.0,0.0,consistent
+MHL,Hydropower,0.0,0.0,0.0,consistent
+MMR,Marine,0.0,0.0,0.0,consistent
+JOR,Wind,0.01,0.01,0.0,consistent
+TTO,Geothermal,0.0,0.0,0.0,consistent
+MNE,Bioenergy,0.0,0.0,0.0,consistent
+MNE,CSP,0.0,0.0,0.0,consistent
+MNE,Geothermal,0.0,0.0,0.0,consistent
+MNE,Hydropower,0.0,0.0,0.0,consistent
+MNE,Marine,0.0,0.0,0.0,consistent
+MNE,Solar PV,0.0,0.0,0.0,consistent
+MNE,Wind,0.0,0.0,0.0,consistent
+MNG,Bioenergy,0.0,0.0,0.0,consistent
+MNG,CSP,0.0,0.0,0.0,consistent
+MNG,Geothermal,0.0,0.0,0.0,consistent
+TTO,Hydropower,0.0,0.0,0.0,consistent
+MLI,CSP,0.0,0.0,0.0,consistent
+MLI,Geothermal,0.0,0.0,0.0,consistent
+TTO,Marine,0.0,0.0,0.0,consistent
+ARE,Geothermal,0.0,0.0,0.0,consistent
+MOZ,CSP,0.0,0.0,0.0,consistent
+MOZ,Geothermal,0.0,0.0,0.0,consistent
+ARE,Hydropower,0.0,0.0,0.0,consistent
+MOZ,Marine,0.0,0.0,0.0,consistent
+ARE,Marine,0.0,0.0,0.0,consistent
+MOZ,Wind,0.0,0.0,0.0,consistent
+MRT,Bioenergy,0.0,0.0,0.0,consistent
+MRT,CSP,0.0,0.0,0.0,consistent
+MRT,Geothermal,0.0,0.0,0.0,consistent
+MRT,Hydropower,0.0,0.0,0.0,consistent
+MRT,Marine,0.0,0.0,0.0,consistent
+ARE,Wind,0.0,0.0,0.0,consistent
+MMR,Geothermal,0.0,0.0,0.0,consistent
+MMR,Hydropower,7.42,7.42,0.0,consistent
+MRT,Wind,4.4,4.4,0.0,consistent
+MSR,Bioenergy,0.0,0.0,0.0,consistent
+MSR,CSP,0.0,0.0,0.0,consistent
+MSR,Geothermal,0.0,0.0,0.0,consistent
+MSR,Hydropower,0.0,0.0,0.0,consistent
+MSR,Marine,0.0,0.0,0.0,consistent
+MSR,Solar PV,0.0,0.0,0.0,consistent
+MSR,Wind,0.0,0.0,0.0,consistent
+MTQ,Bioenergy,0.0,0.0,0.0,consistent
+MTQ,CSP,0.0,0.0,0.0,consistent
+MTQ,Geothermal,0.0,0.0,0.0,consistent
+MTQ,Hydropower,0.0,0.0,0.0,consistent
+MTQ,Marine,0.0,0.0,0.0,consistent
+MTQ,Wind,0.0,0.0,0.0,consistent
+MUS,Bioenergy,0.0,0.0,0.0,consistent
+MNG,Marine,0.0,0.0,0.0,consistent
+NAM,Hydropower,0.0,0.0,0.0,consistent
+NAM,Marine,0.0,0.0,0.0,consistent
+MUS,CSP,0.0,0.0,0.0,consistent
+MUS,Geothermal,0.0,0.0,0.0,consistent
+MUS,Hydropower,0.7,0.7,0.0,consistent
+MUS,Marine,0.0,0.0,0.0,consistent
+MUS,Wind,0.0,0.0,0.0,consistent
+MWI,Bioenergy,0.0,0.0,0.0,consistent
+MWI,CSP,0.0,0.0,0.0,consistent
+MWI,Geothermal,0.0,0.0,0.0,consistent
+AGO,Marine,0.0,0.0,0.0,consistent
+MWI,Marine,0.0,0.0,0.0,consistent
+MWI,Wind,0.0,0.0,0.0,consistent
+MYS,Bioenergy,531.64,531.64,0.0,consistent
+MYS,CSP,0.0,0.0,0.0,consistent
+MYS,Geothermal,0.0,0.0,0.0,consistent
+URY,Wind,7.3,7.3,0.0,consistent
+USA,Bioenergy,0.0,0.0,0.0,consistent
+USA,CSP,0.0,0.0,0.0,consistent
+AGO,Wind,0.0,0.0,0.0,consistent
+MYS,Marine,0.0,0.0,0.0,consistent
+MYS,Wind,0.0,0.0,0.0,consistent
+MYT,Bioenergy,0.0,0.0,0.0,consistent
+MYT,CSP,0.0,0.0,0.0,consistent
+MYT,Geothermal,0.0,0.0,0.0,consistent
+MYT,Hydropower,0.0,0.0,0.0,consistent
+MYT,Marine,0.0,0.0,0.0,consistent
+MYT,Solar PV,0.0,0.0,0.0,consistent
+MYT,Wind,0.0,0.0,0.0,consistent
+NAM,Bioenergy,0.0,0.0,0.0,consistent
+NAM,CSP,0.0,0.0,0.0,consistent
+NAM,Geothermal,0.0,0.0,0.0,consistent
+NER,Hydropower,0.0,0.0,0.0,consistent
+NER,Marine,0.0,0.0,0.0,consistent
+NER,Wind,0.0,0.0,0.0,consistent
+UKR,Bioenergy,0.0,0.0,0.0,consistent
+UKR,CSP,0.0,0.0,0.0,consistent
+UKR,Geothermal,0.0,0.0,0.0,consistent
+UKR,Hydropower,0.0,0.0,0.0,consistent
+UKR,Marine,0.0,0.0,0.0,consistent
+UKR,Solar PV,0.0,0.0,0.0,consistent
+UKR,Wind,0.0,0.0,0.0,consistent
+AIA,Bioenergy,0.0,0.0,0.0,consistent
+URY,CSP,0.0,0.0,0.0,consistent
+URY,Geothermal,0.0,0.0,0.0,consistent
+URY,Hydropower,0.0,0.0,0.0,consistent
+URY,Marine,0.0,0.0,0.0,consistent
+AIA,CSP,0.0,0.0,0.0,consistent
+NIC,Geothermal,0.0,0.0,0.0,consistent
+NIC,Marine,0.0,0.0,0.0,consistent
+NIC,Wind,0.0,0.0,0.0,consistent
+NIU,Bioenergy,0.0,0.0,0.0,consistent
+NIU,CSP,0.0,0.0,0.0,consistent
+AIA,Geothermal,0.0,0.0,0.0,consistent
+NAM,Wind,0.0,0.0,0.0,consistent
+NCL,Bioenergy,0.0,0.0,0.0,consistent
+NCL,CSP,0.0,0.0,0.0,consistent
+NCL,Geothermal,0.0,0.0,0.0,consistent
+NCL,Hydropower,0.0,0.0,0.0,consistent
+NCL,Marine,0.0,0.0,0.0,consistent
+NCL,Wind,0.0,0.0,0.0,consistent
+NER,Bioenergy,0.0,0.0,0.0,consistent
+NER,CSP,0.0,0.0,0.0,consistent
+NER,Geothermal,0.0,0.0,0.0,consistent
+NLD,Geothermal,0.0,0.0,0.0,consistent
+NLD,Hydropower,0.0,0.0,0.0,consistent
+NLD,Marine,0.0,0.0,0.0,consistent
+NLD,Solar PV,0.0,0.0,0.0,consistent
+NLD,Wind,0.0,0.0,0.0,consistent
+NOR,Bioenergy,0.0,0.0,0.0,consistent
+NOR,CSP,0.0,0.0,0.0,consistent
+NOR,Geothermal,0.0,0.0,0.0,consistent
+NOR,Hydropower,0.0,0.0,0.0,consistent
+NGA,CSP,0.0,0.0,0.0,consistent
+NGA,Geothermal,0.0,0.0,0.0,consistent
+NGA,Hydropower,0.4,0.4,0.0,consistent
+NGA,Marine,0.0,0.0,0.0,consistent
+NGA,Wind,0.0,0.0,0.0,consistent
+NIC,Bioenergy,0.01,0.01,0.0,consistent
+NIC,CSP,0.0,0.0,0.0,consistent
+NPL,Geothermal,0.0,0.0,0.0,consistent
+NPL,Marine,0.0,0.0,0.0,consistent
+AIA,Hydropower,0.0,0.0,0.0,consistent
+NRU,Bioenergy,0.0,0.0,0.0,consistent
+NRU,CSP,0.0,0.0,0.0,consistent
+NRU,Geothermal,0.0,0.0,0.0,consistent
+NRU,Hydropower,0.0,0.0,0.0,consistent
+NRU,Marine,0.0,0.0,0.0,consistent
+AIA,Marine,0.0,0.0,0.0,consistent
+NIU,Geothermal,0.0,0.0,0.0,consistent
+NIU,Hydropower,0.0,0.0,0.0,consistent
+NIU,Marine,0.0,0.0,0.0,consistent
+NIU,Solar PV,0.0,0.0,0.0,consistent
+NIU,Wind,0.0,0.0,0.0,consistent
+NLD,Bioenergy,0.0,0.0,0.0,consistent
+NLD,CSP,0.0,0.0,0.0,consistent
+NZL,Geothermal,0.0,0.0,0.0,consistent
+NZL,Hydropower,0.0,0.0,0.0,consistent
+NZL,Marine,0.0,0.0,0.0,consistent
+NZL,Solar PV,0.0,0.0,0.0,consistent
+NZL,Wind,0.0,0.0,0.0,consistent
+OMN,Bioenergy,0.0,0.0,0.0,consistent
+OMN,CSP,0.0,0.0,0.0,consistent
+OMN,Geothermal,0.0,0.0,0.0,consistent
+OMN,Hydropower,0.0,0.0,0.0,consistent
+OMN,Marine,0.0,0.0,0.0,consistent
+OMN,Wind,0.0,0.0,0.0,consistent
+NOR,Marine,0.0,0.0,0.0,consistent
+AIA,Solar PV,0.0,0.0,0.0,consistent
+NOR,Wind,0.0,0.0,0.0,consistent
+AIA,Wind,0.0,0.0,0.0,consistent
+NPL,CSP,0.0,0.0,0.0,consistent
+PAK,CSP,0.0,0.0,0.0,consistent
+PAK,Geothermal,0.0,0.0,0.0,consistent
+ARM,Marine,0.0,0.0,0.0,consistent
+PAK,Marine,0.0,0.0,0.0,consistent
+ARM,Solar PV,0.0,0.0,0.0,consistent
+PAN,Bioenergy,60.0,60.0,0.0,consistent
+PAN,CSP,0.0,0.0,0.0,consistent
+PAN,Geothermal,0.0,0.0,0.0,consistent
+PAN,Hydropower,0.0,0.0,0.0,consistent
+PAN,Marine,0.0,0.0,0.0,consistent
+PAN,Wind,0.0,0.0,0.0,consistent
+PER,CSP,0.0,0.0,0.0,consistent
+PER,Geothermal,0.0,0.0,0.0,consistent
+NRU,Wind,0.0,0.0,0.0,consistent
+NZL,Bioenergy,0.0,0.0,0.0,consistent
+NZL,CSP,0.0,0.0,0.0,consistent
+POL,Solar PV,0.0,0.0,0.0,consistent
+POL,Wind,0.0,0.0,0.0,consistent
+ARM,Wind,0.0,0.0,0.0,consistent
+PER,Marine,0.0,0.0,0.0,consistent
+ASM,Bioenergy,0.0,0.0,0.0,consistent
+PER,Wind,0.7,0.7,0.0,consistent
+ASM,CSP,0.0,0.0,0.0,consistent
+PHL,CSP,0.0,0.0,0.0,consistent
+PHL,Geothermal,0.0,0.0,0.0,consistent
+PHL,Marine,0.0,0.0,0.0,consistent
+ALB,Solar PV,0.0,0.0,0.0,consistent
+PLW,Bioenergy,0.0,0.0,0.0,consistent
+PLW,CSP,0.0,0.0,0.0,consistent
+PLW,Geothermal,0.0,0.0,0.0,consistent
+PLW,Hydropower,0.0,0.0,0.0,consistent
+PLW,Marine,0.0,0.0,0.0,consistent
+UGA,CSP,0.0,0.0,0.0,consistent
+UGA,Geothermal,0.0,0.0,0.0,consistent
+UGA,Marine,0.0,0.0,0.0,consistent
+UGA,Wind,0.0,0.0,0.0,consistent
+ALB,Wind,0.0,0.0,0.0,consistent
+PLW,Wind,0.0,0.0,0.0,consistent
+AND,Bioenergy,0.0,0.0,0.0,consistent
+PNG,CSP,0.0,0.0,0.0,consistent
+AND,CSP,0.0,0.0,0.0,consistent
+PNG,Marine,0.0,0.0,0.0,consistent
+PNG,Wind,0.0,0.0,0.0,consistent
+POL,Bioenergy,0.0,0.0,0.0,consistent
+POL,CSP,0.0,0.0,0.0,consistent
+POL,Geothermal,0.0,0.0,0.0,consistent
+POL,Hydropower,0.0,0.0,0.0,consistent
+POL,Marine,0.0,0.0,0.0,consistent
+PRI,Wind,0.0,0.0,0.0,consistent
+PRK,Bioenergy,0.0,0.0,0.0,consistent
+PRK,CSP,0.0,0.0,0.0,consistent
+PRK,Geothermal,0.0,0.0,0.0,consistent
+PRK,Hydropower,0.0,0.0,0.0,consistent
+PRK,Marine,0.0,0.0,0.0,consistent
+PRT,Bioenergy,0.0,0.0,0.0,consistent
+PRT,CSP,0.0,0.0,0.0,consistent
+TWN,Solar PV,0.0,0.0,0.0,consistent
+TWN,Wind,0.0,0.0,0.0,consistent
+AND,Geothermal,0.0,0.0,0.0,consistent
+TZA,CSP,0.0,0.0,0.0,consistent
+TZA,Geothermal,0.0,0.0,0.0,consistent
+AND,Hydropower,0.0,0.0,0.0,consistent
+TZA,Marine,0.0,0.0,0.0,consistent
+TZA,Wind,0.0,0.0,0.0,consistent
+PRY,CSP,0.0,0.0,0.0,consistent
+PRY,Geothermal,0.0,0.0,0.0,consistent
+PRY,Hydropower,0.0,0.0,0.0,consistent
+PRY,Marine,0.0,0.0,0.0,consistent
+AND,Marine,0.0,0.0,0.0,consistent
+PRY,Wind,0.02,0.02,0.0,consistent
+PSE,Bioenergy,0.0,0.0,0.0,consistent
+PSE,CSP,0.0,0.0,0.0,consistent
+PSE,Geothermal,0.0,0.0,0.0,consistent
+PSE,Hydropower,0.0,0.0,0.0,consistent
+PRI,Bioenergy,0.0,0.0,0.0,consistent
+PRI,CSP,0.0,0.0,0.0,consistent
+PRI,Geothermal,0.0,0.0,0.0,consistent
+PRI,Hydropower,0.0,0.0,0.0,consistent
+PRI,Marine,0.0,0.0,0.0,consistent
+AND,Solar PV,0.0,0.0,0.0,consistent
+PYF,Hydropower,0.0,0.0,0.0,consistent
+PYF,Marine,0.0,0.0,0.0,consistent
+AND,Wind,0.0,0.0,0.0,consistent
+ARE,Bioenergy,0.0,0.0,0.0,consistent
+QAT,Bioenergy,0.0,0.0,0.0,consistent
+QAT,CSP,0.0,0.0,0.0,consistent
+QAT,Geothermal,0.0,0.0,0.0,consistent
+QAT,Hydropower,0.0,0.0,0.0,consistent
+QAT,Marine,0.0,0.0,0.0,consistent
+QAT,Solar PV,0.0,0.0,0.0,consistent
+PRT,Geothermal,0.0,0.0,0.0,consistent
+PRT,Hydropower,0.0,0.0,0.0,consistent
+PRT,Marine,0.0,0.0,0.0,consistent
+ARE,CSP,0.0,0.0,0.0,consistent
+PRT,Wind,0.0,0.0,0.0,consistent
+PRY,Bioenergy,0.0,0.0,0.0,consistent
+REU,Marine,0.0,0.0,0.0,consistent
+REU,Wind,0.0,0.0,0.0,consistent
+ROU,Bioenergy,0.0,0.0,0.0,consistent
+ROU,CSP,0.0,0.0,0.0,consistent
+ROU,Geothermal,0.0,0.0,0.0,consistent
+ROU,Hydropower,0.0,0.0,0.0,consistent
+ROU,Marine,0.0,0.0,0.0,consistent
+ROU,Solar PV,0.0,0.0,0.0,consistent
+ROU,Wind,0.0,0.0,0.0,consistent
+RUS,Bioenergy,0.0,0.0,0.0,consistent
+PSE,Marine,0.0,0.0,0.0,consistent
+ATG,Marine,0.0,0.0,0.0,consistent
+PSE,Wind,0.0,0.0,0.0,consistent
+PYF,Bioenergy,0.0,0.0,0.0,consistent
+PYF,CSP,0.0,0.0,0.0,consistent
+PYF,Geothermal,0.0,0.0,0.0,consistent
+RUS,Marine,0.0,0.0,0.0,consistent
+RUS,Solar PV,0.0,0.0,0.0,consistent
+RUS,Wind,0.0,0.0,0.0,consistent
+RWA,Bioenergy,0.0,0.0,0.0,consistent
+RWA,CSP,0.0,0.0,0.0,consistent
+RWA,Geothermal,0.0,0.0,0.0,consistent
+RWA,Marine,0.0,0.0,0.0,consistent
+RWA,Wind,0.0,0.0,0.0,consistent
+SAU,Bioenergy,0.0,0.0,0.0,consistent
+SAU,CSP,0.0,0.0,0.0,consistent
+SAU,Geothermal,0.0,0.0,0.0,consistent
+QAT,Wind,0.0,0.0,0.0,consistent
+REU,Bioenergy,0.0,0.0,0.0,consistent
+REU,CSP,0.0,0.0,0.0,consistent
+REU,Geothermal,0.0,0.0,0.0,consistent
+REU,Hydropower,0.0,0.0,0.0,consistent
+SAU,Hydropower,0.0,0.0,0.0,consistent
+SAU,Marine,0.0,0.0,0.0,consistent
+SAU,Wind,0.0,0.0,0.0,consistent
+SDN,Bioenergy,0.0,0.0,0.0,consistent
+SDN,CSP,0.0,0.0,0.0,consistent
+SDN,Geothermal,0.0,0.0,0.0,consistent
+SDN,Hydropower,0.0,0.0,0.0,consistent
+SDN,Marine,0.0,0.0,0.0,consistent
+SDN,Wind,0.0,0.0,0.0,consistent
+SEN,CSP,0.0,0.0,0.0,consistent
+SEN,Geothermal,0.0,0.0,0.0,consistent
+SEN,Hydropower,0.0,0.0,0.0,consistent
+SEN,Marine,0.0,0.0,0.0,consistent
+RUS,CSP,0.0,0.0,0.0,consistent
+RUS,Geothermal,0.0,0.0,0.0,consistent
+RUS,Hydropower,0.0,0.0,0.0,consistent
+ATG,Wind,0.0,0.0,0.0,consistent
+SEN,Wind,0.0,0.0,0.0,consistent
+SGP,Bioenergy,0.0,0.0,0.0,consistent
+SGP,CSP,0.0,0.0,0.0,consistent
+SGP,Geothermal,0.0,0.0,0.0,consistent
+SGP,Hydropower,0.0,0.0,0.0,consistent
+SGP,Marine,0.0,0.0,0.0,consistent
+SGP,Solar PV,0.0,0.0,0.0,consistent
+SGP,Wind,0.0,0.0,0.0,consistent
+SGS,Bioenergy,0.0,0.0,0.0,consistent
+SGS,CSP,0.0,0.0,0.0,consistent
+SGS,Geothermal,0.0,0.0,0.0,consistent
+AUS,Bioenergy,0.0,0.0,0.0,consistent
+SGS,Marine,0.0,0.0,0.0,consistent
+SGS,Solar PV,0.0,0.0,0.0,consistent
+AUS,CSP,0.0,0.0,0.0,consistent
+SPM,Geothermal,0.0,0.0,0.0,consistent
+SPM,Hydropower,0.0,0.0,0.0,consistent
+SLB,Bioenergy,0.5,0.5,0.0,consistent
+SLB,CSP,0.0,0.0,0.0,consistent
+SLB,Geothermal,0.0,0.0,0.0,consistent
+SLB,Marine,0.0,0.0,0.0,consistent
+AUS,Geothermal,0.0,0.0,0.0,consistent
+SLB,Wind,0.0,0.0,0.0,consistent
+SLE,Bioenergy,0.0,0.0,0.0,consistent
+SLE,CSP,0.0,0.0,0.0,consistent
+SLE,Geothermal,0.0,0.0,0.0,consistent
+SLE,Hydropower,4.89,4.89,0.0,consistent
+SLE,Marine,0.0,0.0,0.0,consistent
+SLE,Wind,0.0,0.0,0.0,consistent
+SLV,Bioenergy,0.0,0.0,0.0,consistent
+SLV,CSP,0.0,0.0,0.0,consistent
+SSD,Marine,0.0,0.0,0.0,consistent
+AUS,Hydropower,0.0,0.0,0.0,consistent
+SLV,Geothermal,0.0,0.0,0.0,consistent
+ARG,CSP,0.0,0.0,0.0,consistent
+SLV,Marine,0.0,0.0,0.0,consistent
+ARG,Geothermal,0.0,0.0,0.0,consistent
+SLV,Wind,0.0,0.0,0.0,consistent
+SOM,Bioenergy,0.0,0.0,0.0,consistent
+SOM,CSP,0.0,0.0,0.0,consistent
+SOM,Geothermal,0.0,0.0,0.0,consistent
+SOM,Hydropower,0.0,0.0,0.0,consistent
+SOM,Marine,0.0,0.0,0.0,consistent
+ARG,Marine,0.0,0.0,0.0,consistent
+SOM,Wind,3.55,3.55,0.0,consistent
+SPM,Bioenergy,0.0,0.0,0.0,consistent
+SPM,CSP,0.0,0.0,0.0,consistent
+SUR,Wind,0.0,0.0,0.0,consistent
+SVK,Bioenergy,0.0,0.0,0.0,consistent
+SPM,Marine,0.0,0.0,0.0,consistent
+SPM,Solar PV,0.0,0.0,0.0,consistent
+SPM,Wind,0.0,0.0,0.0,consistent
+SRB,Bioenergy,0.0,0.0,0.0,consistent
+SRB,CSP,0.0,0.0,0.0,consistent
+SRB,Geothermal,0.0,0.0,0.0,consistent
+SRB,Hydropower,0.0,0.0,0.0,consistent
+SRB,Marine,0.0,0.0,0.0,consistent
+ARM,Bioenergy,0.0,0.0,0.0,consistent
+SRB,Wind,0.0,0.0,0.0,consistent
+SSD,Bioenergy,0.0,0.0,0.0,consistent
+SSD,CSP,0.0,0.0,0.0,consistent
+SSD,Geothermal,0.0,0.0,0.0,consistent
+SSD,Hydropower,0.0,0.0,0.0,consistent
+TWN,CSP,0.0,0.0,0.0,consistent
+TWN,Geothermal,0.0,0.0,0.0,consistent
+TWN,Hydropower,0.0,0.0,0.0,consistent
+TWN,Marine,0.0,0.0,0.0,consistent
+SSD,Wind,0.0,0.0,0.0,consistent
+STP,Bioenergy,0.0,0.0,0.0,consistent
+STP,CSP,0.0,0.0,0.0,consistent
+STP,Geothermal,0.0,0.0,0.0,consistent
+STP,Hydropower,0.0,0.0,0.0,consistent
+STP,Marine,0.0,0.0,0.0,consistent
+STP,Wind,0.0,0.0,0.0,consistent
+SUR,Bioenergy,1.5,1.5,0.0,consistent
+SUR,CSP,0.0,0.0,0.0,consistent
+SUR,Geothermal,0.0,0.0,0.0,consistent
+SUR,Marine,0.0,0.0,0.0,consistent
+ARM,CSP,0.0,0.0,0.0,consistent
+SVN,Wind,0.0,0.0,0.0,consistent
+SWE,Bioenergy,0.0,0.0,0.0,consistent
+SWE,CSP,0.0,0.0,0.0,consistent
+SWE,Geothermal,0.0,0.0,0.0,consistent
+TUR,Hydropower,0.0,0.0,0.0,consistent
+TUR,Marine,0.0,0.0,0.0,consistent
+TUR,Solar PV,0.0,0.0,0.0,consistent
+TUR,Wind,0.0,0.0,0.0,consistent
+TUV,Bioenergy,0.0,0.0,0.0,consistent
+TUV,CSP,0.0,0.0,0.0,consistent
+TUV,Geothermal,0.0,0.0,0.0,consistent
+TUV,Hydropower,0.0,0.0,0.0,consistent
+TUV,Marine,0.0,0.0,0.0,consistent
+ARM,Geothermal,0.0,0.0,0.0,consistent
+TUV,Wind,0.0,0.0,0.0,consistent
+TWN,Bioenergy,0.0,0.0,0.0,consistent
+SXM,CSP,0.0,0.0,0.0,consistent
+SXM,Geothermal,0.0,0.0,0.0,consistent
+SXM,Hydropower,0.0,0.0,0.0,consistent
+SXM,Marine,0.0,0.0,0.0,consistent
+SVK,CSP,0.0,0.0,0.0,consistent
+SVK,Geothermal,0.0,0.0,0.0,consistent
+SVK,Hydropower,0.0,0.0,0.0,consistent
+SVK,Marine,0.0,0.0,0.0,consistent
+SVK,Solar PV,0.0,0.0,0.0,consistent
+SVK,Wind,0.0,0.0,0.0,consistent
+SVN,Bioenergy,0.0,0.0,0.0,consistent
+SVN,CSP,0.0,0.0,0.0,consistent
+SVN,Geothermal,0.0,0.0,0.0,consistent
+SVN,Hydropower,0.0,0.0,0.0,consistent
+SVN,Marine,0.0,0.0,0.0,consistent
+SVN,Solar PV,0.0,0.0,0.0,consistent
+SYR,CSP,0.0,0.0,0.0,consistent
+SYR,Geothermal,0.0,0.0,0.0,consistent
+SYR,Hydropower,0.0,0.0,0.0,consistent
+SYR,Marine,0.0,0.0,0.0,consistent
+ARM,Hydropower,0.0,0.0,0.0,consistent
+SWE,Hydropower,0.0,0.0,0.0,consistent
+SWE,Marine,0.0,0.0,0.0,consistent
+AUT,Wind,0.0,0.0,0.0,consistent
+SWE,Wind,0.0,0.0,0.0,consistent
+SWZ,Bioenergy,0.0,0.0,0.0,consistent
+SWZ,CSP,0.0,0.0,0.0,consistent
+SWZ,Geothermal,0.0,0.0,0.0,consistent
+SWZ,Hydropower,1.8,1.8,0.0,consistent
+SWZ,Marine,0.0,0.0,0.0,consistent
+SWZ,Wind,0.0,0.0,0.0,consistent
+SXM,Bioenergy,0.0,0.0,0.0,consistent
+TCD,CSP,0.0,0.0,0.0,consistent
+TCD,Geothermal,0.0,0.0,0.0,consistent
+TCD,Hydropower,0.0,0.0,0.0,consistent
+TCD,Marine,0.0,0.0,0.0,consistent
+TCD,Wind,1.1,1.1,0.0,consistent
+TGO,Bioenergy,0.0,0.0,0.0,consistent
+TGO,CSP,0.0,0.0,0.0,consistent
+SXM,Solar PV,0.0,0.0,0.0,consistent
+SXM,Wind,0.0,0.0,0.0,consistent
+SYC,Bioenergy,0.0,0.0,0.0,consistent
+SYC,CSP,0.0,0.0,0.0,consistent
+SYC,Geothermal,0.0,0.0,0.0,consistent
+SYC,Hydropower,0.0,0.0,0.0,consistent
+SYC,Marine,0.0,0.0,0.0,consistent
+SYC,Wind,0.0,0.0,0.0,consistent
+SYR,Bioenergy,0.0,0.0,0.0,consistent
+AZE,Bioenergy,0.0,0.0,0.0,consistent
+THA,Marine,0.0,0.0,0.0,consistent
+AZE,CSP,0.0,0.0,0.0,consistent
+THA,Wind,0.0,0.0,0.0,consistent
+TJK,Bioenergy,0.0,0.0,0.0,consistent
+TJK,CSP,0.0,0.0,0.0,consistent
+TJK,Geothermal,0.0,0.0,0.0,consistent
+AZE,Geothermal,0.0,0.0,0.0,consistent
+TCA,Bioenergy,0.0,0.0,0.0,consistent
+TCA,CSP,0.0,0.0,0.0,consistent
+TCA,Geothermal,0.0,0.0,0.0,consistent
+TCA,Hydropower,0.0,0.0,0.0,consistent
+TCA,Marine,0.0,0.0,0.0,consistent
+TCA,Solar PV,0.0,0.0,0.0,consistent
+TCA,Wind,0.0,0.0,0.0,consistent
+TCD,Bioenergy,0.0,0.0,0.0,consistent
+TKL,Marine,0.0,0.0,0.0,consistent
+TKL,Solar PV,0.0,0.0,0.0,consistent
+TKL,Wind,0.0,0.0,0.0,consistent
+TKM,Bioenergy,0.0,0.0,0.0,consistent
+TKM,CSP,0.0,0.0,0.0,consistent
+TKM,Geothermal,0.0,0.0,0.0,consistent
+TKM,Hydropower,0.0,0.0,0.0,consistent
+TKM,Marine,0.0,0.0,0.0,consistent
+TKM,Solar PV,0.0,0.0,0.0,consistent
+TGO,Geothermal,0.0,0.0,0.0,consistent
+TGO,Hydropower,0.0,0.0,0.0,consistent
+TGO,Marine,0.0,0.0,0.0,consistent
+TGO,Wind,0.0,0.0,0.0,consistent
+AZE,Hydropower,0.0,0.0,0.0,consistent
+THA,CSP,0.0,0.0,0.0,consistent
+THA,Geothermal,0.0,0.0,0.0,consistent
+TLS,Wind,0.0,0.0,0.0,consistent
+TON,Bioenergy,0.0,0.0,0.0,consistent
+TON,CSP,0.0,0.0,0.0,consistent
+TON,Geothermal,0.0,0.0,0.0,consistent
+TON,Hydropower,0.0,0.0,0.0,consistent
+TON,Marine,0.0,0.0,0.0,consistent
+AZE,Marine,0.0,0.0,0.0,consistent
+TON,Wind,0.0,0.0,0.0,consistent
+TTO,Bioenergy,0.0,0.0,0.0,consistent
+TJK,Marine,0.0,0.0,0.0,consistent
+TJK,Solar PV,0.0,0.0,0.0,consistent
+TJK,Wind,0.0,0.0,0.0,consistent
+TKL,Bioenergy,0.0,0.0,0.0,consistent
+TKL,CSP,0.0,0.0,0.0,consistent
+TKL,Geothermal,0.0,0.0,0.0,consistent
+TKL,Hydropower,0.0,0.0,0.0,consistent
+TUN,Bioenergy,0.0,0.0,0.0,consistent
+TUN,CSP,0.0,0.0,0.0,consistent
+TUN,Geothermal,0.0,0.0,0.0,consistent
+TUN,Hydropower,0.0,0.0,0.0,consistent
+TUN,Marine,0.0,0.0,0.0,consistent
+AZE,Solar PV,0.0,0.0,0.0,consistent
+TUN,Wind,0.0,0.0,0.0,consistent
+TUR,Bioenergy,0.0,0.0,0.0,consistent
+TUR,CSP,0.0,0.0,0.0,consistent
+TUR,Geothermal,0.0,0.0,0.0,consistent
+TKM,Wind,0.0,0.0,0.0,consistent
+ASM,Geothermal,0.0,0.0,0.0,consistent
+TLS,CSP,0.0,0.0,0.0,consistent
+TLS,Geothermal,0.0,0.0,0.0,consistent
+ASM,Hydropower,0.0,0.0,0.0,consistent
+TLS,Marine,0.0,0.0,0.0,consistent
+ALB,Bioenergy,0.0,0.0,0.0,consistent
+ABW,Geothermal,0.0,0.0,0.0,consistent
+ABW,Hydropower,0.0,0.0,0.0,consistent
+ABW,Marine,0.0,0.0,0.0,consistent
+ABW,Wind,0.0,0.0,0.0,consistent
+AFG,Bioenergy,0.0,0.0,0.0,consistent
+AFG,CSP,0.0,0.0,0.0,consistent
+AFG,Geothermal,0.0,0.0,0.0,consistent
+ASM,Marine,0.0,0.0,0.0,consistent
+AFG,Marine,0.0,0.0,0.0,consistent
+ASM,Wind,0.0,0.0,0.0,consistent
+AFG,Wind,0.1,0.1,0.0,consistent
+AGO,Bioenergy,0.0,0.0,0.0,consistent
+AGO,CSP,0.0,0.0,0.0,consistent
+AGO,Geothermal,0.0,0.0,0.0,consistent
+ZAF,Bioenergy,0.0,0.0,0.0,consistent
+ZAF,Wind,0.0,0.0,0.0,consistent
+ALB,CSP,0.0,0.0,0.0,consistent
+ALB,Geothermal,0.0,0.0,0.0,consistent
+ALB,Hydropower,0.0,0.0,0.0,consistent
+ALB,Marine,0.0,0.0,0.0,consistent
+XKX,Hydropower,0.0,0.0,0.0,consistent
+XKX,Marine,0.0,0.0,0.0,consistent
+XKX,Solar PV,0.0,0.0,0.0,consistent
+XKX,Wind,0.0,0.0,0.0,consistent
+ATG,Bioenergy,0.0,0.0,0.0,consistent
+YEM,CSP,0.0,0.0,0.0,consistent
+YEM,Geothermal,0.0,0.0,0.0,consistent
+YEM,Hydropower,0.0,0.0,0.0,consistent
+YEM,Marine,0.0,0.0,0.0,consistent
+YEM,Wind,0.0,0.0,0.0,consistent
+ZWE,Wind,0.0,0.0,0.0,consistent
+TTO,Solar PV,0.0,0.0007199999999999999,-0.001,consistent
+TLS,Solar PV,0.09,0.091331,-0.001,consistent
+REU,Solar PV,1.5,1.50075,-0.001,consistent
+SDN,Solar PV,136.0,136.00066,-0.001,consistent
+SLB,Hydropower,0.33,0.331,-0.001,consistent
+IND,Solar PV,1946.78,1946.7808302472592,-0.001,consistent
+GUF,Solar PV,0.16,0.161,-0.001,consistent
+VGB,Wind,0.8,0.801,-0.001,consistent
+BRA,Solar PV,4.01,4.01078,-0.001,consistent
+LBN,Solar PV,5.18,5.18083,-0.001,consistent
+TCD,Solar PV,1.16,1.1620650000000001,-0.002,consistent
+MMR,Bioenergy,58.35,58.352000000000004,-0.002,consistent
+NPL,Hydropower,35.84,35.84171,-0.002,consistent
+BFA,Solar PV,22.04,22.04237,-0.002,consistent
+BHR,Solar PV,0.0,0.0025,-0.002,consistent
+LAO,Solar PV,0.34,0.34151,-0.002,consistent
+CUB,Solar PV,7.69,7.692623000000001,-0.003,consistent
+BDI,Hydropower,1.6,1.603,-0.003,consistent
+KEN,Wind,0.6,0.603,-0.003,consistent
+JAM,Solar PV,0.01,0.013265,-0.003,consistent
+GMB,Solar PV,1.05,1.05322,-0.003,consistent
+MLI,Hydropower,0.0,0.003,-0.003,consistent
+MTQ,Solar PV,0.0,0.0032199999999999998,-0.003,consistent
+KEN,Hydropower,20.51,20.5128,-0.003,consistent
+RWA,Hydropower,1.12,1.123,-0.003,consistent
+OMN,Solar PV,0.01,0.0125,-0.003,consistent
+ZMB,Hydropower,2.55,2.5525,-0.003,consistent
+STP,Solar PV,0.01,0.01261,-0.003,consistent
+MDG,Bioenergy,0.23,0.234,-0.004,consistent
+KEN,Bioenergy,0.0,0.004,-0.004,consistent
+HTI,Wind,0.02,0.024,-0.004,consistent
+PAK,Bioenergy,0.42,0.42350000000000004,-0.004,consistent
+ASM,Solar PV,1.5,1.504,-0.004,consistent
+HND,Bioenergy,3.51,3.514,-0.004,consistent
+CUB,Hydropower,3.88,3.8836999999999997,-0.004,consistent
+ARG,Solar PV,8.37,8.374032499999998,-0.004,consistent
+ATG,Solar PV,0.41,0.414,-0.004,consistent
+YEM,Solar PV,263.48,263.48440999999997,-0.004,consistent
+ISR,Solar PV,0.0,0.005,-0.005,consistent
+ZWE,Hydropower,0.56,0.565,-0.005,consistent
+LSO,Solar PV,0.51,0.51459,-0.005,consistent
+MLI,Solar PV,41.06,41.065055,-0.005,consistent
+LBR,Solar PV,3.62,3.62484,-0.005,consistent
+MHL,Wind,0.01,0.0181,-0.008,consistent
+SWZ,Solar PV,0.04,0.048670000000000005,-0.009,consistent
+DMA,Wind,0.0,0.01,-0.01,consistent
+MOZ,Bioenergy,0.0,0.01,-0.01,consistent
+ABW,Solar PV,0.0,0.0112,-0.011,consistent
+KWT,Solar PV,0.0,0.011,-0.011,consistent
+GHA,Wind,0.02,0.031,-0.011,consistent
+NPL,Wind,0.2,0.212,-0.012,consistent
+CXR,Solar PV,0.0,0.011699999999999999,-0.012,consistent
+IRN,Solar PV,0.38,0.39208,-0.012,consistent
+COG,Solar PV,0.73,0.7430499999999999,-0.013,consistent
+WSM,Solar PV,0.0,0.0135,-0.014,consistent
+UGA,Bioenergy,0.0,0.017,-0.017,consistent
+BWA,Solar PV,2.36,2.39615,-0.036,consistent
+GIN,Solar PV,16.76,16.796345,-0.036,consistent
+KOR,Solar PV,0.0,0.040100000000000004,-0.04,consistent
+GAB,Solar PV,0.5,0.53968,-0.04,consistent
+SUR,Hydropower,0.04,0.096,-0.056,disappeared
+MYS,Solar PV,8.04,8.09769,-0.058,restate
+PRK,Solar PV,0.0,0.0587,-0.059,disappeared
+ECU,Bioenergy,0.0,0.07,-0.07,disappeared
+NER,Solar PV,10.9,10.99171,-0.092,restate
+GUY,Wind,0.04,0.133,-0.093,disappeared
+SEN,Bioenergy,0.0,0.1,-0.1,disappeared
+GUF,Bioenergy,3.0,3.1,-0.1,restate
+NGA,Bioenergy,9.02,9.135,-0.115,restate
+BDI,Solar PV,1.5,1.62486,-0.125,restate
+PHL,Solar PV,18.52,18.64471,-0.125,restate
+GHA,Bioenergy,8.27,8.409,-0.139,restate
+SAU,Solar PV,0.0,0.154,-0.154,disappeared
+ETH,Hydropower,1.28,1.469,-0.189,restate
+DZA,Wind,10.0,10.2,-0.2,restate
+MDG,Solar PV,7.95,8.166500000000001,-0.217,restate
+NIC,Solar PV,4.6,4.81695,-0.217,restate
+CPV,Solar PV,1.8,2.0360286,-0.236,restate
+NIC,Hydropower,0.0,0.30510000000000004,-0.305,disappeared
+ZAF,Hydropower,7.65,7.986299999999999,-0.336,restate
+KHM,Hydropower,0.0,0.37,-0.37,disappeared
+PAN,Solar PV,0.02,0.43305,-0.413,disappeared
+SYC,Solar PV,4.12,4.54528,-0.425,restate
+BRN,Solar PV,0.05,0.5302,-0.48,disappeared
+HTI,Hydropower,0.0,0.515,-0.515,disappeared
+PRK,Wind,0.0,0.6,-0.6,disappeared
+SYR,Wind,0.0,0.6,-0.6,disappeared
+TGO,Solar PV,15.55,16.168775,-0.619,restate
+IDN,Wind,0.48,1.19,-0.71,restate
+NCL,Solar PV,0.19,0.96,-0.77,restate
+ZWE,Solar PV,2.27,3.100215,-0.83,restate
+HTI,Solar PV,1.49,2.325505,-0.836,restate
+CIV,Solar PV,9.08,10.076474999999999,-0.996,restate
+VEN,Solar PV,2.87,4.0368,-1.167,restate
+ECU,Solar PV,4.88,6.1011880000000005,-1.221,restate
+COD,Solar PV,20.07,21.328265,-1.258,restate
+IRQ,Solar PV,39.0,40.482240000000004,-1.482,restate
+MUS,Solar PV,0.0,1.6751900000000002,-1.675,disappeared
+AUS,Solar PV,0.0,1.7715589999999999,-1.772,disappeared
+PNG,Solar PV,3.44,5.285209999999999,-1.845,restate
+PAK,Solar PV,13.79,15.68625,-1.896,restate
+EGY,Solar PV,30.28,32.18389,-1.904,restate
+MNG,Hydropower,2.99,5.198,-2.208,restate
+GHA,Solar PV,12.11,14.618929999999999,-2.509,restate
+CRI,Bioenergy,0.0,2.6830000000000003,-2.683,disappeared
+ETH,Solar PV,21.18,24.03115,-2.851,restate
+ZMB,Solar PV,6.87,9.836450000000001,-2.966,restate
+UGA,Hydropower,0.63,3.906,-3.276,restate
+SLE,Solar PV,11.7,15.29458,-3.595,restate
+MWI,Solar PV,2.86,7.451835,-4.592,restate
+UGA,Solar PV,12.48,17.130634999999998,-4.651,restate
+HND,Solar PV,9.18,15.326681,-6.147,restate
+LAO,Hydropower,2.01,10.2292,-8.219,restate
+PHL,Hydropower,30.61,40.3034,-9.693,restate
+VEN,Hydropower,0.81,12.258,-11.448,restate
+RWA,Solar PV,3.32,15.20407,-11.884,restate
+TZA,Solar PV,5.87,19.488478999999998,-13.618,restate
+PNG,Hydropower,59.49,74.64,-15.15,restate
+COL,Solar PV,18.85,37.241845,-18.392,restate
+GUY,Bioenergy,14.79,34.365,-19.575,restate
+NGA,Solar PV,99.13,123.76939999999999,-24.639,restate
+PER,Bioenergy,35.55,72.566,-37.016,restate
+VEN,Wind,50.2,88.0,-37.8,restate
+IDN,Solar PV,306.8,348.276182,-41.476,restate
+KEN,Solar PV,64.53,123.86721,-59.337,restate

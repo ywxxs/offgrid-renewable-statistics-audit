@@ -1,0 +1,11 @@
+{
+  "source": "A/data/raw/IRENA_Stats_extract_2024_H2.xlsx",
+  "source_sha256": "b36feee94cc0618e3e30a02d52a747d603179a49c17eb43fef46ee711f9e7009",
+  "rows": 4917,
+  "years": [
+    2000,
+    2023
+  ],
+  "scope": "reported total renewable installed capacity; on-grid + off-grid leaf rows",
+  "limitation": "reporting-country coverage changes over time; not a complete world census"
+}

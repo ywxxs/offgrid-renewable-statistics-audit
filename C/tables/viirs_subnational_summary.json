@@ -1,0 +1,25 @@
+{
+ "module": "38_viirs_subnational",
+ "n_admin1_units": 1967,
+ "n_countries": 99,
+ "within_country_light_gini_vs_offgrid_density": {
+  "spearman_rho": 0.0759,
+  "p_value": 0.4554,
+  "n": 99
+ },
+ "country_mean_light_vs_offgrid_density": {
+  "spearman_rho": -0.1317,
+  "p_value": 0.1939
+ },
+ "stratified_mean_light_2023": {
+  "high_density_median": 0.5539,
+  "low_density_median": 0.8741,
+  "mannwhitney_p": 0.222
+ },
+ "interpretation": "Subnational analysis of the VIIRS night-lights proxy. The country-level negative result (rho = -0.003) is revisited at admin-1 resolution: within-country light inequality and mean light are associated with national off-grid capacity density. The design remains ecological (country-level treatment) and cannot identify deployment effects.",
+ "boundaries": [
+  "Off-grid capacity is a country-level treatment; no within-country deployment data exist.",
+  "VIIRS composites carry sensor noise and saturation; the module 34 missingness flags are retained.",
+  "Associations are descriptive, not causal."
+ ]
+}

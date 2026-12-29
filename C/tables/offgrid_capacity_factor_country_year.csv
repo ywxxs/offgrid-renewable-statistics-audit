@@ -1,0 +1,2756 @@
+iso3,irena_name,tech_family,year,capacity_mw,generation_gwh,capacity_factor,cf_physically_implausible
+AFG,Afghanistan,Other,2015,97.477,37.013,0.043346,False
+AFG,Afghanistan,Wind,2015,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2015,31.095,109.708,0.402757,False
+AFG,Afghanistan,Solar PV,2015,18.931,33.319,0.200916,False
+AFG,Afghanistan,Other,2016,97.477,30.198,0.035365,False
+AFG,Afghanistan,Wind,2016,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2016,34.544,107.598,0.355572,False
+AFG,Afghanistan,Solar PV,2016,20.2,35.551,0.200908,False
+AFG,Afghanistan,Other,2017,97.477,27.158,0.031805,False
+AFG,Afghanistan,Wind,2017,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2017,37.993,113.497,0.341018,False
+AFG,Afghanistan,Solar PV,2017,20.641,36.329,0.200918,False
+AFG,Afghanistan,Other,2018,97.477,33.32,0.039021,False
+AFG,Afghanistan,Wind,2018,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2018,37.993,95.995,0.28843,False
+AFG,Afghanistan,Solar PV,2018,20.416,35.931,0.200907,False
+AFG,Afghanistan,Other,2019,97.477,41.8,0.048952,False
+AFG,Afghanistan,Wind,2019,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2019,37.993,132.919,0.399374,False
+AFG,Afghanistan,Solar PV,2019,19.931,35.078,0.20091,False
+AFG,Afghanistan,Other,2020,97.477,25.89,0.03032,False
+AFG,Afghanistan,Wind,2020,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2020,37.993,107.586,0.323257,False
+AFG,Afghanistan,Solar PV,2020,19.353,34.061,0.200912,False
+AFG,Afghanistan,Other,2021,97.477,18.49,0.021654,False
+AFG,Afghanistan,Wind,2021,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2021,38.108,90.811,0.272031,False
+AFG,Afghanistan,Solar PV,2021,19.526,34.366,0.200915,False
+AFG,Afghanistan,Wind,2022,0.1,0.123,0.140411,False
+AFG,Afghanistan,Hydropower,2022,38.138,61.292,0.18346,False
+AFG,Afghanistan,Solar PV,2022,21.543,37.916,0.200915,False
+AGO,Angola,Other,2015,478.716,1545.09,0.368444,False
+AGO,Angola,Hydropower,2015,22.859,61.125,0.305251,False
+AGO,Angola,Solar PV,2015,0.32,0.455,0.162314,False
+AGO,Angola,Other,2016,486.716,1570.91,0.368444,False
+AGO,Angola,Hydropower,2016,22.859,61.125,0.305251,False
+AGO,Angola,Solar PV,2016,0.328,0.466,0.162184,False
+AGO,Angola,Other,2017,526.716,1700.013,0.368444,False
+AGO,Angola,Hydropower,2017,35.279,94.336,0.305251,False
+AGO,Angola,Solar PV,2017,0.424,0.602,0.162079,False
+AGO,Angola,Other,2018,526.716,1700.013,0.368444,False
+AGO,Angola,Hydropower,2018,35.279,94.336,0.305251,False
+AGO,Angola,Solar PV,2018,0.437,0.62,0.161959,False
+AGO,Angola,Other,2019,526.716,1700.013,0.368444,False
+AGO,Angola,Hydropower,2019,35.279,94.336,0.305251,False
+AGO,Angola,Solar PV,2019,1.366,1.939,0.16204,False
+AGO,Angola,Other,2020,526.716,1700.013,0.368444,False
+AGO,Angola,Hydropower,2020,35.279,94.336,0.305251,False
+AGO,Angola,Solar PV,2020,1.374,1.95,0.162011,False
+AGO,Angola,Other,2021,526.716,1700.013,0.368444,False
+AGO,Angola,Hydropower,2021,35.279,94.336,0.305251,False
+AGO,Angola,Solar PV,2021,1.441,2.047,0.162162,False
+AGO,Angola,Other,2022,526.716,1700.013,0.368444,False
+AGO,Angola,Hydropower,2022,35.279,94.336,0.305251,False
+AGO,Angola,Solar PV,2022,1.46,2.073,0.162085,False
+ARE,United Arab Emirates (the),Solar PV,2015,3.208,5.389,0.191765,False
+ARE,United Arab Emirates (the),Solar PV,2016,3.208,5.389,0.191765,False
+ARE,United Arab Emirates (the),Solar PV,2017,3.238,5.389,0.189988,False
+ARE,United Arab Emirates (the),Solar PV,2018,3.407,5.535,0.185456,False
+ARE,United Arab Emirates (the),Solar PV,2019,4.672,8.0,0.195471,False
+ARE,United Arab Emirates (the),Solar PV,2020,5.597,9.0,0.183562,False
+ARE,United Arab Emirates (the),Solar PV,2021,5.597,9.0,0.183562,False
+ARE,United Arab Emirates (the),Solar PV,2022,5.897,10.0,0.193582,False
+ARG,Argentina,Bioenergy,2015,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2015,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2015,174.946,923.0,0.602273,False
+ARG,Argentina,Hydropower,2015,4.069,5.514,0.154695,False
+ARG,Argentina,Solar PV,2015,7.321,0.146,0.002277,False
+ARG,Argentina,Bioenergy,2015,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2015,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2015,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2015,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2016,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2016,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2016,174.946,888.0,0.579435,False
+ARG,Argentina,Wind,2016,0.89,1.0,0.128264,False
+ARG,Argentina,Hydropower,2016,4.098,2.415,0.067273,False
+ARG,Argentina,Solar PV,2016,7.32,0.14,0.002183,False
+ARG,Argentina,Bioenergy,2016,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2016,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2016,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2016,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2017,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2017,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2017,174.946,809.337,0.528106,False
+ARG,Argentina,Hydropower,2017,4.098,5.385,0.150006,False
+ARG,Argentina,Solar PV,2017,7.32,0.14,0.002183,False
+ARG,Argentina,Bioenergy,2017,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2017,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2017,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2017,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2018,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2018,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2018,174.946,809.337,0.528106,False
+ARG,Argentina,Hydropower,2018,4.098,5.385,0.150006,False
+ARG,Argentina,Solar PV,2018,7.32,0.142,0.002214,False
+ARG,Argentina,Bioenergy,2018,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2018,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2018,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2018,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2019,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2019,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2019,174.946,809.337,0.528106,False
+ARG,Argentina,Hydropower,2019,4.098,5.385,0.150006,False
+ARG,Argentina,Solar PV,2019,7.33,1.249,0.019452,False
+ARG,Argentina,Bioenergy,2019,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2019,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2019,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2019,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2020,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2020,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2020,174.946,809.337,0.528106,False
+ARG,Argentina,Hydropower,2020,4.098,5.385,0.150006,False
+ARG,Argentina,Solar PV,2020,6.868,1.249,0.02076,False
+ARG,Argentina,Bioenergy,2020,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2020,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2020,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2020,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2021,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2021,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2021,174.946,949.0,0.619239,False
+ARG,Argentina,Hydropower,2021,4.098,5.385,0.150006,False
+ARG,Argentina,Solar PV,2021,10.89,1.249,0.013093,False
+ARG,Argentina,Bioenergy,2021,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2021,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2021,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2021,0.85,1.638,0.219984,False
+ARG,Argentina,Bioenergy,2022,1.857,4.88,0.299988,False
+ARG,Argentina,Bioenergy,2022,0.28,0.737,0.300473,False
+ARG,Argentina,Other,2022,174.946,642.0,0.418916,False
+ARG,Argentina,Wind,2022,0.905,1.0,0.126138,False
+ARG,Argentina,Hydropower,2022,4.098,5.385,0.150006,False
+ARG,Argentina,Solar PV,2022,12.242,1.249,0.011647,False
+ARG,Argentina,Bioenergy,2022,85.2,164.197,0.219999,False
+ARG,Argentina,Bioenergy,2022,0.058,0.112,0.220438,False
+ARG,Argentina,Bioenergy,2022,2.2,4.24,0.220008,False
+ARG,Argentina,Bioenergy,2022,0.85,1.638,0.219984,False
+ASM,American Samoa,Other,2015,1.92,1.715,0.101967,False
+ASM,American Samoa,Other,2016,0.96,1.544,0.1836,False
+ASM,American Samoa,Solar PV,2016,1.504,3.064,0.232561,False
+ASM,American Samoa,Other,2017,0.96,0.744,0.08847,False
+ASM,American Samoa,Solar PV,2017,1.854,3.91,0.240748,False
+ASM,American Samoa,Other,2018,0.96,0.636,0.075628,False
+ASM,American Samoa,Solar PV,2018,1.854,3.68,0.226586,False
+ASM,American Samoa,Other,2019,0.96,0.688,0.081811,False
+ASM,American Samoa,Solar PV,2019,1.504,2.79,0.211764,False
+ASM,American Samoa,Other,2020,0.96,0.876,0.104167,False
+ASM,American Samoa,Solar PV,2020,1.504,2.79,0.211764,False
+ASM,American Samoa,Other,2021,0.96,1.302,0.154823,False
+ASM,American Samoa,Solar PV,2021,1.504,2.79,0.211764,False
+ASM,American Samoa,Other,2022,0.96,0.938,0.111539,False
+ASM,American Samoa,Solar PV,2022,1.504,2.264,0.17184,False
+ATG,Antigua and Barbuda,Solar PV,2017,0.414,0.642,0.177023,False
+ATG,Antigua and Barbuda,Solar PV,2018,0.414,0.642,0.177023,False
+ATG,Antigua and Barbuda,Solar PV,2019,0.414,0.642,0.177023,False
+ATG,Antigua and Barbuda,Solar PV,2020,0.414,0.642,0.177023,False
+ATG,Antigua and Barbuda,Solar PV,2021,0.414,0.642,0.177023,False
+ATG,Antigua and Barbuda,Solar PV,2022,0.414,0.652,0.179781,False
+BDI,Burundi,Hydropower,2015,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2015,0.32,0.497,0.177297,False
+BDI,Burundi,Bioenergy,2015,4.0,5.803,0.165611,False
+BDI,Burundi,Hydropower,2016,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2016,1.117,1.735,0.177314,False
+BDI,Burundi,Bioenergy,2016,4.0,6.632,0.189269,False
+BDI,Burundi,Hydropower,2017,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2017,1.465,2.276,0.17735,False
+BDI,Burundi,Bioenergy,2017,4.0,6.586,0.187957,False
+BDI,Burundi,Hydropower,2018,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2018,1.477,2.294,0.1773,False
+BDI,Burundi,Bioenergy,2018,4.0,5.669,0.161787,False
+BDI,Burundi,Hydropower,2019,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2019,1.517,2.356,0.177291,False
+BDI,Burundi,Bioenergy,2019,4.0,5.426,0.154852,False
+BDI,Burundi,Hydropower,2020,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2020,1.657,2.573,0.177261,False
+BDI,Burundi,Bioenergy,2020,4.0,5.548,0.158333,False
+BDI,Burundi,Hydropower,2021,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2021,1.115,1.731,0.177222,False
+BDI,Burundi,Bioenergy,2021,4.0,5.548,0.158333,False
+BDI,Burundi,Hydropower,2022,1.603,7.723,0.549982,False
+BDI,Burundi,Solar PV,2022,0.96,1.492,0.177416,False
+BDI,Burundi,Bioenergy,2022,4.0,5.548,0.158333,False
+BEN,Benin,Solar PV,2015,0.236,0.3,0.145113,False
+BEN,Benin,Solar PV,2016,0.795,1.01,0.145027,False
+BEN,Benin,Solar PV,2017,1.036,1.316,0.145008,False
+BEN,Benin,Solar PV,2018,1.185,1.505,0.144982,False
+BEN,Benin,Solar PV,2019,2.406,3.056,0.144995,False
+BEN,Benin,Solar PV,2020,3.447,4.378,0.144987,False
+BEN,Benin,Solar PV,2021,4.616,5.862,0.144969,False
+BEN,Benin,Solar PV,2022,6.982,8.867,0.144975,False
+BFA,Burkina Faso,Bioenergy,2015,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2015,2.75,4.5,0.1868,False
+BFA,Burkina Faso,Bioenergy,2016,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2016,3.165,5.1,0.183947,False
+BFA,Burkina Faso,Bioenergy,2017,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2017,3.452,5.6,0.185188,False
+BFA,Burkina Faso,Bioenergy,2018,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2018,18.895,30.6,0.184872,False
+BFA,Burkina Faso,Bioenergy,2019,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2019,20.039,32.4,0.184572,False
+BFA,Burkina Faso,Bioenergy,2020,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2020,20.529,33.2,0.184615,False
+BFA,Burkina Faso,Bioenergy,2021,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2021,21.314,34.5,0.184778,False
+BFA,Burkina Faso,Bioenergy,2022,0.15,0.3,0.228311,False
+BFA,Burkina Faso,Solar PV,2022,21.909,35.5,0.18497,False
+BGD,Bangladesh,Bioenergy,2015,4.25,1.806,0.048509,False
+BGD,Bangladesh,Other,2015,2008.0,8205.486,0.466484,False
+BGD,Bangladesh,Wind,2015,2.0,2.628,0.15,False
+BGD,Bangladesh,Solar PV,2015,191.506,262.363,0.156393,False
+BGD,Bangladesh,Bioenergy,2015,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2016,4.65,1.976,0.04851,False
+BGD,Bangladesh,Other,2016,2100.0,9553.611,0.519331,False
+BGD,Bangladesh,Wind,2016,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2016,151.036,206.919,0.156392,False
+BGD,Bangladesh,Bioenergy,2016,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2017,4.65,1.976,0.04851,False
+BGD,Bangladesh,Other,2017,2200.0,10899.647,0.565569,False
+BGD,Bangladesh,Wind,2017,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2017,194.667,266.693,0.156392,False
+BGD,Bangladesh,Bioenergy,2017,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2018,4.65,1.976,0.04851,False
+BGD,Bangladesh,Other,2018,2800.0,12082.049,0.492582,False
+BGD,Bangladesh,Wind,2018,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2018,190.818,261.42,0.156392,False
+BGD,Bangladesh,Bioenergy,2018,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2019,4.65,1.976,0.04851,False
+BGD,Bangladesh,Other,2019,2800.0,12985.437,0.529413,False
+BGD,Bangladesh,Wind,2019,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2019,200.992,275.359,0.156393,False
+BGD,Bangladesh,Bioenergy,2019,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2020,4.95,2.108,0.048614,False
+BGD,Bangladesh,Other,2020,2800.0,12929.088,0.527115,False
+BGD,Bangladesh,Wind,2020,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2020,206.326,282.667,0.156393,False
+BGD,Bangladesh,Bioenergy,2020,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2021,4.95,2.108,0.048614,False
+BGD,Bangladesh,Other,2021,2800.0,12187.659,0.496888,False
+BGD,Bangladesh,Wind,2021,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2021,202.495,277.418,0.156393,False
+BGD,Bangladesh,Bioenergy,2021,0.4,1.752,0.5,False
+BGD,Bangladesh,Bioenergy,2022,4.95,2.108,0.048614,False
+BGD,Bangladesh,Wind,2022,2.0,3.504,0.2,False
+BGD,Bangladesh,Solar PV,2022,166.398,227.965,0.156393,False
+BGD,Bangladesh,Bioenergy,2022,0.4,1.752,0.5,False
+BHS,Bahamas (the),Wind,2015,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2015,0.867,1.063,0.139962,False
+BHS,Bahamas (the),Wind,2016,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2016,0.92,1.389,0.17235,False
+BHS,Bahamas (the),Wind,2017,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2017,0.866,1.388,0.182965,False
+BHS,Bahamas (the),Wind,2018,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2018,0.835,1.322,0.180734,False
+BHS,Bahamas (the),Wind,2019,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2019,0.778,1.254,0.183998,False
+BHS,Bahamas (the),Wind,2020,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2020,0.778,1.209,0.177395,False
+BHS,Bahamas (the),Wind,2021,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2021,4.778,4.317,0.103141,False
+BHS,Bahamas (the),Wind,2022,0.3,0.788,0.299848,False
+BHS,Bahamas (the),Solar PV,2022,4.778,7.425,0.177397,False
+BLZ,Belize,Other,2015,12.3,26.937,0.25,False
+BLZ,Belize,Hydropower,2015,0.15,0.263,0.200152,False
+BLZ,Belize,Other,2016,12.3,26.937,0.25,False
+BLZ,Belize,Hydropower,2016,0.15,0.263,0.200152,False
+BLZ,Belize,Other,2017,12.3,26.937,0.25,False
+BLZ,Belize,Hydropower,2017,0.15,0.263,0.200152,False
+BLZ,Belize,Other,2018,12.3,26.937,0.25,False
+BLZ,Belize,Hydropower,2018,0.15,0.263,0.200152,False
+BLZ,Belize,Other,2019,12.3,26.63,0.247151,False
+BLZ,Belize,Hydropower,2019,0.15,0.263,0.200152,False
+BLZ,Belize,Solar PV,2019,0.62,0.452,0.083223,False
+BLZ,Belize,Other,2020,12.3,2.335,0.021671,False
+BLZ,Belize,Hydropower,2020,0.15,0.263,0.200152,False
+BLZ,Belize,Solar PV,2020,0.62,0.868,0.159817,False
+BLZ,Belize,Other,2021,12.3,16.495,0.153089,False
+BLZ,Belize,Hydropower,2021,0.15,0.263,0.200152,False
+BLZ,Belize,Solar PV,2021,0.62,0.868,0.159817,False
+BLZ,Belize,Other,2022,12.3,16.87,0.156569,False
+BLZ,Belize,Hydropower,2022,0.15,0.263,0.200152,False
+BLZ,Belize,Solar PV,2022,0.62,0.868,0.159817,False
+BOL,Bolivia (Plurinational State of),Other,2015,109.15,374.046,0.391198,False
+BOL,Bolivia (Plurinational State of),Other,2015,43.3,142.78,0.376422,False
+BOL,Bolivia (Plurinational State of),Hydropower,2015,1.2,2.2,0.209285,False
+BOL,Bolivia (Plurinational State of),Solar PV,2015,5.16,4.809,0.10639,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2015,84.5,122.9,0.166032,False
+BOL,Bolivia (Plurinational State of),Other,2016,109.0,347.387,0.363817,False
+BOL,Bolivia (Plurinational State of),Other,2016,61.16,168.7,0.314879,False
+BOL,Bolivia (Plurinational State of),Hydropower,2016,1.2,4.23,0.402397,False
+BOL,Bolivia (Plurinational State of),Solar PV,2016,5.16,5.67,0.125438,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2016,84.5,114.29,0.1544,False
+BOL,Bolivia (Plurinational State of),Other,2017,122.45,389.52,0.363134,False
+BOL,Bolivia (Plurinational State of),Other,2017,79.82,195.155,0.279103,False
+BOL,Bolivia (Plurinational State of),Hydropower,2017,0.8,3.67,0.523687,False
+BOL,Bolivia (Plurinational State of),Solar PV,2017,4.86,5.825,0.136822,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2017,76.0,121.56,0.182588,False
+BOL,Bolivia (Plurinational State of),Other,2018,133.29,410.48,0.351553,False
+BOL,Bolivia (Plurinational State of),Other,2018,86.34,205.288,0.271423,False
+BOL,Bolivia (Plurinational State of),Hydropower,2018,0.8,6.57,0.9375,False
+BOL,Bolivia (Plurinational State of),Solar PV,2018,4.86,5.37,0.126135,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2018,117.5,91.28,0.088682,False
+BOL,Bolivia (Plurinational State of),Other,2019,133.65,401.13,0.342619,False
+BOL,Bolivia (Plurinational State of),Other,2019,96.54,222.61,0.263229,False
+BOL,Bolivia (Plurinational State of),Hydropower,2019,0.8,5.89,0.840468,False
+BOL,Bolivia (Plurinational State of),Solar PV,2019,5.25,6.32,0.137421,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2019,122.5,66.72,0.062175,False
+BOL,Bolivia (Plurinational State of),Other,2020,122.67,432.53,0.402507,False
+BOL,Bolivia (Plurinational State of),Other,2020,94.4,189.93,0.229677,False
+BOL,Bolivia (Plurinational State of),Hydropower,2020,0.8,2.88,0.410959,False
+BOL,Bolivia (Plurinational State of),Solar PV,2020,5.48,5.97,0.124363,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2020,122.5,193.18,0.180021,False
+BOL,Bolivia (Plurinational State of),Other,2021,138.18,400.82,0.331131,False
+BOL,Bolivia (Plurinational State of),Other,2021,93.03,232.03,0.284719,False
+BOL,Bolivia (Plurinational State of),Hydropower,2021,0.8,3.93,0.560788,False
+BOL,Bolivia (Plurinational State of),Solar PV,2021,5.28,4.57,0.098805,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2021,121.63,271.91,0.2552,False
+BOL,Bolivia (Plurinational State of),Other,2022,121.74,338.71,0.317607,False
+BOL,Bolivia (Plurinational State of),Other,2022,89.89,230.38,0.29257,False
+BOL,Bolivia (Plurinational State of),Hydropower,2022,0.8,4.05,0.577911,False
+BOL,Bolivia (Plurinational State of),Solar PV,2022,5.28,4.3,0.092967,False
+BOL,Bolivia (Plurinational State of),Bioenergy,2022,121.63,238.38,0.22373,False
+BRA,Brazil,Solar PV,2015,3.93,3.769,0.109479,False
+BRA,Brazil,Solar PV,2016,4.091,6.5,0.181376,False
+BRA,Brazil,Solar PV,2017,7.212,9.161,0.145005,False
+BRA,Brazil,Solar PV,2018,7.227,11.703,0.184857,False
+BRA,Brazil,Solar PV,2019,7.241,11.726,0.184862,False
+BRA,Brazil,Solar PV,2020,7.241,11.737,0.185035,False
+BRA,Brazil,Solar PV,2021,7.241,11.737,0.185035,False
+BRA,Brazil,Solar PV,2022,7.241,11.737,0.185035,False
+BRN,Brunei Darussalam,Other,2015,116.99,423.071,0.41282,False
+BRN,Brunei Darussalam,Other,2016,116.99,427.19,0.416839,False
+BRN,Brunei Darussalam,Other,2017,117.0,427.19,0.416803,False
+BRN,Brunei Darussalam,Other,2021,117.0,427.9,0.417496,False
+BRN,Brunei Darussalam,Other,2022,117.0,422.011,0.41175,False
+BTN,Bhutan,Hydropower,2015,8.078,16.0,0.226106,False
+BTN,Bhutan,Solar PV,2015,0.275,0.385,0.159817,False
+BTN,Bhutan,Hydropower,2016,8.078,11.027,0.155829,False
+BTN,Bhutan,Solar PV,2016,0.275,0.385,0.159817,False
+BTN,Bhutan,Hydropower,2017,8.078,11.22,0.158557,False
+BTN,Bhutan,Solar PV,2017,0.275,0.385,0.159817,False
+BTN,Bhutan,Hydropower,2018,8.315,18.054,0.24786,False
+BTN,Bhutan,Solar PV,2018,0.275,0.385,0.159817,False
+BTN,Bhutan,Solar PV,2019,0.275,0.385,0.159817,False
+BTN,Bhutan,Hydropower,2020,8.315,23.834,0.327213,False
+BTN,Bhutan,Solar PV,2020,0.275,0.385,0.159817,False
+BTN,Bhutan,Hydropower,2021,8.335,21.022,0.287915,False
+BTN,Bhutan,Solar PV,2021,0.275,0.385,0.159817,False
+BTN,Bhutan,Hydropower,2022,8.335,18.887,0.258674,False
+BTN,Bhutan,Solar PV,2022,0.275,0.385,0.159817,False
+BWA,Botswana,Other,2015,25.0,31.59,0.144247,False
+BWA,Botswana,Solar PV,2015,0.853,1.458,0.195121,False
+BWA,Botswana,Other,2016,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2016,1.926,3.293,0.195178,False
+BWA,Botswana,Other,2017,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2017,2.061,3.524,0.195188,False
+BWA,Botswana,Other,2018,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2018,2.366,4.046,0.195212,False
+BWA,Botswana,Other,2019,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2019,2.365,4.044,0.195198,False
+BWA,Botswana,Other,2020,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2020,2.364,4.043,0.195233,False
+BWA,Botswana,Other,2021,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2021,2.397,4.099,0.195212,False
+BWA,Botswana,Other,2022,25.0,32.5,0.148402,False
+BWA,Botswana,Solar PV,2022,2.385,4.079,0.195237,False
+CAF,Central African Republic (the),Hydropower,2015,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2015,0.099,0.426,0.491214,False
+CAF,Central African Republic (the),Hydropower,2016,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2016,0.209,0.426,0.23268,False
+CAF,Central African Republic (the),Hydropower,2017,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2017,0.274,0.426,0.177482,False
+CAF,Central African Republic (the),Hydropower,2018,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2018,0.299,0.426,0.162643,False
+CAF,Central African Republic (the),Hydropower,2019,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2019,0.296,0.426,0.164291,False
+CAF,Central African Republic (the),Hydropower,2020,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2020,0.339,0.426,0.143452,False
+CAF,Central African Republic (the),Hydropower,2021,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2021,0.337,0.426,0.144303,False
+CAF,Central African Republic (the),Hydropower,2022,0.2,1.664,0.949772,False
+CAF,Central African Republic (the),Solar PV,2022,0.334,0.426,0.145599,False
+CHL,Chile,Other,2015,9.7,427.0,5.025185,True
+CHL,Chile,Hydropower,2015,0.765,44.0,6.565792,True
+CHL,Chile,Solar PV,2015,0.079,0.111,0.160395,False
+CHL,Chile,Other,2016,10.45,555.0,6.062791,True
+CHL,Chile,Hydropower,2016,0.765,161.0,24.024831,True
+CHL,Chile,Solar PV,2016,0.105,0.138,0.150033,False
+CHL,Chile,Other,2017,10.45,562.0,6.139258,True
+CHL,Chile,Hydropower,2017,0.765,43.955,6.559077,True
+CHL,Chile,Solar PV,2017,0.233,0.253,0.123954,False
+CHL,Chile,Other,2018,11.05,439.0,4.535218,True
+CHL,Chile,Hydropower,2018,0.765,60.039,8.959173,True
+CHL,Chile,Solar PV,2018,0.296,0.396,0.152721,False
+CHL,Chile,Other,2019,11.05,410.0,4.235625,True
+CHL,Chile,Hydropower,2019,0.765,29.969,4.472051,True
+CHL,Chile,Solar PV,2019,0.333,0.472,0.161806,False
+CHL,Chile,Other,2020,14.87,592.0,4.544715,True
+CHL,Chile,Hydropower,2020,1.445,57.52,4.54409,True
+CHL,Chile,Solar PV,2020,0.42,0.565,0.153566,False
+CHL,Chile,Other,2021,16.87,657.481,4.449017,True
+CHL,Chile,Hydropower,2021,1.445,167.582,13.239007,True
+CHL,Chile,Solar PV,2021,0.553,0.73,0.150693,False
+CHL,Chile,Other,2022,16.27,657.0,4.609711,True
+CHL,Chile,Hydropower,2022,2.225,189.0,9.696783,True
+CHL,Chile,Solar PV,2022,0.548,0.826,0.172066,False
+CHN,China,Wind,2015,297.73,365.136,0.14,False
+CHN,China,Solar PV,2015,357.8,477.663,0.152397,False
+CHN,China,Wind,2016,342.69,420.275,0.14,False
+CHN,China,Solar PV,2016,367.8,491.013,0.152397,False
+CHN,China,Wind,2017,370.39,454.246,0.14,False
+CHN,China,Solar PV,2017,376.8,503.028,0.152397,False
+CHN,China,Wind,2018,401.15,491.97,0.14,False
+CHN,China,Solar PV,2018,385.8,515.043,0.152397,False
+CHN,China,Wind,2019,431.91,529.694,0.14,False
+CHN,China,Solar PV,2019,394.8,527.058,0.152397,False
+CHN,China,Wind,2020,462.67,567.418,0.14,False
+CHN,China,Solar PV,2020,403.8,539.073,0.152397,False
+CHN,China,Wind,2021,493.43,605.143,0.14,False
+CHN,China,Solar PV,2021,412.8,551.088,0.152397,False
+CHN,China,Wind,2022,524.19,642.867,0.14,False
+CHN,China,Solar PV,2022,421.8,563.103,0.152397,False
+CIV,Côte d'Ivoire,Other,2015,5.1408,10.0,0.222057,False
+CIV,Côte d'Ivoire,Solar PV,2015,0.284,0.4,0.160782,False
+CIV,Côte d'Ivoire,Other,2016,5.1408,8.0,0.177646,False
+CIV,Côte d'Ivoire,Solar PV,2016,0.45,0.6,0.152207,False
+CIV,Côte d'Ivoire,Other,2017,5.1408,7.0,0.15544,False
+CIV,Côte d'Ivoire,Solar PV,2017,1.007,1.3,0.14737,False
+CIV,Côte d'Ivoire,Other,2018,5.1408,7.0,0.15544,False
+CIV,Côte d'Ivoire,Solar PV,2018,2.097,2.7,0.146981,False
+CIV,Côte d'Ivoire,Other,2019,5.1408,7.0,0.15544,False
+CIV,Côte d'Ivoire,Solar PV,2019,4.206,5.5,0.149276,False
+CIV,Côte d'Ivoire,Other,2020,5.1408,6.0,0.133234,False
+CIV,Côte d'Ivoire,Solar PV,2020,6.402,8.3,0.147999,False
+CIV,Côte d'Ivoire,Other,2021,5.1408,5.0,0.111029,False
+CIV,Côte d'Ivoire,Solar PV,2021,7.749,10.1,0.148789,False
+CIV,Côte d'Ivoire,Other,2022,5.1408,3.0,0.066617,False
+CIV,Côte d'Ivoire,Solar PV,2022,8.999,11.7,0.148418,False
+CMR,Cameroon,Other,2015,32.952,94.06,0.325851,False
+CMR,Cameroon,Hydropower,2015,0.096,0.579,0.688499,False
+CMR,Cameroon,Solar PV,2015,0.134,0.185,0.157602,False
+CMR,Cameroon,Other,2016,32.952,90.2,0.312479,False
+CMR,Cameroon,Hydropower,2016,0.096,0.579,0.688499,False
+CMR,Cameroon,Solar PV,2016,0.153,0.211,0.15743,False
+CMR,Cameroon,Other,2017,32.952,85.82,0.297305,False
+CMR,Cameroon,Hydropower,2017,0.096,0.579,0.688499,False
+CMR,Cameroon,Solar PV,2017,11.58,15.911,0.15685,False
+CMR,Cameroon,Other,2018,39.222,78.89,0.229609,False
+CMR,Cameroon,Hydropower,2018,0.096,0.579,0.688499,False
+CMR,Cameroon,Solar PV,2018,11.841,16.27,0.156854,False
+CMR,Cameroon,Other,2019,39.222,51.8,0.150763,False
+CMR,Cameroon,Hydropower,2019,0.516,3.096,0.684932,False
+CMR,Cameroon,Solar PV,2019,12.697,17.446,0.156852,False
+CMR,Cameroon,Other,2020,39.222,50.3,0.146398,False
+CMR,Cameroon,Hydropower,2020,0.516,3.096,0.684932,False
+CMR,Cameroon,Solar PV,2020,13.56,18.631,0.156846,False
+CMR,Cameroon,Other,2021,39.222,50.3,0.146398,False
+CMR,Cameroon,Hydropower,2021,0.516,3.096,0.684932,False
+CMR,Cameroon,Solar PV,2021,26.236,36.048,0.156848,False
+CMR,Cameroon,Other,2022,39.222,50.3,0.146398,False
+CMR,Cameroon,Hydropower,2022,0.516,3.096,0.684932,False
+CMR,Cameroon,Solar PV,2022,26.312,36.153,0.156851,False
+COD,Democratic Republic of the Congo (the),Solar PV,2015,1.355,1.734,0.146085,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2015,0.16,0.42,0.299658,False
+COD,Democratic Republic of the Congo (the),Solar PV,2016,4.614,5.906,0.146121,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2016,0.16,0.42,0.299658,False
+COD,Democratic Republic of the Congo (the),Hydropower,2017,10.8,39.026,0.412502,False
+COD,Democratic Republic of the Congo (the),Solar PV,2017,5.67,7.258,0.146127,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2017,2.16,5.676,0.299975,False
+COD,Democratic Republic of the Congo (the),Hydropower,2018,20.8,75.161,0.412501,False
+COD,Democratic Republic of the Congo (the),Solar PV,2018,8.333,10.666,0.146115,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2018,2.96,7.779,0.300005,False
+COD,Democratic Republic of the Congo (the),Hydropower,2019,30.7,110.934,0.412498,False
+COD,Democratic Republic of the Congo (the),Solar PV,2019,9.578,12.26,0.146121,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2019,2.96,7.779,0.300005,False
+COD,Democratic Republic of the Congo (the),Hydropower,2020,30.7,110.934,0.412498,False
+COD,Democratic Republic of the Congo (the),Solar PV,2020,13.088,16.753,0.146122,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2020,2.96,7.779,0.300005,False
+COD,Democratic Republic of the Congo (the),Hydropower,2021,30.7,110.934,0.412498,False
+COD,Democratic Republic of the Congo (the),Solar PV,2021,16.073,20.573,0.146116,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2021,2.96,7.779,0.300005,False
+COD,Democratic Republic of the Congo (the),Hydropower,2022,30.7,110.934,0.412498,False
+COD,Democratic Republic of the Congo (the),Solar PV,2022,18.87,24.154,0.146121,False
+COD,Democratic Republic of the Congo (the),Bioenergy,2022,2.96,7.779,0.300005,False
+COG,Congo (the),Solar PV,2017,0.057,0.082,0.164223,False
+COG,Congo (the),Solar PV,2018,0.064,0.08,0.142694,False
+COG,Congo (the),Solar PV,2019,0.062,0.668,1.229931,True
+COG,Congo (the),Solar PV,2020,0.522,0.723,0.158112,False
+COG,Congo (the),Solar PV,2021,0.565,0.819,0.165475,False
+COG,Congo (the),Solar PV,2022,0.64,0.819,0.146083,False
+COK,Cook Islands (the),Other,2015,3.45,5.403,0.178777,False
+COK,Cook Islands (the),Other,2016,3.45,5.595,0.18513,False
+COK,Cook Islands (the),Other,2017,3.45,4.924,0.162928,False
+COK,Cook Islands (the),Other,2018,3.45,1.987,0.065747,False
+COK,Cook Islands (the),Solar PV,2018,1.869,5.553,0.339168,False
+COK,Cook Islands (the),Other,2019,3.45,1.435,0.047482,False
+COK,Cook Islands (the),Solar PV,2019,2.606,5.332,0.233567,False
+COK,Cook Islands (the),Other,2020,3.45,0.907,0.030011,False
+COK,Cook Islands (the),Solar PV,2020,2.606,4.606,0.201765,False
+COK,Cook Islands (the),Other,2021,3.45,3.211,0.106247,False
+COK,Cook Islands (the),Solar PV,2021,2.606,2.838,0.124318,False
+COK,Cook Islands (the),Other,2022,3.45,3.626,0.119979,False
+COK,Cook Islands (the),Solar PV,2022,2.606,2.817,0.123398,False
+COL,Colombia,Other,2015,215.0,334.632,0.177674,False
+COL,Colombia,Hydropower,2015,0.318,0.836,0.300106,False
+COL,Colombia,Solar PV,2015,1.463,9.0,0.702254,False
+COL,Colombia,Bioenergy,2015,0.059,0.156,0.301834,False
+COL,Colombia,Other,2016,215.0,376.68,0.2,False
+COL,Colombia,Hydropower,2016,0.318,0.836,0.300106,False
+COL,Colombia,Solar PV,2016,1.52,9.0,0.675919,False
+COL,Colombia,Bioenergy,2016,0.059,0.156,0.301834,False
+COL,Colombia,Other,2017,220.382,381.395,0.197558,False
+COL,Colombia,Hydropower,2017,5.318,7.406,0.158976,False
+COL,Colombia,Solar PV,2017,1.52,9.0,0.675919,False
+COL,Colombia,Bioenergy,2017,0.059,0.156,0.301834,False
+COL,Colombia,Other,2018,233.473,397.577,0.194393,False
+COL,Colombia,Hydropower,2018,5.318,1.025,0.022002,False
+COL,Colombia,Solar PV,2018,3.577,9.0,0.287223,False
+COL,Colombia,Bioenergy,2018,0.059,0.156,0.301834,False
+COL,Colombia,Other,2019,270.555,441.529,0.186294,False
+COL,Colombia,Hydropower,2019,9.405,1.11,0.013473,False
+COL,Colombia,Solar PV,2019,4.636,10.0,0.246237,False
+COL,Colombia,Bioenergy,2019,0.059,0.156,0.301834,False
+COL,Colombia,Other,2020,271.87,475.164,0.199516,False
+COL,Colombia,Hydropower,2020,9.405,1.041,0.012635,False
+COL,Colombia,Solar PV,2020,11.826,10.0,0.096529,False
+COL,Colombia,Bioenergy,2020,0.059,0.156,0.301834,False
+COL,Colombia,Other,2021,255.677,462.131,0.206333,False
+COL,Colombia,Hydropower,2021,4.275,17.975,0.479986,False
+COL,Colombia,Solar PV,2021,22.262,12.0,0.061534,False
+COL,Colombia,Bioenergy,2021,0.059,0.156,0.301834,False
+COL,Colombia,Bioenergy,2021,1.0,2.628,0.3,False
+COL,Colombia,Bioenergy,2021,4.52,11.879,0.300011,False
+COL,Colombia,Other,2022,265.922,456.921,0.196147,False
+COL,Colombia,Hydropower,2022,4.275,11.235,0.300008,False
+COL,Colombia,Solar PV,2022,37.233,29.0,0.088913,False
+COL,Colombia,Bioenergy,2022,0.059,0.156,0.301834,False
+COL,Colombia,Bioenergy,2022,1.0,2.628,0.3,False
+COL,Colombia,Bioenergy,2022,4.52,11.879,0.300011,False
+COM,Comoros (the),Solar PV,2016,0.805,1.151,0.163221,False
+COM,Comoros (the),Solar PV,2017,1.146,1.638,0.163164,False
+COM,Comoros (the),Solar PV,2018,1.146,1.638,0.163164,False
+COM,Comoros (the),Solar PV,2019,1.165,1.666,0.163247,False
+COM,Comoros (the),Solar PV,2020,1.152,1.648,0.163305,False
+COM,Comoros (the),Solar PV,2021,0.362,0.517,0.163034,False
+CPV,Cabo Verde,Solar PV,2016,0.268,0.042,0.01789,False
+CPV,Cabo Verde,Solar PV,2017,0.426,0.062,0.016614,False
+CPV,Cabo Verde,Solar PV,2018,0.998,0.067,0.007664,False
+CPV,Cabo Verde,Solar PV,2019,1.139,0.067,0.006715,False
+CPV,Cabo Verde,Solar PV,2020,1.305,0.067,0.005861,False
+CPV,Cabo Verde,Solar PV,2021,1.427,0.067,0.00536,False
+CPV,Cabo Verde,Solar PV,2022,1.623,0.067,0.004713,False
+CRI,Costa Rica,Solar PV,2015,1.344,1.93,0.163928,False
+CRI,Costa Rica,Solar PV,2016,1.432,2.057,0.163979,False
+CRI,Costa Rica,Solar PV,2017,1.541,2.213,0.163936,False
+CRI,Costa Rica,Solar PV,2018,1.568,2.251,0.16388,False
+CRI,Costa Rica,Solar PV,2019,1.581,2.27,0.163904,False
+CRI,Costa Rica,Solar PV,2020,1.64,2.355,0.163924,False
+CRI,Costa Rica,Solar PV,2021,1.77,2.542,0.163945,False
+CRI,Costa Rica,Solar PV,2022,1.77,2.542,0.163945,False
+CUB,Cuba,Other,2015,31.8,39.946,0.143398,False
+CUB,Cuba,Other,2016,32.3,42.114,0.14884,False
+CUB,Cuba,Other,2017,75.2,70.628,0.107215,False
+CUB,Cuba,Solar PV,2017,0.467,0.376,0.091911,False
+CUB,Cuba,Other,2018,95.82,112.36,0.13386,False
+CUB,Cuba,Solar PV,2018,0.835,1.048,0.143275,False
+CUB,Cuba,Other,2019,106.1,132.661,0.142733,False
+CUB,Cuba,Wind,2019,0.45,0.986,0.250127,False
+CUB,Cuba,Hydropower,2019,1.9,3.329,0.200012,False
+CUB,Cuba,Solar PV,2019,7.0,6.304,0.102805,False
+CUB,Cuba,Other,2020,105.2,138.824,0.150642,False
+CUB,Cuba,Wind,2020,0.45,0.986,0.250127,False
+CUB,Cuba,Hydropower,2020,1.9,3.329,0.200012,False
+CUB,Cuba,Solar PV,2020,7.224,11.444,0.180841,False
+CUB,Cuba,Other,2021,104.3,137.642,0.150648,False
+CUB,Cuba,Wind,2021,0.45,0.986,0.250127,False
+CUB,Cuba,Hydropower,2021,1.9,3.329,0.200012,False
+CUB,Cuba,Solar PV,2021,7.947,12.206,0.175334,False
+CUB,Cuba,Other,2022,109.1,140.204,0.1467,False
+CUB,Cuba,Wind,2022,0.45,0.986,0.250127,False
+CUB,Cuba,Hydropower,2022,1.9,3.329,0.200012,False
+CUB,Cuba,Solar PV,2022,7.947,12.787,0.18368,False
+CUW,Curaçao,Other,2015,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2016,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2017,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2018,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2019,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2020,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2021,30.0,13.14,0.05,False
+CUW,Curaçao,Other,2022,30.0,13.14,0.05,False
+CYM,Cayman Islands,Other,2015,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2016,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2017,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2018,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2019,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2020,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2021,13.7,24.002,0.199997,False
+CYM,Cayman Islands,Other,2022,13.7,24.002,0.199997,False
+DJI,Djibouti,Solar PV,2015,0.3,0.5,0.190259,False
+DJI,Djibouti,Solar PV,2016,0.362,0.6,0.189208,False
+DJI,Djibouti,Solar PV,2017,0.362,0.6,0.189208,False
+DJI,Djibouti,Solar PV,2018,0.362,0.6,0.189208,False
+DJI,Djibouti,Solar PV,2019,0.362,0.6,0.189208,False
+DJI,Djibouti,Solar PV,2020,0.362,0.6,0.189208,False
+DJI,Djibouti,Solar PV,2021,0.362,0.6,0.189208,False
+DJI,Djibouti,Solar PV,2022,0.362,0.6,0.189208,False
+DOM,Dominican Republic (the),Bioenergy,2015,1.72,13.711,0.90999,False
+DOM,Dominican Republic (the),Other,2015,16.89535,59.5341,0.402249,False
+DOM,Dominican Republic (the),Other,2015,321.01165,1131.1479,0.402249,False
+DOM,Dominican Republic (the),Hydropower,2015,1.196,5.237,0.499859,False
+DOM,Dominican Republic (the),Solar PV,2015,1.5,4.984,0.3793,False
+DOM,Dominican Republic (the),Bioenergy,2015,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2016,2.0,15.704,0.896347,False
+DOM,Dominican Republic (the),Other,2016,17.58695,62.06445,0.402855,False
+DOM,Dominican Republic (the),Other,2016,334.15205,1179.22455,0.402855,False
+DOM,Dominican Republic (the),Hydropower,2016,1.317,5.767,0.499873,False
+DOM,Dominican Republic (the),Solar PV,2016,1.51,8.382,0.633675,False
+DOM,Dominican Republic (the),Bioenergy,2016,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2017,2.0,15.704,0.896347,False
+DOM,Dominican Republic (the),Other,2017,17.65795,63.62265,0.411308,False
+DOM,Dominican Republic (the),Other,2017,335.50105,1208.83035,0.411308,False
+DOM,Dominican Republic (the),Hydropower,2017,1.448,6.341,0.499902,False
+DOM,Dominican Republic (the),Solar PV,2017,1.55,18.827,1.386581,True
+DOM,Dominican Republic (the),Bioenergy,2017,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2017,31.0,122.202,0.45,False
+DOM,Dominican Republic (the),Bioenergy,2018,2.0,15.704,0.896347,False
+DOM,Dominican Republic (the),Other,2018,17.65795,69.15195,0.447054,False
+DOM,Dominican Republic (the),Other,2018,335.50105,1313.88705,0.447054,False
+DOM,Dominican Republic (the),Hydropower,2018,1.528,6.691,0.499877,False
+DOM,Dominican Republic (the),Solar PV,2018,3.6,28.251,0.895833,False
+DOM,Dominican Republic (the),Bioenergy,2018,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2018,31.0,122.202,0.45,False
+DOM,Dominican Republic (the),Bioenergy,2019,2.0,14.016,0.8,False
+DOM,Dominican Republic (the),Other,2019,17.75295,69.15195,0.444662,False
+DOM,Dominican Republic (the),Other,2019,337.30605,1313.88705,0.444662,False
+DOM,Dominican Republic (the),Hydropower,2019,1.665,6.993,0.479452,False
+DOM,Dominican Republic (the),Solar PV,2019,3.8,0.465,0.013969,False
+DOM,Dominican Republic (the),Bioenergy,2019,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2019,31.0,122.202,0.45,False
+DOM,Dominican Republic (the),Bioenergy,2020,2.0,14.016,0.8,False
+DOM,Dominican Republic (the),Other,2020,17.75295,69.15195,0.444662,False
+DOM,Dominican Republic (the),Other,2020,337.30605,1313.88705,0.444662,False
+DOM,Dominican Republic (the),Hydropower,2020,1.685,7.338,0.497134,False
+DOM,Dominican Republic (the),Solar PV,2020,4.5,1.549,0.039295,False
+DOM,Dominican Republic (the),Bioenergy,2020,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2020,31.0,122.202,0.45,False
+DOM,Dominican Republic (the),Bioenergy,2021,2.0,14.016,0.8,False
+DOM,Dominican Republic (the),Other,2021,337.30605,1383.039,0.468065,False
+DOM,Dominican Republic (the),Hydropower,2021,1.685,4.38,0.296736,False
+DOM,Dominican Republic (the),Solar PV,2021,6.5,4.647,0.081612,False
+DOM,Dominican Republic (the),Bioenergy,2021,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2021,31.0,122.202,0.45,False
+DOM,Dominican Republic (the),Bioenergy,2022,4.34,22.215,0.584322,False
+DOM,Dominican Republic (the),Other,2022,355.059,1383.039,0.444662,False
+DOM,Dominican Republic (the),Hydropower,2022,1.86,8.147,0.500012,False
+DOM,Dominican Republic (the),Solar PV,2022,11.769,12.809,0.124243,False
+DOM,Dominican Republic (the),Bioenergy,2022,18.05,96.452,0.61,False
+DOM,Dominican Republic (the),Bioenergy,2022,31.0,122.202,0.45,False
+DZA,Algeria,Wind,2015,10.2,19.235,0.215272,False
+DZA,Algeria,Solar PV,2015,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2016,10.2,19.4,0.217119,False
+DZA,Algeria,Solar PV,2016,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2017,10.2,19.4,0.217119,False
+DZA,Algeria,Solar PV,2017,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2018,10.0,10.0,0.114155,False
+DZA,Algeria,Solar PV,2018,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2019,10.0,10.0,0.114155,False
+DZA,Algeria,Solar PV,2019,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2020,10.0,8.0,0.091324,False
+DZA,Algeria,Solar PV,2020,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2021,10.0,11.0,0.125571,False
+DZA,Algeria,Solar PV,2021,18.9,33.0,0.199319,False
+DZA,Algeria,Wind,2022,10.0,16.0,0.182648,False
+DZA,Algeria,Solar PV,2022,38.2,68.0,0.203208,False
+ECU,Ecuador,Other,2015,117.897,311.1778,0.301302,False
+ECU,Ecuador,Other,2015,865.307,2800.6002,0.369468,False
+ECU,Ecuador,Wind,2015,4.65,6.344,0.155742,False
+ECU,Ecuador,Hydropower,2015,5.66,19.21,0.387442,False
+ECU,Ecuador,Solar PV,2015,1.94,2.756,0.162171,False
+ECU,Ecuador,Other,2016,105.722,360.6809,0.389452,False
+ECU,Ecuador,Other,2016,1030.795,3246.1281,0.359492,False
+ECU,Ecuador,Wind,2016,4.65,5.938,0.145775,False
+ECU,Ecuador,Hydropower,2016,5.66,17.558,0.354123,False
+ECU,Ecuador,Solar PV,2016,2.01,2.944,0.167201,False
+ECU,Ecuador,Other,2017,105.722,369.4947,0.398969,False
+ECU,Ecuador,Other,2017,1127.1196,3325.4523,0.336804,False
+ECU,Ecuador,Wind,2017,4.65,6.207,0.152379,False
+ECU,Ecuador,Hydropower,2017,5.66,16.858,0.340005,False
+ECU,Ecuador,Solar PV,2017,2.01,3.235,0.183727,False
+ECU,Ecuador,Other,2018,108.177,384.1386,0.405367,False
+ECU,Ecuador,Other,2018,1184.327021,3457.2474,0.333238,False
+ECU,Ecuador,Wind,2018,4.65,6.556,0.160947,False
+ECU,Ecuador,Hydropower,2018,6.06,16.411,0.309142,False
+ECU,Ecuador,Solar PV,2018,3.169,3.311,0.11927,False
+ECU,Ecuador,Other,2019,108.177,408.8313,0.431425,False
+ECU,Ecuador,Other,2019,1245.039021,3679.4817,0.337365,False
+ECU,Ecuador,Wind,2019,4.65,5.546,0.136152,False
+ECU,Ecuador,Hydropower,2019,6.06,21.44,0.403876,False
+ECU,Ecuador,Solar PV,2019,3.169,4.492,0.161813,False
+ECU,Ecuador,Other,2020,121.25,391.766,0.368842,False
+ECU,Ecuador,Other,2020,1236.907021,3525.894,0.325408,False
+ECU,Ecuador,Wind,2020,4.65,5.463,0.134114,False
+ECU,Ecuador,Hydropower,2020,6.06,20.408,0.384436,False
+ECU,Ecuador,Solar PV,2020,3.169,3.949,0.142253,False
+ECU,Ecuador,Other,2021,165.05,389.09233,0.269112,False
+ECU,Ecuador,Other,2021,1254.515021,3619.824726,0.329388,False
+ECU,Ecuador,Wind,2021,4.65,1.951,0.047896,False
+ECU,Ecuador,Hydropower,2021,6.06,19.084,0.359495,False
+ECU,Ecuador,Solar PV,2021,3.192,3.425,0.122488,False
+ECU,Ecuador,Other,2022,143.767,376.254336,0.298757,False
+ECU,Ecuador,Other,2022,1225.955021,3750.34314,0.349215,False
+ECU,Ecuador,Wind,2022,4.65,2.708,0.06648,False
+ECU,Ecuador,Hydropower,2022,6.06,10.765,0.202786,False
+ECU,Ecuador,Solar PV,2022,4.192,5.227,0.14234,False
+EGY,Egypt,Other,2015,206.9,200.31,0.110519,False
+EGY,Egypt,Wind,2015,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2015,16.0,43.97,0.313713,False
+EGY,Egypt,Other,2016,231.0,118.162,0.058393,False
+EGY,Egypt,Wind,2016,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2016,30.0,25.938,0.098699,False
+EGY,Egypt,Other,2017,185.15,101.0,0.062272,False
+EGY,Egypt,Wind,2017,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2017,30.0,21.95,0.083524,False
+EGY,Egypt,Other,2018,171.5,90.0,0.059907,False
+EGY,Egypt,Wind,2018,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2018,44.2,25.0,0.064567,False
+EGY,Egypt,Other,2019,174.8,118.0,0.077061,False
+EGY,Egypt,Wind,2019,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2019,30.2,24.0,0.090719,False
+EGY,Egypt,Other,2020,178.89,113.89,0.072677,False
+EGY,Egypt,Wind,2020,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2020,32.0,22.51,0.080301,False
+EGY,Egypt,Other,2021,186.6,120.18,0.073522,False
+EGY,Egypt,Wind,2021,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2021,30.5,26.42,0.098885,False
+EGY,Egypt,Other,2022,176.6,136.82,0.088441,False
+EGY,Egypt,Wind,2022,5.0,12.445,0.284132,False
+EGY,Egypt,Solar PV,2022,66.0,26.06,0.045074,False
+ERI,Eritrea,Wind,2015,0.825,2.0,0.27674,False
+ERI,Eritrea,Solar PV,2015,7.859,15.034,0.218375,False
+ERI,Eritrea,Wind,2016,0.825,2.0,0.27674,False
+ERI,Eritrea,Solar PV,2016,9.014,17.244,0.218382,False
+ERI,Eritrea,Wind,2017,0.825,1.445,0.199945,False
+ERI,Eritrea,Solar PV,2017,23.354,44.677,0.218383,False
+ERI,Eritrea,Other,2018,1.0,0.613,0.069977,False
+ERI,Eritrea,Wind,2018,0.825,1.445,0.199945,False
+ERI,Eritrea,Solar PV,2018,25.864,49.478,0.21838,False
+ERI,Eritrea,Other,2019,1.0,0.613,0.069977,False
+ERI,Eritrea,Wind,2019,0.825,1.445,0.199945,False
+ERI,Eritrea,Solar PV,2019,25.919,49.583,0.218379,False
+ERI,Eritrea,Other,2020,1.0,0.613,0.069977,False
+ERI,Eritrea,Wind,2020,0.825,1.445,0.199945,False
+ERI,Eritrea,Solar PV,2020,25.906,49.559,0.218383,False
+ERI,Eritrea,Other,2021,1.0,0.613,0.069977,False
+ERI,Eritrea,Wind,2021,0.825,1.445,0.199945,False
+ERI,Eritrea,Solar PV,2021,25.125,48.063,0.218374,False
+ERI,Eritrea,Other,2022,1.0,0.613,0.069977,False
+ERI,Eritrea,Wind,2022,0.825,1.445,0.199945,False
+ERI,Eritrea,Solar PV,2022,24.785,47.414,0.21838,False
+ESP,Spain,Solar PV,2015,27.0,30.0,0.126839,False
+ESP,Spain,Solar PV,2016,26.0,31.0,0.136108,False
+ESP,Spain,Solar PV,2017,27.0,33.0,0.139523,False
+ESP,Spain,Solar PV,2018,32.907,36.0,0.124885,False
+ESP,Spain,Solar PV,2019,35.182,39.0,0.126544,False
+ESP,Spain,Solar PV,2020,35.166,39.0,0.126601,False
+ESP,Spain,Solar PV,2021,36.797,41.0,0.127194,False
+ESP,Spain,Solar PV,2022,36.797,41.0,0.127194,False
+ETH,Ethiopia,Hydropower,2015,1.279,5.883,0.525078,False
+ETH,Ethiopia,Solar PV,2015,9.89,18.039,0.208215,False
+ETH,Ethiopia,Solar PV,2016,14.04,20.835,0.169403,False
+ETH,Ethiopia,Solar PV,2017,12.494,22.383,0.204509,False
+ETH,Ethiopia,Solar PV,2018,12.346,19.754,0.182652,False
+ETH,Ethiopia,Solar PV,2019,12.346,19.754,0.182652,False
+ETH,Ethiopia,Solar PV,2020,20.184,32.295,0.182652,False
+ETH,Ethiopia,Solar PV,2021,21.184,33.895,0.182652,False
+ETH,Ethiopia,Solar PV,2022,21.184,33.895,0.182652,False
+FJI,Fiji,Other,2015,20.694,51.122,0.282007,False
+FJI,Fiji,Hydropower,2015,0.13,0.384,0.337197,False
+FJI,Fiji,Solar PV,2015,2.494,3.292,0.150681,False
+FJI,Fiji,Other,2016,20.694,51.122,0.282007,False
+FJI,Fiji,Hydropower,2016,0.13,0.468,0.410959,False
+FJI,Fiji,Solar PV,2016,4.497,5.936,0.150684,False
+FJI,Fiji,Other,2017,20.694,51.122,0.282007,False
+FJI,Fiji,Hydropower,2017,0.13,0.462,0.40569,False
+FJI,Fiji,Solar PV,2017,4.564,6.024,0.150673,False
+FJI,Fiji,Other,2018,20.694,51.122,0.282007,False
+FJI,Fiji,Hydropower,2018,0.13,0.533,0.468037,False
+FJI,Fiji,Solar PV,2018,4.977,6.57,0.150693,False
+FJI,Fiji,Other,2019,39.594,109.069,0.314462,False
+FJI,Fiji,Hydropower,2019,0.13,0.526,0.46189,False
+FJI,Fiji,Solar PV,2019,5.068,6.69,0.15069,False
+FJI,Fiji,Other,2020,39.642,109.216,0.314504,False
+FJI,Fiji,Hydropower,2020,0.13,0.525,0.461012,False
+FJI,Fiji,Solar PV,2020,5.17,6.824,0.150676,False
+FJI,Fiji,Other,2021,39.642,109.216,0.314504,False
+FJI,Fiji,Hydropower,2021,0.13,0.515,0.45223,False
+FJI,Fiji,Solar PV,2021,5.459,7.206,0.150687,False
+FJI,Fiji,Other,2022,39.642,109.216,0.314504,False
+FJI,Fiji,Hydropower,2022,0.13,0.562,0.493502,False
+FJI,Fiji,Solar PV,2022,5.75,7.59,0.150685,False
+FLK,Falkland Islands (Malvinas),Other,2015,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2015,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2015,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2016,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2016,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2016,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2017,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2017,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2017,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2018,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2018,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2018,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2019,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2019,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2019,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2020,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2020,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2020,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2021,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2021,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2021,0.07,0.123,0.200587,False
+FLK,Falkland Islands (Malvinas),Other,2022,1.0,1.752,0.2,False
+FLK,Falkland Islands (Malvinas),Wind,2022,0.34,1.191,0.399879,False
+FLK,Falkland Islands (Malvinas),Solar PV,2022,0.07,0.123,0.200587,False
+FRA,France,Solar PV,2018,33.421,58.342,0.199277,False
+FRA,France,Solar PV,2019,69.485,89.004,0.146223,False
+FRA,France,Solar PV,2020,243.771,244.687,0.114584,False
+FRA,France,Solar PV,2021,373.41,356.929,0.109117,False
+FRA,France,Solar PV,2022,373.41,356.929,0.109117,False
+FSM,Micronesia (Federated States of),Solar PV,2015,0.388,0.555,0.163289,False
+FSM,Micronesia (Federated States of),Solar PV,2016,0.388,0.555,0.163289,False
+FSM,Micronesia (Federated States of),Solar PV,2017,0.388,0.555,0.163289,False
+FSM,Micronesia (Federated States of),Solar PV,2018,0.395,0.565,0.163285,False
+FSM,Micronesia (Federated States of),Solar PV,2019,0.395,0.565,0.163285,False
+FSM,Micronesia (Federated States of),Solar PV,2020,0.395,0.565,0.163285,False
+FSM,Micronesia (Federated States of),Solar PV,2021,0.395,0.565,0.163285,False
+FSM,Micronesia (Federated States of),Solar PV,2022,0.395,0.565,0.163285,False
+GAB,Gabon,Bioenergy,2015,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2015,0.58,1.08,0.212565,False
+GAB,Gabon,Solar PV,2015,0.058,0.08,0.157456,False
+GAB,Gabon,Bioenergy,2016,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2016,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2016,0.066,0.09,0.155666,False
+GAB,Gabon,Bioenergy,2017,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2017,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2017,0.081,0.11,0.155026,False
+GAB,Gabon,Bioenergy,2018,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2018,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2018,0.086,0.12,0.159286,False
+GAB,Gabon,Bioenergy,2019,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2019,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2019,0.098,0.13,0.15143,False
+GAB,Gabon,Bioenergy,2020,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2020,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2020,0.09,0.12,0.152207,False
+GAB,Gabon,Bioenergy,2021,1.2,1.22,0.116058,False
+GAB,Gabon,Hydropower,2021,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2021,0.49,0.67,0.15609,False
+GAB,Gabon,Hydropower,2022,0.58,1.387,0.272989,False
+GAB,Gabon,Solar PV,2022,0.51,0.7,0.156684,False
+GEO,Georgia,Solar PV,2016,0.25,0.318,0.145205,False
+GEO,Georgia,Solar PV,2017,0.25,0.318,0.145205,False
+GEO,Georgia,Solar PV,2018,0.262,0.332,0.144655,False
+GEO,Georgia,Solar PV,2019,0.656,0.833,0.144956,False
+GEO,Georgia,Solar PV,2020,0.656,0.833,0.144956,False
+GEO,Georgia,Solar PV,2021,0.656,0.833,0.144956,False
+GEO,Georgia,Solar PV,2022,0.656,0.833,0.144956,False
+GHA,Ghana,Solar PV,2015,9.028,12.64,0.159827,False
+GHA,Ghana,Bioenergy,2015,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2015,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2016,10.597,14.835,0.159809,False
+GHA,Ghana,Bioenergy,2016,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2016,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2017,12.017,16.823,0.15981,False
+GHA,Ghana,Bioenergy,2017,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2017,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2018,12.483,17.476,0.159816,False
+GHA,Ghana,Bioenergy,2018,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2018,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2019,13.3,18.62,0.159817,False
+GHA,Ghana,Bioenergy,2019,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2019,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2020,13.875,19.425,0.159817,False
+GHA,Ghana,Bioenergy,2020,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2020,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2021,14.372,20.121,0.159819,False
+GHA,Ghana,Bioenergy,2021,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2021,2.15,5.0,0.265477,False
+GHA,Ghana,Solar PV,2022,14.801,20.722,0.159822,False
+GHA,Ghana,Bioenergy,2022,6.124,14.4,0.268425,False
+GHA,Ghana,Bioenergy,2022,2.15,5.0,0.265477,False
+GIN,Guinea,Hydropower,2015,2.22,6.452,0.33177,False
+GIN,Guinea,Solar PV,2015,0.073,0.112,0.175142,False
+GIN,Guinea,Hydropower,2016,2.22,9.843,0.50614,False
+GIN,Guinea,Solar PV,2016,0.227,0.35,0.17601,False
+GIN,Guinea,Hydropower,2017,2.22,9.024,0.464026,False
+GIN,Guinea,Solar PV,2017,0.426,0.656,0.175788,False
+GIN,Guinea,Hydropower,2018,2.22,9.024,0.464026,False
+GIN,Guinea,Solar PV,2018,12.9,19.878,0.175905,False
+GIN,Guinea,Hydropower,2019,2.22,9.024,0.464026,False
+GIN,Guinea,Solar PV,2019,14.014,21.596,0.175917,False
+GIN,Guinea,Hydropower,2020,2.22,9.024,0.464026,False
+GIN,Guinea,Solar PV,2020,14.63,22.545,0.175915,False
+GIN,Guinea,Hydropower,2021,2.22,9.024,0.464026,False
+GIN,Guinea,Solar PV,2021,14.961,23.055,0.175914,False
+GIN,Guinea,Hydropower,2022,2.22,9.024,0.464026,False
+GIN,Guinea,Solar PV,2022,16.059,24.747,0.175914,False
+GMB,Gambia (the),Solar PV,2015,0.338,0.539,0.18204,False
+GMB,Gambia (the),Solar PV,2016,0.799,1.274,0.18202,False
+GMB,Gambia (the),Solar PV,2017,1.11,1.77,0.182031,False
+GMB,Gambia (the),Solar PV,2018,1.149,1.831,0.181913,False
+GMB,Gambia (the),Solar PV,2019,1.152,1.836,0.181935,False
+GMB,Gambia (the),Solar PV,2020,1.142,1.821,0.182029,False
+GMB,Gambia (the),Solar PV,2021,1.129,1.738,0.175732,False
+GMB,Gambia (the),Solar PV,2022,1.045,1.609,0.175766,False
+GNB,Guinea-Bissau,Solar PV,2015,0.185,0.299,0.1845,False
+GNB,Guinea-Bissau,Solar PV,2016,0.702,1.134,0.184405,False
+GNB,Guinea-Bissau,Solar PV,2017,0.947,1.53,0.184432,False
+GNB,Guinea-Bissau,Solar PV,2018,1.828,2.952,0.184347,False
+GNB,Guinea-Bissau,Solar PV,2019,1.824,2.946,0.184376,False
+GNB,Guinea-Bissau,Solar PV,2020,1.763,2.847,0.184345,False
+GNB,Guinea-Bissau,Solar PV,2021,2.053,3.316,0.184383,False
+GNB,Guinea-Bissau,Solar PV,2022,1.805,2.914,0.184293,False
+GNQ,Equatorial Guinea,Solar PV,2016,0.16,0.197,0.140554,False
+GNQ,Equatorial Guinea,Solar PV,2017,0.354,0.436,0.140598,False
+GNQ,Equatorial Guinea,Solar PV,2018,0.354,0.436,0.140598,False
+GNQ,Equatorial Guinea,Solar PV,2019,0.336,0.413,0.140316,False
+GNQ,Equatorial Guinea,Solar PV,2020,0.325,0.4,0.140499,False
+GNQ,Equatorial Guinea,Solar PV,2021,0.189,0.233,0.140731,False
+GRL,Greenland,Other,2015,96.0,129.347,0.153809,False
+GRL,Greenland,Other,2016,96.0,122.814,0.14604,False
+GRL,Greenland,Other,2017,96.0,148.996,0.177174,False
+GRL,Greenland,Other,2018,96.0,149.424,0.177683,False
+GRL,Greenland,Solar PV,2018,0.139,0.122,0.100194,False
+GRL,Greenland,Other,2019,96.0,126.807,0.150788,False
+GRL,Greenland,Solar PV,2019,0.139,0.122,0.100194,False
+GRL,Greenland,Other,2020,96.0,139.461,0.165835,False
+GRL,Greenland,Solar PV,2020,0.341,0.299,0.100095,False
+GRL,Greenland,Other,2021,96.0,119.122,0.14165,False
+GRL,Greenland,Solar PV,2021,0.59,0.517,0.100031,False
+GRL,Greenland,Other,2022,96.0,123.776,0.147184,False
+GRL,Greenland,Wind,2022,0.11,0.033,0.034247,False
+GRL,Greenland,Solar PV,2022,0.62,0.543,0.099978,False
+GTM,Guatemala,Solar PV,2015,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2016,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2017,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2018,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2019,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2020,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2021,8.308,11.54,0.158564,False
+GTM,Guatemala,Solar PV,2022,8.308,11.54,0.158564,False
+GUF,French Guiana,Other,2015,6.04,15.873,0.299998,False
+GUF,French Guiana,Hydropower,2015,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2015,0.161,0.282,0.199949,False
+GUF,French Guiana,Other,2016,6.04,15.873,0.299998,False
+GUF,French Guiana,Hydropower,2016,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2016,0.161,0.282,0.199949,False
+GUF,French Guiana,Other,2017,6.097,15.948,0.298597,False
+GUF,French Guiana,Hydropower,2017,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2017,0.161,0.282,0.199949,False
+GUF,French Guiana,Other,2018,6.097,16.023,0.300002,False
+GUF,French Guiana,Hydropower,2018,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2018,0.161,0.282,0.199949,False
+GUF,French Guiana,Other,2019,6.097,16.023,0.300002,False
+GUF,French Guiana,Hydropower,2019,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2019,0.161,0.282,0.199949,False
+GUF,French Guiana,Bioenergy,2019,3.1,4.073,0.149985,False
+GUF,French Guiana,Other,2020,6.097,16.023,0.300002,False
+GUF,French Guiana,Hydropower,2020,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2020,0.161,0.282,0.199949,False
+GUF,French Guiana,Bioenergy,2020,3.1,8.147,0.300007,False
+GUF,French Guiana,Other,2021,6.097,16.02,0.299945,False
+GUF,French Guiana,Hydropower,2021,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2021,0.161,0.282,0.199949,False
+GUF,French Guiana,Bioenergy,2021,3.1,8.147,0.300007,False
+GUF,French Guiana,Other,2022,6.097,16.02,0.299945,False
+GUF,French Guiana,Hydropower,2022,1.05,4.599,0.5,False
+GUF,French Guiana,Solar PV,2022,0.161,0.282,0.199949,False
+GUF,French Guiana,Bioenergy,2022,3.1,8.147,0.300007,False
+GUY,Guyana,Other,2015,115.208,164.718,0.163213,False
+GUY,Guyana,Wind,2015,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2015,2.33,4.082,0.199992,False
+GUY,Guyana,Solar PV,2015,1.476,1.919,0.148417,False
+GUY,Guyana,Bioenergy,2015,43.275,26.888,0.070928,False
+GUY,Guyana,Other,2016,99.634,157.467,0.180417,False
+GUY,Guyana,Wind,2016,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2016,2.33,4.082,0.199992,False
+GUY,Guyana,Solar PV,2016,1.652,2.366,0.163494,False
+GUY,Guyana,Bioenergy,2016,33.735,19.418,0.065708,False
+GUY,Guyana,Other,2017,101.204,149.727,0.168888,False
+GUY,Guyana,Wind,2017,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2017,2.33,4.082,0.199992,False
+GUY,Guyana,Solar PV,2017,1.665,2.509,0.172021,False
+GUY,Guyana,Bioenergy,2017,33.735,15.887,0.05376,False
+GUY,Guyana,Other,2018,102.774,145.644,0.161773,False
+GUY,Guyana,Wind,2018,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2018,2.33,4.082,0.199992,False
+GUY,Guyana,Solar PV,2018,1.684,2.534,0.171775,False
+GUY,Guyana,Bioenergy,2018,18.735,18.966,0.115563,False
+GUY,Guyana,Bioenergy,2018,0.63,4.41,0.799087,False
+GUY,Guyana,Other,2019,104.344,385.502,0.42175,False
+GUY,Guyana,Wind,2019,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2019,2.35,4.1,0.199164,False
+GUY,Guyana,Solar PV,2019,1.808,2.642,0.166813,False
+GUY,Guyana,Bioenergy,2019,18.735,8.45,0.051487,False
+GUY,Guyana,Bioenergy,2019,0.63,4.41,0.799087,False
+GUY,Guyana,Other,2020,104.344,375.728,0.411057,False
+GUY,Guyana,Wind,2020,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2020,2.35,4.117,0.19999,False
+GUY,Guyana,Solar PV,2020,1.808,2.736,0.172748,False
+GUY,Guyana,Bioenergy,2020,18.735,9.0,0.054838,False
+GUY,Guyana,Bioenergy,2020,0.63,4.41,0.799087,False
+GUY,Guyana,Other,2021,104.344,344.434,0.37682,False
+GUY,Guyana,Wind,2021,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2021,2.35,4.117,0.19999,False
+GUY,Guyana,Solar PV,2021,1.808,2.736,0.172748,False
+GUY,Guyana,Bioenergy,2021,18.735,9.0,0.054838,False
+GUY,Guyana,Bioenergy,2021,0.63,4.41,0.799087,False
+GUY,Guyana,Other,2022,104.344,324.611,0.355134,False
+GUY,Guyana,Wind,2022,0.133,0.35,0.300409,False
+GUY,Guyana,Hydropower,2022,2.35,4.117,0.19999,False
+GUY,Guyana,Solar PV,2022,1.808,2.736,0.172748,False
+GUY,Guyana,Bioenergy,2022,18.735,9.0,0.054838,False
+GUY,Guyana,Bioenergy,2022,0.63,4.41,0.799087,False
+HND,Honduras,Other,2015,15.7,104.205,0.757678,False
+HND,Honduras,Wind,2015,3.9,3.416,0.099988,False
+HND,Honduras,Hydropower,2015,6.63,0.081,0.001395,False
+HND,Honduras,Solar PV,2015,5.156,7.122,0.157683,False
+HND,Honduras,Bioenergy,2015,3.5,7.969,0.259915,False
+HND,Honduras,Other,2016,15.7,108.011,0.785352,False
+HND,Honduras,Wind,2016,3.9,3.416,0.099988,False
+HND,Honduras,Hydropower,2016,6.63,0.088,0.001515,False
+HND,Honduras,Solar PV,2016,0.13,0.079,0.069371,False
+HND,Honduras,Bioenergy,2016,3.5,8.862,0.289041,False
+HND,Honduras,Other,2017,43.7,111.962,0.292473,False
+HND,Honduras,Wind,2017,3.9,2.063,0.060385,False
+HND,Honduras,Hydropower,2017,6.63,0.096,0.001653,False
+HND,Honduras,Solar PV,2017,0.709,0.983,0.158272,False
+HND,Honduras,Bioenergy,2017,3.5,8.588,0.280104,False
+HND,Honduras,Other,2018,44.0,113.333,0.294035,False
+HND,Honduras,Wind,2018,3.9,1.824,0.05339,False
+HND,Honduras,Hydropower,2018,6.63,0.104,0.001791,False
+HND,Honduras,Solar PV,2018,0.721,1.069,0.169254,False
+HND,Honduras,Bioenergy,2018,3.5,9.404,0.306719,False
+HND,Honduras,Other,2019,44.0,122.867,0.318771,False
+HND,Honduras,Wind,2019,3.9,1.084,0.031729,False
+HND,Honduras,Hydropower,2019,6.63,0.099,0.001705,False
+HND,Honduras,Solar PV,2019,2.131,3.31,0.177313,False
+HND,Honduras,Bioenergy,2019,3.5,11.109,0.362329,False
+HND,Honduras,Other,2020,44.0,113.902,0.295512,False
+HND,Honduras,Wind,2020,3.9,3.416,0.099988,False
+HND,Honduras,Hydropower,2020,6.63,11.616,0.200004,False
+HND,Honduras,Solar PV,2020,9.155,14.15,0.176439,False
+HND,Honduras,Other,2021,44.0,113.902,0.295512,False
+HND,Honduras,Wind,2021,3.9,3.416,0.099988,False
+HND,Honduras,Hydropower,2021,6.63,11.616,0.200004,False
+HND,Honduras,Solar PV,2021,9.155,14.15,0.176439,False
+HND,Honduras,Other,2022,44.0,113.902,0.295512,False
+HND,Honduras,Wind,2022,3.9,3.416,0.099988,False
+HND,Honduras,Hydropower,2022,6.63,11.616,0.200004,False
+HND,Honduras,Solar PV,2022,9.18,14.189,0.176443,False
+HTI,Haiti,Solar PV,2015,1.154,1.688,0.166979,False
+HTI,Haiti,Solar PV,2016,1.425,2.091,0.167508,False
+HTI,Haiti,Solar PV,2017,1.505,2.376,0.180221,False
+HTI,Haiti,Other,2018,0.15,0.318,0.242009,False
+HTI,Haiti,Solar PV,2018,1.524,2.456,0.183967,False
+HTI,Haiti,Other,2019,0.15,0.323,0.245814,False
+HTI,Haiti,Solar PV,2019,1.577,2.515,0.182055,False
+HTI,Haiti,Other,2020,0.15,0.344,0.261796,False
+HTI,Haiti,Solar PV,2020,1.498,2.494,0.190056,False
+HTI,Haiti,Other,2021,0.15,0.344,0.261796,False
+HTI,Haiti,Solar PV,2021,1.498,2.429,0.185102,False
+HTI,Haiti,Other,2022,0.15,0.316,0.240487,False
+HTI,Haiti,Solar PV,2022,1.498,2.429,0.185102,False
+IDN,Indonesia,Bioenergy,2015,9.0,23.652,0.3,False
+IDN,Indonesia,Hydropower,2015,15.007,38.853,0.295547,False
+IDN,Indonesia,Solar PV,2015,41.678,83.773,0.229453,False
+IDN,Indonesia,Bioenergy,2015,219.0,540.0,0.281479,False
+IDN,Indonesia,Bioenergy,2015,955.0,5058.75,0.604694,False
+IDN,Indonesia,Bioenergy,2015,443.0,3667.29,0.945012,False
+IDN,Indonesia,Bioenergy,2016,16.0,42.048,0.3,False
+IDN,Indonesia,Hydropower,2016,15.437,51.022,0.377303,False
+IDN,Indonesia,Solar PV,2016,41.784,83.986,0.229452,False
+IDN,Indonesia,Bioenergy,2016,219.0,560.0,0.291904,False
+IDN,Indonesia,Bioenergy,2016,955.0,5165.25,0.617425,False
+IDN,Indonesia,Bioenergy,2016,443.0,3860.941,0.994914,False
+IDN,Indonesia,Bioenergy,2017,52.0,136.656,0.3,False
+IDN,Indonesia,Hydropower,2017,15.437,50.567,0.373938,False
+IDN,Indonesia,Solar PV,2017,42.927,86.283,0.229451,False
+IDN,Indonesia,Bioenergy,2017,219.0,560.0,0.291904,False
+IDN,Indonesia,Bioenergy,2017,955.0,5550.0,0.663415,False
+IDN,Indonesia,Bioenergy,2017,443.0,4874.429,1.256076,True
+IDN,Indonesia,Bioenergy,2018,68.26,478.0,0.799388,False
+IDN,Indonesia,Wind,2018,0.48,2.0,0.475647,False
+IDN,Indonesia,Hydropower,2018,944.38,4809.0,0.581305,False
+IDN,Indonesia,Solar PV,2018,41.05,71.0,0.197443,False
+IDN,Indonesia,Bioenergy,2018,219.0,582.625,0.303697,False
+IDN,Indonesia,Bioenergy,2018,937.52,5815.385,0.708099,False
+IDN,Indonesia,Bioenergy,2018,460.0,4926.99,1.2227,True
+IDN,Indonesia,Bioenergy,2019,70.26,492.0,0.799379,False
+IDN,Indonesia,Wind,2019,0.48,2.0,0.475647,False
+IDN,Indonesia,Hydropower,2019,944.88,4615.0,0.557559,False
+IDN,Indonesia,Solar PV,2019,50.01,64.0,0.14609,False
+IDN,Indonesia,Bioenergy,2019,219.0,576.256,0.300377,False
+IDN,Indonesia,Bioenergy,2019,937.52,5797.46,0.705916,False
+IDN,Indonesia,Bioenergy,2019,460.0,4955.284,1.229721,True
+IDN,Indonesia,Bioenergy,2020,99.22,697.0,0.801917,False
+IDN,Indonesia,Wind,2020,0.48,2.0,0.475647,False
+IDN,Indonesia,Hydropower,2020,944.88,4870.0,0.588367,False
+IDN,Indonesia,Solar PV,2020,55.96,45.0,0.091797,False
+IDN,Indonesia,Bioenergy,2020,219.0,552.065,0.287768,False
+IDN,Indonesia,Bioenergy,2020,937.52,6071.138,0.73924,False
+IDN,Indonesia,Bioenergy,2020,460.0,4736.797,1.175501,True
+IDN,Indonesia,Bioenergy,2021,112.69,790.0,0.800272,False
+IDN,Indonesia,Wind,2021,0.48,2.0,0.475647,False
+IDN,Indonesia,Hydropower,2021,964.3,4933.0,0.583976,False
+IDN,Indonesia,Solar PV,2021,69.75,73.0,0.119474,False
+IDN,Indonesia,Bioenergy,2021,240.0,733.21,0.348749,False
+IDN,Indonesia,Bioenergy,2021,1239.64,7341.418,0.676052,False
+IDN,Indonesia,Bioenergy,2021,490.0,5728.372,1.334538,True
+IDN,Indonesia,Bioenergy,2022,125.3,878.0,0.799907,False
+IDN,Indonesia,Wind,2022,0.48,2.0,0.475647,False
+IDN,Indonesia,Hydropower,2022,963.41,4940.0,0.585345,False
+IDN,Indonesia,Solar PV,2022,122.82,226.0,0.210056,False
+IDN,Indonesia,Bioenergy,2022,260.0,1027.453,0.451112,False
+IDN,Indonesia,Bioenergy,2022,1987.63,10224.091,0.587199,False
+IDN,Indonesia,Bioenergy,2022,520.0,8144.456,1.787947,True
+IND,India,Bioenergy,2015,4.131,10.089,0.278797,False
+IND,India,Hydropower,2015,84.079,241.881,0.328405,False
+IND,India,Solar PV,2015,489.62,660.987,0.15411,False
+IND,India,Bioenergy,2015,781.24,1849.053,0.270185,False
+IND,India,Bioenergy,2016,4.826,11.685,0.2764,False
+IND,India,Hydropower,2016,84.675,231.433,0.312008,False
+IND,India,Solar PV,2016,640.976,865.318,0.15411,False
+IND,India,Bioenergy,2016,838.79,1860.14,0.253156,False
+IND,India,Bioenergy,2017,5.626,13.403,0.271956,False
+IND,India,Hydropower,2017,84.675,224.596,0.302791,False
+IND,India,Solar PV,2017,875.977,1182.568,0.154109,False
+IND,India,Bioenergy,2017,844.32,1917.583,0.259264,False
+IND,India,Bioenergy,2018,6.712,16.031,0.272649,False
+IND,India,Hydropower,2018,84.675,230.932,0.311333,False
+IND,India,Solar PV,2018,1130.251,1525.838,0.15411,False
+IND,India,Bioenergy,2018,889.635,2774.848,0.35606,False
+IND,India,Bioenergy,2019,6.924,16.471,0.271556,False
+IND,India,Hydropower,2019,84.675,251.845,0.339527,False
+IND,India,Solar PV,2019,1177.163,1589.171,0.15411,False
+IND,India,Bioenergy,2019,859.705,4636.848,0.6157,False
+IND,India,Bioenergy,2020,7.224,17.081,0.269918,False
+IND,India,Hydropower,2020,84.675,274.685,0.370319,False
+IND,India,Solar PV,2020,1510.674,2039.41,0.15411,False
+IND,India,Bioenergy,2020,956.945,5705.464,0.680612,False
+IND,India,Bioenergy,2021,7.224,17.081,0.269918,False
+IND,India,Hydropower,2021,84.675,265.276,0.357634,False
+IND,India,Solar PV,2021,1633.081,2204.66,0.15411,False
+IND,India,Bioenergy,2021,956.945,5574.016,0.664932,False
+IND,India,Bioenergy,2022,7.224,17.081,0.269918,False
+IND,India,Hydropower,2022,84.675,269.484,0.363307,False
+IND,India,Solar PV,2022,1966.434,2654.686,0.15411,False
+IND,India,Bioenergy,2022,961.145,6569.761,0.780291,False
+IRN,Iran (Islamic Republic of),Solar PV,2015,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2016,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2017,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2018,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2019,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2020,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2021,0.378,0.635,0.191769,False
+IRN,Iran (Islamic Republic of),Solar PV,2022,0.378,0.635,0.191769,False
+IRQ,Iraq,Hydropower,2015,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2015,36.5,57.305,0.179224,False
+IRQ,Iraq,Hydropower,2016,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2016,36.5,57.305,0.179224,False
+IRQ,Iraq,Hydropower,2017,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2017,36.5,57.305,0.179224,False
+IRQ,Iraq,Hydropower,2018,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2018,36.5,61.425,0.192109,False
+IRQ,Iraq,Hydropower,2019,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2019,36.5,61.425,0.192109,False
+IRQ,Iraq,Hydropower,2020,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2020,36.5,61.425,0.192109,False
+IRQ,Iraq,Hydropower,2021,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2021,36.5,61.425,0.192109,False
+IRQ,Iraq,Hydropower,2022,1.34,2.348,0.200027,False
+IRQ,Iraq,Solar PV,2022,39.0,61.425,0.179795,False
+ISL,Iceland,Solar PV,2015,2.539,1.965,0.088348,False
+ISL,Iceland,Solar PV,2016,3.527,2.73,0.088359,False
+ISL,Iceland,Solar PV,2017,4.333,3.354,0.088363,False
+ISL,Iceland,Solar PV,2018,5.275,4.083,0.088359,False
+ISL,Iceland,Solar PV,2019,7.001,5.419,0.08836,False
+ISL,Iceland,Solar PV,2020,7.001,5.419,0.08836,False
+ISL,Iceland,Solar PV,2021,7.001,5.419,0.08836,False
+ISL,Iceland,Solar PV,2022,7.001,5.419,0.08836,False
+JOR,Jordan,Solar PV,2015,0.557,0.954,0.195519,False
+JOR,Jordan,Solar PV,2016,0.588,0.973,0.1889,False
+JOR,Jordan,Solar PV,2017,0.588,0.973,0.1889,False
+JOR,Jordan,Solar PV,2018,0.623,0.973,0.178287,False
+JOR,Jordan,Solar PV,2019,0.67,0.973,0.165781,False
+JOR,Jordan,Solar PV,2020,2.375,0.973,0.046768,False
+JOR,Jordan,Solar PV,2021,3.325,0.973,0.033405,False
+JOR,Jordan,Solar PV,2022,3.325,0.973,0.033405,False
+KEN,Kenya,Other,2015,18.0,69.93,0.443493,False
+KEN,Kenya,Wind,2015,0.6,0.396,0.075342,False
+KEN,Kenya,Hydropower,2015,10.135,40.928,0.460991,False
+KEN,Kenya,Solar PV,2015,27.501,42.076,0.174655,False
+KEN,Kenya,Other,2016,18.0,56.335,0.357274,False
+KEN,Kenya,Wind,2016,0.6,0.665,0.126522,False
+KEN,Kenya,Hydropower,2016,13.655,55.143,0.460993,False
+KEN,Kenya,Solar PV,2016,29.42,45.012,0.174655,False
+KEN,Kenya,Other,2017,26.2,43.85,0.191058,False
+KEN,Kenya,Wind,2017,0.71,0.332,0.05338,False
+KEN,Kenya,Hydropower,2017,19.775,79.858,0.460997,False
+KEN,Kenya,Solar PV,2017,35.42,54.193,0.174659,False
+KEN,Kenya,Other,2018,30.4,52.25,0.196204,False
+KEN,Kenya,Wind,2018,0.6,0.092,0.017504,False
+KEN,Kenya,Hydropower,2018,19.793,79.93,0.460993,False
+KEN,Kenya,Solar PV,2018,43.85,67.091,0.174659,False
+KEN,Kenya,Other,2019,30.4,58.85,0.220988,False
+KEN,Kenya,Wind,2019,0.6,0.195,0.0371,False
+KEN,Kenya,Hydropower,2019,19.819,80.035,0.460993,False
+KEN,Kenya,Solar PV,2019,59.325,90.767,0.174657,False
+KEN,Kenya,Other,2020,30.4,62.45,0.234506,False
+KEN,Kenya,Wind,2020,0.6,0.165,0.031393,False
+KEN,Kenya,Hydropower,2020,19.819,80.035,0.460993,False
+KEN,Kenya,Solar PV,2020,78.039,119.4,0.174658,False
+KEN,Kenya,Other,2021,31.5,67.9,0.246068,False
+KEN,Kenya,Hydropower,2021,19.819,80.035,0.460993,False
+KEN,Kenya,Solar PV,2021,100.613,153.938,0.174658,False
+KEN,Kenya,Other,2022,35.6,72.5,0.232479,False
+KEN,Kenya,Hydropower,2022,19.857,80.189,0.460996,False
+KEN,Kenya,Solar PV,2022,112.787,172.565,0.174658,False
+KHM,Cambodia,Bioenergy,2015,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2015,38.975,11.793,0.034541,False
+KHM,Cambodia,Wind,2015,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2015,1.245,1.805,0.165502,False
+KHM,Cambodia,Bioenergy,2015,25.2,33.964,0.153856,False
+KHM,Cambodia,Bioenergy,2016,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2016,37.213,79.029,0.242431,False
+KHM,Cambodia,Wind,2016,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2016,1.923,2.788,0.165504,False
+KHM,Cambodia,Bioenergy,2016,25.2,24.603,0.111451,False
+KHM,Cambodia,Bioenergy,2017,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2017,29.16,35.935,0.140678,False
+KHM,Cambodia,Wind,2017,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2017,2.027,2.94,0.165573,False
+KHM,Cambodia,Bioenergy,2017,25.2,17.502,0.079284,False
+KHM,Cambodia,Bioenergy,2018,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2018,24.213,0.922,0.004347,False
+KHM,Cambodia,Wind,2018,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2018,1.496,2.169,0.16551,False
+KHM,Cambodia,Bioenergy,2018,25.2,11.646,0.052756,False
+KHM,Cambodia,Bioenergy,2019,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2019,0.948,0.509,0.061292,False
+KHM,Cambodia,Wind,2019,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2019,1.298,1.882,0.165516,False
+KHM,Cambodia,Bioenergy,2019,25.2,10.879,0.049282,False
+KHM,Cambodia,Bioenergy,2020,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2020,7.948,0.918,0.013185,False
+KHM,Cambodia,Wind,2020,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2020,0.77,1.116,0.165451,False
+KHM,Cambodia,Bioenergy,2020,25.2,10.541,0.04775,False
+KHM,Cambodia,Bioenergy,2021,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2021,7.948,0.313,0.004496,False
+KHM,Cambodia,Wind,2021,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2021,1.528,2.215,0.16548,False
+KHM,Cambodia,Bioenergy,2021,25.2,10.162,0.046034,False
+KHM,Cambodia,Bioenergy,2022,1.5,5.84,0.444444,False
+KHM,Cambodia,Other,2022,7.648,0.165,0.002463,False
+KHM,Cambodia,Wind,2022,0.25,0.3,0.136986,False
+KHM,Cambodia,Solar PV,2022,1.517,2.2,0.165551,False
+KHM,Cambodia,Bioenergy,2022,25.2,10.162,0.046034,False
+KIR,Kiribati,Solar PV,2015,1.389,2.347,0.192889,False
+KIR,Kiribati,Solar PV,2016,1.397,2.361,0.192928,False
+KIR,Kiribati,Solar PV,2017,1.397,2.361,0.192928,False
+KIR,Kiribati,Solar PV,2018,1.397,2.361,0.192928,False
+KIR,Kiribati,Solar PV,2019,1.397,2.361,0.192928,False
+KIR,Kiribati,Solar PV,2020,1.397,2.361,0.192928,False
+KIR,Kiribati,Solar PV,2021,1.397,2.361,0.192928,False
+KIR,Kiribati,Solar PV,2022,1.397,2.361,0.192928,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2015,2.005,7.6,0.432708,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2015,1.413,1.936,0.156408,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2016,2.005,10.2,0.58074,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2016,1.568,2.148,0.156381,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2017,2.005,12.2,0.694611,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2017,1.568,2.148,0.156381,False
+LAO,Lao People's Democratic Republic (the),Bioenergy,2018,0.29,0.762,0.299953,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2018,2.005,12.6,0.717385,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2018,1.568,2.148,0.156381,False
+LAO,Lao People's Democratic Republic (the),Bioenergy,2019,0.29,0.762,0.299953,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2019,2.005,9.3,0.529498,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2019,1.568,2.148,0.156381,False
+LAO,Lao People's Democratic Republic (the),Bioenergy,2020,0.29,0.762,0.299953,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2020,2.005,8.2,0.466869,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2020,1.58,2.165,0.156422,False
+LAO,Lao People's Democratic Republic (the),Bioenergy,2021,0.29,0.762,0.299953,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2021,2.005,8.2,0.466869,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2021,1.614,2.211,0.15638,False
+LAO,Lao People's Democratic Republic (the),Bioenergy,2022,0.29,0.762,0.299953,False
+LAO,Lao People's Democratic Republic (the),Hydropower,2022,2.005,8.1,0.461176,False
+LAO,Lao People's Democratic Republic (the),Solar PV,2022,1.614,2.211,0.15638,False
+LBN,Lebanon,Wind,2015,3.0,6.0,0.228311,False
+LBN,Lebanon,Solar PV,2015,0.397,0.627,0.180291,False
+LBN,Lebanon,Wind,2016,3.0,6.0,0.228311,False
+LBN,Lebanon,Solar PV,2016,0.507,0.801,0.180352,False
+LBN,Lebanon,Wind,2017,3.0,6.0,0.228311,False
+LBN,Lebanon,Solar PV,2017,0.527,0.801,0.173507,False
+LBN,Lebanon,Other,2018,1320.0,8100.0,0.700498,False
+LBN,Lebanon,Solar PV,2018,4.88,0.801,0.018737,False
+LBN,Lebanon,Other,2019,1320.0,8100.0,0.700498,False
+LBN,Lebanon,Solar PV,2019,4.88,0.801,0.018737,False
+LBN,Lebanon,Other,2020,1320.0,8100.0,0.700498,False
+LBN,Lebanon,Solar PV,2020,4.88,0.801,0.018737,False
+LBN,Lebanon,Other,2021,1220.0,8100.0,0.757916,False
+LBN,Lebanon,Solar PV,2021,4.89,0.801,0.018699,False
+LBN,Lebanon,Other,2022,1070.0,8100.0,0.864166,False
+LBN,Lebanon,Solar PV,2022,4.89,0.801,0.018699,False
+LBR,Liberia,Hydropower,2015,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2015,0.133,0.186,0.159646,False
+LBR,Liberia,Bioenergy,2015,0.07,0.184,0.300065,False
+LBR,Liberia,Hydropower,2016,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2016,0.362,0.508,0.160196,False
+LBR,Liberia,Bioenergy,2016,0.13,0.342,0.300316,False
+LBR,Liberia,Bioenergy,2017,0.075,0.217,0.330289,False
+LBR,Liberia,Hydropower,2017,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2017,0.731,1.026,0.160223,False
+LBR,Liberia,Bioenergy,2017,0.13,0.342,0.300316,False
+LBR,Liberia,Bioenergy,2018,0.075,0.217,0.330289,False
+LBR,Liberia,Hydropower,2018,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2018,1.113,1.562,0.160207,False
+LBR,Liberia,Bioenergy,2018,0.13,0.342,0.300316,False
+LBR,Liberia,Bioenergy,2019,0.075,0.217,0.330289,False
+LBR,Liberia,Hydropower,2019,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2019,1.553,2.178,0.160097,False
+LBR,Liberia,Bioenergy,2019,0.13,0.342,0.300316,False
+LBR,Liberia,Bioenergy,2020,0.075,0.217,0.330289,False
+LBR,Liberia,Hydropower,2020,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2020,2.44,3.424,0.160192,False
+LBR,Liberia,Bioenergy,2020,0.13,0.342,0.300316,False
+LBR,Liberia,Bioenergy,2021,0.075,0.217,0.330289,False
+LBR,Liberia,Hydropower,2021,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2021,2.766,3.881,0.160172,False
+LBR,Liberia,Bioenergy,2021,0.13,0.342,0.300316,False
+LBR,Liberia,Bioenergy,2022,0.075,0.217,0.330289,False
+LBR,Liberia,Hydropower,2022,4.86,25.25,0.593091,False
+LBR,Liberia,Solar PV,2022,3.389,4.755,0.160168,False
+LBR,Liberia,Bioenergy,2022,0.13,0.342,0.300316,False
+LBY,Libya,Solar PV,2015,4.9,7.791,0.181507,False
+LBY,Libya,Solar PV,2016,4.9,7.791,0.181507,False
+LBY,Libya,Solar PV,2017,5.11,7.791,0.174048,False
+LBY,Libya,Solar PV,2018,5.11,7.791,0.174048,False
+LBY,Libya,Solar PV,2019,5.11,7.791,0.174048,False
+LBY,Libya,Solar PV,2020,5.111,7.791,0.174014,False
+LBY,Libya,Solar PV,2021,6.333,7.791,0.140436,False
+LBY,Libya,Solar PV,2022,6.333,7.791,0.140436,False
+LCA,Saint Lucia,Bioenergy,2016,0.176,0.463,0.300306,False
+LCA,Saint Lucia,Bioenergy,2017,0.176,0.463,0.300306,False
+LCA,Saint Lucia,Bioenergy,2018,0.176,0.463,0.300306,False
+LCA,Saint Lucia,Bioenergy,2019,0.176,0.463,0.300306,False
+LCA,Saint Lucia,Bioenergy,2020,0.176,0.463,0.300306,False
+LCA,Saint Lucia,Bioenergy,2021,0.176,0.463,0.300306,False
+LCA,Saint Lucia,Bioenergy,2022,0.176,0.463,0.300306,False
+LKA,Sri Lanka,Hydropower,2015,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2016,10.0,0.151,0.001724,False
+LKA,Sri Lanka,Hydropower,2016,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2017,10.0,37.531,0.428436,False
+LKA,Sri Lanka,Hydropower,2017,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2018,10.0,39.931,0.455833,False
+LKA,Sri Lanka,Hydropower,2018,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2019,10.0,42.031,0.479806,False
+LKA,Sri Lanka,Hydropower,2019,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2020,10.0,40.131,0.458116,False
+LKA,Sri Lanka,Hydropower,2020,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2021,10.0,40.231,0.459258,False
+LKA,Sri Lanka,Hydropower,2021,4.446,7.493,0.19239,False
+LKA,Sri Lanka,Other,2022,10.0,40.131,0.458116,False
+LKA,Sri Lanka,Hydropower,2022,4.446,7.493,0.19239,False
+LSO,Lesotho,Other,2015,0.5,0.379,0.08653,False
+LSO,Lesotho,Hydropower,2015,0.18,1.282,0.813039,False
+LSO,Lesotho,Solar PV,2015,0.158,0.273,0.197243,False
+LSO,Lesotho,Other,2016,0.5,0.379,0.08653,False
+LSO,Lesotho,Hydropower,2016,0.18,0.395,0.250507,False
+LSO,Lesotho,Solar PV,2016,0.159,0.274,0.19672,False
+LSO,Lesotho,Other,2017,0.5,0.604,0.1379,False
+LSO,Lesotho,Hydropower,2017,0.18,0.139,0.088153,False
+LSO,Lesotho,Solar PV,2017,0.159,0.274,0.19672,False
+LSO,Lesotho,Other,2018,0.5,0.62,0.141553,False
+LSO,Lesotho,Hydropower,2018,0.18,0.062,0.03932,False
+LSO,Lesotho,Solar PV,2018,0.094,0.162,0.196736,False
+LSO,Lesotho,Other,2019,0.5,0.528,0.120548,False
+LSO,Lesotho,Solar PV,2019,0.319,0.551,0.197177,False
+LSO,Lesotho,Other,2020,0.5,0.522,0.119178,False
+LSO,Lesotho,Solar PV,2020,0.325,0.563,0.197752,False
+LSO,Lesotho,Other,2021,0.52,2.512,0.551458,False
+LSO,Lesotho,Solar PV,2021,0.29,0.501,0.197213,False
+LSO,Lesotho,Other,2022,0.528,0.815,0.176206,False
+LSO,Lesotho,Solar PV,2022,0.46,0.795,0.19729,False
+LTU,Lithuania,Solar PV,2017,3.669,3.0,0.09334,False
+LTU,Lithuania,Solar PV,2018,10.0,6.5,0.074201,False
+LTU,Lithuania,Solar PV,2019,30.0,16.7,0.063546,False
+LTU,Lithuania,Solar PV,2020,84.0,55.6,0.07556,False
+LTU,Lithuania,Solar PV,2021,171.0,120.5,0.080443,False
+MAR,Morocco,Wind,2015,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2015,18.8,22.56,0.136986,False
+MAR,Morocco,Wind,2016,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2016,20.87,25.044,0.136986,False
+MAR,Morocco,Wind,2017,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2017,22.895,29.347,0.146325,False
+MAR,Morocco,Wind,2018,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2018,22.895,29.348,0.14633,False
+MAR,Morocco,Wind,2019,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2019,22.903,27.484,0.136988,False
+MAR,Morocco,Wind,2020,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2020,23.0,27.6,0.136986,False
+MAR,Morocco,Wind,2021,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2021,23.0,27.6,0.136986,False
+MAR,Morocco,Wind,2022,5.0,15.242,0.347991,False
+MAR,Morocco,Solar PV,2022,23.0,27.6,0.136986,False
+MDA,Republic of Moldova (the),Other,2015,69.0,2.0,0.003309,False
+MDA,Republic of Moldova (the),Other,2016,55.0,0.808,0.001677,False
+MDA,Republic of Moldova (the),Other,2017,63.0,1.0,0.001812,False
+MDA,Republic of Moldova (the),Other,2018,64.0,1.0,0.001784,False
+MDA,Republic of Moldova (the),Other,2019,70.0,1.0,0.001631,False
+MDA,Republic of Moldova (the),Other,2020,70.0,1.0,0.001631,False
+MDA,Republic of Moldova (the),Other,2021,77.0,1.0,0.001483,False
+MDA,Republic of Moldova (the),Other,2022,77.0,1.0,0.001483,False
+MDG,Madagascar,Wind,2015,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2015,5.222,30.55,0.667837,False
+MDG,Madagascar,Solar PV,2015,0.437,0.759,0.19827,False
+MDG,Madagascar,Bioenergy,2015,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2016,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2016,5.281,30.901,0.667963,False
+MDG,Madagascar,Solar PV,2016,1.243,2.156,0.198004,False
+MDG,Madagascar,Bioenergy,2016,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2017,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2017,5.396,31.574,0.667965,False
+MDG,Madagascar,Solar PV,2017,1.781,3.091,0.198121,False
+MDG,Madagascar,Bioenergy,2017,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2018,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2018,5.456,31.925,0.667963,False
+MDG,Madagascar,Solar PV,2018,1.999,3.467,0.197987,False
+MDG,Madagascar,Bioenergy,2018,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2019,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2019,5.756,33.68,0.667955,False
+MDG,Madagascar,Solar PV,2019,2.997,5.2,0.198067,False
+MDG,Madagascar,Bioenergy,2019,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2020,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2020,5.556,32.51,0.66796,False
+MDG,Madagascar,Solar PV,2020,4.284,7.433,0.198066,False
+MDG,Madagascar,Bioenergy,2020,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2021,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2021,5.556,32.51,0.66796,False
+MDG,Madagascar,Solar PV,2021,4.153,7.206,0.198074,False
+MDG,Madagascar,Bioenergy,2021,0.234,0.615,0.300023,False
+MDG,Madagascar,Wind,2022,0.177,0.465,0.299899,False
+MDG,Madagascar,Hydropower,2022,5.556,32.51,0.66796,False
+MDG,Madagascar,Solar PV,2022,4.904,8.508,0.198049,False
+MDG,Madagascar,Bioenergy,2022,0.234,0.615,0.300023,False
+MDV,Maldives,Other,2015,71.18,280.15,0.449292,False
+MDV,Maldives,Wind,2015,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2015,4.799,7.198,0.171221,False
+MDV,Maldives,Other,2016,126.32,238.803,0.215806,False
+MDV,Maldives,Wind,2016,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2016,7.488,11.232,0.171233,False
+MDV,Maldives,Other,2017,126.32,238.747,0.215755,False
+MDV,Maldives,Wind,2017,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2017,10.791,16.186,0.171228,False
+MDV,Maldives,Other,2018,210.0,237.39,0.129044,False
+MDV,Maldives,Wind,2018,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2018,16.478,24.717,0.171233,False
+MDV,Maldives,Other,2019,210.0,242.327,0.131728,False
+MDV,Maldives,Wind,2019,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2019,20.605,30.908,0.171236,False
+MDV,Maldives,Other,2020,210.0,236.152,0.128371,False
+MDV,Maldives,Wind,2020,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2020,26.705,40.058,0.171235,False
+MDV,Maldives,Other,2021,210.0,271.365,0.147513,False
+MDV,Maldives,Wind,2021,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2021,30.805,46.208,0.171235,False
+MDV,Maldives,Other,2022,210.0,546.945,0.297317,False
+MDV,Maldives,Wind,2022,1.407,2.465,0.199995,False
+MDV,Maldives,Solar PV,2022,35.805,53.708,0.171234,False
+MEX,Mexico,Solar PV,2018,0.805,1.41,0.199949,False
+MEX,Mexico,Solar PV,2019,2.494,4.37,0.200023,False
+MEX,Mexico,Solar PV,2020,2.494,4.37,0.200023,False
+MEX,Mexico,Solar PV,2021,8.916,15.62,0.199989,False
+MEX,Mexico,Solar PV,2022,8.573,15.02,0.200001,False
+MHL,Marshall Islands (the),Solar PV,2015,0.65,0.878,0.154197,False
+MHL,Marshall Islands (the),Solar PV,2016,0.65,0.878,0.154197,False
+MHL,Marshall Islands (the),Solar PV,2017,0.71,0.958,0.154029,False
+MHL,Marshall Islands (the),Solar PV,2018,0.726,0.98,0.154094,False
+MHL,Marshall Islands (the),Solar PV,2019,0.726,0.98,0.154094,False
+MHL,Marshall Islands (the),Solar PV,2020,0.726,0.98,0.154094,False
+MHL,Marshall Islands (the),Solar PV,2021,0.726,0.98,0.154094,False
+MHL,Marshall Islands (the),Solar PV,2022,0.726,0.98,0.154094,False
+MLI,Mali,Bioenergy,2015,0.358,1.035,0.33003,False
+MLI,Mali,Other,2015,70.0,136.806103,0.223102,False
+MLI,Mali,Solar PV,2015,5.334,8.214,0.175791,False
+MLI,Mali,Bioenergy,2015,5.0,8.226,0.187808,False
+MLI,Mali,Bioenergy,2016,0.358,1.035,0.33003,False
+MLI,Mali,Other,2016,80.3,153.31768,0.217958,False
+MLI,Mali,Solar PV,2016,5.865,9.032,0.175797,False
+MLI,Mali,Bioenergy,2016,5.0,11.001,0.251164,False
+MLI,Mali,Bioenergy,2017,0.358,1.035,0.33003,False
+MLI,Mali,Other,2017,90.1,186.099167,0.235785,False
+MLI,Mali,Solar PV,2017,7.705,11.865,0.175789,False
+MLI,Mali,Bioenergy,2017,40.0,12.218,0.034869,False
+MLI,Mali,Bioenergy,2018,0.358,1.035,0.33003,False
+MLI,Mali,Other,2018,89.7,185.434,0.23599,False
+MLI,Mali,Solar PV,2018,8.199,12.627,0.175807,False
+MLI,Mali,Bioenergy,2018,40.0,13.432,0.038333,False
+MLI,Mali,Bioenergy,2019,0.358,1.035,0.33003,False
+MLI,Mali,Other,2019,101.8,205.042,0.229928,False
+MLI,Mali,Solar PV,2019,9.234,14.22,0.175795,False
+MLI,Mali,Bioenergy,2019,40.0,14.95,0.042666,False
+MLI,Mali,Bioenergy,2020,0.358,1.035,0.33003,False
+MLI,Mali,Other,2020,112.9,222.164,0.224634,False
+MLI,Mali,Solar PV,2020,9.501,14.631,0.175793,False
+MLI,Mali,Bioenergy,2020,40.0,14.95,0.042666,False
+MLI,Mali,Bioenergy,2021,0.358,1.035,0.33003,False
+MLI,Mali,Other,2021,117.5,229.03,0.22251,False
+MLI,Mali,Solar PV,2021,40.502,62.373,0.175799,False
+MLI,Mali,Bioenergy,2021,40.0,14.851,0.042383,False
+MLI,Mali,Bioenergy,2022,0.358,1.035,0.33003,False
+MLI,Mali,Other,2022,140.4,261.369,0.212512,False
+MLI,Mali,Solar PV,2022,41.017,63.165,0.175796,False
+MLI,Mali,Bioenergy,2022,40.0,14.851,0.042383,False
+MMR,Myanmar,Bioenergy,2015,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2015,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2015,20.819,30.6,0.167787,False
+MMR,Myanmar,Bioenergy,2015,46.312,202.848,0.500004,False
+MMR,Myanmar,Bioenergy,2015,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2016,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2016,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2016,32.008,47.05,0.167802,False
+MMR,Myanmar,Bioenergy,2016,47.658,208.741,0.499998,False
+MMR,Myanmar,Bioenergy,2016,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2017,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2017,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2017,43.781,64.35,0.167787,False
+MMR,Myanmar,Bioenergy,2017,47.352,207.401,0.499998,False
+MMR,Myanmar,Bioenergy,2017,2.7,19.17,0.810502,False
+MMR,Myanmar,Bioenergy,2017,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2018,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2018,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2018,47.542,69.9,0.16784,False
+MMR,Myanmar,Bioenergy,2018,52.042,227.944,0.5,False
+MMR,Myanmar,Bioenergy,2018,2.7,19.17,0.810502,False
+MMR,Myanmar,Bioenergy,2018,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2019,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2019,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2019,48.482,71.25,0.167765,False
+MMR,Myanmar,Bioenergy,2019,54.092,236.924,0.500002,False
+MMR,Myanmar,Bioenergy,2019,2.7,19.17,0.810502,False
+MMR,Myanmar,Bioenergy,2019,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2020,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2020,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2020,44.496,67.599,0.173426,False
+MMR,Myanmar,Bioenergy,2020,54.092,237.73,0.501703,False
+MMR,Myanmar,Bioenergy,2020,2.7,19.17,0.810502,False
+MMR,Myanmar,Bioenergy,2020,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2021,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2021,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2021,40.447,72.002,0.203214,False
+MMR,Myanmar,Bioenergy,2021,54.092,232.983,0.491685,False
+MMR,Myanmar,Bioenergy,2021,2.7,19.17,0.810502,False
+MMR,Myanmar,Bioenergy,2021,0.16,0.784,0.559361,False
+MMR,Myanmar,Bioenergy,2022,1.4,2.044,0.166667,False
+MMR,Myanmar,Hydropower,2022,7.42,1.25,0.019231,False
+MMR,Myanmar,Solar PV,2022,88.1,132.81,0.172088,False
+MMR,Myanmar,Bioenergy,2022,54.092,239.313,0.505044,False
+MMR,Myanmar,Bioenergy,2022,2.7,19.17,0.810502,False
+MMR,Myanmar,Bioenergy,2022,0.16,0.784,0.559361,False
+MNG,Mongolia,Wind,2015,1.006,1.006,0.114155,False
+MNG,Mongolia,Hydropower,2015,2.992,1.99,0.075925,False
+MNG,Mongolia,Solar PV,2015,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2016,1.006,1.006,0.114155,False
+MNG,Mongolia,Hydropower,2016,2.992,1.99,0.075925,False
+MNG,Mongolia,Solar PV,2016,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2017,1.006,1.006,0.114155,False
+MNG,Mongolia,Hydropower,2017,2.992,1.991,0.075964,False
+MNG,Mongolia,Solar PV,2017,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2018,1.006,1.006,0.114155,False
+MNG,Mongolia,Hydropower,2018,2.992,1.991,0.075964,False
+MNG,Mongolia,Solar PV,2018,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2019,1.006,1.006,0.114155,False
+MNG,Mongolia,Hydropower,2019,2.992,1.991,0.075964,False
+MNG,Mongolia,Solar PV,2019,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2020,1.0,1.007,0.114954,False
+MNG,Mongolia,Hydropower,2020,2.992,1.992,0.076002,False
+MNG,Mongolia,Solar PV,2020,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2021,0.994,1.008,0.115763,False
+MNG,Mongolia,Hydropower,2021,2.992,1.993,0.07604,False
+MNG,Mongolia,Solar PV,2021,4.585,7.794,0.194051,False
+MNG,Mongolia,Wind,2022,0.989,1.009,0.116464,False
+MNG,Mongolia,Hydropower,2022,2.992,1.994,0.076078,False
+MNG,Mongolia,Solar PV,2022,4.585,7.795,0.194076,False
+MOZ,Mozambique,Hydropower,2015,1.355,10.208,0.859998,False
+MOZ,Mozambique,Solar PV,2015,1.3,2.106,0.184932,False
+MOZ,Mozambique,Hydropower,2016,1.355,10.208,0.859998,False
+MOZ,Mozambique,Solar PV,2016,1.3,2.106,0.184932,False
+MOZ,Mozambique,Hydropower,2017,1.378,10.208,0.845644,False
+MOZ,Mozambique,Solar PV,2017,1.3,2.142,0.188093,False
+MOZ,Mozambique,Hydropower,2018,1.378,10.208,0.845644,False
+MOZ,Mozambique,Solar PV,2018,1.3,2.142,0.188093,False
+MOZ,Mozambique,Hydropower,2019,1.378,10.208,0.845644,False
+MOZ,Mozambique,Solar PV,2019,1.35,2.142,0.181126,False
+MOZ,Mozambique,Hydropower,2020,1.378,10.208,0.845644,False
+MOZ,Mozambique,Solar PV,2020,2.343,2.142,0.104362,False
+MOZ,Mozambique,Hydropower,2021,1.378,10.208,0.845644,False
+MOZ,Mozambique,Solar PV,2021,2.343,2.142,0.104362,False
+MOZ,Mozambique,Hydropower,2022,1.378,10.208,0.845644,False
+MOZ,Mozambique,Solar PV,2022,2.343,2.142,0.104362,False
+MRT,Mauritania,Wind,2015,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2015,3.166,5.066,0.182663,False
+MRT,Mauritania,Wind,2016,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2016,19.766,31.626,0.182651,False
+MRT,Mauritania,Wind,2017,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2017,19.766,31.626,0.182651,False
+MRT,Mauritania,Wind,2018,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2018,21.066,34.0,0.184244,False
+MRT,Mauritania,Wind,2019,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2019,21.209,34.0,0.183001,False
+MRT,Mauritania,Wind,2020,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2020,21.209,34.0,0.183001,False
+MRT,Mauritania,Wind,2021,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2021,21.209,34.0,0.183001,False
+MRT,Mauritania,Wind,2022,4.4,13.336,0.345994,False
+MRT,Mauritania,Solar PV,2022,21.209,34.0,0.183001,False
+MUS,Mauritius,Hydropower,2015,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2015,0.134,0.199,0.169529,False
+MUS,Mauritius,Hydropower,2016,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2016,0.915,1.363,0.170048,False
+MUS,Mauritius,Hydropower,2017,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2017,3.287,4.898,0.170104,False
+MUS,Mauritius,Hydropower,2018,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2018,3.44,5.125,0.170071,False
+MUS,Mauritius,Hydropower,2019,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2019,4.815,7.174,0.170083,False
+MUS,Mauritius,Hydropower,2020,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2020,4.148,6.18,0.170077,False
+MUS,Mauritius,Hydropower,2021,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2021,3.38,5.037,0.170118,False
+MUS,Mauritius,Hydropower,2022,0.7,1.408,0.229615,False
+MUS,Mauritius,Solar PV,2022,1.364,2.032,0.170061,False
+MWI,Malawi,Other,2015,25.874,13.599374,0.06,False
+MWI,Malawi,Hydropower,2015,1.42,5.765,0.463454,False
+MWI,Malawi,Solar PV,2015,0.711,1.138,0.182713,False
+MWI,Malawi,Other,2016,25.874,13.599374,0.06,False
+MWI,Malawi,Hydropower,2016,1.72,5.765,0.382619,False
+MWI,Malawi,Solar PV,2016,2.024,3.238,0.182626,False
+MWI,Malawi,Other,2017,25.874,13.599374,0.06,False
+MWI,Malawi,Hydropower,2017,1.72,6.194,0.411092,False
+MWI,Malawi,Solar PV,2017,2.635,4.216,0.182648,False
+MWI,Malawi,Other,2018,25.874,13.599374,0.06,False
+MWI,Malawi,Hydropower,2018,1.848,6.891,0.425673,False
+MWI,Malawi,Solar PV,2018,2.939,4.703,0.182672,False
+MWI,Malawi,Other,2019,27.698,14.558,0.06,False
+MWI,Malawi,Hydropower,2019,2.056,6.891,0.382609,False
+MWI,Malawi,Solar PV,2019,3.153,5.045,0.182656,False
+MWI,Malawi,Other,2020,27.698,14.558,0.06,False
+MWI,Malawi,Hydropower,2020,2.056,8.275,0.459453,False
+MWI,Malawi,Solar PV,2020,5.116,8.185,0.182635,False
+MWI,Malawi,Other,2021,27.698,14.558,0.06,False
+MWI,Malawi,Hydropower,2021,2.469,8.275,0.382598,False
+MWI,Malawi,Solar PV,2021,5.439,8.702,0.18264,False
+MWI,Malawi,Other,2022,27.698,14.558,0.06,False
+MWI,Malawi,Hydropower,2022,2.469,8.275,0.382598,False
+MWI,Malawi,Solar PV,2022,6.465,10.345,0.182666,False
+MYS,Malaysia,Other,2015,287.96,736.0,0.291771,False
+MYS,Malaysia,Hydropower,2015,0.633,1.109,0.199997,False
+MYS,Malaysia,Solar PV,2015,2.415,2.97,0.14039,False
+MYS,Malaysia,Bioenergy,2015,1237.8,114.964,0.010602,False
+MYS,Malaysia,Other,2016,241.6,571.0,0.269796,False
+MYS,Malaysia,Hydropower,2016,0.708,1.24,0.199933,False
+MYS,Malaysia,Solar PV,2016,2.462,3.028,0.140399,False
+MYS,Malaysia,Other,2017,943.42,847.5,0.102549,False
+MYS,Malaysia,Hydropower,2017,0.741,1.298,0.199964,False
+MYS,Malaysia,Solar PV,2017,2.579,3.172,0.140403,False
+MYS,Malaysia,Hydropower,2018,0.735,1.288,0.200043,False
+MYS,Malaysia,Solar PV,2018,7.629,9.384,0.140416,False
+MYS,Malaysia,Bioenergy,2018,531.64,1269.55,0.272601,False
+MYS,Malaysia,Other,2019,943.42,474.5,0.057415,False
+MYS,Malaysia,Hydropower,2019,0.765,1.34,0.199958,False
+MYS,Malaysia,Solar PV,2019,7.61,9.36,0.140406,False
+MYS,Malaysia,Bioenergy,2019,531.64,1557.594,0.334451,False
+MYS,Malaysia,Hydropower,2020,0.765,1.34,0.199958,False
+MYS,Malaysia,Solar PV,2020,7.794,9.587,0.140417,False
+MYS,Malaysia,Bioenergy,2020,531.64,2315.236,0.497134,False
+MYS,Malaysia,Hydropower,2021,0.765,1.34,0.199958,False
+MYS,Malaysia,Solar PV,2021,7.825,9.625,0.140415,False
+MYS,Malaysia,Bioenergy,2021,531.64,2315.236,0.497134,False
+MYS,Malaysia,Hydropower,2022,0.765,1.34,0.199958,False
+MYS,Malaysia,Solar PV,2022,7.874,9.685,0.140411,False
+MYS,Malaysia,Bioenergy,2022,531.64,2316.236,0.497349,False
+NAM,Namibia,Other,2015,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2015,1.359,2.528,0.212351,False
+NAM,Namibia,Other,2016,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2016,1.368,2.545,0.212372,False
+NAM,Namibia,Other,2017,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2017,1.409,2.621,0.21235,False
+NAM,Namibia,Other,2018,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2018,13.602,25.299,0.212323,False
+NAM,Namibia,Other,2019,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2019,13.893,25.841,0.212329,False
+NAM,Namibia,Other,2020,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2020,14.382,26.751,0.212333,False
+NAM,Namibia,Other,2021,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2021,14.4,26.784,0.212329,False
+NAM,Namibia,Other,2022,40.24,105.751,0.300001,False
+NAM,Namibia,Solar PV,2022,14.414,26.811,0.212336,False
+NCL,New Caledonia,Solar PV,2015,0.5,0.572,0.130594,False
+NCL,New Caledonia,Solar PV,2016,0.5,0.585,0.133562,False
+NCL,New Caledonia,Solar PV,2017,0.575,0.673,0.133611,False
+NCL,New Caledonia,Solar PV,2018,0.607,0.71,0.133526,False
+NCL,New Caledonia,Solar PV,2019,0.656,0.767,0.133471,False
+NCL,New Caledonia,Solar PV,2020,0.711,0.832,0.133583,False
+NCL,New Caledonia,Solar PV,2021,0.786,0.92,0.133617,False
+NCL,New Caledonia,Solar PV,2022,0.869,0.92,0.120855,False
+NER,Niger (the),Solar PV,2015,6.472,10.6,0.186966,False
+NER,Niger (the),Solar PV,2016,6.631,10.8,0.185926,False
+NER,Niger (the),Solar PV,2017,6.847,11.2,0.18673,False
+NER,Niger (the),Solar PV,2018,6.973,11.4,0.18663,False
+NER,Niger (the),Solar PV,2019,7.1,11.6,0.186507,False
+NER,Niger (the),Solar PV,2020,7.691,12.6,0.187018,False
+NER,Niger (the),Solar PV,2021,7.555,12.3,0.185852,False
+NER,Niger (the),Solar PV,2022,7.954,13.0,0.186575,False
+NGA,Nigeria,Hydropower,2015,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2015,10.6,15.656,0.168605,False
+NGA,Nigeria,Bioenergy,2015,4.8,12.6,0.299658,False
+NGA,Nigeria,Bioenergy,2015,2.7,6.3,0.266362,False
+NGA,Nigeria,Hydropower,2016,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2016,13.482,19.914,0.168617,False
+NGA,Nigeria,Bioenergy,2016,4.8,12.6,0.299658,False
+NGA,Nigeria,Bioenergy,2016,4.2,9.8,0.266362,False
+NGA,Nigeria,Hydropower,2017,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2017,18.868,27.868,0.168607,False
+NGA,Nigeria,Bioenergy,2017,4.8,14.963,0.355855,False
+NGA,Nigeria,Bioenergy,2017,4.2,13.228,0.359535,False
+NGA,Nigeria,Hydropower,2018,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2018,23.298,34.411,0.168607,False
+NGA,Nigeria,Bioenergy,2018,4.8,14.8,0.351979,False
+NGA,Nigeria,Bioenergy,2018,4.2,15.108,0.410633,False
+NGA,Nigeria,Other,2019,9.5,8.322,0.1,False
+NGA,Nigeria,Other,2019,10.0,5.256,0.06,False
+NGA,Nigeria,Hydropower,2019,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2019,35.36,52.226,0.168605,False
+NGA,Nigeria,Bioenergy,2019,4.8,14.979,0.356236,False
+NGA,Nigeria,Bioenergy,2019,4.2,11.491,0.312323,False
+NGA,Nigeria,Other,2020,9.5,8.322,0.1,False
+NGA,Nigeria,Other,2020,10.2,5.361,0.059999,False
+NGA,Nigeria,Hydropower,2020,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2020,51.172,75.582,0.168609,False
+NGA,Nigeria,Bioenergy,2020,4.8,15.162,0.360588,False
+NGA,Nigeria,Bioenergy,2020,4.2,14.599,0.396798,False
+NGA,Nigeria,Other,2021,9.5,8.322,0.1,False
+NGA,Nigeria,Other,2021,10.2,5.361,0.059999,False
+NGA,Nigeria,Hydropower,2021,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2021,67.049,99.031,0.168607,False
+NGA,Nigeria,Bioenergy,2021,4.8,14.98,0.35626,False
+NGA,Nigeria,Bioenergy,2021,4.2,11.29,0.30686,False
+NGA,Nigeria,Other,2022,9.5,8.322,0.1,False
+NGA,Nigeria,Other,2022,10.2,5.361,0.059999,False
+NGA,Nigeria,Hydropower,2022,0.4,3.128,0.892694,False
+NGA,Nigeria,Solar PV,2022,92.408,136.486,0.168607,False
+NGA,Nigeria,Bioenergy,2022,4.8,16.478,0.391885,False
+NGA,Nigeria,Bioenergy,2022,4.2,9.679,0.263073,False
+NIC,Nicaragua,Other,2015,15.09,53.135,0.401964,False
+NIC,Nicaragua,Hydropower,2015,0.4,1.487,0.424372,False
+NIC,Nicaragua,Other,2016,15.19,54.177,0.407149,False
+NIC,Nicaragua,Other,2017,15.06,45.608,0.34571,False
+NIC,Nicaragua,Other,2018,15.06,49.629,0.376189,False
+NIC,Nicaragua,Bioenergy,2019,1.912,6.908,0.41244,False
+NIC,Nicaragua,Other,2019,17.6,49.95,0.32398,False
+NIC,Nicaragua,Solar PV,2019,2.4,1.22,0.058029,False
+NIC,Nicaragua,Bioenergy,2020,1.912,6.524,0.389513,False
+NIC,Nicaragua,Other,2020,17.6,42.78,0.277475,False
+NIC,Nicaragua,Solar PV,2020,2.4,0.8,0.038052,False
+NIC,Nicaragua,Bioenergy,2021,1.912,8.443,0.504086,False
+NIC,Nicaragua,Other,2021,17.6,40.77,0.264438,False
+NIC,Nicaragua,Solar PV,2021,2.4,3.46,0.164574,False
+NIC,Nicaragua,Bioenergy,2022,1.912,8.443,0.504086,False
+NIC,Nicaragua,Other,2022,5.4,3.61,0.076315,False
+NIC,Nicaragua,Solar PV,2022,3.495,3.43,0.112032,False
+NOR,Norway,Solar PV,2018,15.292,13.61,0.101599,False
+NOR,Norway,Solar PV,2019,17.292,15.39,0.101599,False
+NOR,Norway,Solar PV,2020,18.292,15.548,0.097031,False
+NOR,Norway,Solar PV,2021,18.792,15.973,0.097031,False
+NPL,Nepal,Wind,2015,0.069,0.121,0.200185,False
+NPL,Nepal,Hydropower,2015,26.504,120.217,0.517786,False
+NPL,Nepal,Solar PV,2015,12.741,18.22,0.163245,False
+NPL,Nepal,Wind,2016,0.069,0.121,0.200185,False
+NPL,Nepal,Hydropower,2016,28.414,133.952,0.538162,False
+NPL,Nepal,Solar PV,2016,13.004,18.595,0.163236,False
+NPL,Nepal,Bioenergy,2017,0.434,0.04,0.010521,False
+NPL,Nepal,Wind,2017,0.069,0.121,0.200185,False
+NPL,Nepal,Hydropower,2017,29.659,143.13,0.550897,False
+NPL,Nepal,Solar PV,2017,53.137,75.987,0.163244,False
+NPL,Nepal,Bioenergy,2018,0.434,0.741,0.194906,False
+NPL,Nepal,Wind,2018,0.169,0.296,0.199941,False
+NPL,Nepal,Hydropower,2018,30.915,141.361,0.521983,False
+NPL,Nepal,Solar PV,2018,54.027,77.258,0.163241,False
+NPL,Nepal,Bioenergy,2019,0.434,1.332,0.350357,False
+NPL,Nepal,Wind,2019,0.199,0.349,0.200202,False
+NPL,Nepal,Hydropower,2019,32.368,154.172,0.543733,False
+NPL,Nepal,Solar PV,2019,52.693,75.351,0.163242,False
+NPL,Nepal,Bioenergy,2020,0.434,1.332,0.350357,False
+NPL,Nepal,Wind,2020,0.199,0.349,0.200202,False
+NPL,Nepal,Hydropower,2020,34.054,164.387,0.551055,False
+NPL,Nepal,Solar PV,2020,53.954,77.154,0.163242,False
+NPL,Nepal,Bioenergy,2021,0.992,3.04,0.349831,False
+NPL,Nepal,Wind,2021,0.199,0.349,0.200202,False
+NPL,Nepal,Hydropower,2021,36.048,144.695,0.458214,False
+NPL,Nepal,Solar PV,2021,53.231,76.12,0.163241,False
+NPL,Nepal,Bioenergy,2022,1.112,3.409,0.34996,False
+NPL,Nepal,Wind,2022,0.199,0.349,0.200202,False
+NPL,Nepal,Hydropower,2022,37.184,172.07,0.528257,False
+NPL,Nepal,Solar PV,2022,54.709,78.234,0.163242,False
+NRU,Nauru,Other,2015,4.0,4.911,0.140154,False
+NRU,Nauru,Other,2016,4.0,4.275,0.122003,False
+NRU,Nauru,Other,2017,4.0,5.461,0.15585,False
+NRU,Nauru,Other,2018,4.0,2.464,0.07032,False
+NRU,Nauru,Other,2019,4.0,3.283,0.093693,False
+NRU,Nauru,Solar PV,2019,0.167,0.216,0.14765,False
+NRU,Nauru,Other,2020,4.0,8.16,0.232877,False
+NRU,Nauru,Solar PV,2020,0.158,0.204,0.14739,False
+NRU,Nauru,Other,2021,4.0,10.608,0.30274,False
+NRU,Nauru,Solar PV,2021,0.158,0.204,0.14739,False
+NRU,Nauru,Other,2022,4.0,10.608,0.30274,False
+NRU,Nauru,Solar PV,2022,0.158,0.204,0.14739,False
+PAK,Pakistan,Wind,2015,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2015,18.789,88.101,0.53527,False
+PAK,Pakistan,Solar PV,2015,0.444,0.639,0.164291,False
+PAK,Pakistan,Wind,2016,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2016,21.544,99.32,0.526267,False
+PAK,Pakistan,Solar PV,2016,0.507,0.73,0.164366,False
+PAK,Pakistan,Wind,2017,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2017,21.58,88.642,0.468904,False
+PAK,Pakistan,Solar PV,2017,12.315,17.734,0.164387,False
+PAK,Pakistan,Wind,2018,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2018,21.66,66.99,0.353059,False
+PAK,Pakistan,Solar PV,2018,13.382,19.27,0.164383,False
+PAK,Pakistan,Wind,2019,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2019,23.666,85.814,0.413932,False
+PAK,Pakistan,Solar PV,2019,15.54,22.377,0.164379,False
+PAK,Pakistan,Wind,2020,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2020,23.666,92.449,0.445937,False
+PAK,Pakistan,Solar PV,2020,16.844,24.256,0.164388,False
+PAK,Pakistan,Wind,2021,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2021,23.666,88.43,0.426551,False
+PAK,Pakistan,Solar PV,2021,16.939,24.392,0.164382,False
+PAK,Pakistan,Wind,2022,0.155,0.272,0.200324,False
+PAK,Pakistan,Hydropower,2022,23.666,80.59,0.388734,False
+PAK,Pakistan,Solar PV,2022,16.606,23.912,0.164379,False
+PAN,Panama,Other,2015,32.18,71.11,0.252255,False
+PAN,Panama,Bioenergy,2015,60.0,279.127,0.531064,False
+PAN,Panama,Other,2016,32.18,77.18,0.273788,False
+PAN,Panama,Bioenergy,2016,60.0,278.857,0.53055,False
+PAN,Panama,Other,2017,32.18,80.51,0.285601,False
+PAN,Panama,Bioenergy,2017,60.0,272.427,0.518316,False
+PAN,Panama,Other,2018,35.6,84.07,0.26958,False
+PAN,Panama,Bioenergy,2018,60.0,291.04,0.553729,False
+PAN,Panama,Other,2019,35.6,89.84,0.288082,False
+PAN,Panama,Bioenergy,2019,60.0,222.749,0.423799,False
+PAN,Panama,Other,2020,35.6,168.54,0.540442,False
+PAN,Panama,Bioenergy,2020,60.0,241.167,0.458841,False
+PAN,Panama,Other,2021,35.6,177.42,0.568916,False
+PAN,Panama,Bioenergy,2021,60.0,232.203,0.441787,False
+PAN,Panama,Other,2022,46.43,103.46,0.254372,False
+PAN,Panama,Bioenergy,2022,60.0,233.642,0.444524,False
+PER,Peru,Bioenergy,2015,1.9,5.0,0.300409,False
+PER,Peru,Other,2015,221.11,386.27,0.199424,False
+PER,Peru,Other,2015,612.03,823.484,0.153595,False
+PER,Peru,Wind,2015,0.7,1.2,0.195695,False
+PER,Peru,Hydropower,2015,134.228,652.208,0.554675,False
+PER,Peru,Solar PV,2015,38.914,55.375,0.162444,False
+PER,Peru,Bioenergy,2015,38.7,206.072,0.60786,False
+PER,Peru,Bioenergy,2016,1.9,5.0,0.300409,False
+PER,Peru,Other,2016,221.11,453.744,0.23426,False
+PER,Peru,Other,2016,619.26,691.542,0.12748,False
+PER,Peru,Wind,2016,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2016,132.5,550.691,0.474447,False
+PER,Peru,Solar PV,2016,46.147,64.792,0.160278,False
+PER,Peru,Bioenergy,2016,63.7,243.075,0.435609,False
+PER,Peru,Bioenergy,2017,1.9,5.0,0.300409,False
+PER,Peru,Other,2017,165.76,372.241,0.256354,False
+PER,Peru,Other,2017,756.73,857.327,0.129331,False
+PER,Peru,Wind,2017,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2017,108.456,543.726,0.572298,False
+PER,Peru,Solar PV,2017,53.379,74.209,0.158702,False
+PER,Peru,Bioenergy,2017,73.7,215.368,0.333587,False
+PER,Peru,Other,2018,165.76,274.308,0.18891,False
+PER,Peru,Other,2018,745.64,1062.842,0.162718,False
+PER,Peru,Wind,2018,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2018,110.061,500.757,0.519385,False
+PER,Peru,Solar PV,2018,39.675,51.246,0.147448,False
+PER,Peru,Bioenergy,2018,73.7,195.187,0.302329,False
+PER,Peru,Other,2019,138.4,333.744,0.275279,False
+PER,Peru,Other,2019,753.16,1015.211,0.153874,False
+PER,Peru,Wind,2019,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2019,102.073,483.145,0.540334,False
+PER,Peru,Solar PV,2019,45.746,59.561,0.148629,False
+PER,Peru,Bioenergy,2019,73.7,231.728,0.358928,False
+PER,Peru,Other,2020,138.4,323.634,0.26694,False
+PER,Peru,Other,2020,744.73,653.346,0.100148,False
+PER,Peru,Wind,2020,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2020,102.273,443.928,0.495504,False
+PER,Peru,Solar PV,2020,45.746,61.2,0.152719,False
+PER,Peru,Bioenergy,2020,73.7,230.815,0.357513,False
+PER,Peru,Other,2021,138.0,331.316,0.274069,False
+PER,Peru,Other,2021,732.98,485.796,0.075658,False
+PER,Peru,Wind,2021,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2021,102.12,424.808,0.474873,False
+PER,Peru,Solar PV,2021,45.746,59.561,0.148629,False
+PER,Peru,Bioenergy,2021,65.3,205.854,0.359867,False
+PER,Peru,Other,2022,137.007,364.91,0.304046,False
+PER,Peru,Other,2022,847.226,559.873,0.075437,False
+PER,Peru,Wind,2022,0.7,1.226,0.199935,False
+PER,Peru,Hydropower,2022,102.113,381.66,0.426669,False
+PER,Peru,Solar PV,2022,45.746,59.561,0.148629,False
+PER,Peru,Bioenergy,2022,72.55,232.575,0.36595,False
+PHL,Philippines (the),Bioenergy,2015,20.925,73.321,0.399999,False
+PHL,Philippines (the),Hydropower,2015,12.595,37.938,0.343852,False
+PHL,Philippines (the),Solar PV,2015,1.74,2.087,0.136921,False
+PHL,Philippines (the),Bioenergy,2016,29.83,104.524,0.399999,False
+PHL,Philippines (the),Hydropower,2016,12.595,35.388,0.32074,False
+PHL,Philippines (the),Solar PV,2016,1.858,2.343,0.143954,False
+PHL,Philippines (the),Bioenergy,2017,29.83,104.524,0.399999,False
+PHL,Philippines (the),Hydropower,2017,12.595,41.797,0.378829,False
+PHL,Philippines (the),Solar PV,2017,2.177,2.604,0.136546,False
+PHL,Philippines (the),Bioenergy,2018,29.83,104.524,0.399999,False
+PHL,Philippines (the),Hydropower,2018,20.595,64.787,0.359105,False
+PHL,Philippines (the),Solar PV,2018,5.138,4.721,0.10489,False
+PHL,Philippines (the),Bioenergy,2019,29.83,104.524,0.399999,False
+PHL,Philippines (the),Wind,2019,16.0,37.631,0.268486,False
+PHL,Philippines (the),Hydropower,2019,30.595,81.168,0.302852,False
+PHL,Philippines (the),Solar PV,2019,13.386,16.679,0.142238,False
+PHL,Philippines (the),Bioenergy,2020,29.83,104.524,0.399999,False
+PHL,Philippines (the),Wind,2020,16.0,37.081,0.264562,False
+PHL,Philippines (the),Hydropower,2020,30.595,72.296,0.269749,False
+PHL,Philippines (the),Solar PV,2020,14.058,18.181,0.147635,False
+PHL,Philippines (the),Bioenergy,2021,29.83,104.524,0.399999,False
+PHL,Philippines (the),Wind,2021,16.0,45.867,0.327247,False
+PHL,Philippines (the),Hydropower,2021,30.595,92.23,0.344126,False
+PHL,Philippines (the),Solar PV,2021,14.869,17.354,0.133234,False
+PHL,Philippines (the),Bioenergy,2022,29.83,104.524,0.399999,False
+PHL,Philippines (the),Other,2022,584.3,398.658,0.077886,False
+PHL,Philippines (the),Wind,2022,16.0,37.209,0.265475,False
+PHL,Philippines (the),Hydropower,2022,28.425,94.378,0.379024,False
+PHL,Philippines (the),Solar PV,2022,16.098,19.236,0.136408,False
+PLW,Palau,Solar PV,2016,0.17,0.228,0.153102,False
+PLW,Palau,Solar PV,2017,0.17,0.228,0.153102,False
+PLW,Palau,Other,2018,2.656,8.257,0.354887,False
+PLW,Palau,Solar PV,2018,0.17,0.228,0.153102,False
+PLW,Palau,Other,2019,2.58,8.446,0.373704,False
+PLW,Palau,Solar PV,2019,0.235,0.315,0.153017,False
+PLW,Palau,Other,2020,3.24,10.298,0.36283,False
+PLW,Palau,Solar PV,2020,0.538,0.72,0.152773,False
+PLW,Palau,Other,2021,3.24,9.969,0.351239,False
+PLW,Palau,Solar PV,2021,0.538,0.72,0.152773,False
+PLW,Palau,Other,2022,3.24,9.969,0.351239,False
+PLW,Palau,Solar PV,2022,0.538,0.72,0.152773,False
+PNG,Papua New Guinea,Bioenergy,2015,3.812,26.429,0.79145,False
+PNG,Papua New Guinea,Geothermal,2015,50.0,217.6,0.496804,False
+PNG,Papua New Guinea,Other,2015,366.345,1159.645,0.361352,False
+PNG,Papua New Guinea,Hydropower,2015,76.645,242.616,0.361353,False
+PNG,Papua New Guinea,Solar PV,2015,0.878,1.274,0.165642,False
+PNG,Papua New Guinea,Bioenergy,2015,14.5,4.205,0.033105,False
+PNG,Papua New Guinea,Bioenergy,2016,3.812,27.612,0.826877,False
+PNG,Papua New Guinea,Geothermal,2016,50.0,187.2,0.427397,False
+PNG,Papua New Guinea,Other,2016,366.345,1159.645,0.361352,False
+PNG,Papua New Guinea,Hydropower,2016,76.645,242.616,0.361353,False
+PNG,Papua New Guinea,Solar PV,2016,1.229,1.782,0.16552,False
+PNG,Papua New Guinea,Bioenergy,2016,14.5,4.393,0.034585,False
+PNG,Papua New Guinea,Bioenergy,2017,3.812,28.651,0.857991,False
+PNG,Papua New Guinea,Geothermal,2017,50.0,156.8,0.357991,False
+PNG,Papua New Guinea,Other,2017,366.345,1068.757,0.333031,False
+PNG,Papua New Guinea,Hydropower,2017,76.645,223.6,0.33303,False
+PNG,Papua New Guinea,Solar PV,2017,1.195,1.733,0.165549,False
+PNG,Papua New Guinea,Bioenergy,2017,14.5,4.558,0.035884,False
+PNG,Papua New Guinea,Bioenergy,2018,3.812,29.69,0.889105,False
+PNG,Papua New Guinea,Geothermal,2018,50.0,126.4,0.288584,False
+PNG,Papua New Guinea,Other,2018,366.345,1202.352,0.37466,False
+PNG,Papua New Guinea,Hydropower,2018,76.645,251.55,0.374659,False
+PNG,Papua New Guinea,Solar PV,2018,0.958,1.388,0.165394,False
+PNG,Papua New Guinea,Bioenergy,2018,14.5,4.723,0.037183,False
+PNG,Papua New Guinea,Bioenergy,2019,3.812,26.84,0.803758,False
+PNG,Papua New Guinea,Geothermal,2019,50.0,96.0,0.219178,False
+PNG,Papua New Guinea,Other,2019,366.345,708.805,0.220868,False
+PNG,Papua New Guinea,Hydropower,2019,76.645,300.21,0.447134,False
+PNG,Papua New Guinea,Solar PV,2019,2.696,3.909,0.165517,False
+PNG,Papua New Guinea,Bioenergy,2019,14.5,4.27,0.033617,False
+PNG,Papua New Guinea,Bioenergy,2020,3.812,26.95,0.807052,False
+PNG,Papua New Guinea,Geothermal,2020,50.0,96.0,0.219178,False
+PNG,Papua New Guinea,Other,2020,366.345,708.805,0.220868,False
+PNG,Papua New Guinea,Hydropower,2020,76.645,300.21,0.447134,False
+PNG,Papua New Guinea,Solar PV,2020,2.81,4.075,0.165545,False
+PNG,Papua New Guinea,Bioenergy,2020,14.5,4.288,0.033758,False
+PNG,Papua New Guinea,Bioenergy,2021,3.812,28.035,0.839544,False
+PNG,Papua New Guinea,Geothermal,2021,50.0,96.0,0.219178,False
+PNG,Papua New Guinea,Other,2021,366.345,708.805,0.220868,False
+PNG,Papua New Guinea,Hydropower,2021,76.645,300.21,0.447134,False
+PNG,Papua New Guinea,Solar PV,2021,3.346,4.852,0.165535,False
+PNG,Papua New Guinea,Bioenergy,2021,14.5,4.46,0.035113,False
+PNG,Papua New Guinea,Bioenergy,2022,3.812,28.035,0.839544,False
+PNG,Papua New Guinea,Geothermal,2022,50.0,96.0,0.219178,False
+PNG,Papua New Guinea,Other,2022,366.345,1188.078,0.370212,False
+PNG,Papua New Guinea,Hydropower,2022,76.645,248.564,0.370212,False
+PNG,Papua New Guinea,Solar PV,2022,3.437,4.984,0.165537,False
+PNG,Papua New Guinea,Bioenergy,2022,14.5,4.46,0.035113,False
+PRI,Puerto Rico,Solar PV,2017,0.062,0.045,0.082855,False
+PRI,Puerto Rico,Solar PV,2018,0.062,0.09,0.165709,False
+PRI,Puerto Rico,Solar PV,2019,0.062,0.09,0.165709,False
+PRK,Democratic People's Republic of Korea (the),Wind,2015,0.86,1.507,0.200037,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2015,22.794,29.404,0.147259,False
+PRK,Democratic People's Republic of Korea (the),Wind,2016,0.97,1.699,0.199948,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2016,31.534,40.679,0.147261,False
+PRK,Democratic People's Republic of Korea (the),Wind,2017,1.33,2.33,0.199986,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2017,34.78,44.866,0.14726,False
+PRK,Democratic People's Republic of Korea (the),Wind,2018,1.33,2.33,0.199986,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2018,48.33,62.346,0.147261,False
+PRK,Democratic People's Republic of Korea (the),Wind,2019,1.33,2.33,0.199986,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2019,61.88,79.825,0.14726,False
+PRK,Democratic People's Republic of Korea (the),Wind,2020,1.6,2.803,0.199986,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2020,75.43,97.305,0.147261,False
+PRK,Democratic People's Republic of Korea (the),Wind,2021,1.6,2.803,0.199986,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2021,88.98,114.784,0.14726,False
+PRK,Democratic People's Republic of Korea (the),Wind,2022,1.6,2.803,0.199986,False
+PRK,Democratic People's Republic of Korea (the),Solar PV,2022,102.53,132.264,0.147261,False
+PRT,Portugal,Solar PV,2015,5.252,3.552,0.077205,False
+PRT,Portugal,Solar PV,2016,19.774,20.982,0.121129,False
+PRT,Portugal,Solar PV,2017,39.815,44.654,0.128029,False
+PRT,Portugal,Solar PV,2018,49.585,87.237,0.200838,False
+PRT,Portugal,Solar PV,2019,68.702,89.737,0.149107,False
+PRT,Portugal,Solar PV,2020,90.222,135.989,0.172063,False
+PRT,Portugal,Solar PV,2021,171.21,205.403,0.136954,False
+PRT,Portugal,Solar PV,2022,171.21,205.403,0.136954,False
+PRY,Paraguay,Other,2015,14.7,1.37,0.010639,False
+PRY,Paraguay,Solar PV,2015,0.057,0.065,0.130177,False
+PRY,Paraguay,Other,2016,0.5,1.25,0.285388,False
+PRY,Paraguay,Solar PV,2016,0.057,0.065,0.130177,False
+PRY,Paraguay,Other,2017,0.5,1.51,0.344749,False
+PRY,Paraguay,Solar PV,2017,0.057,0.065,0.130177,False
+PRY,Paraguay,Other,2018,0.5,1.55,0.353881,False
+PRY,Paraguay,Solar PV,2018,0.057,0.065,0.130177,False
+PRY,Paraguay,Other,2019,26.19,2.04,0.008892,False
+PRY,Paraguay,Solar PV,2019,0.057,0.118,0.236321,False
+PRY,Paraguay,Other,2020,26.19,1.682,0.007331,False
+PRY,Paraguay,Solar PV,2020,0.15,0.172,0.130898,False
+PRY,Paraguay,Other,2021,26.19,1.98,0.00863,False
+PRY,Paraguay,Solar PV,2021,0.15,0.752,0.572298,False
+PRY,Paraguay,Other,2022,26.19,1.35,0.005884,False
+PRY,Paraguay,Solar PV,2022,1.166,1.332,0.130407,False
+PSE,State of Palestine (the),Solar PV,2019,1.833,3.338,0.207883,False
+PSE,State of Palestine (the),Solar PV,2020,1.833,3.338,0.207883,False
+PSE,State of Palestine (the),Solar PV,2021,1.833,3.338,0.207883,False
+PSE,State of Palestine (the),Solar PV,2022,1.833,3.338,0.207883,False
+PYF,French Polynesia,Other,2015,48.38,145.833,0.344101,False
+PYF,French Polynesia,Wind,2015,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2015,2.9,2.9,0.114155,False
+PYF,French Polynesia,Other,2016,48.38,155.099,0.365965,False
+PYF,French Polynesia,Wind,2016,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2016,3.0,3.0,0.114155,False
+PYF,French Polynesia,Other,2017,48.38,155.829,0.367687,False
+PYF,French Polynesia,Wind,2017,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2017,3.3,3.5,0.121074,False
+PYF,French Polynesia,Other,2018,48.38,162.486,0.383395,False
+PYF,French Polynesia,Wind,2018,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2018,3.2,3.5,0.124857,False
+PYF,French Polynesia,Other,2019,48.38,153.977,0.363317,False
+PYF,French Polynesia,Wind,2019,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2019,3.3,3.5,0.121074,False
+PYF,French Polynesia,Other,2020,48.38,136.885,0.322988,False
+PYF,French Polynesia,Wind,2020,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2020,3.3,3.5,0.121074,False
+PYF,French Polynesia,Other,2021,48.38,142.965,0.337334,False
+PYF,French Polynesia,Wind,2021,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2021,3.3,1.1,0.038052,False
+PYF,French Polynesia,Other,2022,48.38,154.729,0.365092,False
+PYF,French Polynesia,Wind,2022,0.248,0.078,0.035904,False
+PYF,French Polynesia,Solar PV,2022,3.3,0.8,0.027674,False
+REU,Réunion,Solar PV,2019,1.341,2.038,0.173489,False
+REU,Réunion,Solar PV,2020,1.501,2.281,0.173476,False
+REU,Réunion,Solar PV,2021,1.501,2.281,0.173476,False
+REU,Réunion,Solar PV,2022,1.501,2.281,0.173476,False
+RUS,Russian Federation (the),Other,2015,24375.0,70463.25,0.33,False
+RUS,Russian Federation (the),Hydropower,2015,477.0,1253.556,0.3,False
+RUS,Russian Federation (the),Other,2016,24020.7,69439.04,0.33,False
+RUS,Russian Federation (the),Hydropower,2016,450.0,1182.6,0.3,False
+RUS,Russian Federation (the),Other,2017,24788.7,71659.174,0.33,False
+RUS,Russian Federation (the),Hydropower,2017,461.165,1211.942,0.3,False
+RUS,Russian Federation (the),Other,2018,25160.611,72734.294,0.33,False
+RUS,Russian Federation (the),Hydropower,2018,461.9,1213.873,0.3,False
+RUS,Russian Federation (the),Other,2019,25910.0,74900.628,0.33,False
+RUS,Russian Federation (the),Hydropower,2019,456.0,1198.368,0.3,False
+RUS,Russian Federation (the),Other,2020,23789.0,68769.241,0.33,False
+RUS,Russian Federation (the),Hydropower,2020,348.0,914.544,0.3,False
+RUS,Russian Federation (the),Other,2021,23789.0,68769.241,0.33,False
+RUS,Russian Federation (the),Hydropower,2021,348.0,914.544,0.3,False
+RWA,Rwanda,Other,2015,14.0,19.520377,0.159168,False
+RWA,Rwanda,Hydropower,2015,1.64,5.647,0.39307,False
+RWA,Rwanda,Solar PV,2015,1.861,2.642,0.162062,False
+RWA,Rwanda,Other,2016,14.0,14.593672,0.118996,False
+RWA,Rwanda,Hydropower,2016,1.651,5.685,0.393078,False
+RWA,Rwanda,Solar PV,2016,3.071,4.36,0.16207,False
+RWA,Rwanda,Other,2017,14.0,14.593672,0.118996,False
+RWA,Rwanda,Hydropower,2017,1.651,5.685,0.393078,False
+RWA,Rwanda,Solar PV,2017,4.501,6.391,0.16209,False
+RWA,Rwanda,Other,2018,14.0,14.593672,0.118996,False
+RWA,Rwanda,Hydropower,2018,1.651,5.685,0.393078,False
+RWA,Rwanda,Solar PV,2018,6.194,8.796,0.16211,False
+RWA,Rwanda,Other,2019,14.0,14.593672,0.118996,False
+RWA,Rwanda,Hydropower,2019,1.664,5.73,0.393095,False
+RWA,Rwanda,Solar PV,2019,9.7,13.774,0.1621,False
+RWA,Rwanda,Other,2020,14.0,14.593672,0.118996,False
+RWA,Rwanda,Hydropower,2020,1.68,5.785,0.393088,False
+RWA,Rwanda,Solar PV,2020,11.296,16.04,0.162097,False
+RWA,Rwanda,Other,2021,14.0,14.594,0.118999,False
+RWA,Rwanda,Hydropower,2021,1.68,5.785,0.393088,False
+RWA,Rwanda,Solar PV,2021,12.655,17.97,0.1621,False
+RWA,Rwanda,Other,2022,14.0,14.594,0.118999,False
+RWA,Rwanda,Hydropower,2022,1.68,5.785,0.393088,False
+RWA,Rwanda,Solar PV,2022,13.969,19.836,0.162101,False
+SDN,Sudan (the),Solar PV,2015,19.911,13.347,0.076522,False
+SDN,Sudan (the),Solar PV,2016,26.219,18.496,0.08053,False
+SDN,Sudan (the),Solar PV,2017,35.8,20.455,0.065225,False
+SDN,Sudan (the),Solar PV,2018,59.478,20.455,0.039259,False
+SDN,Sudan (the),Solar PV,2019,80.199,21.087,0.030015,False
+SDN,Sudan (the),Solar PV,2020,116.84,27.109,0.026486,False
+SDN,Sudan (the),Solar PV,2021,135.57,27.109,0.022827,False
+SDN,Sudan (the),Solar PV,2022,135.57,27.109,0.022827,False
+SEN,Senegal,Other,2015,83.0,0.157,0.000216,False
+SEN,Senegal,Solar PV,2015,0.501,0.855,0.194816,False
+SEN,Senegal,Other,2016,84.0,0.167,0.000227,False
+SEN,Senegal,Solar PV,2016,0.861,1.47,0.194899,False
+SEN,Senegal,Other,2017,84.0,0.185,0.000251,False
+SEN,Senegal,Solar PV,2017,1.664,2.84,0.194832,False
+SEN,Senegal,Other,2018,67.8,0.2,0.000337,False
+SEN,Senegal,Solar PV,2018,3.606,6.155,0.194849,False
+SEN,Senegal,Other,2019,67.8,0.223,0.000375,False
+SEN,Senegal,Solar PV,2019,4.75,8.109,0.194881,False
+SEN,Senegal,Other,2020,67.8,0.229,0.000386,False
+SEN,Senegal,Solar PV,2020,5.365,9.158,0.194862,False
+SEN,Senegal,Other,2021,67.8,0.081,0.000136,False
+SEN,Senegal,Solar PV,2021,6.352,10.843,0.194865,False
+SEN,Senegal,Other,2022,67.8,0.085,0.000143,False
+SEN,Senegal,Solar PV,2022,6.844,11.683,0.194868,False
+SGS,South Georgia and the South Sandwich Islands,Other,2015,0.13,0.034,0.029856,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2015,0.18,0.572,0.36276,False
+SGS,South Georgia and the South Sandwich Islands,Other,2016,0.13,0.049,0.043028,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2016,0.18,0.663,0.420472,False
+SGS,South Georgia and the South Sandwich Islands,Other,2017,0.13,0.021,0.01844,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2017,0.18,0.485,0.307585,False
+SGS,South Georgia and the South Sandwich Islands,Other,2018,0.13,0.01,0.008781,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2018,0.18,0.695,0.440766,False
+SGS,South Georgia and the South Sandwich Islands,Other,2019,0.13,0.008,0.007025,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2019,0.18,0.751,0.476281,False
+SGS,South Georgia and the South Sandwich Islands,Other,2020,0.13,0.008,0.007025,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2020,0.18,0.751,0.476281,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2021,0.18,0.751,0.476281,False
+SGS,South Georgia and the South Sandwich Islands,Hydropower,2022,0.18,0.751,0.476281,False
+SLB,Solomon Islands,Other,2015,9.131,7.48,0.093515,False
+SLB,Solomon Islands,Hydropower,2015,0.189,0.497,0.300186,False
+SLB,Solomon Islands,Solar PV,2015,1.076,1.442,0.152985,False
+SLB,Solomon Islands,Bioenergy,2015,0.5,2.949,0.673288,False
+SLB,Solomon Islands,Other,2016,10.811,6.75,0.071274,False
+SLB,Solomon Islands,Hydropower,2016,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2016,1.107,1.483,0.152929,False
+SLB,Solomon Islands,Bioenergy,2016,0.5,3.154,0.720091,False
+SLB,Solomon Islands,Other,2017,13.886,9.73,0.079989,False
+SLB,Solomon Islands,Hydropower,2017,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2017,1.482,1.986,0.152977,False
+SLB,Solomon Islands,Bioenergy,2017,0.5,2.756,0.629224,False
+SLB,Solomon Islands,Other,2018,15.196,11.17,0.083911,False
+SLB,Solomon Islands,Hydropower,2018,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2018,1.482,1.986,0.152977,False
+SLB,Solomon Islands,Bioenergy,2018,0.5,2.756,0.629224,False
+SLB,Solomon Islands,Other,2019,15.196,11.77,0.088418,False
+SLB,Solomon Islands,Hydropower,2019,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2019,1.369,1.834,0.15293,False
+SLB,Solomon Islands,Bioenergy,2019,0.5,2.756,0.629224,False
+SLB,Solomon Islands,Other,2020,15.196,11.96,0.089846,False
+SLB,Solomon Islands,Hydropower,2020,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2020,1.369,1.834,0.15293,False
+SLB,Solomon Islands,Bioenergy,2020,0.5,2.756,0.629224,False
+SLB,Solomon Islands,Other,2021,15.196,11.67,0.087667,False
+SLB,Solomon Islands,Hydropower,2021,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2021,1.369,1.834,0.15293,False
+SLB,Solomon Islands,Bioenergy,2021,0.5,3.333,0.760959,False
+SLB,Solomon Islands,Other,2022,15.196,11.6,0.087141,False
+SLB,Solomon Islands,Hydropower,2022,0.339,0.891,0.300036,False
+SLB,Solomon Islands,Solar PV,2022,3.079,4.126,0.152973,False
+SLB,Solomon Islands,Bioenergy,2022,0.5,3.333,0.760959,False
+SLE,Sierra Leone,Hydropower,2015,0.25,0.469,0.214155,False
+SLE,Sierra Leone,Solar PV,2015,0.198,0.277,0.159702,False
+SLE,Sierra Leone,Hydropower,2016,0.25,0.469,0.214155,False
+SLE,Sierra Leone,Solar PV,2016,0.598,0.837,0.159779,False
+SLE,Sierra Leone,Hydropower,2017,4.89,9.167,0.214,False
+SLE,Sierra Leone,Solar PV,2017,1.401,1.961,0.159785,False
+SLE,Sierra Leone,Hydropower,2018,4.89,9.167,0.214,False
+SLE,Sierra Leone,Solar PV,2018,1.381,1.933,0.159784,False
+SLE,Sierra Leone,Hydropower,2019,4.89,9.167,0.214,False
+SLE,Sierra Leone,Solar PV,2019,4.416,6.183,0.159833,False
+SLE,Sierra Leone,Hydropower,2020,4.89,9.167,0.214,False
+SLE,Sierra Leone,Solar PV,2020,6.526,9.137,0.159828,False
+SLE,Sierra Leone,Hydropower,2021,4.89,9.167,0.214,False
+SLE,Sierra Leone,Solar PV,2021,14.646,20.505,0.159822,False
+SLE,Sierra Leone,Hydropower,2022,4.89,9.167,0.214,False
+SLE,Sierra Leone,Solar PV,2022,14.975,20.965,0.159817,False
+SLV,El Salvador,Hydropower,2015,0.14,0.486,0.396282,False
+SLV,El Salvador,Solar PV,2015,0.065,0.09,0.158061,False
+SLV,El Salvador,Hydropower,2016,0.14,0.486,0.396282,False
+SLV,El Salvador,Solar PV,2016,0.065,0.107,0.187917,False
+SLV,El Salvador,Hydropower,2017,0.14,0.486,0.396282,False
+SLV,El Salvador,Solar PV,2017,0.089,0.128,0.164178,False
+SLV,El Salvador,Hydropower,2018,0.14,0.486,0.396282,False
+SLV,El Salvador,Solar PV,2018,0.089,0.148,0.189831,False
+SLV,El Salvador,Hydropower,2019,0.14,0.486,0.396282,False
+SLV,El Salvador,Solar PV,2019,4.077,3.452,0.096655,False
+SLV,El Salvador,Hydropower,2020,1.082,2.119,0.223563,False
+SLV,El Salvador,Solar PV,2020,4.081,6.76,0.189093,False
+SLV,El Salvador,Hydropower,2021,1.082,3.752,0.395851,False
+SLV,El Salvador,Solar PV,2021,4.123,6.798,0.188219,False
+SLV,El Salvador,Hydropower,2022,1.082,3.752,0.395851,False
+SLV,El Salvador,Solar PV,2022,4.123,6.832,0.18916,False
+SOM,Somalia,Other,2015,80.0,350.0,0.499429,False
+SOM,Somalia,Wind,2015,2.8,5.0,0.203849,False
+SOM,Somalia,Solar PV,2015,0.163,0.3,0.210102,False
+SOM,Somalia,Other,2016,80.0,350.0,0.499429,False
+SOM,Somalia,Wind,2016,2.8,5.0,0.203849,False
+SOM,Somalia,Solar PV,2016,1.105,1.7,0.175623,False
+SOM,Somalia,Other,2017,80.0,350.0,0.499429,False
+SOM,Somalia,Wind,2017,3.55,6.0,0.192938,False
+SOM,Somalia,Solar PV,2017,1.582,2.5,0.180397,False
+SOM,Somalia,Other,2018,100.0,350.0,0.399543,False
+SOM,Somalia,Wind,2018,3.55,6.0,0.192938,False
+SOM,Somalia,Solar PV,2018,2.268,3.5,0.176166,False
+SOM,Somalia,Other,2019,100.0,350.0,0.399543,False
+SOM,Somalia,Wind,2019,3.55,6.0,0.192938,False
+SOM,Somalia,Solar PV,2019,2.439,3.8,0.177856,False
+SOM,Somalia,Other,2020,100.0,340.0,0.388128,False
+SOM,Somalia,Wind,2020,3.55,6.0,0.192938,False
+SOM,Somalia,Solar PV,2020,10.909,17.0,0.177893,False
+SOM,Somalia,Other,2021,106.0,340.0,0.366158,False
+SOM,Somalia,Wind,2021,3.55,6.0,0.192938,False
+SOM,Somalia,Solar PV,2021,18.909,29.5,0.178094,False
+SOM,Somalia,Other,2022,106.0,340.0,0.366158,False
+SOM,Somalia,Wind,2022,3.55,6.0,0.192938,False
+SOM,Somalia,Solar PV,2022,42.409,66.2,0.178195,False
+SRB,Serbia,Solar PV,2015,6.832,7.857,0.131282,False
+SRB,Serbia,Solar PV,2016,6.241,7.177,0.131276,False
+SRB,Serbia,Solar PV,2017,8.388,9.647,0.131289,False
+SRB,Serbia,Solar PV,2018,9.766,11.231,0.13128,False
+SRB,Serbia,Solar PV,2019,12.448,14.316,0.131286,False
+SRB,Serbia,Solar PV,2020,19.008,21.86,0.131283,False
+SRB,Serbia,Solar PV,2021,39.898,45.883,0.131279,False
+SRB,Serbia,Solar PV,2022,125.058,143.817,0.131279,False
+SSD,South Sudan,Other,2015,80.0,576.0,0.821918,False
+SSD,South Sudan,Solar PV,2015,0.107,0.161,0.171766,False
+SSD,South Sudan,Other,2016,80.0,445.0,0.634989,False
+SSD,South Sudan,Solar PV,2016,0.163,0.245,0.171583,False
+SSD,South Sudan,Other,2017,131.4,539.0,0.468262,False
+SSD,South Sudan,Solar PV,2017,0.25,0.374,0.170776,False
+SSD,South Sudan,Other,2018,131.4,580.0,0.503882,False
+SSD,South Sudan,Solar PV,2018,0.737,1.105,0.171155,False
+SSD,South Sudan,Other,2019,131.4,546.0,0.474344,False
+SSD,South Sudan,Solar PV,2019,0.803,1.205,0.171304,False
+SSD,South Sudan,Other,2020,131.4,547.0,0.475212,False
+SSD,South Sudan,Solar PV,2020,0.805,1.207,0.171162,False
+SSD,South Sudan,Other,2021,132.4,547.0,0.471623,False
+SSD,South Sudan,Solar PV,2021,1.967,2.951,0.171262,False
+SSD,South Sudan,Other,2022,133.4,547.0,0.468088,False
+SSD,South Sudan,Solar PV,2022,1.967,2.951,0.171262,False
+STP,Sao Tome and Principe,Other,2015,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Other,2016,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Solar PV,2016,0.154,0.16,0.118603,False
+STP,Sao Tome and Principe,Other,2017,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Solar PV,2017,0.348,0.362,0.118748,False
+STP,Sao Tome and Principe,Other,2018,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Solar PV,2018,0.348,0.362,0.118748,False
+STP,Sao Tome and Principe,Other,2019,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Solar PV,2019,0.349,0.363,0.118735,False
+STP,Sao Tome and Principe,Other,2020,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Solar PV,2020,0.339,0.352,0.118533,False
+STP,Sao Tome and Principe,Other,2021,0.544,0.334,0.070088,False
+STP,Sao Tome and Principe,Solar PV,2021,0.203,0.211,0.118654,False
+STP,Sao Tome and Principe,Other,2022,0.544,0.334,0.070088,False
+SUR,Suriname,Other,2015,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2015,0.061,0.214,0.400479,False
+SUR,Suriname,Solar PV,2015,1.195,1.687,0.161155,False
+SUR,Suriname,Bioenergy,2015,1.5,3.0,0.228311,False
+SUR,Suriname,Other,2016,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2016,0.061,0.214,0.400479,False
+SUR,Suriname,Solar PV,2016,1.66,2.015,0.138568,False
+SUR,Suriname,Bioenergy,2016,1.5,6.0,0.456621,False
+SUR,Suriname,Other,2017,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2017,0.096,0.336,0.399543,False
+SUR,Suriname,Solar PV,2017,2.632,3.029,0.131374,False
+SUR,Suriname,Bioenergy,2017,1.5,6.0,0.456621,False
+SUR,Suriname,Other,2018,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2018,0.096,0.336,0.399543,False
+SUR,Suriname,Solar PV,2018,2.764,3.809,0.157315,False
+SUR,Suriname,Bioenergy,2018,1.5,6.0,0.456621,False
+SUR,Suriname,Other,2019,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2019,0.096,0.336,0.399543,False
+SUR,Suriname,Solar PV,2019,2.764,3.902,0.161155,False
+SUR,Suriname,Bioenergy,2019,1.5,6.0,0.456621,False
+SUR,Suriname,Other,2020,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2020,0.096,0.336,0.399543,False
+SUR,Suriname,Solar PV,2020,3.42,4.365,0.145698,False
+SUR,Suriname,Bioenergy,2020,1.5,6.0,0.456621,False
+SUR,Suriname,Other,2021,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2021,0.096,0.336,0.399543,False
+SUR,Suriname,Solar PV,2021,3.42,4.828,0.161153,False
+SUR,Suriname,Bioenergy,2021,1.5,6.0,0.456621,False
+SUR,Suriname,Other,2022,4.5,8.212,0.208321,False
+SUR,Suriname,Hydropower,2022,0.096,0.336,0.399543,False
+SUR,Suriname,Solar PV,2022,3.42,4.828,0.161153,False
+SUR,Suriname,Bioenergy,2022,1.5,6.0,0.456621,False
+SWE,Sweden,Solar PV,2017,13.0,10.0,0.087812,False
+SWE,Sweden,Solar PV,2018,17.0,16.0,0.10744,False
+SWE,Sweden,Solar PV,2019,16.0,15.0,0.107021,False
+SWE,Sweden,Solar PV,2020,17.0,16.0,0.10744,False
+SWE,Sweden,Solar PV,2021,19.0,18.0,0.108147,False
+SWE,Sweden,Solar PV,2022,19.0,18.0,0.108147,False
+SWZ,Eswatini,Other,2015,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2015,1.8,3.6,0.228311,False
+SWZ,Eswatini,Other,2016,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2016,1.8,3.6,0.228311,False
+SWZ,Eswatini,Other,2017,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2017,1.8,3.6,0.228311,False
+SWZ,Eswatini,Other,2018,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2018,1.8,3.6,0.228311,False
+SWZ,Eswatini,Other,2019,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2019,1.8,3.6,0.228311,False
+SWZ,Eswatini,Other,2020,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2020,1.8,3.6,0.228311,False
+SWZ,Eswatini,Solar PV,2020,0.051,0.074,0.165637,False
+SWZ,Eswatini,Other,2021,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2021,1.8,3.6,0.228311,False
+SWZ,Eswatini,Solar PV,2021,0.051,0.074,0.165637,False
+SWZ,Eswatini,Other,2022,0.9,1.0,0.126839,False
+SWZ,Eswatini,Hydropower,2022,1.8,3.6,0.228311,False
+SYC,Seychelles,Solar PV,2015,0.068,0.095,0.159482,False
+SYC,Seychelles,Solar PV,2016,0.873,1.222,0.159791,False
+SYC,Seychelles,Solar PV,2017,1.214,1.699,0.159761,False
+SYC,Seychelles,Solar PV,2018,2.068,2.895,0.159806,False
+SYC,Seychelles,Solar PV,2019,2.053,2.874,0.159806,False
+SYC,Seychelles,Solar PV,2020,2.04,2.857,0.159873,False
+SYC,Seychelles,Solar PV,2021,4.173,5.842,0.159812,False
+SYC,Seychelles,Solar PV,2022,3.845,5.383,0.159817,False
+SYR,Syrian Arab Republic (the),Wind,2015,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2016,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2017,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2018,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2019,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2020,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2021,0.6,1.051,0.199962,False
+SYR,Syrian Arab Republic (the),Wind,2022,0.6,1.051,0.199962,False
+TCD,Chad,Solar PV,2015,0.172,0.272,0.180525,False
+TCD,Chad,Wind,2016,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2016,0.18,0.285,0.180746,False
+TCD,Chad,Wind,2017,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2017,0.19,0.3,0.180245,False
+TCD,Chad,Wind,2018,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2018,0.562,0.888,0.180373,False
+TCD,Chad,Wind,2019,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2019,0.557,0.881,0.180558,False
+TCD,Chad,Wind,2020,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2020,0.606,0.957,0.180275,False
+TCD,Chad,Wind,2021,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2021,1.092,1.726,0.180432,False
+TCD,Chad,Wind,2022,1.1,8.9,0.92362,False
+TCD,Chad,Solar PV,2022,1.138,1.798,0.180361,False
+TGO,Togo,Solar PV,2015,0.062,0.093,0.171233,False
+TGO,Togo,Solar PV,2016,0.082,0.122,0.169841,False
+TGO,Togo,Solar PV,2017,0.572,0.848,0.169237,False
+TGO,Togo,Solar PV,2018,4.392,8.86,0.230286,False
+TGO,Togo,Solar PV,2019,7.278,12.11,0.189945,False
+TGO,Togo,Solar PV,2020,10.062,14.81,0.168022,False
+TGO,Togo,Solar PV,2021,13.48,17.45,0.147775,False
+TGO,Togo,Solar PV,2022,15.42,20.29,0.150208,False
+TJK,Tajikistan,Hydropower,2016,43.2,178.875,0.472674,False
+TJK,Tajikistan,Hydropower,2017,43.2,178.875,0.472674,False
+TJK,Tajikistan,Hydropower,2018,44.16,178.875,0.462399,False
+TJK,Tajikistan,Hydropower,2019,44.16,178.875,0.462399,False
+TJK,Tajikistan,Hydropower,2020,44.16,178.876,0.462401,False
+TJK,Tajikistan,Hydropower,2021,45.26,178.876,0.451163,False
+TJK,Tajikistan,Hydropower,2022,45.26,178.876,0.451163,False
+TLS,Timor-Leste,Other,2015,12.1,13.401,0.126429,False
+TLS,Timor-Leste,Hydropower,2015,0.352,1.625,0.526995,False
+TLS,Timor-Leste,Solar PV,2015,1.364,2.114,0.176924,False
+TLS,Timor-Leste,Other,2016,29.4,38.35,0.148907,False
+TLS,Timor-Leste,Hydropower,2016,0.352,1.625,0.526995,False
+TLS,Timor-Leste,Solar PV,2016,1.358,2.104,0.176865,False
+TLS,Timor-Leste,Other,2017,29.4,39.701,0.154152,False
+TLS,Timor-Leste,Hydropower,2017,0.352,1.625,0.526995,False
+TLS,Timor-Leste,Solar PV,2017,1.042,1.616,0.177039,False
+TLS,Timor-Leste,Other,2018,29.4,41.874,0.16259,False
+TLS,Timor-Leste,Hydropower,2018,0.352,1.625,0.526995,False
+TLS,Timor-Leste,Solar PV,2018,0.818,1.267,0.176815,False
+TLS,Timor-Leste,Other,2019,29.4,47.897,0.185976,False
+TLS,Timor-Leste,Hydropower,2019,0.352,1.625,0.526995,False
+TLS,Timor-Leste,Solar PV,2019,0.592,0.918,0.177018,False
+TLS,Timor-Leste,Other,2020,29.4,46.721,0.18141,False
+TLS,Timor-Leste,Solar PV,2020,0.356,0.551,0.176684,False
+TLS,Timor-Leste,Solar PV,2021,0.351,0.543,0.176599,False
+TLS,Timor-Leste,Solar PV,2022,0.391,0.605,0.176634,False
+TON,Tonga,Solar PV,2015,0.24,0.327,0.155537,False
+TON,Tonga,Solar PV,2016,0.277,0.377,0.155367,False
+TON,Tonga,Solar PV,2017,0.277,0.377,0.155367,False
+TON,Tonga,Solar PV,2018,0.437,0.594,0.155168,False
+TON,Tonga,Solar PV,2019,0.437,0.594,0.155168,False
+TON,Tonga,Solar PV,2020,0.437,0.594,0.155168,False
+TON,Tonga,Solar PV,2021,0.437,0.594,0.155168,False
+TON,Tonga,Solar PV,2022,0.437,0.594,0.155168,False
+TUN,Tunisia,Solar PV,2015,1.71,3.0,0.200272,False
+TUN,Tunisia,Solar PV,2016,2.06,4.0,0.221661,False
+TUN,Tunisia,Solar PV,2017,2.076,4.0,0.219952,False
+TUN,Tunisia,Solar PV,2018,2.076,4.0,0.219952,False
+TUN,Tunisia,Solar PV,2019,7.076,13.0,0.209726,False
+TUN,Tunisia,Solar PV,2020,7.076,13.0,0.209726,False
+TUN,Tunisia,Solar PV,2021,7.076,13.0,0.209726,False
+TUN,Tunisia,Solar PV,2022,7.076,13.0,0.209726,False
+TUV,Tuvalu,Other,2015,1.335,0.641,0.054812,False
+TUV,Tuvalu,Solar PV,2015,1.308,0.414,0.036132,False
+TUV,Tuvalu,Other,2016,1.335,0.232,0.019838,False
+TUV,Tuvalu,Solar PV,2016,1.316,1.152,0.099929,False
+TUV,Tuvalu,Other,2017,1.335,0.268,0.022917,False
+TUV,Tuvalu,Solar PV,2017,1.321,1.181,0.102057,False
+TUV,Tuvalu,Other,2018,1.335,0.34,0.029073,False
+TUV,Tuvalu,Solar PV,2018,1.332,1.129,0.096758,False
+TUV,Tuvalu,Other,2019,1.335,0.551,0.047116,False
+TUV,Tuvalu,Solar PV,2019,1.332,0.986,0.084502,False
+TUV,Tuvalu,Other,2020,1.335,0.844,0.07217,False
+TUV,Tuvalu,Solar PV,2020,1.332,1.023,0.087673,False
+TUV,Tuvalu,Other,2021,1.335,0.844,0.07217,False
+TUV,Tuvalu,Solar PV,2021,1.332,1.023,0.087673,False
+TUV,Tuvalu,Other,2022,1.335,0.844,0.07217,False
+TUV,Tuvalu,Solar PV,2022,1.332,1.023,0.087673,False
+TZA,United Republic of Tanzania (the),Bioenergy,2015,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2015,41.2,21.65472,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2015,17.445,54.694,0.357902,False
+TZA,United Republic of Tanzania (the),Solar PV,2015,12.766,22.967,0.205374,False
+TZA,United Republic of Tanzania (the),Bioenergy,2015,5.0,7.046,0.160868,False
+TZA,United Republic of Tanzania (the),Bioenergy,2015,18.6,55.451,0.340324,False
+TZA,United Republic of Tanzania (the),Bioenergy,2016,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2016,41.2,21.65472,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2016,20.345,76.119,0.427102,False
+TZA,United Republic of Tanzania (the),Solar PV,2016,12.228,21.997,0.205354,False
+TZA,United Republic of Tanzania (the),Bioenergy,2016,5.0,7.144,0.163105,False
+TZA,United Republic of Tanzania (the),Bioenergy,2016,18.6,55.451,0.340324,False
+TZA,United Republic of Tanzania (the),Bioenergy,2017,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2017,41.2,21.65472,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2017,21.435,80.197,0.427101,False
+TZA,United Republic of Tanzania (the),Solar PV,2017,13.111,23.587,0.205368,False
+TZA,United Republic of Tanzania (the),Bioenergy,2017,5.0,7.703,0.175868,False
+TZA,United Republic of Tanzania (the),Bioenergy,2017,21.1,55.451,0.300001,False
+TZA,United Republic of Tanzania (the),Bioenergy,2018,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2018,41.676,21.904906,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2018,21.435,80.197,0.427101,False
+TZA,United Republic of Tanzania (the),Solar PV,2018,17.381,31.268,0.205363,False
+TZA,United Republic of Tanzania (the),Bioenergy,2018,5.0,7.992,0.182466,False
+TZA,United Republic of Tanzania (the),Bioenergy,2018,21.1,55.451,0.300001,False
+TZA,United Republic of Tanzania (the),Bioenergy,2019,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2019,41.676,21.904906,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2019,22.335,83.564,0.4271,False
+TZA,United Republic of Tanzania (the),Solar PV,2019,15.436,27.77,0.20537,False
+TZA,United Republic of Tanzania (the),Bioenergy,2019,5.0,9.031,0.206187,False
+TZA,United Republic of Tanzania (the),Bioenergy,2019,21.1,55.451,0.300001,False
+TZA,United Republic of Tanzania (the),Bioenergy,2020,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2020,41.676,21.904906,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2020,24.035,89.924,0.427098,False
+TZA,United Republic of Tanzania (the),Solar PV,2020,16.668,29.986,0.205367,False
+TZA,United Republic of Tanzania (the),Bioenergy,2020,5.0,9.031,0.206187,False
+TZA,United Republic of Tanzania (the),Bioenergy,2020,21.1,55.451,0.300001,False
+TZA,United Republic of Tanzania (the),Bioenergy,2021,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2021,41.676,21.905,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2021,24.535,91.795,0.427099,False
+TZA,United Republic of Tanzania (the),Solar PV,2021,19.054,34.277,0.205358,False
+TZA,United Republic of Tanzania (the),Bioenergy,2021,5.0,9.031,0.206187,False
+TZA,United Republic of Tanzania (the),Bioenergy,2021,21.1,55.451,0.300001,False
+TZA,United Republic of Tanzania (the),Bioenergy,2022,0.16,0.21,0.149829,False
+TZA,United Republic of Tanzania (the),Other,2022,41.676,21.905,0.06,False
+TZA,United Republic of Tanzania (the),Hydropower,2022,24.855,92.992,0.427098,False
+TZA,United Republic of Tanzania (the),Solar PV,2022,19.817,35.651,0.205367,False
+TZA,United Republic of Tanzania (the),Bioenergy,2022,5.0,9.031,0.206187,False
+TZA,United Republic of Tanzania (the),Bioenergy,2022,21.1,55.451,0.300001,False
+UGA,Uganda,Hydropower,2015,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2015,22.0,31.988,0.165982,False
+UGA,Uganda,Hydropower,2016,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2016,24.0,34.896,0.165982,False
+UGA,Uganda,Other,2017,1.08,0.002,0.000211,False
+UGA,Uganda,Hydropower,2017,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2017,26.6,38.676,0.16598,False
+UGA,Uganda,Other,2018,2.68,0.029,0.001235,False
+UGA,Uganda,Hydropower,2018,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2018,26.6,38.676,0.16598,False
+UGA,Uganda,Other,2019,2.68,0.002,8.5e-05,False
+UGA,Uganda,Hydropower,2019,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2019,26.76,38.909,0.165982,False
+UGA,Uganda,Other,2020,1.08,0.002,0.000211,False
+UGA,Uganda,Hydropower,2020,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2020,26.92,38.909,0.164995,False
+UGA,Uganda,Other,2021,1.08,0.054,0.005708,False
+UGA,Uganda,Hydropower,2021,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2021,27.079,38.909,0.164026,False
+UGA,Uganda,Other,2022,1.08,0.054,0.005708,False
+UGA,Uganda,Hydropower,2022,3.906,18.518,0.5412,False
+UGA,Uganda,Solar PV,2022,27.239,38.909,0.163063,False
+URY,Uruguay,Bioenergy,2015,0.8,2.102,0.299943,False
+URY,Uruguay,Other,2015,0.96,0.302,0.035911,False
+URY,Uruguay,Solar PV,2015,0.561,0.869,0.176829,False
+URY,Uruguay,Bioenergy,2016,0.8,2.102,0.299943,False
+URY,Uruguay,Other,2016,0.96,0.321,0.038171,False
+URY,Uruguay,Solar PV,2016,1.137,1.058,0.106224,False
+URY,Uruguay,Bioenergy,2017,0.8,2.102,0.299943,False
+URY,Uruguay,Other,2017,0.96,0.387,0.046019,False
+URY,Uruguay,Wind,2017,5.1,4.468,0.100009,False
+URY,Uruguay,Solar PV,2017,1.685,1.102,0.074658,False
+URY,Uruguay,Bioenergy,2018,7.0,3.46,0.056425,False
+URY,Uruguay,Other,2018,0.96,0.415,0.049348,False
+URY,Uruguay,Wind,2018,5.1,8.935,0.199996,False
+URY,Uruguay,Solar PV,2018,2.254,1.203,0.060927,False
+URY,Uruguay,Bioenergy,2019,7.0,18.396,0.3,False
+URY,Uruguay,Other,2019,0.96,0.538,0.063975,False
+URY,Uruguay,Wind,2019,7.3,12.79,0.200006,False
+URY,Uruguay,Solar PV,2019,3.898,1.578,0.046213,False
+URY,Uruguay,Bioenergy,2020,7.0,18.396,0.3,False
+URY,Uruguay,Other,2020,0.96,0.705,0.083833,False
+URY,Uruguay,Wind,2020,7.3,12.79,0.200006,False
+URY,Uruguay,Solar PV,2020,4.251,2.23,0.059884,False
+URY,Uruguay,Bioenergy,2021,7.0,18.396,0.3,False
+URY,Uruguay,Other,2021,0.96,0.451,0.053629,False
+URY,Uruguay,Wind,2021,7.3,12.79,0.200006,False
+URY,Uruguay,Solar PV,2021,5.389,3.318,0.070285,False
+URY,Uruguay,Bioenergy,2022,7.0,18.396,0.3,False
+URY,Uruguay,Other,2022,1.76,0.337,0.021858,False
+URY,Uruguay,Wind,2022,7.3,12.79,0.200006,False
+URY,Uruguay,Solar PV,2022,12.257,3.773,0.03514,False
+UZB,Uzbekistan,Solar PV,2015,1.0,1.996,0.227854,False
+UZB,Uzbekistan,Solar PV,2016,2.2,4.391,0.227844,False
+UZB,Uzbekistan,Solar PV,2017,3.025,6.038,0.227858,False
+UZB,Uzbekistan,Solar PV,2018,3.325,6.637,0.227864,False
+VEN,Venezuela (Bolivarian Republic of),Other,2015,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2015,50.2,74.29,0.168936,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2015,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2015,2.87,10.36,0.412073,False
+VEN,Venezuela (Bolivarian Republic of),Other,2016,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2016,50.2,97.59,0.221921,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2016,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2016,2.87,9.66,0.38423,False
+VEN,Venezuela (Bolivarian Republic of),Other,2017,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2017,50.2,95.22,0.216531,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2017,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2017,2.87,9.66,0.38423,False
+VEN,Venezuela (Bolivarian Republic of),Other,2018,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2018,50.2,43.0,0.097782,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2018,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2018,2.87,8.72,0.346841,False
+VEN,Venezuela (Bolivarian Republic of),Other,2019,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2019,50.2,60.36,0.137259,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2019,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2019,2.87,4.86,0.193308,False
+VEN,Venezuela (Bolivarian Republic of),Other,2020,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2020,50.2,19.88,0.045207,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2020,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2020,2.87,5.72,0.227515,False
+VEN,Venezuela (Bolivarian Republic of),Other,2021,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2021,50.2,19.14,0.043525,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2021,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2021,2.87,4.41,0.175409,False
+VEN,Venezuela (Bolivarian Republic of),Other,2022,50.42,47.9,0.10845,False
+VEN,Venezuela (Bolivarian Republic of),Wind,2022,50.2,16.22,0.036884,False
+VEN,Venezuela (Bolivarian Republic of),Hydropower,2022,0.81,3.5,0.493263,False
+VEN,Venezuela (Bolivarian Republic of),Solar PV,2022,2.87,4.41,0.175409,False
+VGB,British Virgin Islands,Other,2015,2.51,1.923,0.087458,False
+VGB,British Virgin Islands,Wind,2015,0.5,1.533,0.35,False
+VGB,British Virgin Islands,Solar PV,2015,0.763,0.184,0.027529,False
+VGB,British Virgin Islands,Other,2016,2.51,1.989,0.09046,False
+VGB,British Virgin Islands,Wind,2016,0.5,1.533,0.35,False
+VGB,British Virgin Islands,Solar PV,2016,0.925,1.482,0.182895,False
+VGB,British Virgin Islands,Other,2017,2.51,1.073,0.0488,False
+VGB,British Virgin Islands,Wind,2017,0.5,1.533,0.35,False
+VGB,British Virgin Islands,Solar PV,2017,0.926,1.552,0.191327,False
+VGB,British Virgin Islands,Other,2018,2.51,1.721,0.078271,False
+VGB,British Virgin Islands,Wind,2018,0.5,1.533,0.35,False
+VGB,British Virgin Islands,Solar PV,2018,0.935,1.566,0.191195,False
+VGB,British Virgin Islands,Other,2019,2.51,1.934,0.087959,False
+VGB,British Virgin Islands,Wind,2019,0.801,2.453,0.349592,False
+VGB,British Virgin Islands,Solar PV,2019,0.99,1.635,0.188529,False
+VGB,British Virgin Islands,Other,2020,2.51,4.934,0.224399,False
+VGB,British Virgin Islands,Wind,2020,0.801,2.455,0.349877,False
+VGB,British Virgin Islands,Solar PV,2020,1.195,1.719,0.164212,False
+VGB,British Virgin Islands,Other,2021,2.54,8.534,0.383544,False
+VGB,British Virgin Islands,Wind,2021,0.801,2.455,0.349877,False
+VGB,British Virgin Islands,Solar PV,2021,1.184,1.984,0.191287,False
+VGB,British Virgin Islands,Other,2022,2.54,12.234,0.549833,False
+VGB,British Virgin Islands,Wind,2022,0.801,2.455,0.349877,False
+VGB,British Virgin Islands,Solar PV,2022,1.199,1.986,0.189085,False
+VIR,United States Virgin Islands,Wind,2015,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2016,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2017,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2018,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2019,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2020,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2021,0.1,0.272,0.310502,False
+VIR,United States Virgin Islands,Wind,2022,0.1,0.272,0.310502,False
+VNM,Viet Nam,Wind,2015,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2015,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2015,4.49,4.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2015,150.0,265.757,0.20225,False
+VNM,Viet Nam,Bioenergy,2015,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2016,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2016,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2016,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2016,4.49,4.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2016,174.0,235.559,0.154542,False
+VNM,Viet Nam,Bioenergy,2016,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2017,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2017,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2017,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2017,4.49,4.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2017,174.0,254.503,0.16697,False
+VNM,Viet Nam,Bioenergy,2017,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2018,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2018,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2018,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2018,4.49,4.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2018,270.0,274.905,0.116229,False
+VNM,Viet Nam,Bioenergy,2018,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2019,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2019,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2019,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2019,5.49,5.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2019,88.0,76.724,0.099528,False
+VNM,Viet Nam,Bioenergy,2019,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2020,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2020,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2020,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2020,5.49,5.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2020,16.5,10.564,0.073087,False
+VNM,Viet Nam,Bioenergy,2020,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2021,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2021,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2021,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2021,5.49,5.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2021,11.0,38.544,0.4,False
+VNM,Viet Nam,Bioenergy,2022,2.0,0.85,0.048516,False
+VNM,Viet Nam,Wind,2022,6.0,7.2,0.136986,False
+VNM,Viet Nam,Hydropower,2022,43.0,113.004,0.3,False
+VNM,Viet Nam,Solar PV,2022,5.49,5.49,0.114155,False
+VNM,Viet Nam,Bioenergy,2022,11.0,38.544,0.4,False
+VUT,Vanuatu,Hydropower,2015,0.075,0.197,0.299848,False
+VUT,Vanuatu,Solar PV,2015,0.261,0.525,0.229623,False
+VUT,Vanuatu,Hydropower,2016,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2016,0.301,0.605,0.229448,False
+VUT,Vanuatu,Hydropower,2017,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2017,1.202,2.415,0.229355,False
+VUT,Vanuatu,Hydropower,2018,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2018,1.533,3.08,0.229353,False
+VUT,Vanuatu,Hydropower,2019,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2019,2.049,4.116,0.229313,False
+VUT,Vanuatu,Other,2020,0.63,1.035,0.187541,False
+VUT,Vanuatu,Hydropower,2020,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2020,2.11,4.24,0.229393,False
+VUT,Vanuatu,Other,2021,0.63,1.035,0.187541,False
+VUT,Vanuatu,Hydropower,2021,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2021,2.092,4.204,0.229402,False
+VUT,Vanuatu,Other,2022,0.63,1.035,0.187541,False
+VUT,Vanuatu,Hydropower,2022,0.078,0.205,0.300023,False
+VUT,Vanuatu,Solar PV,2022,2.134,4.288,0.22938,False
+WSM,Samoa,Other,2015,0.084,0.153,0.207926,False
+WSM,Samoa,Other,2016,0.084,0.153,0.207926,False
+WSM,Samoa,Other,2017,0.084,0.153,0.207926,False
+WSM,Samoa,Other,2018,0.084,0.153,0.207926,False
+WSM,Samoa,Other,2019,0.084,0.153,0.207926,False
+WSM,Samoa,Solar PV,2019,0.197,0.278,0.161092,False
+WSM,Samoa,Other,2020,0.084,0.153,0.207926,False
+WSM,Samoa,Solar PV,2020,0.197,0.278,0.161092,False
+WSM,Samoa,Other,2021,0.084,0.153,0.207926,False
+WSM,Samoa,Solar PV,2021,0.197,0.009,0.005215,False
+WSM,Samoa,Other,2022,0.084,0.153,0.207926,False
+WSM,Samoa,Solar PV,2022,0.197,0.009,0.005215,False
+YEM,Yemen,Other,2015,248.0,282.0,0.129806,False
+YEM,Yemen,Solar PV,2015,60.229,116.663,0.221118,False
+YEM,Yemen,Other,2016,248.0,256.0,0.117838,False
+YEM,Yemen,Solar PV,2016,80.599,156.12,0.221118,False
+YEM,Yemen,Other,2017,248.0,243.0,0.111854,False
+YEM,Yemen,Solar PV,2017,103.084,199.673,0.221118,False
+YEM,Yemen,Other,2018,248.0,245.0,0.112774,False
+YEM,Yemen,Solar PV,2018,253.341,490.722,0.221119,False
+YEM,Yemen,Other,2019,248.0,248.0,0.114155,False
+YEM,Yemen,Solar PV,2019,254.16,492.309,0.221119,False
+YEM,Yemen,Other,2020,260.0,227.0,0.099666,False
+YEM,Yemen,Solar PV,2020,257.671,499.109,0.221119,False
+YEM,Yemen,Other,2021,260.0,227.0,0.099666,False
+YEM,Yemen,Solar PV,2021,257.711,499.186,0.221119,False
+YEM,Yemen,Other,2022,260.0,227.0,0.099666,False
+YEM,Yemen,Solar PV,2022,263.73,510.845,0.221119,False
+ZAF,South Africa,Hydropower,2015,7.65,20.774,0.309995,False
+ZAF,South Africa,Solar PV,2015,2.214,11.669,0.601661,False
+ZAF,South Africa,Hydropower,2016,7.65,20.774,0.309995,False
+ZAF,South Africa,Solar PV,2016,2.489,12.16,0.557705,False
+ZAF,South Africa,Hydropower,2017,7.65,20.774,0.309995,False
+ZAF,South Africa,Solar PV,2017,5.271,22.049,0.47752,False
+ZAF,South Africa,Hydropower,2018,7.65,20.774,0.309995,False
+ZAF,South Africa,Solar PV,2018,5.132,21.829,0.48556,False
+ZAF,South Africa,Other,2019,8.0,4.205,0.060003,False
+ZAF,South Africa,Hydropower,2019,7.65,20.774,0.309995,False
+ZAF,South Africa,Solar PV,2019,5.56,79.561,1.633508,True
+ZAF,South Africa,Other,2020,14.4,7.569,0.060003,False
+ZAF,South Africa,Hydropower,2020,7.65,21.344,0.318501,False
+ZAF,South Africa,Solar PV,2020,5.325,78.784,1.68894,True
+ZAF,South Africa,Other,2021,14.4,7.569,0.060003,False
+ZAF,South Africa,Hydropower,2021,7.65,0.008,0.000119,False
+ZAF,South Africa,Solar PV,2021,5.221,78.784,1.722583,True
+ZAF,South Africa,Other,2022,14.4,7.569,0.060003,False
+ZAF,South Africa,Hydropower,2022,7.65,0.008,0.000119,False
+ZMB,Zambia,Other,2015,12.0,23.5,0.223554,False
+ZMB,Zambia,Hydropower,2015,1.912,29.171,1.741644,True
+ZMB,Zambia,Solar PV,2015,0.685,1.191,0.19848,False
+ZMB,Zambia,Other,2016,8.6,20.1,0.266805,False
+ZMB,Zambia,Hydropower,2016,1.912,64.9,3.87483,True
+ZMB,Zambia,Solar PV,2016,1.594,2.769,0.198304,False
+ZMB,Zambia,Other,2017,8.6,8.5,0.112828,False
+ZMB,Zambia,Hydropower,2017,1.912,42.8,2.555358,True
+ZMB,Zambia,Solar PV,2017,2.337,4.06,0.198318,False
+ZMB,Zambia,Other,2018,3.6,6.663,0.211282,False
+ZMB,Zambia,Hydropower,2018,1.912,74.1,4.424113,True
+ZMB,Zambia,Solar PV,2018,4.429,7.694,0.198309,False
+ZMB,Zambia,Other,2019,3.6,5.1,0.16172,False
+ZMB,Zambia,Hydropower,2019,2.552,75.2,3.363822,True
+ZMB,Zambia,Solar PV,2019,6.483,11.261,0.198288,False
+ZMB,Zambia,Other,2020,3.6,3.685,0.116851,False
+ZMB,Zambia,Hydropower,2020,2.552,89.41,3.99946,True
+ZMB,Zambia,Solar PV,2020,7.378,12.816,0.198294,False
+ZMB,Zambia,Other,2021,4.8,1.479,0.035174,False
+ZMB,Zambia,Hydropower,2021,2.552,76.653,3.428818,True
+ZMB,Zambia,Solar PV,2021,7.888,13.701,0.198281,False
+ZMB,Zambia,Other,2022,4.8,2.47,0.058742,False
+ZMB,Zambia,Hydropower,2022,2.552,41.69,1.864864,True
+ZMB,Zambia,Solar PV,2022,9.099,15.805,0.198288,False
+ZWE,Zimbabwe,Hydropower,2015,0.585,3.78,0.737619,False
+ZWE,Zimbabwe,Solar PV,2015,2.493,4.138,0.18948,False
+ZWE,Zimbabwe,Hydropower,2016,0.585,3.78,0.737619,False
+ZWE,Zimbabwe,Solar PV,2016,2.835,4.706,0.189494,False
+ZWE,Zimbabwe,Hydropower,2017,0.585,3.78,0.737619,False
+ZWE,Zimbabwe,Solar PV,2017,3.541,5.877,0.189464,False
+ZWE,Zimbabwe,Hydropower,2018,0.585,3.78,0.737619,False
+ZWE,Zimbabwe,Solar PV,2018,4.003,6.645,0.189498,False
+ZWE,Zimbabwe,Hydropower,2019,0.565,3.651,0.737665,False
+ZWE,Zimbabwe,Solar PV,2019,3.682,6.112,0.189494,False
+ZWE,Zimbabwe,Hydropower,2020,0.565,3.651,0.737665,False
+ZWE,Zimbabwe,Solar PV,2020,4.067,6.751,0.189492,False
+ZWE,Zimbabwe,Hydropower,2021,0.565,3.651,0.737665,False
+ZWE,Zimbabwe,Solar PV,2021,3.317,5.507,0.189525,False
+ZWE,Zimbabwe,Hydropower,2022,0.565,3.651,0.737665,False
+ZWE,Zimbabwe,Solar PV,2022,2.874,4.771,0.189504,False

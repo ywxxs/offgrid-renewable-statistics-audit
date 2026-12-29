@@ -1,0 +1,83 @@
+{
+  "module": "25_pxweb_official",
+  "source": "IRENA PXWeb API, Electricity statistics 2026 H2 snapshot",
+  "download_date": "2026-12-28",
+  "reconciliation_2023": {
+    "pxweb_offgrid_total_renewable_mw": 14744.9,
+    "extract_2024_authoritative_mw": 11143.2,
+    "diff_mw": 3601.7,
+    "diff_pct": 32.32
+  },
+  "scope_drift_2023": {
+    "n_cells_scope_expansion": 32,
+    "mw_scope_expansion": 2536.5,
+    "n_cells_restate": 104,
+    "mw_restate": 1075.1,
+    "n_cells_disappeared": 16,
+    "mw_disappeared": -9.9,
+    "n_countries_scope_expansion": 30,
+    "scope_expansion_countries": [
+      "AUT",
+      "BES",
+      "BFA",
+      "BLZ",
+      "CHN",
+      "CUB",
+      "ESP",
+      "FRA",
+      "GEO",
+      "GRL",
+      "GUF",
+      "IRL",
+      "IRQ",
+      "ISL",
+      "LAO",
+      "LTU",
+      "MEX",
+      "NOR",
+      "NPL",
+      "NRU",
+      "PNG",
+      "PRT",
+      "SGS",
+      "SLB",
+      "SRB",
+      "SWE",
+      "THA",
+      "TON",
+      "TUV",
+      "VEN"
+    ],
+    "note": "Scope drift uses all technology families (incl. Geothermal 50 MW absent from the 2024 extract), so the components sum exactly to the total gap. 'restate' = cell-level restatement: genuine revision and classification restatement are inseparable at cell level (e.g. ARG Bioenergy 6.4->90.5 MW)."
+  },
+  "revision_chain_2020": {
+    "note": "Three vintages have different scopes (v2021 generic mirror = wide, v2024 off-grid extract = narrow 147 countries, v2026h2 PXWeb generic = wide 224). The swing is mostly the narrower 2024 scope, not revision instability.",
+    "as_published_mw": {
+      "v2021": 10512.8,
+      "v2024": 8655.6,
+      "v2026h2": 10672.4
+    },
+    "matched_scope_mw": {
+      "v2021": 8569.2,
+      "v2024": 8655.6,
+      "v2026h2": 9188.6,
+      "total_change_pct": 7.23
+    },
+    "cell_matched_scope_mw": {
+      "note": "Strictest match: country x tech-family cells with a 2024 value; excludes family-coverage changes (PNG Geothermal, THA Bioenergy).",
+      "v2021": 8488.8,
+      "v2024": 8655.6,
+      "v2026h2": 8693.4,
+      "total_change_pct": 2.41
+    }
+  },
+  "out_of_time_2024": {
+    "n_countries": 145,
+    "median_forecast_error_pct": 49.63,
+    "conformal_coverage": 0.4276,
+    "matched_scope_n": 132,
+    "matched_scope_median_error_pct": 49.58,
+    "matched_scope_conformal_coverage": 0.4394
+  },
+  "interpretation": "The 2023 off-grid total of the 2026 H2 official API is 32.3% above the 2024 dedicated extract; the decomposition shows the main component is classification scope expansion (the Off-grid dimension of the generic statistics includes developed-country and Chinese non-grid-connected capacity), not pure data revision. The scope drift of the same 'off-grid' indicator across publication products of the same institution is isomorphic to the cross-institution scope problem, and is the within-institution empirical demonstration of the 'scope precedes indicators' proposition."
+}

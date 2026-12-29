@@ -1,0 +1,24 @@
+region,tech_group,capacity_mw,autonomy_hours,capacity_credit,storage_gwh,status
+Africa,Bioenergy,92.692,4.0,0.85,0.31515279999999996,screening_scenario
+Africa,Hydropower (excl. Pumped Storage),156.3483,2.0,0.9,0.28142694,screening_scenario
+Africa,Solar energy,959.1343656,6.0,0.7,4.02836433552,screening_scenario
+Africa,Wind energy,50.891999999999996,8.0,0.4,0.1628544,screening_scenario
+Asia,Bioenergy,4671.264,4.0,0.85,15.8822976,screening_scenario
+Asia,Hydropower (excl. Pumped Storage),1287.16961,2.0,0.9,2.316905298,screening_scenario
+Asia,Solar energy,2663.6367332472587,6.0,0.7,11.187274279638487,screening_scenario
+Asia,Wind energy,28.909000000000002,8.0,0.4,0.0925088,screening_scenario
+Central America and the Caribbean,Bioenergy,88.364,4.0,0.85,0.3004376,screening_scenario
+Central America and the Caribbean,Hydropower (excl. Pumped Storage),7.17768,2.0,0.9,0.012919824,screening_scenario
+Central America and the Caribbean,Solar energy,60.518171,6.0,0.7,0.2541763182,screening_scenario
+Central America and the Caribbean,Wind energy,5.154999999999999,8.0,0.4,0.016496,screening_scenario
+Middle East,Bioenergy,0.005,4.0,0.85,1.7e-05,screening_scenario
+Middle East,Solar energy,321.816448,6.0,0.7,1.3516290815999998,screening_scenario
+Middle East,Wind energy,6.01,8.0,0.4,0.019232,screening_scenario
+Oceania,Bioenergy,15.0,4.0,0.85,0.051,screening_scenario
+Oceania,Hydropower (excl. Pumped Storage),75.179,2.0,0.9,0.1353222,screening_scenario
+Oceania,Solar energy,20.915839000000002,6.0,0.7,0.0878465238,screening_scenario
+Oceania,Wind energy,0.2661,8.0,0.4,0.00085152,screening_scenario
+South America,Bioenergy,259.95799999999997,4.0,0.85,0.8838571999999999,screening_scenario
+South America,Hydropower (excl. Pumped Storage),145.14105,2.0,0.9,0.26125389,screening_scenario
+South America,Solar energy,125.58404429999999,6.0,0.7,0.5274529860599999,screening_scenario
+South America,Wind energy,102.033,8.0,0.4,0.3265056,screening_scenario

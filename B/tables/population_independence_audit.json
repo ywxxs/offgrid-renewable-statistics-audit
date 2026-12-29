@@ -1,0 +1,13 @@
+{
+  "n_paired_rows": 5208,
+  "n_rows_total_including_aggregates": 6132,
+  "pearson_r": 0.9999984596956539,
+  "verdict": "shared_ancestry_assumption",
+  "lineage_status": "explicit_metadata",
+  "lineage_groups": {
+    "un_wpp_owid": "UN_WPP_family",
+    "world_bank_wdi": "UN_WPP_family"
+  },
+  "n_effective_sources": 1,
+  "note": "Effective source count follows documented lineage metadata; correlation is diagnostic and is not used as an independence test."
+}

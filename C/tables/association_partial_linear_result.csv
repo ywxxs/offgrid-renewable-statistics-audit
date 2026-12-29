@@ -1,0 +1,2 @@
+adjusted_association_log_growth,se_sampling,ci95,se_method,n,n_low_access_baseline,interpretation
+0.41876989644964097,0.26834310308237885,"[-0.10718258559182153, 0.9447223784911034]",cross_fitted_influence_function_not_seed_sd,135,67,adjusted_association_not_causal_effect

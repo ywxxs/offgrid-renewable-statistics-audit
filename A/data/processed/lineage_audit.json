@@ -1,0 +1,24 @@
+{
+  "file": "lineage_audit.csv",
+  "description": "Provenance audit, claim register and global aggregate CI",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:55:30",
+  "inputs": [
+    "reconciliation_attribution.csv",
+    "ember_vs_irena_generation.csv",
+    "multivintage_revision_rates.csv",
+    "population_sigma_empirical.csv"
+  ],
+  "outputs": [
+    "lineage_audit.csv",
+    "claim_register.csv",
+    "global_aggregate_ci.csv",
+    "fig22_lineage_audit",
+    "fig23_global_target_gap"
+  ],
+  "cleaning_ops": [
+    "Provenance audit: decomposes 'two-source agreement' into two falsifiable signatures, same-progeny copy vs independent measurement",
+    "Criteria: Pearson r, log-residual σ, upstream metadata (r>0.99 and σ<0.02 → same progeny)",
+    "Claim register with 15 claims (claim × evidence × falsifier); global aggregate CI against the COP28 target"
+  ]
+}

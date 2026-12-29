@@ -1,0 +1,93 @@
+{
+ "module": "27_beneficiaries_frontier",
+ "implausible_ratio_cells": {
+  "count": 34,
+  "share_pct": 1.94,
+  "note": "people/MW above the pico physical ceiling (~400k/MW): beneficiary counts that cannot correspond to any real product - audit list, excluded from the frontier"
+ },
+ "world_people_per_mw": {
+  "2000": 759.0,
+  "2010": 3947.0,
+  "2015": 20940.0,
+  "2020": 24858.0,
+  "2023": 13924.0
+ },
+ "frontier_2023_top5": [
+  {
+   "country": "Zambia",
+   "beneficiaries_thousand": 4518.8,
+   "capacity_mw": 12.4,
+   "people_per_mw": 364745.2
+  },
+  {
+   "country": "Congo (the)",
+   "beneficiaries_thousand": 270.4,
+   "capacity_mw": 0.7,
+   "people_per_mw": 363969.8
+  },
+  {
+   "country": "Zimbabwe",
+   "beneficiaries_thousand": 1200.1,
+   "capacity_mw": 3.7,
+   "people_per_mw": 327428.1
+  },
+  {
+   "country": "Vanuatu",
+   "beneficiaries_thousand": 478.9,
+   "capacity_mw": 1.5,
+   "people_per_mw": 323287.2
+  },
+  {
+   "country": "United Arab Emirates (the)",
+   "beneficiaries_thousand": 1095.0,
+   "capacity_mw": 4.2,
+   "people_per_mw": 263197.8
+  }
+ ],
+ "laggards_2023_bottom5": [
+  {
+   "country": "Cook Islands (the)",
+   "people_per_mw": 0.0
+  },
+  {
+   "country": "Jordan",
+   "people_per_mw": 0.0
+  },
+  {
+   "country": "Libya",
+   "people_per_mw": 0.0
+  },
+  {
+   "country": "Sudan (the)",
+   "people_per_mw": 0.0
+  },
+  {
+   "country": "British Virgin Islands",
+   "people_per_mw": 0.0
+  }
+ ],
+ "decomposition": [
+  {
+   "period": "2010-2015",
+   "total_change_ppm": 16993.1,
+   "within_tech_effect": 2854.1,
+   "mix_effect": 46873.0,
+   "interaction": -32734.1
+  },
+  {
+   "period": "2015-2020",
+   "total_change_ppm": 3917.7,
+   "within_tech_effect": -26367.2,
+   "mix_effect": -15934.7,
+   "interaction": 46219.6
+  },
+  {
+   "period": "2020-2023",
+   "total_change_ppm": -10933.8,
+   "within_tech_effect": 8399.5,
+   "mix_effect": -38197.2,
+   "interaction": 18863.9
+  }
+ ],
+ "caveat": "IRENA 2025 switched beneficiary estimation to a multi-year average household size; the 2024-vintage ratios below use the older within-vintage household assumptions, so cross-vintage ratio changes conflate method and reality."
+}

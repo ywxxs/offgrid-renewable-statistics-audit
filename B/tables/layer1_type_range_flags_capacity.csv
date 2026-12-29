@@ -1,0 +1,410 @@
+iso3,entity,year,technology,capacity_mw,original_value,original_unit,source_column,region,flag_type
+ABW,Aruba,2025,solar_pv,14.904,0.014904,GW,Solar,Latin America & Caribbean,year_out_of_window
+ABW,Aruba,2025,wind,20.0,0.02,GW,Wind,Latin America & Caribbean,year_out_of_window
+AFG,Afghanistan,2025,solar_pv,65.956004,0.065956004,GW,Solar,South Asia,year_out_of_window
+AFG,Afghanistan,2025,wind,0.40000002,0.00040000002,GW,Wind,South Asia,year_out_of_window
+AGO,Angola,2025,solar_pv,384.54542000000004,0.38454542,GW,Solar,Sub-Saharan Africa,year_out_of_window
+AIA,Anguilla,2025,solar_pv,1.5452000000000001,0.0015452,GW,Solar,Latin America & Caribbean,year_out_of_window
+ALB,Albania,2025,solar_pv,875.5699999999999,0.87557,GW,Solar,Europe & Central Asia,year_out_of_window
+AND,Andorra,2025,solar_pv,9.647001000000001,0.009647001,GW,Solar,Europe & Central Asia,year_out_of_window
+ARE,United Arab Emirates,2025,solar_pv,7637.437,7.637437,GW,Solar,Middle East & North Africa,year_out_of_window
+ARE,United Arab Emirates,2025,wind,110.0,0.11,GW,Wind,Middle East & North Africa,year_out_of_window
+ARG,Argentina,2025,solar_pv,2591.752,2.591752,GW,Solar,Latin America & Caribbean,year_out_of_window
+ARG,Argentina,2025,wind,4496.52,4.49652,GW,Wind,Latin America & Caribbean,year_out_of_window
+ARM,Armenia,2025,solar_pv,705.8,0.7058,GW,Solar,Europe & Central Asia,year_out_of_window
+ARM,Armenia,2025,wind,2.9000002,0.0029000002,GW,Wind,Europe & Central Asia,year_out_of_window
+ASM,American Samoa,2025,solar_pv,7.1099997,0.0071099997,GW,Solar,East Asia & Pacific,year_out_of_window
+ATG,Antigua and Barbuda,2025,solar_pv,15.583998999999999,0.015583999,GW,Solar,Latin America & Caribbean,year_out_of_window
+AUS,Australia,2025,geothermal,0.1,0.1,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+AUS,Australia,2025,solar_pv,42442.623,42.442623,GW,Solar,East Asia & Pacific,year_out_of_window
+AUS,Australia,2025,wind,14529.0,14.529,GW,Wind,East Asia & Pacific,year_out_of_window
+AUT,Austria,2025,geothermal,0.25,0.25,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+AUT,Austria,2025,solar_pv,10303.770999999999,10.303771,GW,Solar,Europe & Central Asia,year_out_of_window
+AUT,Austria,2025,wind,4292.154,4.292154,GW,Wind,Europe & Central Asia,year_out_of_window
+AZE,Azerbaijan,2025,solar_pv,281.0,0.281,GW,Solar,Europe & Central Asia,year_out_of_window
+AZE,Azerbaijan,2025,wind,63.5,0.0635,GW,Wind,Europe & Central Asia,year_out_of_window
+BDI,Burundi,2025,solar_pv,9.98764,0.00998764,GW,Solar,Sub-Saharan Africa,year_out_of_window
+BEL,Belgium,2025,solar_pv,10397.5,10.3975,GW,Solar,Europe & Central Asia,year_out_of_window
+BEL,Belgium,2025,wind,5851.05,5.85105,GW,Wind,Europe & Central Asia,year_out_of_window
+BEN,Benin,2025,solar_pv,35.257740000000005,0.03525774,GW,Solar,Sub-Saharan Africa,year_out_of_window
+BES,Bonaire Sint Eustatius and Saba,2025,solar_pv,23.975,0.023975,GW,Solar,Latin America & Caribbean,year_out_of_window
+BES,Bonaire Sint Eustatius and Saba,2025,wind,11.129999999999999,0.01113,GW,Wind,Latin America & Caribbean,year_out_of_window
+BFA,Burkina Faso,2025,solar_pv,205.642,0.205642,GW,Solar,Sub-Saharan Africa,year_out_of_window
+BGD,Bangladesh,2025,solar_pv,1146.048,1.146048,GW,Solar,South Asia,year_out_of_window
+BGD,Bangladesh,2025,wind,62.9,0.0629,GW,Wind,South Asia,year_out_of_window
+BGR,Bulgaria,2025,solar_pv,5909.8769999999995,5.909877,GW,Solar,Europe & Central Asia,year_out_of_window
+BGR,Bulgaria,2025,wind,705.915,0.705915,GW,Wind,Europe & Central Asia,year_out_of_window
+BHR,Bahrain,2025,solar_pv,112.22999999999999,0.11223,GW,Solar,Middle East & North Africa,year_out_of_window
+BHR,Bahrain,2025,wind,2.6749999,0.0026749999,GW,Wind,Middle East & North Africa,year_out_of_window
+BHS,Bahamas,2025,solar_pv,21.334998000000002,0.021334998,GW,Solar,Latin America & Caribbean,year_out_of_window
+BHS,Bahamas,2025,wind,0.3,0.0003,GW,Wind,Latin America & Caribbean,year_out_of_window
+BIH,Bosnia and Herzegovina,2025,solar_pv,914.39,0.91439,GW,Solar,Europe & Central Asia,year_out_of_window
+BIH,Bosnia and Herzegovina,2025,wind,272.5,0.2725,GW,Wind,Europe & Central Asia,year_out_of_window
+BLM,Saint Barthelemy,2025,solar_pv,1.2,0.0012,GW,Solar,Latin America & Caribbean,year_out_of_window
+BLR,Belarus,2025,solar_pv,277.0,0.277,GW,Solar,Europe & Central Asia,year_out_of_window
+BLR,Belarus,2025,wind,122.0,0.122,GW,Wind,Europe & Central Asia,year_out_of_window
+BLZ,Belize,2025,solar_pv,6.9588353,0.0069588353,GW,Solar,Latin America & Caribbean,year_out_of_window
+BLZ,Belize,2025,wind,0.02,2e-05,GW,Wind,Latin America & Caribbean,year_out_of_window
+BOL,Bolivia,2025,solar_pv,194.24,0.19424,GW,Solar,Latin America & Caribbean,year_out_of_window
+BOL,Bolivia,2025,wind,135.0,0.135,GW,Wind,Latin America & Caribbean,year_out_of_window
+BRA,Brazil,2025,solar_pv,64689.63,64.68963,GW,Solar,Latin America & Caribbean,year_out_of_window
+BRA,Brazil,2025,wind,34865.734000000004,34.865734,GW,Wind,Latin America & Caribbean,year_out_of_window
+BRB,Barbados,2025,solar_pv,69.343,0.069343,GW,Solar,Latin America & Caribbean,year_out_of_window
+BRB,Barbados,2025,wind,1.16,0.00116,GW,Wind,Latin America & Caribbean,year_out_of_window
+BRN,Brunei,2025,solar_pv,5.8919999999999995,0.005892,GW,Solar,East Asia & Pacific,year_out_of_window
+BTN,Bhutan,2025,solar_pv,21.2,0.0212,GW,Solar,South Asia,year_out_of_window
+BTN,Bhutan,2025,wind,0.6,0.0006,GW,Wind,South Asia,year_out_of_window
+BWA,Botswana,2025,solar_pv,168.86399999999998,0.168864,GW,Solar,Sub-Saharan Africa,year_out_of_window
+CAF,Central African Republic,2025,solar_pv,40.523104,0.040523104,GW,Solar,Sub-Saharan Africa,year_out_of_window
+CAN,Canada,2025,solar_pv,5402.5,5.4025,GW,Solar,North America,year_out_of_window
+CAN,Canada,2025,wind,18153.0,18.153,GW,Wind,North America,year_out_of_window
+CHE,Switzerland,2025,solar_pv,8794.685,8.794685,GW,Solar,Europe & Central Asia,year_out_of_window
+CHE,Switzerland,2025,wind,111.161,0.111161,GW,Wind,Europe & Central Asia,year_out_of_window
+CHL,Chile,2025,geothermal,83.58,83.58,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+CHL,Chile,2025,solar_pv,12141.144,12.141144,GW,Solar,Latin America & Caribbean,year_out_of_window
+CHL,Chile,2025,wind,5882.7796,5.8827796,GW,Wind,Latin America & Caribbean,year_out_of_window
+CHN,China,2025,geothermal,25.75,25.75,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+CHN,China,2025,solar_pv,1202178.7,1202.1787,GW,Solar,East Asia & Pacific,year_out_of_window
+CHN,China,2025,wind,640626.5,640.6265,GW,Wind,East Asia & Pacific,year_out_of_window
+CIV,Cote d'Ivoire,2025,solar_pv,39.083995,0.039083995,GW,Solar,Sub-Saharan Africa,year_out_of_window
+CMR,Cameroon,2025,solar_pv,89.41063000000001,0.08941063,GW,Solar,Sub-Saharan Africa,year_out_of_window
+COD,Democratic Republic of Congo,2025,solar_pv,28.766296999999998,0.028766297,GW,Solar,Sub-Saharan Africa,year_out_of_window
+COG,Congo,2025,solar_pv,0.7906000000000001,0.0007906,GW,Solar,Sub-Saharan Africa,year_out_of_window
+COK,Cook Islands,2025,solar_pv,5.57,0.00557,GW,Solar,East Asia & Pacific,year_out_of_window
+COL,Colombia,2025,solar_pv,1726.24,1.72624,GW,Solar,Latin America & Caribbean,year_out_of_window
+COL,Colombia,2025,wind,33.8,0.0338,GW,Wind,Latin America & Caribbean,year_out_of_window
+COM,Comoros,2025,solar_pv,9.36989,0.00936989,GW,Solar,Sub-Saharan Africa,year_out_of_window
+CPV,Cape Verde,2025,solar_pv,32.642916,0.032642916,GW,Solar,Sub-Saharan Africa,year_out_of_window
+CPV,Cape Verde,2025,wind,40.300000000000004,0.0403,GW,Wind,Sub-Saharan Africa,year_out_of_window
+CRI,Costa Rica,2025,geothermal,262.66,262.66,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+CRI,Costa Rica,2025,solar_pv,82.63618000000001,0.08263618,GW,Solar,Latin America & Caribbean,year_out_of_window
+CRI,Costa Rica,2025,wind,436.73497,0.43673497,GW,Wind,Latin America & Caribbean,year_out_of_window
+CUB,Cuba,2025,solar_pv,566.693,0.566693,GW,Solar,Latin America & Caribbean,year_out_of_window
+CUB,Cuba,2025,wind,16.0,0.016,GW,Wind,Latin America & Caribbean,year_out_of_window
+CUW,Curacao,2025,solar_pv,14.361,0.014361,GW,Solar,Latin America & Caribbean,year_out_of_window
+CUW,Curacao,2025,wind,69.75,0.06975,GW,Wind,Latin America & Caribbean,year_out_of_window
+CYM,Cayman Islands,2025,solar_pv,14.1,0.0141,GW,Solar,Latin America & Caribbean,year_out_of_window
+CYM,Cayman Islands,2025,wind,0.80000004,0.00080000004,GW,Wind,Latin America & Caribbean,year_out_of_window
+CYP,Cyprus,2025,solar_pv,860.9590000000001,0.860959,GW,Solar,Europe & Central Asia,year_out_of_window
+CYP,Cyprus,2025,wind,169.5,0.1695,GW,Wind,Europe & Central Asia,year_out_of_window
+CZE,Czechia,2025,solar_pv,4540.8099999999995,4.54081,GW,Solar,Europe & Central Asia,year_out_of_window
+CZE,Czechia,2025,wind,368.9,0.3689,GW,Wind,Europe & Central Asia,year_out_of_window
+DEU,Germany,2025,geothermal,77.55,77.55,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+DEU,Germany,2025,solar_pv,107192.0,107.192,GW,Solar,Europe & Central Asia,year_out_of_window
+DEU,Germany,2025,wind,77873.0,77.873,GW,Wind,Europe & Central Asia,year_out_of_window
+DJI,Djibouti,2025,solar_pv,0.7290999600000001,0.00072909996,GW,Solar,Middle East & North Africa,year_out_of_window
+DJI,Djibouti,2025,wind,80.0,0.08,GW,Wind,Middle East & North Africa,year_out_of_window
+DMA,Dominica,2025,solar_pv,0.955,0.000955,GW,Solar,Latin America & Caribbean,year_out_of_window
+DMA,Dominica,2025,wind,0.23100000999999998,0.00023100001,GW,Wind,Latin America & Caribbean,year_out_of_window
+DNK,Denmark,2025,solar_pv,5046.0,5.046,GW,Solar,Europe & Central Asia,year_out_of_window
+DNK,Denmark,2025,wind,7546.501,7.546501,GW,Wind,Europe & Central Asia,year_out_of_window
+DOM,Dominican Republic,2025,solar_pv,2083.0570000000002,2.083057,GW,Solar,Latin America & Caribbean,year_out_of_window
+DOM,Dominican Republic,2025,wind,482.20003,0.48220003,GW,Wind,Latin America & Caribbean,year_out_of_window
+DZA,Algeria,2025,solar_pv,461.8,0.4618,GW,Solar,Middle East & North Africa,year_out_of_window
+DZA,Algeria,2025,wind,10.0,0.01,GW,Wind,Middle East & North Africa,year_out_of_window
+ECU,Ecuador,2025,solar_pv,131.355,0.131355,GW,Solar,Latin America & Caribbean,year_out_of_window
+ECU,Ecuador,2025,wind,71.15000500000001,0.071150005,GW,Wind,Latin America & Caribbean,year_out_of_window
+EGY,Egypt,2025,solar_pv,3267.2799999999997,3.26728,GW,Solar,Middle East & North Africa,year_out_of_window
+EGY,Egypt,2025,wind,3028.0,3.028,GW,Wind,Middle East & North Africa,year_out_of_window
+ERI,Eritrea,2025,solar_pv,25.077105,0.025077105,GW,Solar,Sub-Saharan Africa,year_out_of_window
+ERI,Eritrea,2025,wind,0.825,0.000825,GW,Wind,Sub-Saharan Africa,year_out_of_window
+ESP,Spain,2025,solar_pv,47205.579999999994,47.20558,GW,Solar,Europe & Central Asia,year_out_of_window
+ESP,Spain,2025,wind,33300.57,33.30057,GW,Wind,Europe & Central Asia,year_out_of_window
+EST,Estonia,2025,solar_pv,984.21,0.98421,GW,Solar,Europe & Central Asia,year_out_of_window
+EST,Estonia,2025,wind,705.05,0.70505,GW,Wind,Europe & Central Asia,year_out_of_window
+ETH,Ethiopia,2025,geothermal,7.3,7.3,MW,Geothermal (total),Sub-Saharan Africa,year_out_of_window
+ETH,Ethiopia,2025,solar_pv,21.554,0.021554,GW,Solar,Sub-Saharan Africa,year_out_of_window
+ETH,Ethiopia,2025,wind,504.006,0.504006,GW,Wind,Sub-Saharan Africa,year_out_of_window
+FIN,Finland,2025,solar_pv,1565.8301999999999,1.5658302,GW,Solar,Europe & Central Asia,year_out_of_window
+FIN,Finland,2025,wind,9383.0,9.383,GW,Wind,Europe & Central Asia,year_out_of_window
+FJI,Fiji,2025,solar_pv,12.211,0.012211,GW,Solar,East Asia & Pacific,year_out_of_window
+FJI,Fiji,2025,wind,10.175,0.010175,GW,Wind,East Asia & Pacific,year_out_of_window
+FLK,Falkland Islands,2025,solar_pv,0.082,8.2e-05,GW,Solar,Latin America & Caribbean,year_out_of_window
+FLK,Falkland Islands,2025,wind,3.31,0.00331,GW,Wind,Latin America & Caribbean,year_out_of_window
+FRA,France,2025,geothermal,16.15,16.15,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+FRA,France,2025,solar_pv,31442.602000000003,31.442602,GW,Solar,Europe & Central Asia,year_out_of_window
+FRA,France,2025,wind,25654.845999999998,25.654846,GW,Wind,Europe & Central Asia,year_out_of_window
+FRO,Faroe Islands,2025,solar_pv,0.877,0.000877,GW,Solar,Europe & Central Asia,year_out_of_window
+FRO,Faroe Islands,2025,wind,67.68,0.06768,GW,Wind,Europe & Central Asia,year_out_of_window
+FSM,Micronesia (country),2025,solar_pv,7.151,0.007151,GW,Solar,East Asia & Pacific,year_out_of_window
+FSM,Micronesia (country),2025,wind,0.825,0.000825,GW,Wind,East Asia & Pacific,year_out_of_window
+GAB,Gabon,2025,solar_pv,11.493120000000001,0.01149312,GW,Solar,Sub-Saharan Africa,year_out_of_window
+GBR,United Kingdom,2025,solar_pv,21736.02,21.73602,GW,Solar,Europe & Central Asia,year_out_of_window
+GBR,United Kingdom,2025,wind,33087.53,33.08753,GW,Wind,Europe & Central Asia,year_out_of_window
+GEO,Georgia,2025,solar_pv,316.91602,0.31691602,GW,Solar,Europe & Central Asia,year_out_of_window
+GEO,Georgia,2025,wind,21.0,0.021,GW,Wind,Europe & Central Asia,year_out_of_window
+GHA,Ghana,2025,solar_pv,185.52573,0.18552573,GW,Solar,Sub-Saharan Africa,year_out_of_window
+GHA,Ghana,2025,wind,0.02,2e-05,GW,Wind,Sub-Saharan Africa,year_out_of_window
+GIN,Guinea,2025,solar_pv,17.283464,0.017283464,GW,Solar,Sub-Saharan Africa,year_out_of_window
+GLP,Guadeloupe,2025,geothermal,14.5,14.5,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+GLP,Guadeloupe,2025,solar_pv,105.0,0.105,GW,Solar,Latin America & Caribbean,year_out_of_window
+GLP,Guadeloupe,2025,wind,57.2,0.0572,GW,Wind,Latin America & Caribbean,year_out_of_window
+GMB,Gambia,2025,solar_pv,24.73822,0.02473822,GW,Solar,Sub-Saharan Africa,year_out_of_window
+GMB,Gambia,2025,wind,1.2139999,0.0012139999,GW,Wind,Sub-Saharan Africa,year_out_of_window
+GNB,Guinea-Bissau,2025,solar_pv,2.7472149999999997,0.002747215,GW,Solar,Sub-Saharan Africa,year_out_of_window
+GNQ,Equatorial Guinea,2025,solar_pv,0.00585,5.85e-06,GW,Solar,Sub-Saharan Africa,year_out_of_window
+GRC,Greece,2025,solar_pv,11076.922,11.076922,GW,Solar,Europe & Central Asia,year_out_of_window
+GRC,Greece,2025,wind,5706.387000000001,5.706387,GW,Wind,Europe & Central Asia,year_out_of_window
+GRD,Grenada,2025,solar_pv,3.78,0.00378,GW,Solar,Latin America & Caribbean,year_out_of_window
+GRD,Grenada,2025,wind,0.08,8e-05,GW,Wind,Latin America & Caribbean,year_out_of_window
+GRL,Greenland,2025,solar_pv,0.85,0.00085,GW,Solar,Europe & Central Asia,year_out_of_window
+GRL,Greenland,2025,wind,0.07100000000000001,7.1e-05,GW,Wind,Europe & Central Asia,year_out_of_window
+GTM,Guatemala,2025,geothermal,49.2,49.2,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+GTM,Guatemala,2025,solar_pv,101.95459,0.10195459,GW,Solar,Latin America & Caribbean,year_out_of_window
+GTM,Guatemala,2025,wind,107.39999999999999,0.1074,GW,Wind,Latin America & Caribbean,year_out_of_window
+GUF,French Guiana,2025,solar_pv,68.505995,0.068505995,GW,Solar,Latin America & Caribbean,year_out_of_window
+GUM,Guam,2025,solar_pv,104.797006,0.104797006,GW,Solar,East Asia & Pacific,year_out_of_window
+GUM,Guam,2025,wind,0.275,0.000275,GW,Wind,East Asia & Pacific,year_out_of_window
+GUY,Guyana,2025,solar_pv,39.065999999999995,0.039066,GW,Solar,Latin America & Caribbean,year_out_of_window
+GUY,Guyana,2025,wind,0.04,4e-05,GW,Wind,Latin America & Caribbean,year_out_of_window
+HKG,Hong Kong,2025,solar_pv,421.0,0.421,GW,Solar,East Asia & Pacific,year_out_of_window
+HKG,Hong Kong,2025,wind,0.80000004,0.00080000004,GW,Wind,East Asia & Pacific,year_out_of_window
+HND,Honduras,2025,geothermal,40.0,40.0,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+HND,Honduras,2025,solar_pv,588.91207,0.58891207,GW,Solar,Latin America & Caribbean,year_out_of_window
+HND,Honduras,2025,wind,242.0,0.242,GW,Wind,Latin America & Caribbean,year_out_of_window
+HRV,Croatia,2025,geothermal,10.0,10.0,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+HRV,Croatia,2025,solar_pv,1318.8001,1.3188001,GW,Solar,Europe & Central Asia,year_out_of_window
+HRV,Croatia,2025,wind,1375.1998999999998,1.3751999,GW,Wind,Europe & Central Asia,year_out_of_window
+HTI,Haiti,2025,solar_pv,7.87,0.00787,GW,Solar,Latin America & Caribbean,year_out_of_window
+HTI,Haiti,2025,wind,0.024,2.4e-05,GW,Wind,Latin America & Caribbean,year_out_of_window
+HUN,Hungary,2025,geothermal,3.0,3.0,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+HUN,Hungary,2025,solar_pv,8177.0,8.177,GW,Solar,Europe & Central Asia,year_out_of_window
+HUN,Hungary,2025,wind,325.0,0.325,GW,Wind,Europe & Central Asia,year_out_of_window
+IDN,Indonesia,2025,geothermal,2743.76,2743.76,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+IDN,Indonesia,2025,solar_pv,1493.967,1.493967,GW,Solar,East Asia & Pacific,year_out_of_window
+IDN,Indonesia,2025,wind,152.29999999999998,0.1523,GW,Wind,East Asia & Pacific,year_out_of_window
+IND,India,2025,solar_pv,135501.5,135.5015,GW,Solar,South Asia,year_out_of_window
+IND,India,2025,wind,54511.0,54.511,GW,Wind,South Asia,year_out_of_window
+IRL,Ireland,2025,solar_pv,2493.673,2.493673,GW,Solar,Europe & Central Asia,year_out_of_window
+IRL,Ireland,2025,wind,5128.241,5.128241,GW,Wind,Europe & Central Asia,year_out_of_window
+IRN,Iran,2025,solar_pv,1781.6380000000001,1.781638,GW,Solar,Middle East & North Africa,year_out_of_window
+IRN,Iran,2025,wind,378.29998,0.37829998,GW,Wind,Middle East & North Africa,year_out_of_window
+IRQ,Iraq,2025,solar_pv,63.57599999999999,0.063576,GW,Solar,Middle East & North Africa,year_out_of_window
+ISL,Iceland,2025,geothermal,787.58,787.58,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+ISL,Iceland,2025,solar_pv,7.0809997,0.0070809997,GW,Solar,Europe & Central Asia,year_out_of_window
+ISL,Iceland,2025,wind,3.64,0.00364,GW,Wind,Europe & Central Asia,year_out_of_window
+ISR,Israel,2025,solar_pv,7363.0,7.363,GW,Solar,Middle East & North Africa,year_out_of_window
+ISR,Israel,2025,wind,347.0,0.347,GW,Wind,Middle East & North Africa,year_out_of_window
+ITA,Italy,2025,geothermal,771.79,771.79,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+ITA,Italy,2025,solar_pv,41187.866,41.187866,GW,Solar,Europe & Central Asia,year_out_of_window
+ITA,Italy,2025,wind,13568.163,13.568163,GW,Wind,Europe & Central Asia,year_out_of_window
+JAM,Jamaica,2025,solar_pv,116.573,0.116573,GW,Solar,Latin America & Caribbean,year_out_of_window
+JAM,Jamaica,2025,wind,102.0,0.102,GW,Wind,Latin America & Caribbean,year_out_of_window
+JOR,Jordan,2025,solar_pv,2195.125,2.195125,GW,Solar,Middle East & North Africa,year_out_of_window
+JOR,Jordan,2025,wind,631.1099999999999,0.63111,GW,Wind,Middle East & North Africa,year_out_of_window
+JPN,Japan,2025,geothermal,468.911,468.911,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+JPN,Japan,2025,solar_pv,92211.0,92.211,GW,Solar,East Asia & Pacific,year_out_of_window
+JPN,Japan,2025,wind,6249.2037,6.2492037,GW,Wind,East Asia & Pacific,year_out_of_window
+KAZ,Kazakhstan,2025,solar_pv,1325.267,1.325267,GW,Solar,Europe & Central Asia,year_out_of_window
+KAZ,Kazakhstan,2025,wind,1908.9499999999998,1.90895,GW,Wind,Europe & Central Asia,year_out_of_window
+KEN,Kenya,2025,geothermal,925.42,925.42,MW,Geothermal (total),Sub-Saharan Africa,year_out_of_window
+KEN,Kenya,2025,solar_pv,551.0695599999999,0.55106956,GW,Solar,Sub-Saharan Africa,year_out_of_window
+KEN,Kenya,2025,wind,436.09999999999997,0.4361,GW,Wind,Sub-Saharan Africa,year_out_of_window
+KGZ,Kyrgyzstan,2025,solar_pv,100.08,0.10008,GW,Solar,Europe & Central Asia,year_out_of_window
+KHM,Cambodia,2025,solar_pv,1481.7531,1.4817531,GW,Solar,East Asia & Pacific,year_out_of_window
+KHM,Cambodia,2025,wind,0.25,0.00025,GW,Wind,East Asia & Pacific,year_out_of_window
+KIR,Kiribati,2025,solar_pv,4.0929997,0.0040929997,GW,Solar,East Asia & Pacific,year_out_of_window
+KNA,Saint Kitts and Nevis,2025,solar_pv,4.5140004,0.0045140004,GW,Solar,Latin America & Caribbean,year_out_of_window
+KNA,Saint Kitts and Nevis,2025,wind,2.2,0.0022,GW,Wind,Latin America & Caribbean,year_out_of_window
+KOR,South Korea,2025,solar_pv,34038.696,34.038696,GW,Solar,East Asia & Pacific,year_out_of_window
+KOR,South Korea,2025,wind,2451.2281,2.4512281,GW,Wind,East Asia & Pacific,year_out_of_window
+KWT,Kuwait,2025,solar_pv,101.662,0.101662,GW,Solar,Middle East & North Africa,year_out_of_window
+KWT,Kuwait,2025,wind,12.399999,0.012399999,GW,Wind,Middle East & North Africa,year_out_of_window
+LAO,Laos,2025,solar_pv,1058.1009,1.0581009,GW,Solar,East Asia & Pacific,year_out_of_window
+LAO,Laos,2025,wind,1150.0,1.15,GW,Wind,East Asia & Pacific,year_out_of_window
+LBN,Lebanon,2025,solar_pv,1505.1811,1.5051811,GW,Solar,Middle East & North Africa,year_out_of_window
+LBN,Lebanon,2025,wind,3.0,0.003,GW,Wind,Middle East & North Africa,year_out_of_window
+LBR,Liberia,2025,solar_pv,3.69096,0.00369096,GW,Solar,Sub-Saharan Africa,year_out_of_window
+LBY,Libya,2025,solar_pv,9.473001,0.009473001,GW,Solar,Middle East & North Africa,year_out_of_window
+LCA,Saint Lucia,2025,solar_pv,5.53,0.00553,GW,Solar,Latin America & Caribbean,year_out_of_window
+LKA,Sri Lanka,2025,solar_pv,2507.4440999999997,2.5074441,GW,Solar,South Asia,year_out_of_window
+LKA,Sri Lanka,2025,wind,267.0,0.267,GW,Wind,South Asia,year_out_of_window
+LSO,Lesotho,2025,solar_pv,28.79459,0.02879459,GW,Solar,Sub-Saharan Africa,year_out_of_window
+LTU,Lithuania,2025,solar_pv,3295.0,3.295,GW,Solar,Europe & Central Asia,year_out_of_window
+LTU,Lithuania,2025,wind,2510.0,2.51,GW,Wind,Europe & Central Asia,year_out_of_window
+LUX,Luxembourg,2025,solar_pv,773.8669500000001,0.77386695,GW,Solar,Europe & Central Asia,year_out_of_window
+LUX,Luxembourg,2025,wind,232.08100000000002,0.232081,GW,Wind,Europe & Central Asia,year_out_of_window
+LVA,Latvia,2025,solar_pv,922.406,0.922406,GW,Solar,Europe & Central Asia,year_out_of_window
+LVA,Latvia,2025,wind,133.24,0.13324,GW,Wind,Europe & Central Asia,year_out_of_window
+MAF,Saint Martin (French part),2025,solar_pv,17.1,0.0171,GW,Solar,Latin America & Caribbean,year_out_of_window
+MAR,Morocco,2025,solar_pv,1086.0,1.086,GW,Solar,Middle East & North Africa,year_out_of_window
+MAR,Morocco,2025,wind,2452.0,2.452,GW,Wind,Middle East & North Africa,year_out_of_window
+MDA,Moldova,2025,solar_pv,710.56,0.71056,GW,Solar,Europe & Central Asia,year_out_of_window
+MDA,Moldova,2025,wind,246.51999999999998,0.24652,GW,Wind,Europe & Central Asia,year_out_of_window
+MDG,Madagascar,2025,solar_pv,63.1428,0.0631428,GW,Solar,Sub-Saharan Africa,year_out_of_window
+MDG,Madagascar,2025,wind,0.177,0.000177,GW,Wind,Sub-Saharan Africa,year_out_of_window
+MDV,Maldives,2025,solar_pv,74.714,0.074714,GW,Solar,South Asia,year_out_of_window
+MDV,Maldives,2025,wind,1.407,0.001407,GW,Wind,South Asia,year_out_of_window
+MEX,Mexico,2025,geothermal,998.5,998.5,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+MEX,Mexico,2025,solar_pv,12929.483,12.929483,GW,Solar,Latin America & Caribbean,year_out_of_window
+MEX,Mexico,2025,wind,7512.0,7.512,GW,Wind,Latin America & Caribbean,year_out_of_window
+MHL,Marshall Islands,2025,solar_pv,3.1830000000000003,0.003183,GW,Solar,East Asia & Pacific,year_out_of_window
+MHL,Marshall Islands,2025,wind,0.011,1.1e-05,GW,Wind,East Asia & Pacific,year_out_of_window
+MKD,North Macedonia,2025,solar_pv,1058.3149,1.0583149,GW,Solar,Europe & Central Asia,year_out_of_window
+MKD,North Macedonia,2025,wind,102.800004,0.102800004,GW,Wind,Europe & Central Asia,year_out_of_window
+MLI,Mali,2025,solar_pv,136.53682,0.13653682,GW,Solar,Sub-Saharan Africa,year_out_of_window
+MLT,Malta,2025,solar_pv,249.546,0.249546,GW,Solar,Middle East & North Africa,year_out_of_window
+MLT,Malta,2025,wind,0.057,5.7e-05,GW,Wind,Middle East & North Africa,year_out_of_window
+MMR,Myanmar,2025,solar_pv,240.0,0.24,GW,Solar,East Asia & Pacific,year_out_of_window
+MMR,Myanmar,2025,wind,0.006,6e-06,GW,Wind,East Asia & Pacific,year_out_of_window
+MNE,Montenegro,2025,solar_pv,99.7,0.0997,GW,Solar,Europe & Central Asia,year_out_of_window
+MNE,Montenegro,2025,wind,118.0,0.118,GW,Wind,Europe & Central Asia,year_out_of_window
+MNG,Mongolia,2025,solar_pv,189.198,0.189198,GW,Solar,East Asia & Pacific,year_out_of_window
+MNG,Mongolia,2025,wind,155.0,0.155,GW,Wind,East Asia & Pacific,year_out_of_window
+MOZ,Mozambique,2025,solar_pv,175.38409,0.17538409,GW,Solar,Sub-Saharan Africa,year_out_of_window
+MRT,Mauritania,2025,solar_pv,169.00879999999998,0.1690088,GW,Solar,Sub-Saharan Africa,year_out_of_window
+MRT,Mauritania,2025,wind,136.77499,0.13677499,GW,Wind,Sub-Saharan Africa,year_out_of_window
+MSR,Montserrat,2025,solar_pv,1.018,0.001018,GW,Solar,Latin America & Caribbean,year_out_of_window
+MTQ,Martinique,2025,solar_pv,122.45,0.12245,GW,Solar,Latin America & Caribbean,year_out_of_window
+MTQ,Martinique,2025,wind,14.0,0.014,GW,Wind,Latin America & Caribbean,year_out_of_window
+MUS,Mauritius,2025,solar_pv,155.19999,0.15519999,GW,Solar,Sub-Saharan Africa,year_out_of_window
+MUS,Mauritius,2025,wind,10.63,0.01063,GW,Wind,Sub-Saharan Africa,year_out_of_window
+MWI,Malawi,2025,solar_pv,104.89503,0.10489503,GW,Solar,Sub-Saharan Africa,year_out_of_window
+MYS,Malaysia,2025,solar_pv,3073.637,3.073637,GW,Solar,East Asia & Pacific,year_out_of_window
+MYT,Mayotte,2025,solar_pv,31.234,0.031234,GW,Solar,Sub-Saharan Africa,year_out_of_window
+NAM,Namibia,2025,solar_pv,388.90964,0.38890964,GW,Solar,Sub-Saharan Africa,year_out_of_window
+NAM,Namibia,2025,wind,6.2309997,0.0062309997,GW,Wind,Sub-Saharan Africa,year_out_of_window
+NCL,New Caledonia,2025,solar_pv,218.713,0.218713,GW,Solar,East Asia & Pacific,year_out_of_window
+NCL,New Caledonia,2025,wind,57.985,0.057985,GW,Wind,East Asia & Pacific,year_out_of_window
+NER,Niger,2025,solar_pv,82.904704,0.082904704,GW,Solar,Sub-Saharan Africa,year_out_of_window
+NGA,Nigeria,2025,solar_pv,284.53597,0.28453597,GW,Solar,Sub-Saharan Africa,year_out_of_window
+NIC,Nicaragua,2025,geothermal,165.44,165.44,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+NIC,Nicaragua,2025,solar_pv,110.879,0.110879,GW,Solar,Latin America & Caribbean,year_out_of_window
+NIC,Nicaragua,2025,wind,186.20000000000002,0.1862,GW,Wind,Latin America & Caribbean,year_out_of_window
+NIU,Niue,2025,solar_pv,1.8150001,0.0018150001,GW,Solar,East Asia & Pacific,year_out_of_window
+NLD,Netherlands,2025,solar_pv,25878.0,25.878,GW,Solar,Europe & Central Asia,year_out_of_window
+NLD,Netherlands,2025,wind,11782.5,11.7825,GW,Wind,Europe & Central Asia,year_out_of_window
+NOR,Norway,2025,solar_pv,902.8969999999999,0.902897,GW,Solar,Europe & Central Asia,year_out_of_window
+NOR,Norway,2025,wind,5158.0,5.158,GW,Wind,Europe & Central Asia,year_out_of_window
+NPL,Nepal,2025,solar_pv,213.365,0.213365,GW,Solar,South Asia,year_out_of_window
+NPL,Nepal,2025,wind,0.199,0.000199,GW,Wind,South Asia,year_out_of_window
+NRU,Nauru,2025,solar_pv,9.162999999999998,0.009163,GW,Solar,East Asia & Pacific,year_out_of_window
+NZL,New Zealand,2025,geothermal,1283.0,1283.0,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+NZL,New Zealand,2025,solar_pv,825.871,0.825871,GW,Solar,East Asia & Pacific,year_out_of_window
+NZL,New Zealand,2025,wind,1265.0,1.265,GW,Wind,East Asia & Pacific,year_out_of_window
+OMN,Oman,2025,solar_pv,1672.0899,1.6720899,GW,Solar,Middle East & North Africa,year_out_of_window
+OMN,Oman,2025,wind,50.0,0.05,GW,Wind,Middle East & North Africa,year_out_of_window
+PAK,Pakistan,2025,solar_pv,3717.1533,3.7171533,GW,Solar,South Asia,year_out_of_window
+PAK,Pakistan,2025,wind,1845.1550000000002,1.845155,GW,Wind,South Asia,year_out_of_window
+PAN,Panama,2025,solar_pv,973.364,0.973364,GW,Solar,Latin America & Caribbean,year_out_of_window
+PAN,Panama,2025,wind,336.0,0.336,GW,Wind,Latin America & Caribbean,year_out_of_window
+PER,Peru,2025,solar_pv,1015.7420999999999,1.0157421,GW,Solar,Latin America & Caribbean,year_out_of_window
+PER,Peru,2025,wind,1340.1898999999999,1.3401899,GW,Wind,Latin America & Caribbean,year_out_of_window
+PHL,Philippines,2025,geothermal,2057.4,2057.4,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+PHL,Philippines,2025,solar_pv,3888.3779999999997,3.888378,GW,Solar,East Asia & Pacific,year_out_of_window
+PHL,Philippines,2025,wind,518.46004,0.51846004,GW,Wind,East Asia & Pacific,year_out_of_window
+PLW,Palau,2025,solar_pv,23.119,0.023119,GW,Solar,East Asia & Pacific,year_out_of_window
+PNG,Papua New Guinea,2025,geothermal,51.0,51.0,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+PNG,Papua New Guinea,2025,solar_pv,5.987,0.005987,GW,Solar,East Asia & Pacific,year_out_of_window
+POL,Poland,2025,solar_pv,25421.207,25.421207,GW,Solar,Europe & Central Asia,year_out_of_window
+POL,Poland,2025,wind,10601.7475,10.6017475,GW,Wind,Europe & Central Asia,year_out_of_window
+PRI,Puerto Rico,2025,solar_pv,1361.7419,1.3617419,GW,Solar,Latin America & Caribbean,year_out_of_window
+PRI,Puerto Rico,2025,wind,127.8,0.1278,GW,Wind,Latin America & Caribbean,year_out_of_window
+PRK,North Korea,2025,solar_pv,156.28698,0.15628698,GW,Solar,East Asia & Pacific,year_out_of_window
+PRK,North Korea,2025,wind,1.6000001,0.0016000001,GW,Wind,East Asia & Pacific,year_out_of_window
+PRT,Portugal,2025,geothermal,29.1,29.1,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+PRT,Portugal,2025,solar_pv,6948.5908,6.9485908,GW,Solar,Europe & Central Asia,year_out_of_window
+PRT,Portugal,2025,wind,5605.473,5.605473,GW,Wind,Europe & Central Asia,year_out_of_window
+PRY,Paraguay,2025,solar_pv,3.1159999999999997,0.003116,GW,Solar,Latin America & Caribbean,year_out_of_window
+PRY,Paraguay,2025,wind,0.02,2e-05,GW,Wind,Latin America & Caribbean,year_out_of_window
+PSE,Palestine,2025,solar_pv,308.395,0.308395,GW,Solar,Middle East & North Africa,year_out_of_window
+PYF,French Polynesia,2025,solar_pv,80.90700000000001,0.080907,GW,Solar,East Asia & Pacific,year_out_of_window
+PYF,French Polynesia,2025,wind,0.248,0.000248,GW,Wind,East Asia & Pacific,year_out_of_window
+QAT,Qatar,2025,solar_pv,1680.1,1.6801,GW,Solar,Middle East & North Africa,year_out_of_window
+REU,Reunion,2025,solar_pv,313.645,0.313645,GW,Solar,Sub-Saharan Africa,year_out_of_window
+REU,Reunion,2025,wind,19.8,0.0198,GW,Wind,Sub-Saharan Africa,year_out_of_window
+ROU,Romania,2025,solar_pv,6237.504999999999,6.237505,GW,Solar,Europe & Central Asia,year_out_of_window
+ROU,Romania,2025,wind,3283.4332,3.2834332,GW,Wind,Europe & Central Asia,year_out_of_window
+RUS,Russia,2025,geothermal,81.4,81.4,MW,Geothermal (total),Europe & Central Asia,year_out_of_window
+RUS,Russia,2025,solar_pv,2433.22,2.43322,GW,Solar,Europe & Central Asia,year_out_of_window
+RUS,Russia,2025,wind,2880.44,2.88044,GW,Wind,Europe & Central Asia,year_out_of_window
+RWA,Rwanda,2025,solar_pv,15.427301,0.015427301,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SAU,Saudi Arabia,2025,solar_pv,11932.0,11.932,GW,Solar,Middle East & North Africa,year_out_of_window
+SAU,Saudi Arabia,2025,wind,400.0,0.4,GW,Wind,Middle East & North Africa,year_out_of_window
+SDN,Sudan,2025,solar_pv,190.291,0.190291,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SEN,Senegal,2025,solar_pv,289.91455,0.28991455,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SEN,Senegal,2025,wind,158.70000000000002,0.1587,GW,Wind,Sub-Saharan Africa,year_out_of_window
+SGP,Singapore,2025,solar_pv,1455.8,1.4558,GW,Solar,East Asia & Pacific,year_out_of_window
+SGP,Singapore,2025,wind,0.100000005,0.000100000005,GW,Wind,East Asia & Pacific,year_out_of_window
+SGS,South Georgia and the South Sandwich Islands,2025,wind,0.006,6e-06,GW,Wind,Latin America & Caribbean,year_out_of_window
+SLB,Solomon Islands,2025,solar_pv,8.408999999999999,0.008409,GW,Solar,East Asia & Pacific,year_out_of_window
+SLE,Sierra Leone,2025,solar_pv,17.42672,0.01742672,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SLV,El Salvador,2025,geothermal,209.4,209.4,MW,Geothermal (total),Latin America & Caribbean,year_out_of_window
+SLV,El Salvador,2025,solar_pv,739.4508,0.7394508,GW,Solar,Latin America & Caribbean,year_out_of_window
+SLV,El Salvador,2025,wind,54.0,0.054,GW,Wind,Latin America & Caribbean,year_out_of_window
+SOM,Somalia,2025,solar_pv,45.909,0.045909,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SOM,Somalia,2025,wind,3.5500000000000003,0.00355,GW,Wind,Sub-Saharan Africa,year_out_of_window
+SRB,Serbia,2025,solar_pv,430.947,0.430947,GW,Solar,Europe & Central Asia,year_out_of_window
+SRB,Serbia,2025,wind,803.0,0.803,GW,Wind,Europe & Central Asia,year_out_of_window
+SSD,South Sudan,2025,solar_pv,44.738997000000005,0.044738997,GW,Solar,Sub-Saharan Africa,year_out_of_window
+STP,Sao Tome and Principe,2025,solar_pv,1.71261,0.00171261,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SUR,Suriname,2025,solar_pv,35.817,0.035817,GW,Solar,Latin America & Caribbean,year_out_of_window
+SVK,Slovakia,2025,solar_pv,1028.0,1.028,GW,Solar,Europe & Central Asia,year_out_of_window
+SVK,Slovakia,2025,wind,4.0,0.004,GW,Wind,Europe & Central Asia,year_out_of_window
+SVN,Slovenia,2025,solar_pv,1568.3,1.5683,GW,Solar,Europe & Central Asia,year_out_of_window
+SVN,Slovenia,2025,wind,4.183,0.004183,GW,Wind,Europe & Central Asia,year_out_of_window
+SWE,Sweden,2025,solar_pv,5500.0,5.5,GW,Solar,Europe & Central Asia,year_out_of_window
+SWE,Sweden,2025,wind,17380.600000000002,17.3806,GW,Wind,Europe & Central Asia,year_out_of_window
+SWZ,Eswatini,2025,solar_pv,27.935999,0.027935999,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SXM,Sint Maarten (Dutch part),2025,solar_pv,0.09000000000000001,9e-05,GW,Solar,Latin America & Caribbean,year_out_of_window
+SYC,Seychelles,2025,solar_pv,18.866,0.018866,GW,Solar,Sub-Saharan Africa,year_out_of_window
+SYC,Seychelles,2025,wind,6.0,0.006,GW,Wind,Sub-Saharan Africa,year_out_of_window
+SYR,Syria,2025,solar_pv,2249.0,2.249,GW,Solar,Middle East & North Africa,year_out_of_window
+SYR,Syria,2025,wind,5.0,0.005,GW,Wind,Middle East & North Africa,year_out_of_window
+TCA,Turks and Caicos Islands,2025,solar_pv,4.019,0.004019,GW,Solar,Latin America & Caribbean,year_out_of_window
+TCD,Chad,2025,solar_pv,110.96235999999999,0.11096236,GW,Solar,Sub-Saharan Africa,year_out_of_window
+TCD,Chad,2025,wind,1.1,0.0011,GW,Wind,Sub-Saharan Africa,year_out_of_window
+TGO,Togo,2025,solar_pv,86.60784000000001,0.08660784,GW,Solar,Sub-Saharan Africa,year_out_of_window
+THA,Thailand,2025,geothermal,0.3,0.3,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+THA,Thailand,2025,solar_pv,6842.222,6.842222,GW,Solar,East Asia & Pacific,year_out_of_window
+THA,Thailand,2025,wind,1543.56,1.54356,GW,Wind,East Asia & Pacific,year_out_of_window
+TJK,Tajikistan,2025,solar_pv,0.22,0.00022,GW,Solar,Europe & Central Asia,year_out_of_window
+TKL,Tokelau,2025,solar_pv,1.02,0.00102,GW,Solar,East Asia & Pacific,year_out_of_window
+TKL,Tokelau,2025,wind,0.015000000000000001,1.5e-05,GW,Wind,East Asia & Pacific,year_out_of_window
+TKM,Turkmenistan,2025,solar_pv,0.112,0.000112,GW,Solar,Europe & Central Asia,year_out_of_window
+TLS,East Timor,2025,solar_pv,1.0299999,0.0010299999,GW,Solar,East Asia & Pacific,year_out_of_window
+TON,Tonga,2025,solar_pv,15.768999999999998,0.015769,GW,Solar,East Asia & Pacific,year_out_of_window
+TON,Tonga,2025,wind,1.3969999,0.0013969999,GW,Wind,East Asia & Pacific,year_out_of_window
+TTO,Trinidad and Tobago,2025,solar_pv,96.623,0.096623,GW,Solar,Latin America & Caribbean,year_out_of_window
+TTO,Trinidad and Tobago,2025,wind,0.01,1e-05,GW,Wind,Latin America & Caribbean,year_out_of_window
+TUN,Tunisia,2025,solar_pv,894.9200000000001,0.89492,GW,Solar,Middle East & North Africa,year_out_of_window
+TUN,Tunisia,2025,wind,245.0,0.245,GW,Wind,Middle East & North Africa,year_out_of_window
+TUR,Turkey,2025,geothermal,1757.505,1757.505,MW,Geothermal (total),Middle East & North Africa,year_out_of_window
+TUR,Turkey,2025,solar_pv,25469.11,25.46911,GW,Solar,Middle East & North Africa,year_out_of_window
+TUR,Turkey,2025,wind,14780.789999999999,14.78079,GW,Wind,Middle East & North Africa,year_out_of_window
+TUV,Tuvalu,2025,solar_pv,4.553,0.004553,GW,Solar,East Asia & Pacific,year_out_of_window
+TWN,Taiwan,2025,geothermal,7.489,7.489,MW,Geothermal (total),East Asia & Pacific,year_out_of_window
+TWN,Taiwan,2025,solar_pv,15474.019999999999,15.47402,GW,Solar,East Asia & Pacific,year_out_of_window
+TWN,Taiwan,2025,wind,4517.196,4.517196,GW,Wind,East Asia & Pacific,year_out_of_window
+TZA,Tanzania,2025,solar_pv,12.212768,0.012212768,GW,Solar,Sub-Saharan Africa,year_out_of_window
+TZA,Tanzania,2025,wind,2.4,0.0024,GW,Wind,Sub-Saharan Africa,year_out_of_window
+UGA,Uganda,2025,solar_pv,95.83074599999999,0.095830746,GW,Solar,Sub-Saharan Africa,year_out_of_window
+UKR,Ukraine,2025,solar_pv,5500.0,5.5,GW,Solar,Europe & Central Asia,year_out_of_window
+UKR,Ukraine,2025,wind,1761.0,1.761,GW,Wind,Europe & Central Asia,year_out_of_window
+URY,Uruguay,2025,solar_pv,339.42699999999996,0.339427,GW,Solar,Latin America & Caribbean,year_out_of_window
+URY,Uruguay,2025,wind,1516.329,1.516329,GW,Wind,Latin America & Caribbean,year_out_of_window
+USA,United States,2025,geothermal,2695.5,2695.5,MW,Geothermal (total),North America,year_out_of_window
+USA,United States,2025,solar_pv,210859.1,210.8591,GW,Solar,North America,year_out_of_window
+USA,United States,2025,wind,158372.5,158.3725,GW,Wind,North America,year_out_of_window
+UZB,Uzbekistan,2025,solar_pv,5933.5,5.9335,GW,Solar,Europe & Central Asia,year_out_of_window
+UZB,Uzbekistan,2025,wind,1652.0,1.652,GW,Wind,Europe & Central Asia,year_out_of_window
+VCT,Saint Vincent and the Grenadines,2025,solar_pv,5.6029996,0.0056029996,GW,Solar,Latin America & Caribbean,year_out_of_window
+VEN,Venezuela,2025,solar_pv,4.7049997,0.0047049997,GW,Solar,Latin America & Caribbean,year_out_of_window
+VEN,Venezuela,2025,wind,50.2,0.0502,GW,Wind,Latin America & Caribbean,year_out_of_window
+VGB,British Virgin Islands,2025,solar_pv,3.778,0.003778,GW,Solar,Latin America & Caribbean,year_out_of_window
+VGB,British Virgin Islands,2025,wind,0.8009999999999999,0.000801,GW,Wind,Latin America & Caribbean,year_out_of_window
+VIR,United States Virgin Islands,2025,solar_pv,52.893,0.052893,GW,Solar,Latin America & Caribbean,year_out_of_window
+VIR,United States Virgin Islands,2025,wind,0.100000005,0.000100000005,GW,Wind,Latin America & Caribbean,year_out_of_window
+VNM,Vietnam,2025,solar_pv,19252.277,19.252277,GW,Solar,East Asia & Pacific,year_out_of_window
+VNM,Vietnam,2025,wind,6238.7996,6.2387996,GW,Wind,East Asia & Pacific,year_out_of_window
+VUT,Vanuatu,2025,solar_pv,4.916,0.004916,GW,Solar,East Asia & Pacific,year_out_of_window
+VUT,Vanuatu,2025,wind,3.4,0.0034,GW,Wind,East Asia & Pacific,year_out_of_window
+WSM,Samoa,2025,solar_pv,15.734000000000002,0.015734,GW,Solar,East Asia & Pacific,year_out_of_window
+WSM,Samoa,2025,wind,0.55,0.00055,GW,Wind,East Asia & Pacific,year_out_of_window
+XKX,Kosovo,2025,solar_pv,24.933001,0.024933001,GW,Solar,Europe & Central Asia,year_out_of_window
+XKX,Kosovo,2025,wind,89.22,0.08922,GW,Wind,Europe & Central Asia,year_out_of_window
+YEM,Yemen,2025,solar_pv,455.7424,0.4557424,GW,Solar,Middle East & North Africa,year_out_of_window
+ZAF,South Africa,2025,solar_pv,11255.223000000002,11.255223,GW,Solar,Sub-Saharan Africa,year_out_of_window
+ZAF,South Africa,2025,wind,4326.0,4.326,GW,Wind,Sub-Saharan Africa,year_out_of_window
+ZMB,Zambia,2025,solar_pv,333.31782,0.33331782,GW,Solar,Sub-Saharan Africa,year_out_of_window
+ZWE,Zimbabwe,2025,solar_pv,104.8019,0.1048019,GW,Solar,Sub-Saharan Africa,year_out_of_window

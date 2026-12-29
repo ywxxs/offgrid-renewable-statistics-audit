@@ -1,0 +1,7 @@
+region,n_obs,slope_access_per_logcap,r2,mean_access,interpretation
+Africa,1022,11.303590988299423,0.09837806695064644,46.2527397260274,descriptive_association_not_causal
+Asia,485,5.4244658264364976,0.07897295121539294,81.4822680412371,descriptive_association_not_causal
+Central America and the Caribbean,354,0.3206965001340385,0.0005864136762262495,91.04011299435028,descriptive_association_not_causal
+Middle East,180,-2.394184875818707,0.08357611764856876,95.93500000000002,descriptive_association_not_causal
+Oceania,261,-8.6426676542697,0.07782873370214749,79.54291187739464,descriptive_association_not_causal
+South America,261,-3.5250655070499692,0.2868688784992268,94.71915708812261,descriptive_association_not_causal

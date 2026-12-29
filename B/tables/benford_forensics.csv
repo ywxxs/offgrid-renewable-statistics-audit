@@ -1,0 +1,15 @@
+region,n,chi2,p,verdict,measure
+Europe & Central Asia,106,2.5111786541001946,0.9612076271162958,benford_conformant,capacity_2024
+Middle East & North Africa,40,0.6764219103200896,0.9995834106122479,benford_conformant,capacity_2024
+East Asia & Pacific,74,0.6358601319930031,0.999669439487151,benford_conformant,capacity_2024
+Sub-Saharan Africa,69,0.3771784857815626,0.9999546536860493,benford_conformant,capacity_2024
+Latin America & Caribbean,98,0.29822530306747713,0.9999817118598395,benford_conformant,capacity_2024
+North America,5,,,insufficient_sample,capacity_2024
+South Asia,16,,,insufficient_sample,capacity_2024
+Sub-Saharan Africa,108,2.225171341365366,0.9733187199699922,benford_conformant,generation_2024
+East Asia & Pacific,84,1.795819327478553,0.9866442865488149,benford_conformant,generation_2024
+Middle East & North Africa,55,0.41498538157116754,0.9999345421252921,benford_conformant,generation_2024
+Latin America & Caribbean,102,0.3103448381083062,0.9999786560335027,benford_conformant,generation_2024
+Europe & Central Asia,169,0.10087385122193485,0.9999997410151417,benford_conformant,generation_2024
+North America,9,,,insufficient_sample,generation_2024
+South Asia,21,,,insufficient_sample,generation_2024

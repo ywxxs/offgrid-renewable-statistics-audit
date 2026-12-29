@@ -1,0 +1,7 @@
+IRENA Flow,IRENA DataType,Canonical panel,Unit,Notes
+Off-grid capacity,ELECCAP,capacity,MW,Electricity-producing off-grid capacity
+Off-grid capacity,THECAP,capacity,MW,Thermal off-grid capacity (solar cookers etc. unit-consistent within extract)
+Off-grid energy access,ELECACC,beneficiaries,Thousands,People using off-grid electricity
+Off-grid energy access,THEACC,beneficiaries,Thousands,People served by thermal systems
+Off-grid energy access,BIOACC,beneficiaries,Thousands,People using biogas
+Off-grid biogas production,BIOPROD,biogas,"1,000 m3",Biogas production volume

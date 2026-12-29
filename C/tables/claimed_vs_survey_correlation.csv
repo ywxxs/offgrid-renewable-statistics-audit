@@ -1,0 +1,2 @@
+n_countries,spearman_rho,p_value,viirs_status,viirs_module,independent_validation,grid_offgrid_separable,interpretation
+116,0.26050893087319643,0.004738109707090236,not_run_in_this_survey_comparison,34_viirs_validation.py,False,False,descriptive_comparison_not_offgrid_validation

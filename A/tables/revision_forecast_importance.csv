@@ -1,0 +1,10 @@
+feature,lr_coef,rf_importance
+log_gdp,-0.232,0.3
+mean_log_cap,0.1,0.291
+vol_2021,-1.182,0.27
+Asia,,0.048
+Americas,,0.043
+Africa,,0.024
+Oceania,,0.023
+n_years_2021,0.0,0.0
+first_year,0.001,0.0

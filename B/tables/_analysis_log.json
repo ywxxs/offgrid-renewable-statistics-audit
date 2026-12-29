@@ -1,0 +1,84 @@
+{
+  "io": [
+    "wrote tables/world_renewable_generation_summary.csv (5 rows) (Ember/OWID; world aggregate)",
+    "wrote tables/global_summary.json",
+    "wrote tables/layer1_type_range_flags_generation.csv (32573 rows) ",
+    "wrote tables/layer1_type_range_flags_capacity.csv (409 rows) ",
+    "wrote tables/layer2_coverage_matrix.csv (18882 rows) ",
+    "wrote tables/implied_capacity_factors.csv (6740 rows) ",
+    "wrote tables/layer4_physical_flags.csv (2818 rows) ",
+    "wrote tables/layer5_stock_flags.csv (1568 rows) ",
+    "wrote tables/vintage_completeness.csv (106 rows) ",
+    "wrote tables/benford_forensics.csv (14 rows) ",
+    "wrote tables/validation_flags_all.csv (49510 rows) ",
+    "wrote tables/constraint_generation_balance.csv (408 rows) ",
+    "wrote tables/reconciliation_generation_sources.csv (483 rows) ",
+    "wrote tables/reconciliation_generation_overview.csv (23 rows) ",
+    "wrote tables/independence_audit.json",
+    "wrote tables/reconciliation_population.csv (5208 rows) ",
+    "wrote tables/population_cross_source_sigma.csv (217 rows) ",
+    "wrote tables/population_independence_audit.json",
+    "wrote tables/population_fused.csv (6132 rows) ",
+    "wrote tables/volatility_capacity.csv (400 rows) ",
+    "wrote tables/volatility_generation.csv (429 rows) ",
+    "wrote tables/volatility_regional.csv (7 rows) ",
+    "wrote tables/dqi_scores.csv (215 rows) ",
+    "wrote tables/dqi_pca_diagnostic.json",
+    "wrote tables/uncertainty_assumptions.json",
+    "wrote tables/percapita_capacity_with_ci.csv (27 rows) ",
+    "wrote tables/ranking_pairwise_comparisons.csv (351 rows) ",
+    "wrote tables/top5_rank_conclusion.json",
+    "wrote tables/percapita_world_ci_series.csv (25 rows) ",
+    "wrote tables/uncertainty_sensitivity.csv (3 rows) ",
+    "wrote tables/regional_capacity_2024.csv (20 rows) "
+  ],
+  "validation": [
+    "layer1 type/range: 32982 flagged rows",
+    "layer2 coverage: 12142 mismatches of 18882 cells (64.3%)",
+    "layer4 physical: 2818 flagged of 6740 matched cells; median CF 0.124",
+    "layer5 stock logic: 1568 flagged rows (269 declines, 1299 pulses)",
+    "vintage: provisional years = []",
+    "benford forensics written (per region, 2 measures)"
+  ],
+  "reconciliation": [
+    "energy-balance constraint: 127 violations of 408 entity-years; max |residual| = 17.5166%",
+    "Ember-vs-EI: 483 paired years across 12 series pairs ({'plain_vs_ei': 301, 'ember_vs_ei': 182})",
+    "independence audit: r=0.9926649695470864 (correlation_diagnostic_only)",
+    "population UN-vs-WB: 5208 paired population rows (including World aggregate); median |diff| = 0.00%",
+    "population independence audit: r=0.999998 (shared_ancestry_assumption, n_effective=1)",
+    "fused population: 6132 population rows (5208 dual-source, modes={'shared_ancestry_collapsed': 5208, 'single_source_passthrough': 924})"
+  ],
+  "quality": [
+    "volatility: 400 country-technology series, median CV = 1.70",
+    "DQI: 215 countries scored; PC1 share = 0.4331622433751386 (pc1_below_80pct_but_loading_concentrated)"
+  ],
+  "uncertainty": {
+    "status": "scenario_assumptions_not_empirical_capacity_errors",
+    "default_scenario": "central",
+    "top5_rank_conclusion": "at_least_one_top5_pairwise_difference_resolved_at_familywise_5pct",
+    "population_coverage_2024_pct": 99.69770030834195,
+    "fixed_country_set_size": 9
+  },
+  "summary": {
+    "world_generation_gwh_2024": 30930230.0,
+    "world_renewables_gwh_2024": 9877610.0,
+    "renewable_share_2024_pct": 31.935132716439547,
+    "renewable_share_2000_pct": 18.716284938980728,
+    "world_generation_cagr_pct": 2.982224727054361,
+    "renewables_cagr_pct": 5.300632833609775,
+    "capacity_scope": {
+      "geographic_scope": "reporting countries only",
+      "technologies": [
+        "solar_pv",
+        "wind",
+        "geothermal"
+      ],
+      "complete_global_renewable_capacity": false
+    },
+    "reporting_country_capacity_2024_gw_by_tech": {
+      "geothermal": 15.364695,
+      "solar_pv": 1883.17762672913,
+      "wind": 1132.5869380388199
+    }
+  }
+}

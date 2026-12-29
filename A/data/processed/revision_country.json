@@ -1,0 +1,25 @@
+{
+  "file": "revision_country.csv",
+  "description": "\"Revision-history meta-science: country revision summary and test results\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:13",
+  "inputs": [
+    "offgrid_renewable_capacity_panel.parquet",
+    "irena_2021_clean.parquet",
+    "irena_2024_clean.parquet",
+    "wb_gdp.parquet"
+  ],
+  "outputs": [
+    "revision_cells.csv",
+    "revision_country.csv",
+    "revision_hypothesis_tests.csv",
+    "revision_benchmark.csv",
+    "revision_system_comparison.csv"
+  ],
+  "cleaning_ops": [
+    "[\"IRENA 2021 vs 2024 aligned cell by cell (2024 off-grid capacity from the authoritative panel; 2021 generic as cross-version comparison only)\",",
+    "\"revision rate + relative magnitude |Δ|/max(|old|,|new|) (robustified)\",",
+    "\"LogNormal fit (μ, σ); H1/H2/H3 hypothesis tests; Hoesly & Smith benchmark comparison\"],"
+  ],
+  "rows": 108
+}

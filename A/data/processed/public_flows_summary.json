@@ -1,0 +1,21 @@
+{
+  "file": "public_flows_summary.json",
+  "description": "\"SDG 7.a.1 public finance flows and off-grid deployment: coverage, concentration and panel FE\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T16:00:25",
+  "inputs": [
+    "pubfin_2026h2.csv",
+    "offgrid_renewable_capacity_panel.parquet",
+    "irena_2024_clean.parquet"
+  ],
+  "outputs": [
+    "public_flows_country_year.csv",
+    "public_flows_panel_fe.csv",
+    "public_flows_summary.json"
+  ],
+  "cleaning_ops": [
+    "[\"PXWeb PUBFIN 2026 H2 (162 countries/areas + 10 aggregates removed × 20 technologies × 2000–2024)\",",
+    "\"two-channel reconciliation (PXWeb API vs the public_flows column embedded in the 2024 extract)\",",
+    "\"country + year fixed-effects panel regressions (off-grid stock/additions/total-renewable additions)\"],"
+  ]
+}

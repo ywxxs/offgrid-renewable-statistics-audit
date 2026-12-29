@@ -1,0 +1,21 @@
+{
+  "file": "offgrid_renewable_capacity_validated.parquet",
+  "description": "\"Off-grid renewable capacity authoritative-panel validation results\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:37",
+  "inputs": [
+    "offgrid_renewable_capacity_panel.parquet",
+    "irena_2024_clean.parquet"
+  ],
+  "outputs": [
+    "offgrid_renewable_capacity_validated.parquet",
+    "offgrid_validation_flags.csv"
+  ],
+  "cleaning_ops": [
+    "[\"Off-grid capacity L1/L5 and Benford use the authoritative panel only\",",
+    "\"off-grid generation physics checks use authoritative-panel capacity + generic IRENA generation\",",
+    "\"the off-grid share uses authoritative off-grid capacity + generic on-grid total renewable capacity\"],"
+  ],
+  "rows": 17471,
+  "n_flags": 2248
+}

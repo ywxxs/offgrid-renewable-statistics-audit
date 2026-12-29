@@ -1,0 +1,3 @@
+scheme,median_ci_width,mean_ci_width,n,interpretation
+naive pseudo-independent three-source (invalid comparator),0.1461300791393439,0.14613007913934387,4176,same-progeny sources incorrectly counted as independent
+provenance-aware one-effective-source,0.2535544021084598,0.2741006384923003,4176,corrected estimate from 04_reconcile; no variance division by 3

@@ -1,0 +1,24 @@
+{
+  "file": "pxweb_official_summary.json",
+  "description": "\"IRENA PXWeb 2026 H2 official comparison: scope drift and the three-vintage revision chain\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:53:15",
+  "inputs": [
+    "elecstat_2026h2_offgrid_capacity.csv",
+    "elecstat_2026h2_ongrid_total_renewable.csv",
+    "offgrid_renewable_capacity_panel.parquet",
+    "irena_2021_clean.parquet"
+  ],
+  "outputs": [
+    "pxweb_reconciliation_tech.csv",
+    "pxweb_scope_drift.csv",
+    "pxweb_revision_chain.csv",
+    "pxweb_out_of_time.csv",
+    "pxweb_official_summary.json"
+  ],
+  "cleaning_ops": [
+    "[\"PXWeb API download (cached under data/raw/pxweb/, provenance in _SOURCES.json)\",",
+    "\"Technology-code → technology-family mapping (consistent with revision.py renewable_families)\",",
+    "\"2023 technology-level reconciliation + country × family scope-drift decomposition + 2020 three-vintage revision chain + out-of-time\"],"
+  ]
+}

@@ -1,0 +1,36 @@
+technology,duration_h,capex_usd_kw,lcos_usd_kwh,charge_efficiency,discharge_efficiency,rte,replacement_interval_years,status
+Li-ion LFP,2,560,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Li-ion LFP,4,1120,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Li-ion LFP,8,2240,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Li-ion LFP,24,6720,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Li-ion LFP,72,20160,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Li-ion LFP,168,47040,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Li-ion LFP,720,201600,0.17735256002156422,0.96,0.96,0.9216,11.045230117287458,conditional_parameter_scenario
+Lead-acid,2,300,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+Lead-acid,4,600,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+Lead-acid,8,1200,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+Lead-acid,24,3600,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+Lead-acid,72,10800,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+Lead-acid,168,25200,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+Lead-acid,720,108000,0.34008149540271543,0.9,0.9,0.81,4.350345478460222,conditional_parameter_scenario
+VRFB flow,2,840,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+VRFB flow,4,1680,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+VRFB flow,8,3360,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+VRFB flow,24,10080,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+VRFB flow,72,30240,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+VRFB flow,168,70560,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+VRFB flow,720,302400,0.18808344442546204,0.9,0.9,0.81,20.0,conditional_parameter_scenario
+LAES,2,1100,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+LAES,4,2200,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+LAES,8,4400,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+LAES,24,13200,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+LAES,72,39600,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+LAES,168,92400,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+LAES,720,396000,0.34725358139433204,0.75,0.75,0.5625,22.20259646710895,conditional_parameter_scenario
+THES packed-bed,2,90,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario
+THES packed-bed,4,180,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario
+THES packed-bed,8,360,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario
+THES packed-bed,24,1080,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario
+THES packed-bed,72,3240,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario
+THES packed-bed,168,7560,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario
+THES packed-bed,720,32400,0.11066360449682779,0.75,0.75,0.5625,30.0,conditional_parameter_scenario

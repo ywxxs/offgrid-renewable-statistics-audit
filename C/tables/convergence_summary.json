@@ -1,0 +1,36 @@
+{
+ "module": "29_convergence_theil",
+ "variable": "per-capita off-grid electricity beneficiaries (corrected panel)",
+ "sigma": {
+  "2000": 2.595,
+  "2010": 2.452,
+  "2020": 2.184,
+  "2023": 2.256,
+  "direction": "declining sigma = convergence"
+ },
+ "beta_2010_2023": [
+  {
+   "specification": "pooled",
+   "beta": -0.6074,
+   "p_value": 0.0,
+   "n": 65
+  },
+  {
+   "specification": "region_fixed_effects",
+   "beta": -0.4783,
+   "p_value": 0.0,
+   "n": 65
+  }
+ ],
+ "theil": {
+  "2000": {
+   "total": 1.2036,
+   "between_share_pct": 28.2
+  },
+  "2023": {
+   "total": 1.242,
+   "between_share_pct": 33.4
+  }
+ },
+ "interpretation": "sigma falling + beta < 0 = countries are converging in per-capita off-grid access; the between-region share of inequality says whether catch-up is global or regional"
+}

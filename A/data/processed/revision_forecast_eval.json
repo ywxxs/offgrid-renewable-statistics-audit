@@ -1,0 +1,25 @@
+{
+  "file": "revision_forecast_eval.csv",
+  "description": "\"revision-rate prediction (early-warning tool)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:54:06",
+  "inputs": [
+    "irena_2021_clean.parquet",
+    "offgrid_renewable_capacity_panel.parquet",
+    "wb_gdp.parquet"
+  ],
+  "outputs": [
+    "revision_forecast_features.csv",
+    "revision_forecast_eval.csv",
+    "revision_forecast_risk.csv",
+    "revision_forecast_importance.csv",
+    "fig24_revision_forecast"
+  ],
+  "cleaning_ops": [
+    "[\"label: 2021→2024 relative revision magnitude binarised (> median = high revision risk)\",",
+    "\"features all observable at the 2021 time point (coverage years/volatility/first year/capacity scale/income)\",",
+    "\"the 2024 off-grid label comes from the authoritative panel; the 2021 generic serves as cross-version features/comparison only\",",
+    "\"LogReg + RandomForest, 5-fold CV; AUC/accuracy/Brier calibration\",",
+    "\"if AUC is significantly > 0.5 → IRENA can prioritise review of high-risk countries before publication\"],"
+  ]
+}

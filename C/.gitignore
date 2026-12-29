@@ -1,0 +1,25 @@
+# scratch / debug outputs
+scratch/
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and partial downloads
+.env
+.env.*
+data/raw/*.part
+data/raw/*.tmp
+
+# Reproducible VIIRS raster cache (provenance and zonal statistics are retained)
+data/raw/viirs_*.tif
+data/raw/viirs_*.tif.json
+data/raw/viirs_*.zip
+
+# Large reproducible source documents
+data/raw/*.pdf
+data/raw/ne_10m_admin_1_states_provinces.geojson
+
+# IRENA dedicated extract (raw, re-downloadable from irena.org; SHA-256 in _SOURCES.json)
+data/raw/irena_offgrid_extract_2024.xlsx

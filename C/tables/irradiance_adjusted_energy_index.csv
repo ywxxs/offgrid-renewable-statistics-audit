@@ -1,0 +1,145 @@
+iso3,country,region,capacity_mw,ghi_kwh_m2_yr,cf_theoretical,irradiance_adjusted_energy_index_mw,metric_status,dqi
+ABW,Aruba,Central America and the Caribbean,0.0112,,0.17382063356164384,0.011170590149172306,energy_yield_index_not_reliable_capacity,13.103518793313272
+AFG,Afghanistan,Asia,19.22853,2277.6,0.18785,20.725931101495664,energy_yield_index_not_reliable_capacity,31.22124913807604
+AGO,Angola,Africa,1.475395,2233.7,0.184229252283105,1.559637480259893,energy_yield_index_not_reliable_capacity,20.67057448346199
+ARE,United Arab Emirates (the),Middle East,4.16045,2458.7,0.20278661529680364,4.8410142394315745,energy_yield_index_not_reliable_capacity,16.263174798211548
+ARG,Argentina,South America,8.374032499999998,1999.8,0.1649378424657534,7.925227136489863,energy_yield_index_not_reliable_capacity,20.67057448346199
+ASM,American Samoa,Oceania,1.504,,0.17382063356164384,1.500050677174567,energy_yield_index_not_reliable_capacity,12.201672834481815
+ATG,Antigua and Barbuda,Central America and the Caribbean,0.414,,0.17382063356164384,0.41291288587119057,energy_yield_index_not_reliable_capacity,12.201672834481815
+AUS,Australia,Oceania,1.7715589999999999,2509.4,0.2069682077625571,2.1038560737428478,energy_yield_index_not_reliable_capacity,12.555820189969513
+BDI,Burundi,Africa,1.62486,1967.3,0.16225733447488583,1.512784448588302,energy_yield_index_not_reliable_capacity,31.749535979828
+BEN,Benin,Africa,8.85774,2057.7,0.1697132705479452,8.625722807397157,energy_yield_index_not_reliable_capacity,13.103518793313272
+BFA,Burkina Faso,Africa,22.04237,2315.0,0.19093464611872143,24.149035796752315,energy_yield_index_not_reliable_capacity,11.19049851673285
+BGD,Bangladesh,Asia,151.68763099999998,1781.4,0.1469248287671233,127.87985304384988,energy_yield_index_not_reliable_capacity,14.561848408960842
+BHR,Bahrain,Middle East,0.0025,,0.17382063356164384,0.0024934353011545327,energy_yield_index_not_reliable_capacity,11.94173612195748
+BHS,Bahamas (the),Central America and the Caribbean,5.0203,2072.4,0.17092568493150684,4.923724738414415,energy_yield_index_not_reliable_capacity,10.870074062041509
+BLZ,Belize,Central America and the Caribbean,1.058835,1982.1,0.16347799657534245,0.9932174974414928,energy_yield_index_not_reliable_capacity,13.76800477294063
+BOL,Bolivia (Plurinational State of),South America,6.659995,1822.3,0.15029814497716892,5.7436013656676925,energy_yield_index_not_reliable_capacity,15.287276884831488
+BRA,Brazil,South America,4.01078,2115.2,0.17445570776255706,4.014863553725363,energy_yield_index_not_reliable_capacity,11.686599851190456
+BRB,Barbados,Central America and the Caribbean,0.0005,,0.17382063356164384,0.0004986870602309066,energy_yield_index_not_reliable_capacity,13.671373360741237
+BRN,Brunei Darussalam,Asia,0.5302,2005.9,0.16544095319634705,0.5033145827349242,energy_yield_index_not_reliable_capacity,12.827176615809588
+BTN,Bhutan,Asia,0.08,1647.3,0.1358646404109589,0.06236676208348259,energy_yield_index_not_reliable_capacity,37.08501412250375
+BWA,Botswana,Africa,2.39615,2409.9,0.19876172945205478,2.7327728546498444,energy_yield_index_not_reliable_capacity,16.263174798211548
+CAF,Central African Republic (the),Africa,0.42319500000000004,2156.2,0.17783727168949767,0.43183722996329027,energy_yield_index_not_reliable_capacity,41.56111952287496
+CHL,Chile,South America,0.5674750000000001,1797.4,0.14824446347031964,0.482705205945859,energy_yield_index_not_reliable_capacity,10.030163592017624
+CIV,Côte d'Ivoire,Africa,10.076474999999999,1874.6,0.15461170091324197,8.939387355157598,energy_yield_index_not_reliable_capacity,13.103518793313272
+CMR,Cameroon,Africa,26.651625,2011.2,0.1658780821917808,25.36702086177488,energy_yield_index_not_reliable_capacity,13.96298937286899
+COD,Democratic Republic of the Congo (the),Africa,21.328265,1824.6,0.1504878424657534,18.416780434850903,energy_yield_index_not_reliable_capacity,28.321463053491154
+COG,Congo (the),Africa,0.7430499999999999,1858.9,0.1533168093607306,0.6536790671719047,energy_yield_index_not_reliable_capacity,10.635068708357831
+COK,Cook Islands (the),Oceania,2.434075,,0.17382063356164384,2.4276834122630877,energy_yield_index_not_reliable_capacity,15.287276884831488
+COL,Colombia,South America,37.241845,1841.3,0.1518652111872146,32.45235762107802,energy_yield_index_not_reliable_capacity,33.000481836577066
+COM,Comoros (the),Africa,0.06989000000000001,,0.17382063356164384,0.06970647727907613,energy_yield_index_not_reliable_capacity,12.201672834481815
+CPV,Cabo Verde,Africa,2.0360286,,0.17382063356164384,2.0306822341600963,energy_yield_index_not_reliable_capacity,10.635068708357831
+CRI,Costa Rica,Central America and the Caribbean,0.450182,2037.5,0.1680472317351598,0.434086475898764,energy_yield_index_not_reliable_capacity,16.263174798211548
+CUB,Cuba,Central America and the Caribbean,7.692623000000001,2166.9,0.17871977739726025,7.888670753265259,energy_yield_index_not_reliable_capacity,20.67057448346199
+CXR,Christmas Island,Oceania,0.011699999999999999,,0.17382063356164384,0.011669277209403212,energy_yield_index_not_reliable_capacity,12.027845498790212
+CYM,Cayman Islands,Central America and the Caribbean,0.00041999999999999996,,0.17382063356164384,0.0004188971305939614,energy_yield_index_not_reliable_capacity,13.671373360741237
+DJI,Djibouti,Africa,0.42910000000000004,2450.4,0.20210205479452054,0.4976064603866846,energy_yield_index_not_reliable_capacity,11.19049851673285
+DMA,Dominica,Central America and the Caribbean,0.0,,0.17382063356164384,0.0,energy_yield_index_not_reliable_capacity,17.172236538634646
+DOM,Dominican Republic (the),Central America and the Caribbean,18.036029999999997,2172.3,0.17916515410958905,18.54177313431423,energy_yield_index_not_reliable_capacity,30.007541323931036
+DZA,Algeria,Africa,38.19988,2388.8,0.1970214611872146,43.18493803889194,energy_yield_index_not_reliable_capacity,20.67057448346199
+ECU,Ecuador,South America,6.1011880000000005,1544.9,0.12741897831050228,4.460723379309122,energy_yield_index_not_reliable_capacity,33.90911598936938
+EGY,Egypt,Africa,32.18389,2539.6,0.20945901826484017,38.680703611935094,energy_yield_index_not_reliable_capacity,15.287276884831488
+ERI,Eritrea,Africa,24.785135999999998,2435.5,0.2008731449771689,28.567349757400272,energy_yield_index_not_reliable_capacity,18.984457388239253
+ETH,Ethiopia,Africa,24.03115,2436.0,0.20091438356164382,27.703991802260425,energy_yield_index_not_reliable_capacity,28.98899957977446
+FJI,Fiji,Oceania,5.925715,2152.0,0.17749086757990867,6.034948090140957,energy_yield_index_not_reliable_capacity,27.17594170925998
+FLK,Falkland Islands (Malvinas),South America,0.07,1249.0,0.10301398401826482,0.04137623694043953,energy_yield_index_not_reliable_capacity,20.67057448346199
+FSM,Micronesia (Federated States of),Oceania,0.137475,,0.17382063356164384,0.13711400721048778,energy_yield_index_not_reliable_capacity,16.263174798211548
+GAB,Gabon,Africa,0.53968,1648.2,0.1359388698630137,0.42095604016051064,energy_yield_index_not_reliable_capacity,13.76800477294063
+GHA,Ghana,Africa,14.618929999999999,1959.4,0.16160576484018266,13.555926395341118,energy_yield_index_not_reliable_capacity,31.046223843937003
+GIN,Guinea,Africa,16.796345,2176.5,0.17951155821917805,17.300711730089816,energy_yield_index_not_reliable_capacity,12.289394977032522
+GMB,Gambia (the),Africa,1.05322,2314.4,0.1908851598173516,1.1535808287525595,energy_yield_index_not_reliable_capacity,13.575313391348766
+GNB,Guinea-Bissau,Africa,1.979793,2243.9,0.1850705194063927,2.1023924813371937,energy_yield_index_not_reliable_capacity,16.263174798211548
+GNQ,Equatorial Guinea,Africa,0.005849999999999999,1657.3,0.13668941210045663,0.004588254595289191,energy_yield_index_not_reliable_capacity,12.201672834481815
+GTM,Guatemala,Central America and the Caribbean,0.59639,1892.0,0.15604680365296805,0.534000909428518,energy_yield_index_not_reliable_capacity,18.48732045055111
+GUF,French Guiana,South America,0.161,,0.17382063356164384,0.16057723339435193,energy_yield_index_not_reliable_capacity,15.287276884831488
+GUY,Guyana,South America,4.57285,2035.5,0.16788227739726025,4.405026995619152,energy_yield_index_not_reliable_capacity,13.76800477294063
+HND,Honduras,Central America and the Caribbean,15.326681,1943.8,0.16031912100456622,14.09906159808334,energy_yield_index_not_reliable_capacity,11.19049851673285
+HTI,Haiti,Central America and the Caribbean,2.325505,2283.2,0.1883118721461187,2.5127642535436223,energy_yield_index_not_reliable_capacity,20.67057448346199
+IDN,Indonesia,Asia,348.276182,2035.4,0.1678740296803653,335.4780089370716,energy_yield_index_not_reliable_capacity,33.544191606270616
+IND,India,Asia,1946.7808302472592,2039.1,0.16817919520547944,1878.6509548731092,energy_yield_index_not_reliable_capacity,36.51544735774272
+IRN,Iran (Islamic Republic of),Middle East,0.39208,2273.0,0.18747060502283103,0.42175927014351955,energy_yield_index_not_reliable_capacity,20.40413626809202
+IRQ,Iraq,Middle East,40.482240000000004,2133.2,0.17594029680365295,40.868304644724084,energy_yield_index_not_reliable_capacity,11.856160133748574
+ISR,Israel,Middle East,0.005,2260.4,0.18643139269406392,0.00534867013497481,energy_yield_index_not_reliable_capacity,11.856160133748574
+JAM,Jamaica,Central America and the Caribbean,0.013265,2053.4,0.16935861872146118,0.012890546320975157,energy_yield_index_not_reliable_capacity,13.671373360741237
+JOR,Jordan,Middle East,2.64506,2309.4,0.19047277397260273,2.890847627394595,energy_yield_index_not_reliable_capacity,15.287276884831488
+KEN,Kenya,Africa,123.86721,2450.7,0.20212679794520547,143.66038242129096,energy_yield_index_not_reliable_capacity,30.69779886502761
+KHM,Cambodia,Asia,1.53603,2075.9,0.17121435502283106,1.5090257082743141,energy_yield_index_not_reliable_capacity,12.555820189969513
+KIR,Kiribati,Oceania,0.36026,,0.17382063356164384,0.35931400063757274,energy_yield_index_not_reliable_capacity,20.67057448346199
+KNA,Saint Kitts and Nevis,Central America and the Caribbean,0.0005,,0.17382063356164384,0.0004986870602309066,energy_yield_index_not_reliable_capacity,13.103518793313272
+KOR,Republic of Korea (the),Asia,0.040100000000000004,1529.7,0.12616532534246577,0.029029606643902476,energy_yield_index_not_reliable_capacity,15.393293191496216
+KWT,Kuwait,Middle East,0.011,2251.6,0.18570559360730593,0.011721263708635824,energy_yield_index_not_reliable_capacity,13.671373360741237
+LAO,Lao People's Democratic Republic (the),Asia,0.34151,1858.0,0.1532425799086758,0.30028915409870544,energy_yield_index_not_reliable_capacity,31.57290863153976
+LBN,Lebanon,Middle East,5.18083,2112.7,0.17424951484018264,5.179975265805395,energy_yield_index_not_reliable_capacity,12.555820189969513
+LBR,Liberia,Africa,3.62484,1809.5,0.14924243721461186,3.1041159893387316,energy_yield_index_not_reliable_capacity,30.524405692292213
+LBY,Libya,Africa,5.24198,2381.8,0.19644412100456624,5.908689416016222,energy_yield_index_not_reliable_capacity,19.74924644178723
+LKA,Sri Lanka,Asia,7.65916,2053.9,0.16939985730593607,7.444764233667128,energy_yield_index_not_reliable_capacity,20.67057448346199
+LSO,Lesotho,Africa,0.51459,2189.9,0.180616752283105,0.5333055922492186,energy_yield_index_not_reliable_capacity,20.67057448346199
+MAR,Morocco,Africa,23.0,2392.6,0.19733487442922373,26.042846203648626,energy_yield_index_not_reliable_capacity,36.32641837735895
+MDG,Madagascar,Africa,8.166500000000001,2367.5,0.19526469748858447,9.149902490806136,energy_yield_index_not_reliable_capacity,28.821244335372665
+MDV,Maldives,Asia,37.105000000000004,,0.17382063356164384,37.00756673973558,energy_yield_index_not_reliable_capacity,13.76800477294063
+MHL,Marshall Islands (the),Oceania,0.0742,,0.17382063356164384,0.07400515973826653,energy_yield_index_not_reliable_capacity,11.856160133748574
+MLI,Mali,Africa,41.065055,2548.1,0.2101600742009132,49.51985775210251,energy_yield_index_not_reliable_capacity,29.495713297377478
+MMR,Myanmar,Asia,35.84439,1997.6,0.16475639269406392,33.885994428849834,energy_yield_index_not_reliable_capacity,44.15943725736781
+MNG,Mongolia,Asia,13.196845,1742.3,0.1436999714611872,10.88136965832016,energy_yield_index_not_reliable_capacity,29.326236750267167
+MOZ,Mozambique,Africa,20.210079,2178.7,0.17969300799086757,20.83799628923192,energy_yield_index_not_reliable_capacity,11.271884279922824
+MRT,Mauritania,Africa,21.26535,2521.3,0.20794968607305936,25.37392025581785,energy_yield_index_not_reliable_capacity,14.972816419548888
+MTQ,Martinique,Central America and the Caribbean,0.0032199999999999998,,0.17382063356164384,0.003211544667887038,energy_yield_index_not_reliable_capacity,14.663704742266647
+MUS,Mauritius,Africa,1.6751900000000002,,0.17382063356164384,1.670791152856425,energy_yield_index_not_reliable_capacity,11.19049851673285
+MWI,Malawi,Africa,7.451835,2284.4,0.18841084474885844,8.056119383381699,energy_yield_index_not_reliable_capacity,31.572908631539757
+MYS,Malaysia,Asia,8.09769,1893.3,0.15615402397260272,7.255562601060211,energy_yield_index_not_reliable_capacity,11.94173612195748
+NAM,Namibia,Africa,7.47363,2503.6,0.20648984018264838,8.854969057319105,energy_yield_index_not_reliable_capacity,15.077040091555125
+NCL,New Caledonia,Oceania,0.96,2054.5,0.16944934360730593,0.9334002017884901,energy_yield_index_not_reliable_capacity,34.09230118135873
+NER,Niger (the),Africa,10.99171,2596.6,0.21416021689497713,13.50705991141025,energy_yield_index_not_reliable_capacity,43.75723578424706
+NGA,Nigeria,Africa,123.76939999999999,2107.5,0.17382063356164384,123.44439646508633,energy_yield_index_not_reliable_capacity,30.524405692292213
+NIC,Nicaragua,Central America and the Caribbean,4.81695,1939.3,0.1599479737442922,4.420869016396136,energy_yield_index_not_reliable_capacity,10.030163592017624
+NPL,Nepal,Asia,53.50745700000001,1795.5,0.14808775684931508,45.4663648239412,energy_yield_index_not_reliable_capacity,20.67057448346199
+NRU,Nauru,Oceania,0.0,,0.17382063356164384,0.0,energy_yield_index_not_reliable_capacity,12.827176615809588
+OMN,Oman,Middle East,0.0125,2532.1,0.20884043949771688,0.014978950239747074,energy_yield_index_not_reliable_capacity,12.827176615809588
+PAK,Pakistan,Asia,15.68625,2192.8,0.18085593607305936,16.278285704895836,energy_yield_index_not_reliable_capacity,41.75952328655665
+PAN,Panama,Central America and the Caribbean,0.43305,1815.2,0.14971255707762557,0.3720086494302926,energy_yield_index_not_reliable_capacity,29.157331271812872
+PER,Peru,South America,40.478159999999995,1760.4,0.1451928082191781,33.72272293656808,energy_yield_index_not_reliable_capacity,20.67057448346199
+PHL,Philippines (the),Asia,18.64471,1910.5,0.1575726312785388,16.85750070665409,energy_yield_index_not_reliable_capacity,35.94962982990904
+PLW,Palau,Oceania,0.30266000000000004,,0.17382063356164384,0.30186525129897235,energy_yield_index_not_reliable_capacity,12.201672834481815
+PNG,Papua New Guinea,Oceania,5.285209999999999,1894.0,0.15621175799086756,4.7373201389514215,energy_yield_index_not_reliable_capacity,15.287276884831488
+PRI,Puerto Rico,Central America and the Caribbean,0.02169999999999999,2063.5,0.17019163812785387,0.02119115942933951,energy_yield_index_not_reliable_capacity,12.11449037069196
+PRK,Democratic People's Republic of Korea (the),Asia,0.0587,1560.5,0.1287056221461187,0.04335032782413508,energy_yield_index_not_reliable_capacity,18.734620116949475
+PRY,Paraguay,South America,0.47565000000000013,1964.1,0.16199340753424657,0.4421214732531658,energy_yield_index_not_reliable_capacity,17.172236538634646
+PSE,State of Palestine (the),Middle East,3.035028,2260.4,0.18643139269406392,3.246672724482465,energy_yield_index_not_reliable_capacity,11.856160133748574
+PYF,French Polynesia,Oceania,0.7000000000000002,,0.17382063356164384,0.6981618843232693,energy_yield_index_not_reliable_capacity,15.287276884831488
+REU,Réunion,Africa,1.50075,,0.17382063356164384,1.496809211283066,energy_yield_index_not_reliable_capacity,13.671373360741237
+RWA,Rwanda,Africa,15.20407,1995.3,0.16456669520547942,14.35683055821795,energy_yield_index_not_reliable_capacity,11.19049851673285
+SAU,Saudi Arabia,Middle East,0.154,2463.0,0.20314126712328764,0.1795046256889236,energy_yield_index_not_reliable_capacity,13.103518793313272
+SDN,Sudan (the),Africa,136.00066,2682.2,0.2212202625570776,172.6325501144936,energy_yield_index_not_reliable_capacity,20.140260461360047
+SEN,Senegal,Africa,6.7315000000000005,2365.1,0.195066752283105,7.534455462256678,energy_yield_index_not_reliable_capacity,15.393293191496216
+SLB,Solomon Islands,Oceania,0.010074999999999999,1975.4,0.162925399543379,0.009418692450021197,energy_yield_index_not_reliable_capacity,15.287276884831488
+SLE,Sierra Leone,Africa,15.29458,1966.9,0.16222434360730592,14.236733241163536,energy_yield_index_not_reliable_capacity,14.972816419548888
+SLV,El Salvador,Central America and the Caribbean,4.1357800000000005,2297.9,0.18952428652968034,4.497581746121159,energy_yield_index_not_reliable_capacity,15.287276884831488
+SOM,Somalia,Africa,45.352019999999996,2474.9,0.20412274543378994,53.118377735275836,energy_yield_index_not_reliable_capacity,12.555820189969513
+SSD,South Sudan,Africa,3.73916,2162.3,0.17834038242009134,3.8263131408740008,energy_yield_index_not_reliable_capacity,10.870074062041509
+STP,Sao Tome and Principe,Africa,0.01261,,0.17382063356164384,0.012576887659023463,energy_yield_index_not_reliable_capacity,12.201672834481815
+SUR,Suriname,South America,0.52,2107.7,0.17383712899543377,0.5186837606275819,energy_yield_index_not_reliable_capacity,20.67057448346199
+SWZ,Eswatini,Africa,0.048670000000000005,1936.9,0.1597500285388128,0.044612756424202794,energy_yield_index_not_reliable_capacity,12.289394977032522
+SYC,Seychelles,Africa,4.54528,,0.17382063356164384,4.53334464225267,energy_yield_index_not_reliable_capacity,13.671373360741237
+SYR,Syrian Arab Republic (the),Middle East,2.2513499999999995,2090.4,0.17241027397260272,2.2272190120251474,energy_yield_index_not_reliable_capacity,12.555820189969513
+TCD,Chad,Africa,1.1620650000000001,2635.7,0.21738507420091321,1.449495626553262,energy_yield_index_not_reliable_capacity,11.19049851673285
+TGO,Togo,Africa,16.168775,2024.6,0.16698327625570775,15.491977653929451,energy_yield_index_not_reliable_capacity,8.845451240525803
+THA,Thailand,Asia,0.915535,2048.8,0.16897922374429225,0.8876975655631838,energy_yield_index_not_reliable_capacity,27.500255242326084
+TLS,Timor-Leste,Asia,0.091331,2247.6,0.18537568493150683,0.09714663189506996,energy_yield_index_not_reliable_capacity,13.96298937286899
+TON,Tonga,Oceania,0.022090000000000002,,0.17382063356164384,0.022031994321001454,energy_yield_index_not_reliable_capacity,14.869187071254467
+TTO,Trinidad and Tobago,Central America and the Caribbean,0.0007199999999999999,2104.4,0.17356495433789954,0.0007170530730020802,energy_yield_index_not_reliable_capacity,13.103518793313272
+TUN,Tunisia,Africa,7.41962,2134.2,0.17602277397260271,7.493889596639925,energy_yield_index_not_reliable_capacity,15.287276884831488
+TZA,United Republic of Tanzania (the),Africa,19.488478999999998,2401.4,0.19806067351598175,22.14792088762747,energy_yield_index_not_reliable_capacity,30.00754132393103
+UGA,Uganda,Africa,17.130634999999998,2283.5,0.18833661529680365,18.512496502354743,energy_yield_index_not_reliable_capacity,20.67057448346199
+URY,Uruguay,South America,12.314268799999999,1887.7,0.15569215182648402,11.000998789865353,energy_yield_index_not_reliable_capacity,12.555820189969513
+UZB,Uzbekistan,Asia,3.3250000000000006,1910.9,0.15760562214611873,3.0069078707370545,energy_yield_index_not_reliable_capacity,13.671373360741237
+VEN,Venezuela (Bolivarian Republic of),South America,4.0368,2156.9,0.17789500570776254,4.120574356035086,energy_yield_index_not_reliable_capacity,12.289394977032522
+VGB,British Virgin Islands,Central America and the Caribbean,0.16019999999999998,,0.17382063356164384,0.15977933409798242,energy_yield_index_not_reliable_capacity,10.030163592017624
+VIR,United States Virgin Islands,Central America and the Caribbean,0.00011999999999999999,,0.17382063356164384,0.00011968489445541756,energy_yield_index_not_reliable_capacity,13.671373360741237
+VNM,Viet Nam,Asia,1.0036519999999998,1730.4,0.14271849315068494,0.8219022561372948,energy_yield_index_not_reliable_capacity,34.27596275338298
+VUT,Vanuatu,Oceania,1.4033200000000001,2001.3,0.16506155821917806,1.3291053983482264,energy_yield_index_not_reliable_capacity,13.671373360741237
+WSM,Samoa,Oceania,0.0135,,0.17382063356164384,0.013464550626234476,energy_yield_index_not_reliable_capacity,18.364620363029516
+YEM,Yemen,Middle East,263.48440999999997,2665.8,0.2198676369863014,332.40917245564765,energy_yield_index_not_reliable_capacity,10.030163592017624
+ZAF,South Africa,Africa,5.73344,2327.5,0.1919656107305936,6.315321630477292,energy_yield_index_not_reliable_capacity,27.663309861183784
+ZMB,Zambia,Africa,9.836450000000001,2287.3,0.1886500285388128,10.647607426868106,energy_yield_index_not_reliable_capacity,40.37664301667423
+ZWE,Zimbabwe,Africa,3.100215,2354.6,0.1942007420091324,3.4546134909605986,energy_yield_index_not_reliable_capacity,32.28256614234375

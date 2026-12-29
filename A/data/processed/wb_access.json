@@ -1,0 +1,20 @@
+{
+  "file": "wb_access.parquet",
+  "description": "\"Electrification rate (World Bank EG.ELC.ACCS.ZS)\"),",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/wb_access_electricity.csv"
+  ],
+  "outputs": [
+    "wb_access.parquet"
+  ],
+  "cleaning_ops": [
+    "Parse World Bank API JSON (17556 records)",
+    "\"Drop income-group/region aggregates (High income, Euro area etc.)\",",
+    "ISO3 length check (= 3)",
+    "Drop rows missing access_pct",
+    "17556 → 7709 rows"
+  ],
+  "rows": 7709
+}

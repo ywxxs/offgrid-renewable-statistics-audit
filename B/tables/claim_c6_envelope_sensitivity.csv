@@ -1,0 +1,3 @@
+technology,n_cells,eng_envelope,naive_q005_q995_of_all,robust_q005_q995_of_clean,n_clean,n_eng_above,n_rob_above,n_eng_impossible,jaccard_eng_vs_robust,n_hi_plus20,n_hi_minus20,median_cf_clean
+solar_pv,3808,"[0.03, 0.3]","[0.0, 5.3856]","[0.038, 0.2937]",1973,231,240,86,0.963,182,379,0.138
+wind,2810,"[0.05, 0.6]","[0.0, 15.8344]","[0.0596, 0.5708]",1949,51,52,38,0.981,45,126,0.25

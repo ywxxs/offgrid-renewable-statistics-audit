@@ -1,0 +1,25 @@
+{
+  "file": "offgrid_master.parquet",
+  "description": "\"Off-grid renewable electricity country–year master table (the single authoritative aggregation scope)\",",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:34",
+  "inputs": [
+    "offgrid_renewable_capacity_panel.parquet",
+    "irena_2024_clean.parquet",
+    "owid_population.parquet",
+    "owid_access.parquet",
+    "wb_gdp.parquet",
+    "wb_gini.parquet",
+    "un_sdg7b1.parquet"
+  ],
+  "outputs": [
+    "offgrid_master.parquet"
+  ],
+  "cleaning_ops": [
+    "\"Aggregate offgrid_renewable_capacity_panel.parquet by (iso3, year)\",",
+    "\"Capacity/generation column names explicitly carry the renewable and offgrid scopes\",",
+    "\"Left-join population, electrification rate, GDP, Gini and the UN total-renewable SDG 7.b.1\",",
+    "\"Missing stays NaN; off-grid capacity is never added to total-renewable capacity\","
+  ],
+  "rows": 3528
+}

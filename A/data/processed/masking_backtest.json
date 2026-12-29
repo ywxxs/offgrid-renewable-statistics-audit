@@ -1,0 +1,72 @@
+{
+  "imputation": [
+    {
+      "method": "linear",
+      "n": 177,
+      "mae": 0.4545605851273168,
+      "rmse": 2.068392740312543,
+      "mape": 0.2116975958459156,
+      "bias_pct": 0.1419902438030107,
+      "median_ape": 0.012157809983897002
+    },
+    {
+      "method": "mice",
+      "n": 200,
+      "mae": 1.240700759113058,
+      "rmse": 7.288769013018499,
+      "mape": 5.796474566116968,
+      "bias_pct": 5.635239527857723,
+      "median_ape": 0.18190986893356625
+    },
+    {
+      "method": "knn",
+      "n": 200,
+      "mae": 6.082660603688444,
+      "rmse": 30.339159290862113,
+      "mape": 6.812318185665521,
+      "bias_pct": 6.312800668299844,
+      "median_ape": 0.48197204947983796
+    },
+    {
+      "method": "ensemble",
+      "n": 200,
+      "mae": 2.2937591663761956,
+      "rmse": 11.616692533932312,
+      "mape": 5.664223455953584,
+      "bias_pct": 5.472644813337629,
+      "median_ape": 0.19399649680529557
+    }
+  ],
+  "fusion": [
+    {
+      "masked_source": "s1_irena_detail_wc",
+      "n": 500,
+      "mae": 17.860721623666365,
+      "rmse": 52.264798578902315,
+      "mape": 0.08535591602447651,
+      "bias_pct": -0.07075918048073308,
+      "median_ape": 0.013028377006836496
+    },
+    {
+      "masked_source": "s2_irena_published_wc",
+      "n": 500,
+      "mae": 30.208488353383522,
+      "rmse": 85.38890583349648,
+      "mape": 93.5929803008735,
+      "bias_pct": 93.56792029078315,
+      "median_ape": 0.026287707456654402
+    },
+    {
+      "masked_source": "s3_un_official_wc",
+      "n": 500,
+      "mae": 18.22701184993869,
+      "rmse": 52.084565752772455,
+      "mape": 0.09081251120287644,
+      "bias_pct": -0.06458491203333061,
+      "median_ape": 0.01461092272294858
+    }
+  ],
+  "imputation_scope": "mask observed positive canonical-panel cells; held-out values are reporting truth",
+  "fusion_scope": "mask one same-progeny source; held-out source recovery is not independent truth calibration",
+  "external_calibration": false
+}

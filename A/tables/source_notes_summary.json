@@ -1,0 +1,42 @@
+{
+ "module": "26_source_notes",
+ "versions_scanned": [
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "total_source_note_hits": 0,
+ "per_version": [
+  {
+   "version": 2021,
+   "pages": 50,
+   "chars": 76123,
+   "source_hits": 0
+  },
+  {
+   "version": 2022,
+   "pages": 50,
+   "chars": 90155,
+   "source_hits": 0
+  },
+  {
+   "version": 2023,
+   "pages": 65,
+   "chars": 126402,
+   "source_hits": 0
+  },
+  {
+   "version": 2024,
+   "pages": 72,
+   "chars": 136464,
+   "source_hits": 0
+  }
+ ],
+ "finding": "NONE of the four official Off-grid Renewable Energy Statistics PDFs (2021-2024) contains any source note, data-source line, or references section. The planned 'country-data point-source triplet' extraction has no object at the publication level: IRENA's off-grid statistics are published without provenance annotations.",
+ "implication": "This is a transparency finding in its own right: the audit chain in this project reconstructs provenance from file-level hashes and cross-version comparison precisely because the publication itself does not provide it. It directly supports recommendation 1 (publish leaf detail, revision history and source annotations alongside totals).",
+ "boundaries": [
+  "Text-layer scan: image-only pages without extractable text would hide notes, but all four PDFs have substantial text layers.",
+  "The scan covers the statistics PDFs only; the separate capacity statistics and costing reports may carry their own notes."
+ ]
+}

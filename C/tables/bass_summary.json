@@ -1,0 +1,17 @@
+{
+ "module": "30_bass_diffusion",
+ "n_fits_r2_90": 88,
+ "r2_median": 0.9554,
+ "p_median": 0.0001,
+ "q_median": 0.479,
+ "m_vs_2030": {
+  "m_median_gw": 0.01,
+  "proj2030_median_gw": 0.01
+ },
+ "spillover": {
+  "n_countries": 88,
+  "corr_q_vs_region_peer_q": 0.217,
+  "interpretation": "q correlates with region peers' q -> imitation/spillover across neighbouring markets"
+ },
+ "note": "Bass is fitted directly to reported stock as a cumulative-adoption proxy; stock is never cumsummed again. Fits are interpretability diagnostics, not forecast-accuracy or causal evidence."
+}

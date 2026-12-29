@@ -1,0 +1,8 @@
+driver,std_logistic_beta,p_value,perm_importance,interpretation,direction
+2010-23 log solar growth,2.3814707078931345,0.00296751131873151,0.1,associational_attribution_not_causal,raises P(double)
+2010 electricity access (%),0.9036888733081123,0.13078744300057493,0.07839999999999998,associational_attribution_not_causal,raises P(double)
+log GDP per capita (2010),-0.16307929573914592,0.7638533959610521,0.0516,associational_attribution_not_causal,lowers P(double)
+log population (2010),-0.18494767540124124,0.6450235726097007,0.048,associational_attribution_not_causal,lowers P(double)
+GHI (NASA POWER),-0.43762165736195985,0.17074745314534778,0.045200000000000004,associational_attribution_not_causal,lowers P(double)
+log fleet size,-1.6756531704203115,0.06904034864675383,0.04080000000000002,associational_attribution_not_causal,lowers P(double)
+low-access baseline group,0.605147519884973,0.24907084359613163,0.0,associational_attribution_not_causal,raises P(double)

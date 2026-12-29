@@ -1,0 +1,43 @@
+{
+ "module": "22_stock_flow",
+ "data_audit": {
+  "legacy_buggy_world_2023_mw": 14679.8,
+  "authoritative_world_2023_mw": 11143.2,
+  "inflation_mw": 3536.7,
+  "inflation_pct": 31.74,
+  "inflation_sources_mw": {
+   "pumps_children_double_count": 1165.4,
+   "lights_shs_parent_double_count": 493.8,
+   "other_pv_children_double_count": 1593.8,
+   "thecap_solar_cookers_leak": 77.1,
+   "ethanol_cookers_eleccap_scope_leak": 206.6
+  },
+  "monotonicity_evidence": {
+   "decline_cells": 627,
+   "valid_cells": 16742,
+   "decline_share": 0.0375
+  },
+  "reconciliation_max_abs_diff_extract_vs_pdf_mw": 0.072
+ },
+ "stock_flow_2023_scenarios": {
+  "reported_gw": 11.143,
+  "functioning_regular_scenario_gw": 9.604,
+  "functioning_early_scenario_gw": 7.592,
+  "gap_regular_share": 0.1382,
+  "gap_early_share": 0.3187
+ },
+ "percapita_2023_w_per_person": {
+  "reported": 2.19,
+  "functioning_early_scenario": 1.49
+ },
+ "params_note": "Weibull parameters are regular/early scenario extrapolations, not estimated service lives. Missing years are carried forward; negative revisions are separated from gross additions; first stock is age-0 burn-in.",
+ "active_capacity_partial_identification_2023": {
+  "reported_gw": 11.143,
+  "functioning_lower_gw": 4.623,
+  "functioning_upper_gw": 14.658,
+  "parameter_status": "not_externally_identified",
+  "simulation_coverage_rate": 1.0,
+  "table": "active_capacity_partial_identification.csv",
+  "summary": "active_capacity_summary.json"
+ }
+}

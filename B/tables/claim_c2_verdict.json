@@ -1,0 +1,74 @@
+{
+  "claim": "The long-history plain regional aggregate series (1965+) do not reconcile with the published 'Total electricity' series over 1985-2003 (up to +17.5% Oceania, +11.7% Europe, -0.9% Asia); both series agree to machine precision from 2000/2003 onward.",
+  "tests": {
+    "A_missingness": {
+      "n_violations": 127,
+      "n_violations_with_all_components": 127,
+      "result": "REFUTED",
+      "note": "every violating entity-year carries all nine source columns, so the residual is not a missing-column accounting artefact"
+    },
+    "B_magnitude": {
+      "n_violations_large_series": 64,
+      "max_abs_residual_large_series_pct": 11.743101243050473,
+      "result": "REFUTED",
+      "note": "the largest residuals occur on the largest series (Europe ~8%, Oceania ~13%), which rounding cannot produce"
+    },
+    "C_era": {
+      "mann_whitney_u": 37990.5,
+      "p_value": 2.3180016806274254e-47,
+      "n_historical": 205,
+      "n_converged": 203,
+      "mean_abs_residual_historical_pct": 3.1167681915016474,
+      "mean_abs_residual_converged_pct": 0.03700379319371022,
+      "result": "SURVIVES"
+    },
+    "D_timing": {
+      "per_entity_last_violation": {
+        "Africa": 1999,
+        "Asia": 1999,
+        "Europe": 2003,
+        "European Union (27)": 2003,
+        "North America": 1999,
+        "Oceania": 1999,
+        "South America": 1991,
+        "World": 1999
+      },
+      "n_entities_with_violations": 8,
+      "n_last_violation_in_1999_2003": 7,
+      "result": "SURVIVES",
+      "note": "entities converge inside a shared 1999-2003 window, consistent with a publisher-side series alignment rather  than random noise"
+    },
+    "E_sign": {
+      "mean_residual_by_entity_pct": {
+        "Africa": 0.557,
+        "Asia": -0.908,
+        "Europe": 8.126,
+        "European Union (27)": 8.375,
+        "North America": 6.761,
+        "Oceania": 13.154,
+        "South America": 0.124,
+        "World": 0.213
+      },
+      "n_positive": 7,
+      "n_negative": 1,
+      "result": "SURVIVES",
+      "note": "mixed signs (total exceeds components in Europe/Oceania, components exceed total in Asia) are inconsistent with a single signed global adjustment, but do not identify the underlying mechanism"
+    },
+    "F_series": {
+      "plain_series_violation_year_max": 2003,
+      "n_violations_in_ember_branded_era_2000_plus": 8,
+      "result": "SURVIVES",
+      "note": "violations are confined to the plain long-history series (pre-2003); the (Ember)-branded 2000+ era carries none beyond Europe/EU27 spillover to 2003"
+    }
+  },
+  "narrative": {
+    "A_missingness": "the missing-column explanation is refuted",
+    "B_magnitude": "the rounding/small-series explanation is refuted",
+    "C_era": "the two eras are statistically distinct",
+    "D_timing": "shared 1999-2003 convergence window",
+    "E_sign": "mixed signs reject one signed global adjustment; the mechanism remains unresolved",
+    "F_series": "imbalance confined to the long-history plain series"
+  },
+  "overall": "SURVIVES",
+  "caveat": "the arithmetic residual pattern survives tests A-F, but the mechanism is not identified. Country-composition divergence is only one hypothesis; member-country series cover 2000+, so historical aggregate composition cannot be recomputed from the same distribution."
+}

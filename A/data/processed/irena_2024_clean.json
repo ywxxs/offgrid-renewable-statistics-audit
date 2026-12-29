@@ -1,0 +1,24 @@
+{
+  "file": "irena_2024_clean.parquet",
+  "description": "IRENA 2024 official statistics extract, unified long table",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:24",
+  "inputs": [
+    "data/raw/IRENA_Stats_extract_2024_H2.xlsx"
+  ],
+  "outputs": [
+    "irena_2024_clean.parquet"
+  ],
+  "cleaning_ops": [
+    "\"Read sheet='Country' (90,552 rows × 17 columns)\",",
+    "\"Rename columns: normalise whitespace, make units explicit (Electricity Installed Capacity (MW) → capacity_mw etc.)\",",
+    "\"Years to int; capacity/generation/heat/finance flows to numeric (text numbers → numeric, unparseable → NaN kept)\",",
+    "\"Drop international-organisation rows with empty iso3 (e.g. 'European Union')\",",
+    "\"Deduplicate on key (iso3, technology, producer_type, year): duplicate rows aggregated by groupby mean (no duplicates in this data)\",",
+    "\"Keep original columns iso3/m49/country/region; add the tech_family technology-family mapping\",",
+    "Dropped empty ISO3 → 90552 rows; 7810 duplicate keys (mean aggregation)"
+  ],
+  "rows": 90552,
+  "years": "2000–2023",
+  "source_citation": "IRENA (2024), Renewable energy statistics 2024, International Renewable Energy Agency, Abu Dhabi"
+}

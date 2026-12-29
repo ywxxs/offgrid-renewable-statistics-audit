@@ -1,0 +1,31 @@
+{
+  "module": "24_spi_covariate",
+  "source": "World Bank API SPI.INDEX (2020), cached wb_spi.csv",
+  "sha256": "ac863581206572dcb6f65100e69514d24c620773017eb8586b55346850fe8e0b",
+  "download_date": "2026-12-28",
+  "n_countries": 97,
+  "tests": [
+    {
+      "model": "H1a: SPI → relative revision magnitude",
+      "coef": -0.001615,
+      "p_value": 0.4164345143579919,
+      "n": 97,
+      "verdict": "not significant (p≥0.05)"
+    },
+    {
+      "model": "H1b: log GDP → relative revision magnitude (H1 replication, same subsample)",
+      "coef": -0.031298,
+      "p_value": 0.21499770144572009,
+      "n": 95,
+      "verdict": "not significant (p≥0.05)"
+    },
+    {
+      "model": "H1c: SPI + log GDP (joint)",
+      "coef": -0.001158,
+      "p_value": 0.5869382731695925,
+      "n": 95,
+      "verdict": "SPI conditionally not significant"
+    }
+  ],
+  "interpretation": "SPI measures statistical capacity directly; GDP is only a proxy. If SPI explains revision magnitude while GDP does not, country revision differences carry a statistical-capacity signature; if neither does, revision practice is driven by reporting conventions rather than capacity."
+}

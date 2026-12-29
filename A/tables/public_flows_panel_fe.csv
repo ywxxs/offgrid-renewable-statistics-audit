@@ -1,0 +1,4 @@
+depvar,coef_ln_finance_mw_per_musd,p_value,n_obs,n_countries,r2_within,verdict
+off-grid gross stock,-0.1897,0.8853244389801983,3013,131,0.7235,not significant (p≥0.05)
+off-grid gross additions,0.3492,0.3854617517876079,2882,131,0.2151,not significant (p≥0.05)
+total renewable gross additions (on-grid+off-grid),-73.8946,0.08754042204571524,3525,161,0.8173,not significant (p≥0.05)

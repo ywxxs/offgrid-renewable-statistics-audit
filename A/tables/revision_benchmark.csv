@@ -1,0 +1,2 @@
+metric,irena_this_study,hoesly_smith_2018_un_energy,note
+share of non-empty cells touched at least once between 2021→2024,0.13932332668556033,0.7,"Hoesly & Smith's annual tracking construct is 'share of non-zero points revised within one year ≈ 70%'; this sample is a three-year-span off-grid subset with a different construct, a magnitude reference only."

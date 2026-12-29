@@ -1,0 +1,2 @@
+adjusted_association_log_growth,se_sampling,ci95,p_value,n,pretrend_association_coef,pretrend_association_p,interpretation
+0.11680347283475133,0.2919689035612761,"[-0.45545557814534976, 0.6890625238148524]",0.6891163780293628,135,0.07903163190449844,0.4762168284960585,two_period_adjusted_association_not_DID_not_causal

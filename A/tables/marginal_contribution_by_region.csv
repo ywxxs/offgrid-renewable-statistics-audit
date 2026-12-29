@@ -1,0 +1,5 @@
+region,marginal_effect,p_value,n,verdict
+Americas,18.313641171417956,0.5563861009455985,5,not significant
+Africa,13.0243256473323,5.502175093976605e-07,47,significant (reference category)
+Oceania,11.283084765996767,0.8637599052729534,6,not significant
+Asia,-0.8839175378543906,0.04264007687398056,8,significant

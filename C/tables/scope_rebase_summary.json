@@ -1,0 +1,25 @@
+{
+ "module": "23_scope_rebase",
+ "mode": "audit_only_no_model_rescaling",
+ "capacity_2023": {
+  "legacy_buggy_mw": 14679.8,
+  "authoritative_mw": 11143.2,
+  "ratio_authoritative_over_legacy": 0.7591
+ },
+ "beneficiaries_2023_million": {
+  "legacy_buggy_total": 283.3,
+  "authoritative_electricity_only": 155.0,
+  "raw_split_by_type": {
+   "BIOACC": 122.4,
+   "ELECACC": 155.0,
+   "THEACC": 5.8
+  }
+ },
+ "downstream_audit": {
+  "sprint_2030_central_authoritative_gw": 17.305,
+  "percapita_offgrid_w_per_person_legacy": 2.86,
+  "percapita_offgrid_w_per_person_authoritative": 2.19,
+  "storage_demand": "read tables/storage_demand_by_tech_region.csv; rerun on authority"
+ },
+ "note": "No forecast, storage or causal output is multiplied by a scope ratio. The ratio is retained only as an audit comparison with the legacy panel."
+}

@@ -1,0 +1,17 @@
+# Re-downloadable caches are ignored by default; fixed boundaries, the provenance
+# register and the OWID archive are exceptions; processed products are kept.
+data/raw/*
+!data/raw/china_std.geojson
+!data/raw/_SOURCES.json
+data/external/*
+!data/external/owid-datasets.tar.gz
+data/processed/*.tmp
+data/processed/*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# editor / environment
+.ipynb_checkpoints/

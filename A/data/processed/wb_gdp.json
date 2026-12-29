@@ -1,0 +1,20 @@
+{
+  "file": "wb_gdp.parquet",
+  "description": "\"GDP per capita (World Bank NY.GDP.PCAP.CD, current USD)\"),",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-28T14:52:30",
+  "inputs": [
+    "data/raw/wb_gdp_per_capita.csv"
+  ],
+  "outputs": [
+    "wb_gdp.parquet"
+  ],
+  "cleaning_ops": [
+    "Parse World Bank API JSON (17556 records)",
+    "\"Drop income-group/region aggregates (High income, Euro area etc.)\",",
+    "ISO3 length check (= 3)",
+    "Drop rows missing gdp_pc_usd",
+    "17556 → 13887 rows"
+  ],
+  "rows": 13887
+}

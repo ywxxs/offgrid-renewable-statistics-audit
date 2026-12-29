@@ -1,0 +1,329 @@
+{
+  "module": "33_reliable_capacity",
+  "created_at_utc": "2026-12-28T07:10:39.741710+00:00",
+  "metric_status": "scenario_resource_load_credit_not_empirical_national_elcc",
+  "metric_definition": "Maximum unit-peak load served per 1 MWac reference PV while annual unserved energy share is at or below the stated target. Reliable capacity equals this peak-load MW for the unit-peak shapes; capacity credit is reliable capacity divided by reference PV MW.",
+  "not_empirical_national_elcc": true,
+  "capacity_source": {
+    "path": "data/processed/offgrid_renewable_capacity_panel.parquet",
+    "sha256": "eadcf85d9e3f088079bd4e10e74cead23a7bfdcbbcc1ef30b9f5217fdae4176f",
+    "upstream_a_path": "../A/data/processed/offgrid_renewable_capacity_panel.parquet",
+    "upstream_a_sha256": "fbf307dff93f8730636e4faa20aa7d6c1d0f94213d3f0e7760200c922336e0ae",
+    "filters": {
+      "year": "latest available year",
+      "tech_group": "Solar energy",
+      "supply_scope": "offgrid (validated by common loader)",
+      "capacity_mw": "> 0"
+    },
+    "selection_rule": "Seven largest-current-stock countries in the project panel plus Peru, the highest-stock South American country; a documented reference point is required for each selected country.",
+    "role": "Authoritative capacity establishes country coverage and is reported as context only. The heterogeneous off-grid solar stock (including lights, pumps and mini-grids) is not treated as a simulated national fleet."
+  },
+  "resource_source": {
+    "provider": "NASA POWER",
+    "product": " hourly point CSV, ALLSKY_SFC_SW_DWN",
+    "api_url": "https://power.larc.nasa.gov/api/temporal/hourly/point",
+    "documentation_url": "https://power.larc.nasa.gov/docs/tutorials/service-data-request/api/",
+    "parameter": "ALLSKY_SFC_SW_DWN",
+    "native_units": "Wh/m^2 per hourly interval",
+    "conversion": "average kW/m^2 = native value / 1000",
+    "time_standard": "UTC",
+    "year": 2023,
+    "spatial_basis": "one documented reference point per country; not population-weighted",
+    "observation_status": "Downloaded NASA POWER values are satellite/model-based resource, not ground-observed irradiance. Any synthetic fallback is labelled separately.",
+    "cache": "Raw response plus JSON metadata in data/raw/reliable_capacity; SHA-256 is recorded and re-verified on every cache hit. --force atomically replaces the cached response."
+  },
+  "countries": [
+    {
+      "iso3": "IND",
+      "country": "India",
+      "region": "Asia",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 1946.7808302472592,
+      "lat": 23.0,
+      "lon": 82.0,
+      "timezone": "Asia/Kolkata",
+      "point_label": "central India reference point",
+      "authoritative_solar_families_mw": {
+        "pumps": 1251.7037769972594,
+        "other_pv": 556.0085049999999,
+        "minigrid": 108.00989999999999,
+        "lights": 23.490489999999998,
+        "shs_large": 5.58041,
+        "shs_mid": 1.9877482499999999
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=82.000&latitude=23.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=82.000&latitude=23.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "b67be3e84155d71eeba8d3b050f68ab5bd4a2c7ae83d8b41160d78aa536cbda5",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "IDN",
+      "country": "Indonesia",
+      "region": "Asia",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 348.276182,
+      "lat": 0.0,
+      "lon": 101.0,
+      "timezone": "Asia/Jakarta",
+      "point_label": "central Sumatra reference point",
+      "authoritative_solar_families_mw": {
+        "minigrid": 301.81468,
+        "other_pv": 42.434825,
+        "shs_large": 2.1292,
+        "pumps": 1.3125669999999998,
+        "lights": 0.33756,
+        "shs_mid": 0.24735
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=101.000&latitude=0.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=101.000&latitude=0.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "3d0471bd994b334d3a522dfeaf8aa6173be6fb10abb1fba723aa4dfc464243fa",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "YEM",
+      "country": "Yemen",
+      "region": "Middle East",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 263.48440999999997,
+      "lat": 14.0,
+      "lon": 45.0,
+      "timezone": "Asia/Aden",
+      "point_label": "central Yemen reference point",
+      "authoritative_solar_families_mw": {
+        "other_pv": 256.66898,
+        "minigrid": 3.0,
+        "pumps": 2.99675,
+        "shs_mid": 0.48790999999999995,
+        "lights": 0.33077
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=45.000&latitude=14.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=45.000&latitude=14.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "0a7f23c5bb49347e8ccc6d7be1ae15d41326206cc7b90723fc7ea6e1e421849d",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "BGD",
+      "country": "Bangladesh",
+      "region": "Asia",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 151.68763099999998,
+      "lat": 24.0,
+      "lon": 90.0,
+      "timezone": "Asia/Dhaka",
+      "point_label": "central Bangladesh reference point",
+      "authoritative_solar_families_mw": {
+        "other_pv": 53.81868600000001,
+        "pumps": 49.33138499999998,
+        "shs_large": 39.591519999999996,
+        "minigrid": 6.703399999999999,
+        "shs_mid": 2.11557,
+        "lights": 0.12707
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=90.000&latitude=24.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=90.000&latitude=24.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "08816b5ca7a567ae9b772db530d40bfc243fedc8488e883f5f8906848eb7da4a",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "SDN",
+      "country": "Sudan (the)",
+      "region": "Africa",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 136.00066,
+      "lat": 15.0,
+      "lon": 32.0,
+      "timezone": "Africa/Khartoum",
+      "point_label": "central Sudan reference point",
+      "authoritative_solar_families_mw": {
+        "other_pv": 130.61841,
+        "minigrid": 5.0,
+        "pumps": 0.38225
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=32.000&latitude=15.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=32.000&latitude=15.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "bab0d7bee384f8e3274f5d6ba2ccc563c83e3dae89a2f4ef7660068c5ea4da8f",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "KEN",
+      "country": "Kenya",
+      "region": "Africa",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 123.86721,
+      "lat": 0.5,
+      "lon": 37.5,
+      "timezone": "Africa/Nairobi",
+      "point_label": "central Kenya reference point",
+      "authoritative_solar_families_mw": {
+        "shs_mid": 42.96615,
+        "shs_large": 38.421699999999994,
+        "other_pv": 29.65555,
+        "lights": 9.175229999999999,
+        "minigrid": 2.98679,
+        "pumps": 0.66179
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=37.500&latitude=0.500&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=37.500&latitude=0.500&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "759eb41d36deca14570a5c5ddbef84638bf48a03f1f4a4e220ece7bb33fdc3fe",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "NGA",
+      "country": "Nigeria",
+      "region": "Africa",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 123.76939999999999,
+      "lat": 9.0,
+      "lon": 8.0,
+      "timezone": "Africa/Lagos",
+      "point_label": "central Nigeria reference point",
+      "authoritative_solar_families_mw": {
+        "shs_large": 60.89950999999999,
+        "other_pv": 32.49218,
+        "shs_mid": 17.831509999999998,
+        "minigrid": 7.28658,
+        "lights": 4.251510000000001,
+        "pumps": 1.00811
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=8.000&latitude=9.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=8.000&latitude=9.000&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "f5b5e14601ea4466040a9146f5030ecfd630095b295ef977dcb7fd0117db335e",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    },
+    {
+      "iso3": "PER",
+      "country": "Peru",
+      "region": "South America",
+      "capacity_year": 2023,
+      "authoritative_offgrid_solar_mw": 40.478159999999995,
+      "lat": -8.5,
+      "lon": -73.5,
+      "timezone": "America/Lima",
+      "point_label": "central Peru reference point",
+      "authoritative_solar_families_mw": {
+        "other_pv": 26.622949999999996,
+        "shs_large": 12.05322,
+        "minigrid": 0.8877,
+        "pumps": 0.65724,
+        "shs_mid": 0.15907999999999997,
+        "lights": 0.09797
+      },
+      "resource_source_kind": "downloaded_modelled_resource",
+      "resource_source_name": "NASA POWER hourly ALLSKY_SFC_SW_DWN",
+      "resource_observation_status": "modelled_satellite_reanalysis_not_ground_observed",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-73.500&latitude=-8.500&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_final_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-73.500&latitude=-8.500&start=2023&end=2023&format=CSV&header=true&time-standard=UTC",
+      "source_sha256": "9d129d5acdc8d8e1f5adf5e81b2d4dbd5622f82f7544804578eb07fb3d80dd71",
+      "cache_status": "cache_hit",
+      "download_blocker": null
+    }
+  ],
+  "load_scenarios": {
+    "time_basis": "UTC resource converted to each country's IANA local time zone",
+    "normalisation": "every scenario has peak shape = 1.0 MW",
+    "observation_status": "All load shapes are synthetic scenarios, not observed country load.",
+    "scenarios": {
+      "flat": {
+        "kind": "synthetic_scenario_not_observed_country_load",
+        "description": "Constant unit-peak load in every hour.",
+        "formula": "shape[h] = 1.0"
+      },
+      "evening_peak": {
+        "kind": "synthetic_scenario_not_observed_country_load",
+        "description": "Synthetic local-time load with a small morning rise and a dominant 20:00 peak; normalised to unit peak.",
+        "formula": "raw[h] = 0.35 + 0.25*N(h;7,1.5) + 0.15*N(h;13,2.5) + 0.65*N(h;20,2.0); shape = raw / max(raw)"
+      }
+    }
+  },
+  "pv_model": {
+    "formula": "PV MW = GHI kW/m^2 * 1 MW reference capacity * PV_DERATE",
+    "reference_pv_mw": 1.0,
+    "pv_derate": 0.85,
+    "derate_interpretation": "Fixed GHI-to-AC screening factor for inverter and system losses; it does not model plane-of-array geometry, temperature, soiling or tracking."
+  },
+  "battery_model": {
+    "storage_durations_hours": [
+      0.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "power_rating_rule": "battery power MW = 1 MW per 1 MWac reference PV",
+    "energy_rating_rule": "battery energy MWh = rated battery power MW * duration h",
+    "charge_efficiency": 0.95,
+    "discharge_efficiency": 0.95,
+    "round_trip_efficiency": 0.9025,
+    "min_soc_fraction": 0.1,
+    "initial_soc_rule": "minimum allowed SOC at the start of the single year",
+    "dispatch": "Each hour: serve load directly from PV, charge from surplus subject to power and SOC room, then discharge to residual load subject to power and SOC. Simultaneous charge and discharge is not allowed.",
+    "interannual_carryover": false
+  },
+  "reliability": {
+    "target_type": "annual_unserved_energy_share",
+    "target_unserved_energy_pct": 1.0,
+    "definition": "Annual unserved AC energy divided by annual AC load. Loss-of-load hours are reported as a diagnostic: an hour counts when unserved AC load exceeds 1e-9 MW.",
+    "target_status": "screening scenario target, not an observed national reliability standard",
+    "zero_credit_interpretation": "A zero credit means no positive load scale meets the target; it is not perfect reliability. Solar-only cases can be zero because any positive overnight load is unserved.",
+    "unserved_tolerance_mw": 1e-09
+  },
+  "capacity_credit_method": {
+    "without_storage": "Monotone bisection on load scale using hourly max(load - PV, 0); the returned lower bound meets the annual unserved-energy target.",
+    "with_storage": "Monotone bisection on load scale, re-running the chronological dispatch until the annual unserved-energy constraint is met; returned lower bound meets the target.",
+    "comparison": "with and without storage use the same resource, load shape and target"
+  },
+  "synthetic_fixture": {
+    "all_countries_synthetic": false,
+    "fallback_countries": [],
+    "description": "Deterministic clear-sky geometry plus seeded smooth cloud variation; created only for explicit --fixture runs or documented download/parse failures.",
+    "exact_blockers": {}
+  },
+  "outputs": [
+    "tables/reliable_capacity_summary.csv",
+    "tables/reliable_capacity_hourly.parquet",
+    "tables/reliable_capacity_assumptions.json",
+    "figures/fig37_reliable_capacity.png",
+    "figures/fig37_reliable_capacity.svg",
+    "figures/_CAPTIONS.json"
+  ],
+  "limitations": [
+    "NASA POWER is modelled satellite/reanalysis resource, not ground observation.",
+    "One reference point per country is not a national or demand-weighted resource average.",
+    "Load shapes are synthetic flat and evening-peak scenarios, not observed country load.",
+    "Horizontal GHI with a fixed derate is a screening PV model, not a site-specific PV simulation.",
+    "Greedy dispatch is not optimal; no backup generator, curtailment market or interannual SOC carryover is modelled.",
+    "One year (2023) cannot represent multi-year weather variability or climate trends.",
+    "The 1% annual unserved-energy target is a stated screening assumption, not a national standard.",
+    "Solar-only capacity credit can be zero when no positive overnight load meets the target.",
+    "Authoritative off-grid solar capacity is coverage context only and includes heterogeneous end uses.",
+    "The capacity credit is an ELCC-like scenario metric, not empirical national ELCC or a fleet adequacy result."
+  ]
+}
