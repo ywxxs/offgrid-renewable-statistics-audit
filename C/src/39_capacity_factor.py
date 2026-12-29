@@ -30,6 +30,7 @@ GENERIC_PARQUET = (cm.ROOT.parent / "A" / "data" / "processed"
                    / "irena_2024_clean.parquet")
 
 
+"""Run the implied capacity-factor stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 39_capacity_factor — off-grid capacity factor (country × technology family)")

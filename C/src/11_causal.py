@@ -19,6 +19,7 @@ from common import DATA_RAW, TAB, ensure_dirs, load_authoritative_capacity, load
 SEED = 42
 
 
+"""Build the association table (finance and access versus capacity), explicitly non-causal."""
 def build_association_table() -> pd.DataFrame:
     cap = load_authoritative_capacity()
     master = load_country_year_master()
@@ -26,6 +27,7 @@ def build_association_table() -> pd.DataFrame:
     ghi = pd.read_csv(ghi_path)[["iso3", "ghi_kwh_m2_yr"]] if ghi_path.exists() else pd.DataFrame(
         columns=["iso3", "ghi_kwh_m2_yr"])
 
+    """Total capacity in a year, optionally solar only."""
     def total(year, solar=False):
         sub = cap[cap["year"] == year]
         if solar:
@@ -151,6 +153,7 @@ doubleml_plr = partial_linear_association
 causal_forest_lite = heterogeneity_association
 
 
+"""Run the association stage."""
 def main() -> int:
     ensure_dirs()
     df = build_association_table()

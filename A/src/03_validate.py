@@ -341,6 +341,7 @@ def benford_foresic(df: pd.DataFrame) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- helpers
+"""Return an empty validation-flags frame with the canonical column set."""
 def _empty_flags() -> pd.DataFrame:
     return pd.DataFrame(columns=["iso3", "irena_name", "year", "technology",
                                  "producer_type", "capacity_mw", "layer", "code", "reason"])
@@ -349,6 +350,7 @@ def _empty_flags() -> pd.DataFrame:
 _ref_cache: pd.DataFrame | None = None
 
 
+"""Return the cached country reference mapping (IRENA name to ISO3/region)."""
 def _ref_names() -> pd.DataFrame:
     global _ref_cache
     if _ref_cache is None:
@@ -357,6 +359,7 @@ def _ref_names() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- off-grid authoritative panel validation
+"""Restrict the panel to canonical off-grid electricity leaf rows with region labels."""
 def _canonical_offgrid_frame(panel: pd.DataFrame) -> pd.DataFrame:
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[
         ["iso3", "irena_name", "region"]]
@@ -370,6 +373,7 @@ def _canonical_offgrid_frame(panel: pd.DataFrame) -> pd.DataFrame:
     return off
 
 
+"""Join the off-grid panel with the generic mirror on country-year-family for cross checks."""
 def _canonical_offgrid_generation(panel: pd.DataFrame, generic: pd.DataFrame) -> pd.DataFrame:
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[
         ["iso3", "irena_name", "region"]]
@@ -451,6 +455,7 @@ def validate_offgrid_capacity(panel: pd.DataFrame, generic: pd.DataFrame) -> tup
 
 
 # ---------------------------------------------------------------- main
+"""Run the five-layer validation: types/units, coverage, physics, stock logic, version completeness."""
 def validate() -> tuple[pd.DataFrame, pd.DataFrame]:
     generic = pd.read_parquet(PROCESSED / C.GENERIC_IRENA_FILENAME)
     panel = C.load_offgrid_panel()

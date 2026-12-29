@@ -41,6 +41,7 @@ from common import CF_BOUNDS, CF_HARD_UPPER, PROCESSED_DIR, TABLES_DIR  # noqa: 
 import validate as val  # noqa: E402
 
 
+"""Re-adjudicate claim C6 (capacity-factor violations) under envelope sensitivities."""
 def main() -> None:
     cap = pd.read_parquet(PROCESSED_DIR / "capacity_long.parquet")
     gen = pd.read_parquet(PROCESSED_DIR / "generation_long.parquet")

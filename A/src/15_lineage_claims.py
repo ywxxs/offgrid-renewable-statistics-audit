@@ -63,6 +63,7 @@ def lineage_audit() -> pd.DataFrame:
     """Compute provenance signatures for the source pairs: median log-residual, sigma, Pearson r -> verdict."""
     rows = []
 
+    """Register one correlation pair with its upstream-provenance note."""
     def add(pair, a, b, upstream_note):
         a = a[(a > 0) & np.isfinite(a)]
         b = b[(b > 0) & np.isfinite(b)]
@@ -186,6 +187,7 @@ CLAIMS = [
 ]
 
 
+"""Build the lineage claim register with evidence and statuses (C1-C15)."""
 def claim_register() -> pd.DataFrame:
     bounded = {"C1", "C3", "C4", "C5", "C6", "C7", "C9", "C10", "C13", "C15"}
     rows = [dict(id=c[0], claim=c[1], evidence=c[2], falsifier=c[3],
@@ -256,6 +258,7 @@ def global_aggregate_ci() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- figures
+"""Render the lineage-audit figures."""
 def make_figures(lin: pd.DataFrame, glob: pd.DataFrame) -> None:
     import matplotlib as mpl
     import matplotlib.pyplot as plt
@@ -320,6 +323,7 @@ def make_figures(lin: pd.DataFrame, glob: pd.DataFrame) -> None:
     print("    saved fig23_global_target_gap")
 
 
+"""Run the lineage-claims stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 15_lineage_claims — provenance audit / claim register / global aggregate CI")

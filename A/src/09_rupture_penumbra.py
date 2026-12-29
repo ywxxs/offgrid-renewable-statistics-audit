@@ -50,6 +50,7 @@ warnings.filterwarnings("ignore")
 SIDE_COST = 8760  # unused placeholder, kept for structural consistency
 
 
+"""Aggregate the authoritative panel to country-year totals."""
 def _capacity_country_year() -> pd.DataFrame:
     panel = CC.load_offgrid_panel()
     out = CC.offgrid_country_year(panel)
@@ -59,6 +60,7 @@ def _capacity_country_year() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- dating detection
+"""Detect level-shift ruptures in country capacity series with a change-point model."""
 def detect_ruptures() -> pd.DataFrame:
     master = _capacity_country_year()
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region"]]
@@ -134,6 +136,7 @@ def detect_ruptures() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- volatility
+"""Compute per-country log-difference volatility of new installations."""
 def volatility() -> pd.DataFrame:
     master = _capacity_country_year()
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region"]]
@@ -158,6 +161,7 @@ def volatility() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- penumbra
+"""Run the penumbra tests: missingness against GDP, region and capacity."""
 def penumbra_tests(vol: pd.DataFrame) -> pd.DataFrame:
     master = _capacity_country_year()
     gdp = pd.read_parquet(PROCESSED / "wb_gdp.parquet")
@@ -226,6 +230,7 @@ def penumbra_tests(vol: pd.DataFrame) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- main
+"""Run the rupture and penumbra stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 09_rupture_penumbra — dating / volatility / penumbra")

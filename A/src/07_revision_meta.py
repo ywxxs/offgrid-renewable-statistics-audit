@@ -54,6 +54,7 @@ def lognormal_fit(rates: np.ndarray) -> tuple[float, float]:
     return float(np.log(scale)), float(s)
 
 
+"""Run the revision meta-science stage: rates, country table, GDP/SPI covariates, early-warning AUC."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 07_revision_meta — revision-history meta-science (IRENA 2021 → 2024)")

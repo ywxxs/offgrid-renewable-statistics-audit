@@ -27,6 +27,7 @@ from common import (
 mpl.use("Agg")
 
 
+"""Load every table the C figures need."""
 def load_all():
     return {
         "cap": load_authoritative_capacity(),
@@ -54,6 +55,7 @@ def load_all():
     }
 
 
+"""Figure: capacity evolution (stock, additions, shares)."""
 def fig_capacity_evolution(D):
     cap = D["cap"]
     yearly = cap.groupby(["year", "tech_group"])["capacity_mw"].sum() / 1000
@@ -69,6 +71,7 @@ def fig_capacity_evolution(D):
                 "Parent/child overlaps and cooking capacity are excluded.")
 
 
+"""Figure: forecast model comparison (MAPE and RMSE bars)."""
 def fig_model_comparison(D):
     m = D["model"].sort_values("median_MAPE_pct")
     selected = set(D["selection"]["headline_models"])
@@ -88,6 +91,7 @@ def fig_model_comparison(D):
                 "and excluded unless they beat the best simple baseline by 5%.")
 
 
+"""Figure: forecast paths with conformal intervals."""
 def fig_forecast_ci(D):
     fc = D["fc"]
     top = fc.nlargest(12, "fc_2030")
@@ -112,6 +116,7 @@ def fig_forecast_ci(D):
                 "reported separately and is not guaranteed under distribution shift.")
 
 
+"""Figure: anomaly scores versus injected faults."""
 def fig_anomaly(D):
     an = D["an"]
     fig, axes = plt.subplots(1, 2, figsize=(9, 3.6))
@@ -132,6 +137,7 @@ def fig_anomaly(D):
                 "imputers and detectors are fit on <=2018 and scored on 2019-2023.")
 
 
+"""Figure: top-15 revision sigma by country."""
 def fig_revision(D):
     rev = D["rev"].nlargest(15, "sigma")
     fig, ax = plt.subplots(figsize=(7, 4))
@@ -146,6 +152,7 @@ def fig_revision(D):
                 "This is a descriptive audit metric, not a calibrated error probability.")
 
 
+"""Figure: revision sigma versus GDP."""
 def fig_revision_gdp(D):
     rev = D["rev"]
     tests = D["tests"]
@@ -168,6 +175,7 @@ def fig_revision_gdp(D):
                 "baseline GDP per capita. No causal interpretation is made.")
 
 
+"""Figure: DQI map."""
 def fig_dqi_map(D):
     import map_china
     dqi = D["dqi"]
@@ -186,6 +194,7 @@ def fig_dqi_map(D):
                 "probability of reliability and is not used as a causal weight.")
 
 
+"""Figure: SDG 7.b.1 per-capita capacity with intervals."""
 def fig_sdg7_ci(D):
     sdg = D["sdg"]
     metric = "offgrid_renewable_capacity_w_per_capita"
@@ -208,6 +217,7 @@ def fig_sdg7_ci(D):
                 "explicitly uncalibrated capacity scenarios and population error.")
 
 
+"""Figure: storage demand pathway."""
 def fig_storage_pathway(D):
     path = D["path"]
     lcos = path.groupby("technology")["lcos_usd_kwh"].first()
@@ -231,6 +241,7 @@ def fig_storage_pathway(D):
                 "O&M and replacements are included.")
 
 
+"""Figure: storage versus diesel breakeven grid."""
 def fig_breakeven(D):
     grid = D["bev_grid"]
     fig, axes = plt.subplots(1, 2, figsize=(9.5, 4))
@@ -262,6 +273,7 @@ def fig_breakeven(D):
                 "empirical country win rates.")
 
 
+"""Figure: storage demand by duration."""
 def fig_storage_demand(D):
     demand = D["demand"]
     piv = demand.pivot_table(index="region", columns="tech_group", values="storage_gwh",
@@ -276,6 +288,7 @@ def fig_storage_demand(D):
                 f"total={demand['storage_gwh'].sum():.1f} GWh. This is not observed storage capacity.")
 
 
+"""Figure: beneficiaries versus access gap."""
 def fig_gap(D):
     gap = D["gap"].dropna(subset=["beneficiaries_log_growth", "access_delta_per_year"])
     fig, ax = plt.subplots(figsize=(6.8, 4.4))
@@ -298,6 +311,7 @@ def fig_gap(D):
                 "deployment; the real satellite pipeline is reported separately in module 34.")
 
 
+"""Figure: energy index versus GHI."""
 def fig_energy_index(D):
     eff = D["eff"].dropna(subset=["ghi_kwh_m2_yr"])
     metric = "irradiance_adjusted_energy_index_mw"
@@ -313,6 +327,7 @@ def fig_energy_index(D):
                 "capacity, ELCC or an hourly capacity-value measure.")
 
 
+"""Figure: SDG sprint trajectories."""
 def fig_sprint(D):
     g, sprint = D["gpath"], D["sprint"]
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.8))
@@ -338,6 +353,7 @@ def fig_sprint(D):
                 "Probabilities are scenario outputs, not calibrated forecast probabilities.")
 
 
+"""Figure: physical-constraint flags."""
 def fig_physical(D):
     flags, eff = D["flags"], D["eff"]
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
@@ -360,6 +376,7 @@ def fig_physical(D):
                 "capacity-factor screening. Flags are audit items, not proof of fraud or error.")
 
 
+"""Figure: imputation sensitivity."""
 def fig_imputation(D):
     imp = D["imp"]
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9),
@@ -414,6 +431,7 @@ def fig_imputation(D):
                 "are not used as forecast features.")
 
 
+"""Run the C visualisation suite."""
 def main() -> int:
     ensure_dirs()
     setup_style()

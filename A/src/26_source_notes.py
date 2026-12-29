@@ -38,6 +38,7 @@ PATTERNS = ["source:", "source notes", "notes:", "sources:",
             "data source", "references"]
 
 
+"""Scan one official PDF for source-annotation patterns (Source/Notes/References)."""
 def scan_pdf(version: int) -> dict:
     path = PDF_DIR / f"irena_offgrid_statistics_{version}.pdf"
     if not path.exists():
@@ -64,6 +65,7 @@ def scan_pdf(version: int) -> dict:
             "chars": n_chars, "pattern_counts": counts, "hits": hits}
 
 
+"""Run the source-notes transparency scan (the negative result)."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 26_source_notes — official PDF publication-transparency audit")

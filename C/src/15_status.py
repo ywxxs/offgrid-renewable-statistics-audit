@@ -23,11 +23,13 @@ from common import (
 )
 
 
+"""Assert with a clear message; used by the status checks."""
 def _assert(condition, message):
     if not condition:
         raise AssertionError(message)
 
 
+"""Check the authoritative panel scope, uniqueness and checksums."""
 def check_authority():
     cap = load_authoritative_capacity()
     ben = load_authoritative_beneficiaries()
@@ -67,6 +69,7 @@ def check_authority():
     return f"2023={total:.1f} MW; ELECACC={ben_total:.1f} thousand"
 
 
+"""Check the per-capita SDG 7.b.1 units."""
 def check_sdg_units():
     df = pd.read_csv(TAB / "renewable_capacity_per_capita.csv")
     for prefix, capacity_col in [("offgrid_renewable_capacity", "capacity_mw"),
@@ -82,6 +85,7 @@ def check_sdg_units():
     return "explicit total/off-grid metrics; 1e6 conversion verified"
 
 
+"""Check the forecasting temporal contract (no leakage)."""
 def check_temporal_contract():
     df = pd.read_csv(TAB / "backtest_by_country_model.csv")
     _assert((df["train_last_year"] < df["forecast_first_year"]).all(),
@@ -92,6 +96,7 @@ def check_temporal_contract():
     return f"{len(df)} scores across {df['origin'].nunique()} origins"
 
 
+"""Check the model-selection rule artefact."""
 def check_model_selection():
     selection = json.loads((TAB / "forecast_model_selection.json").read_text(encoding="utf-8"))
     forecast = pd.read_csv(TAB / "forecast_to_2030.csv")
@@ -103,6 +108,7 @@ def check_model_selection():
     return f"TFT={selection['tft_status']}; models={selection['headline_models']}"
 
 
+"""Check the storage physics (round-trip efficiency as a product)."""
 def check_storage_physics():
     lcos = pd.read_csv(TAB / "storage_lcoe_comparison.csv")
     _assert(np.allclose(lcos["rte"], lcos["charge_efficiency"] * lcos["discharge_efficiency"]),
@@ -116,6 +122,7 @@ def check_storage_physics():
     return f"max balance={milp['energy_balance_max_abs_kwh'].max():.2e}; min SOC={milp['soc_min_kwh'].min():.2e}"
 
 
+"""Check the functioning-capacity partial-identification flags."""
 def check_active_capacity_partial_identification():
     summary = json.loads((TAB / "active_capacity_summary.json").read_text(encoding="utf-8"))
     world = summary["world"]
@@ -129,6 +136,7 @@ def check_active_capacity_partial_identification():
             f"{world['functioning_upper_mw']/1000:.3f} GW; not externally calibrated")
 
 
+"""Check the conformal calibration artefacts."""
 def check_conformal_forecasting():
     calibration = pd.read_csv(TAB / "conformal_calibration.csv")
     coverage = pd.read_csv(TAB / "conformal_coverage.csv")
@@ -147,6 +155,7 @@ def check_conformal_forecasting():
             f"weighted coverage={coverage['n_covered'].sum()/coverage['n_scores'].sum():.1%}")
 
 
+"""Check the MSE undercount flags."""
 def check_mse_partial_identification():
     summary = json.loads((TAB / "mse_summary.json").read_text(encoding="utf-8"))
     pi = summary["partial_identification"]["pooled"]
@@ -162,6 +171,7 @@ def check_mse_partial_identification():
             f"{int(pi['n_population_upper'])}; dependence-sensitive")
 
 
+"""Check the reliable-capacity summary artefacts."""
 def check_reliable_capacity():
     summary = pd.read_csv(TAB / "reliable_capacity_summary.csv")
     assumptions = json.loads((TAB / "reliable_capacity_assumptions.json").read_text(encoding="utf-8"))
@@ -177,6 +187,7 @@ def check_reliable_capacity():
     return f"{summary['iso3'].nunique()} countries; {len(summary)} scenarios; real cached resource"
 
 
+"""Check the leave-one-out technology sensitivity artefacts."""
 def check_technology_sensitivity():
     payload = json.loads(
         (TAB / "technology_sensitivity_summary.json").read_text(encoding="utf-8"))
@@ -207,6 +218,7 @@ def check_technology_sensitivity():
             f"{metrics['forecast_2030_mw']['with_biofuels']:.0f} MW")
 
 
+"""Check the vintage-sigma artefacts."""
 def check_vintage_sigma():
     payload = json.loads(
         (TAB / "vintage_sigma_summary.json").read_text(encoding="utf-8"))
@@ -224,6 +236,7 @@ def check_vintage_sigma():
             + ", ".join(f"{k.split('->')[-1]}={v:.0%}" for k, v in changed.items()))
 
 
+"""Check the VIIRS validation summary."""
 def check_viirs_validation():
     summary = json.loads((TAB / "viirs_validation_summary.json").read_text(encoding="utf-8"))
     zonal = pd.read_csv(TAB / "viirs_zonal_stats.csv")
@@ -270,6 +283,7 @@ def check_viirs_validation():
             f"{int(panel['viirs_pair_complete'].sum())} complete pairs")
 
 
+"""Check the Bass and synthetic-control stock outputs."""
 def check_bass_scm_stock():
     cap = load_authoritative_capacity()
     solar_families = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
@@ -289,6 +303,7 @@ def check_bass_scm_stock():
     return "Bass/SCM use reported stock directly"
 
 
+"""Check the published non-claims list."""
 def check_scientific_boundaries():
     mse = json.loads((TAB / "mse_summary.json").read_text(encoding="utf-8"))
     _assert(mse["pooled"]["identification_status"] == "not_identified_same_reporting_system",
@@ -306,6 +321,7 @@ def check_scientific_boundaries():
     return "MSE/VIIRS/association boundaries enforced"
 
 
+"""Check that run_all.py stages match the documented order."""
 def check_pipeline_consistency():
     spec = importlib.util.spec_from_file_location("run_all", ROOT / "run_all.py")
     module = importlib.util.module_from_spec(spec)
@@ -370,12 +386,14 @@ def validate_document_numbers() -> list[str]:
     return errors
 
 
+"""Check the document-to-table number consistency."""
 def check_documents():
     errors = validate_document_numbers()
     _assert(not errors, "; ".join(errors))
     return "document numbers and non-claims match tables"
 
 
+"""Check the 2030 pathway artefacts."""
 def check_active_pathway():
     payload = json.loads(
         (TAB / "active_pathway_summary.json").read_text(encoding="utf-8"))
@@ -396,6 +414,7 @@ def check_active_pathway():
             f"{world['functioning_2030_regular_mw']:.0f} MW")
 
 
+"""Check the VIIRS subnational artefacts."""
 def check_viirs_subnational():
     payload = json.loads(
         (TAB / "viirs_subnational_summary.json").read_text(encoding="utf-8"))
@@ -429,6 +448,7 @@ CHECKS = [
 ]
 
 
+"""Run all status checks and exit non-zero on any failure."""
 def main() -> int:
     passed = 0
     print(f"{'check':38s} status  detail")

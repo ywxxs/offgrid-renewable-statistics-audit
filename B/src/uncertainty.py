@@ -59,6 +59,7 @@ UNCERTAINTY_SCENARIOS = {
 }
 
 
+"""Resolve a scenario name (or dict) into the uncertainty assumption set."""
 def _assumptions(scenario: str | dict) -> dict:
     if isinstance(scenario, dict):
         values = scenario
@@ -117,6 +118,7 @@ def _lognormal_multiplier(rng: np.random.Generator, sigma: float | np.ndarray,
     return np.exp(sigma_arr * rng.standard_normal(size) - 0.5 * sigma_arr ** 2)
 
 
+"""Assemble the per-country inputs for one forecast year."""
 def _prepare_country_data(capacity: pd.DataFrame,
                           population_fused: pd.DataFrame,
                           year: int,
@@ -138,6 +140,7 @@ def _prepare_country_data(capacity: pd.DataFrame,
     return merged.sort_values("iso3").reset_index(drop=True)
 
 
+"""Run the paired Monte Carlo draws for one country-year."""
 def _simulate_country_components(capacity: pd.DataFrame,
                                  population_fused: pd.DataFrame,
                                  year: int, assumptions: dict,
@@ -196,6 +199,7 @@ def _simulate_country_components(capacity: pd.DataFrame,
     return merged, cap_draws, pop_draws, pop_global[:, 0]
 
 
+"""Return the 2.5 and 97.5 percentiles of the draws."""
 def _summarise_draws(point: np.ndarray, draws: np.ndarray) -> dict:
     return {
         "ci_low": np.percentile(draws, 2.5, axis=0),
@@ -397,6 +401,7 @@ def fixed_country_set(capacity: pd.DataFrame,
     return sorted(cap_ids.intersection(pop_ids))
 
 
+"""Return the named low/high confidence-interval fields for an output."""
 def _ci_fields(prefix: str, point: float, draws: np.ndarray) -> dict:
     lo, hi = np.percentile(draws, [2.5, 97.5])
     return {

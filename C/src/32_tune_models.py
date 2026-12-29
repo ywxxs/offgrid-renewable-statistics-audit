@@ -34,6 +34,7 @@ m30 = importlib.import_module("30_bass_diffusion")
 TAB = C.TAB
 
 
+"""Tune the isolation-forest anomaly detector."""
 def tune_isolation_forest() -> pd.DataFrame:
     panel = m05.build_features()
     labels = m05.label_ground_truth(panel)
@@ -68,6 +69,7 @@ def tune_isolation_forest() -> pd.DataFrame:
     return out
 
 
+"""Tune the revision early-warning threshold."""
 def tune_early_warning() -> pd.DataFrame:
     rates = pd.read_csv(TAB / "revision_rates.csv")
     vint = pd.read_csv(TAB / "revision_dataset_vintages.csv")
@@ -107,6 +109,7 @@ def tune_early_warning() -> pd.DataFrame:
     return out
 
 
+"""Tune the Bass fit with a multistart search."""
 def tune_bass() -> pd.DataFrame:
     corr = load_authoritative_capacity()
     solar_fams = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
@@ -114,6 +117,7 @@ def tune_bass() -> pd.DataFrame:
          .groupby(["iso3", "year"])["capacity_mw"].sum().reset_index()
          .sort_values(["iso3", "year"]))
 
+    """Multistart Bass fit."""
     def fit_multistart(stock, years):
         t = years - years[0]
         best, best_sse = None, np.inf
@@ -157,6 +161,7 @@ def tune_bass() -> pd.DataFrame:
     return out
 
 
+"""Tune the ARIMA order search."""
 def tune_arima() -> pd.DataFrame:
     corr = load_authoritative_capacity()
     solar_fams = {"lights", "shs_mid", "shs_large", "minigrid", "pumps", "other_pv"}
@@ -164,6 +169,7 @@ def tune_arima() -> pd.DataFrame:
          .groupby(["iso3", "year"])["capacity_mw"].sum().reset_index()
          .sort_values(["iso3", "year"]))
 
+    """Mean absolute percentage error."""
     def mape(actual, forecast):
         actual, forecast = np.asarray(actual), np.asarray(forecast)
         mask = actual > 1.0
@@ -208,6 +214,7 @@ def tune_arima() -> pd.DataFrame:
     return out
 
 
+"""Run the model-tuning stage."""
 def main() -> int:
     ensure_dirs()
     log("== forward tuning: IsolationForest ==")

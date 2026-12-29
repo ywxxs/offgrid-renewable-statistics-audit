@@ -49,6 +49,7 @@ N_DRAWS = 2000
 SEED = 42
 
 
+"""Load the beneficiaries panel and the capacity-implied conversion rates."""
 def load_inputs() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     ben = pd.read_parquet(BEN_PARQUET)
     frontier = pd.read_csv(FRONTIER_CSV)
@@ -70,6 +71,7 @@ def rate_pool(frontier: pd.DataFrame, iso3: str) -> np.ndarray:
     return glob["people_per_mw"].to_numpy(dtype=float)
 
 
+"""Run the beneficiary-uncertainty stage (implied intervals, coverage)."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 23_beneficiary_uncertainty — capacity-implied intervals for beneficiary counts")

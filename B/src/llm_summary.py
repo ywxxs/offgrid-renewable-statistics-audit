@@ -34,6 +34,7 @@ PROMPT_ABSTRACT = (
 )
 
 
+"""Read a CSV or parquet path into a DataFrame."""
 def pd_read(path: Path):
     import pandas as pd
 
@@ -109,6 +110,7 @@ def _call_llm(prompt: str) -> str | None:
         return None
 
 
+"""Render the Top-5 rank-separation conclusion as text."""
 def _top5_text(stats: dict) -> str:
     if stats["top5_conclusion"] == (
         "no_top5_pairwise_difference_resolved_at_familywise_5pct"
@@ -117,6 +119,7 @@ def _top5_text(stats: dict) -> str:
     return "At least one Top-5 pair is distinguishable at the 5% familywise error rate"
 
 
+"""Deterministic headline when no LLM is configured."""
 def fallback_headline(stats: dict) -> str:
     return (
         f"In {stats['year']} renewables supplied {stats['renewable_share_pct']}% of world electricity; "
@@ -126,6 +129,7 @@ def fallback_headline(stats: dict) -> str:
     )
 
 
+"""Deterministic abstract when no LLM is configured."""
 def fallback_abstract(stats: dict) -> str:
     return (
         f"In {stats['year']} renewables supplied {stats['renewable_share_pct']}% "
@@ -135,6 +139,7 @@ def fallback_abstract(stats: dict) -> str:
     )
 
 
+"""Run the summary generation (LLM if configured, deterministic fallback otherwise)."""
 def main() -> None:
     stats = collect_stats()
     headline, abstract = None, None

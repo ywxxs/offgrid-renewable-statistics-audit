@@ -9,15 +9,18 @@ import pandas as pd
 from common import DOCS, FIG, TAB, ensure_dirs, load_authoritative_capacity, log
 
 
+"""Generate RESULTS.md from the result tables."""
 def main() -> int:
     ensure_dirs()
     captions = json.loads((FIG / "_CAPTIONS.json").read_text(encoding="utf-8")) \
         if (FIG / "_CAPTIONS.json").exists() else {}
 
+    """Path of a result table."""
     def T(name):
         path = TAB / name
         return pd.read_csv(path) if path.exists() else None
 
+    """Format a number for the report (n/a on failure)."""
     def num(value, digits=3):
         try:
             return f"{float(value):.{digits}f}"

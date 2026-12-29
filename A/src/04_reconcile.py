@@ -38,6 +38,7 @@ RNG = np.random.default_rng(42)
 
 
 # ---------------------------------------------------------------- build the multi-source wide table
+"""Build the wide country-year table joining IRENA detail, IRENA published values and UN SDG 7.b.1."""
 def build_multi_source() -> pd.DataFrame:
     df = pd.read_parquet(PROCESSED / "irena_2024_clean.parquet")
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region", "m49"]]
@@ -122,6 +123,7 @@ def inverse_variance_fusion(w: pd.DataFrame) -> pd.DataFrame:
     d = d[(d["s1_irena_detail_wc"] > 0) & (d["s3_un_official_wc"] > 0)]
 
     # global robust σ: MAD-scale of the log residuals
+    """Symmetric log-scale disagreement between two estimates of the same quantity."""
     def sigma_from(a, b):
         r = np.log(a / b)
         r = r[np.isfinite(r)]
@@ -203,6 +205,7 @@ def attribution(w: pd.DataFrame) -> pd.DataFrame:
     d["ratio_un_detail"] = d["s3_un_official_wc"] / d["s1_irena_detail_wc"]
     lo = pd.read_parquet(PROCESSED / "owid_lcoe.parquet")
 
+    """Classify a reconciliation row by its detail-vs-UN ratio (reconciled / consistent / divergent)."""
     def categorize(r):
         if abs(r["ratio_un_detail"] - 1) < 0.02:
             return "reconciled"
@@ -225,6 +228,7 @@ def attribution(w: pd.DataFrame) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- main
+"""Run the multi-source reconciliation stage and write the fusion tables."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 04_reconcile — cross-source reconciliation and Bayesian fusion")

@@ -87,6 +87,7 @@ FEATS_B = ["log_cap", "n_obs_so_far", "gap_before", "trailing_growth_mean",
            "trailing_growth_std", "tech_hhi"]
 
 
+"""Build the technology-level panel for anomaly detection."""
 def build_tech_panel() -> pd.DataFrame:
     cap = load_authoritative_capacity()
     tp = (cap.groupby(["iso3", "country", "region", "tech_group",
@@ -114,6 +115,7 @@ def build_tech_panel() -> pd.DataFrame:
     return tp
 
 
+"""Robust z-scores against a rolling median (shifted to avoid leakage)."""
 def robust_z(panel: pd.DataFrame) -> pd.Series:
     roll = panel.groupby("iso3")["capacity_mw"].transform(
         lambda s: s.shift(1).rolling(5, min_periods=2).median())
@@ -132,6 +134,7 @@ class AutoEnc(nn.Module):
         return self.dec(self.enc(x))
 
 
+"""Train a small autoencoder and return reconstruction error as anomaly scores."""
 def autoencoder_scores(X_train: np.ndarray, X_score: np.ndarray,
                        epochs: int = 100) -> np.ndarray:
     torch.manual_seed(SEED)
@@ -149,6 +152,7 @@ def autoencoder_scores(X_train: np.ndarray, X_score: np.ndarray,
     return np.sqrt(((recon - X_score) ** 2).mean(axis=1))
 
 
+"""Evaluate an anomaly scorer against injected faults."""
 def evaluate(y: np.ndarray, score: np.ndarray, name: str) -> dict:
     score = np.nan_to_num(score, nan=0.0)
     if y.sum() == 0 or len(np.unique(y)) < 2:
@@ -173,6 +177,7 @@ def evaluate(y: np.ndarray, score: np.ndarray, name: str) -> dict:
             "roc_auc": auc, "pr_auc": pr_auc, "n_flagged": int(pred.sum())}
 
 
+"""Robust z-scores computed within groups."""
 def _robust_z_sliced(frame: pd.DataFrame, keys: list) -> np.ndarray:
     grouped = frame.groupby(keys)
     roll = grouped["capacity_mw"].transform(
@@ -211,6 +216,7 @@ def forward_scores(frame: pd.DataFrame, feat_cols: list, label_col: str,
     return scores, diagnostics
 
 
+"""Run the anomaly detection stage."""
 def main() -> int:
     ensure_dirs()
     panel = build_features()

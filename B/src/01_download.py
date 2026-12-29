@@ -73,6 +73,7 @@ def _head_metadata(url: str) -> dict:
     return {"status": None, "error": type(last_err).__name__}
 
 
+"""Load the prior provenance record for a target path from _SOURCES.json."""
 def _prior_record(target_path: Path) -> dict:
     if not SOURCES_FILE.exists():
         return {}
@@ -138,10 +139,12 @@ def _validate_csv_schema(path: Path) -> None:
         )
 
 
+"""Return the .part download-staging path for a target."""
 def _part_path(target_path: Path) -> Path:
     return target_path.with_name(target_path.name + ".part")
 
 
+"""Verify a downloaded .part file's SHA-256 and atomically move it into place."""
 def _verify_and_replace(part_path: Path, target_path: Path,
                         expected_sha256: str | None = None) -> str:
     digest = sha256_of(part_path)
@@ -259,6 +262,7 @@ def _fetch_worldbank_population(url: str) -> tuple[str, bytes, int, int]:
     raise RuntimeError(f"World Bank download failed: {last_err}")
 
 
+"""Write World Bank CSV bytes to a .part file, verify and atomically replace the target."""
 def _atomic_worldbank_csv(target: Path, csv_bytes: bytes,
                           expected_sha256: str | None = None) -> str:
     part_path = _part_path(target)
@@ -350,6 +354,7 @@ def download_all(only: list[str] | None = None, overwrite: bool = False) -> dict
     return sources
 
 
+"""Run the B data acquisition layer: download, hash-verify and register every source."""
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--force", action="store_true",

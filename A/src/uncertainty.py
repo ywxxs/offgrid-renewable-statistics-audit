@@ -18,6 +18,7 @@ class OffgridSimulation:
     population_draws: np.ndarray | None
 
 
+"""Build composite factor keys from the given columns for shared-term grouping."""
 def _factor_keys(frame: pd.DataFrame, columns: list[str]) -> tuple[np.ndarray, list[str]]:
     keys = frame[columns].fillna("missing").astype(str).agg("|".join, axis=1)
     codes, uniques = pd.factorize(keys, sort=True)

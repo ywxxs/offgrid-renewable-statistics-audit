@@ -115,6 +115,7 @@ def layer4_physical(capacity: pd.DataFrame, generation: pd.DataFrame) -> pd.Data
     )
     merged = merged.replace([np.inf, -np.inf], np.nan)
 
+    """Return the validation flag for one capacity row (physical envelope check)."""
     def _flag(row: pd.Series) -> str:
         tech = row["technology"]
         cf = row["capacity_factor"]

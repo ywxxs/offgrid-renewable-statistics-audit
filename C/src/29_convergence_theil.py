@@ -66,6 +66,7 @@ def theil_decompose(y: np.ndarray, groups: np.ndarray):
     return total, within, between
 
 
+"""Run the beneficiaries convergence (Theil) stage."""
 def main() -> None:
     ben = load_authoritative_beneficiaries()
     master = load_country_year_master()

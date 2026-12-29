@@ -42,10 +42,12 @@ RENEWABLE_FAMILIES = {
 }
 
 
+"""Load the cleaned 2021 mirror."""
 def _mirror() -> pd.DataFrame:
     return pd.read_parquet(P / "irena_2021_clean.parquet")
 
 
+"""Load the authoritative off-grid panel."""
 def _official() -> pd.DataFrame:
     return C.load_offgrid_panel()
 
@@ -74,6 +76,7 @@ def zero_fill_artifact(mirror: pd.DataFrame) -> dict:
     }
 
 
+"""Compare technology-family coverage between the mirror and the official panel."""
 def family_coverage(mirror: pd.DataFrame, official: pd.DataFrame) -> dict:
     m_families = set(mirror.loc[
         mirror["producer_type"] == "Off-grid electricity", "tech_family"].unique())
@@ -111,6 +114,7 @@ def yearly_level_comparison(mirror: pd.DataFrame, official: pd.DataFrame,
     return out
 
 
+"""Run the mirror-audit stage (zero-fill artefacts, coverage differences)."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 21_mirror_audit — 2021 mirror integrity and artefact audit")

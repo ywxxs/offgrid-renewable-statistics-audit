@@ -96,6 +96,7 @@ def sha256_file(path: pathlib.Path | str, chunk_size: int = 1024 * 1024) -> str:
     return digest.hexdigest()
 
 
+"""Convert a path to repo-relative form for the metadata sidecar."""
 def _repo_relative_path(path: pathlib.Path | str) -> str:
     candidate = pathlib.Path(path)
     try:
@@ -104,6 +105,7 @@ def _repo_relative_path(path: pathlib.Path | str) -> str:
         return candidate.name
 
 
+"""Make metadata JSON-portable (paths repo-relative)."""
 def _portable_metadata(value: Any) -> Any:
     if isinstance(value, Mapping):
         return {
@@ -118,6 +120,7 @@ def _portable_metadata(value: Any) -> Any:
     return value
 
 
+"""Atomically write JSON."""
 def _atomic_write_json(path: pathlib.Path, payload: Mapping[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     handle = tempfile.NamedTemporaryFile(
@@ -293,6 +296,7 @@ def _decode_lzw_tiff(data: bytes, expected_size: int) -> bytes:
     bit_position = 0
     output = bytearray()
 
+    """Read a TIFF tag code from the IFD."""
     def read_code(width: int) -> int | None:
         nonlocal bit_position
         if bit_position + width > len(data) * 8:
@@ -357,6 +361,7 @@ class TiffInfo:
     nodata: float | None
 
 
+"""Read a TIFF header and IFD tags with a minimal parser."""
 def _read_tiff_ifd(path: pathlib.Path) -> tuple[dict[int, tuple[int, int, Any]], str]:
     with path.open("rb") as handle:
         header = handle.read(8)
@@ -416,13 +421,16 @@ def _read_tiff_ifd(path: pathlib.Path) -> tuple[dict[int, tuple[int, int, Any]],
     return entries, endian
 
 
+"""Unwrap a single-element tuple."""
 def _one(value: Any) -> Any:
     return value[0] if isinstance(value, tuple) else value
 
 
+"""Parse the TIFF tags needed for georeferencing."""
 def _parse_tiff(path: pathlib.Path) -> TiffInfo:
     tags, _ = _read_tiff_ifd(path)
 
+    """Return the decoded values of a TIFF tag."""
     def values(tag: int) -> Any:
         return tags[tag][2]
 
@@ -481,15 +489,19 @@ class ArrayRaster:
         self.xres, self.yres = float(xres), float(yres)
         self.nodata = nodata
 
+    """Read one raster row."""
     def read_row(self, row: int) -> np.ndarray:
         return self.array[row]
 
+    """Read pixel values at the given coordinates."""
     def read_points(self, rows: np.ndarray, columns: np.ndarray) -> np.ndarray:
         return self.array[np.asarray(rows, dtype=int), np.asarray(columns, dtype=int)]
 
+    """Read a set of pixels from one row."""
     def read_rows(self, row: int, columns: np.ndarray) -> np.ndarray:
         return self.array[row, columns]
 
+    """Read a raster window."""
     def read_window(self, row: int, col: int, height: int, width: int) -> np.ndarray:
         return self.array[row:row + height, col:col + width]
 
@@ -510,28 +522,35 @@ class RasterioRaster:
         self.xres, self.yres = float(transform.a), float(transform.e)
         self.nodata = self._dataset.nodata
 
+    """Enter the context manager."""
     def __enter__(self) -> "RasterioRaster":
         return self
 
+    """Exit the context manager and close the dataset."""
     def __exit__(self, exc_type, exc, traceback) -> None:
         self.close()
 
+    """Close the underlying dataset."""
     def close(self) -> None:
         self._dataset.close()
         self._env.__exit__(None, None, None)
 
+    """Read one raster row."""
     def read_row(self, row: int) -> np.ndarray:
         return self.read_window(row, 0, 1, self.width)[0]
 
+    """Read a set of pixels from one row."""
     def read_rows(self, row: int, columns: np.ndarray) -> np.ndarray:
         return self._dataset.read(
             1, window=Window(int(columns.min()), row, int(columns.max() - columns.min() + 1), 1)
         )[0, columns - columns.min()].astype(np.float64, copy=False)
 
+    """Read a raster window."""
     def read_window(self, row: int, col: int, height: int, width: int) -> np.ndarray:
         window = Window(col, row, width, height)
         return np.asarray(self._dataset.read(1, window=window))
 
+    """Read pixel values at the given coordinates."""
     def read_points(self, rows: np.ndarray, columns: np.ndarray) -> np.ndarray:
         return np.asarray([np.atleast_1d(value)[0] for value in self._dataset.sample(
             [(self.left + (int(col) + 0.5) * self.xres,
@@ -562,15 +581,19 @@ class TiffRaster:
         self._cached_strip = -1
         self._cached_rows: np.ndarray | None = None
 
+    """Enter the context manager."""
     def __enter__(self) -> "TiffRaster":
         return self
 
+    """Exit the context manager and close the dataset."""
     def __exit__(self, exc_type, exc, traceback) -> None:
         self.close()
 
+    """Close the underlying dataset."""
     def close(self) -> None:
         self._handle.close()
 
+    """Decode one cached TIFF strip."""
     def _decode_strip(self, strip_index: int) -> np.ndarray:
         if strip_index == self._cached_strip and self._cached_rows is not None:
             return self._cached_rows
@@ -613,6 +636,7 @@ class TiffRaster:
         self._cached_rows = array
         return array
 
+    """Read pixel values at the given coordinates."""
     def read_points(self, rows: np.ndarray, columns: np.ndarray) -> np.ndarray:
         result = np.empty(len(rows), dtype=float)
         strip_indices = rows // self.info.rows_per_strip
@@ -623,12 +647,14 @@ class TiffRaster:
             result[mask] = decoded[row_in_strip, columns[mask]]
         return result
 
+    """Read a set of pixels from one row."""
     def read_rows(self, row: int, columns: np.ndarray) -> np.ndarray:
         strip_index = row // self.info.rows_per_strip
         row_in_strip = row % self.info.rows_per_strip
         decoded = self._decode_strip(strip_index)
         return decoded[row_in_strip, columns].astype(float, copy=False)
 
+    """Read one raster row."""
     def read_row(self, row: int) -> np.ndarray:
         if row < 0 or row >= self.height:
             raise IndexError(f"raster row out of range: {row}")
@@ -636,6 +662,7 @@ class TiffRaster:
         row_in_strip = row % self.info.rows_per_strip
         return self._decode_strip(strip_index)[row_in_strip]
 
+    """Read a raster window."""
     def read_window(self, row: int, col: int, height: int, width: int) -> np.ndarray:
         if row < 0 or col < 0 or row + height > self.height or col + width > self.width:
             raise IndexError("raster window out of range")
@@ -659,6 +686,7 @@ def load_countries(
     return countries.reset_index(drop=True)
 
 
+"""Pixel bounds of a country geometry within the raster."""
 def _country_pixel_bounds(geometry: Any, raster: Any) -> tuple[int, int, int, int]:
     minx, miny, maxx, maxy = geometry.bounds
     col0 = max(0, int(math.floor((minx - raster.left) / raster.xres)))
@@ -761,6 +789,7 @@ def aggregate_country_stats(
     return pd.DataFrame(rows)
 
 
+"""log1p on non-negative values (NaN elsewhere)."""
 def _safe_log1p(series: pd.Series) -> pd.Series:
     return series.where(series >= 0).map(lambda value: math.log1p(value))
 
@@ -789,6 +818,7 @@ def build_validation_panel(
     panel = names.merge(base, on="iso3", how="left")
     panel = panel.merge(country_names, on="iso3", how="left")
 
+    """Get a year's column from a wide frame."""
     def wide_column(wide: pd.DataFrame, year: int) -> pd.Series:
         column = wide.get(year)
         if column is None:
@@ -874,6 +904,7 @@ def _morans_i_knn(
                 "neighbors": neighbors, "status": "zero_variance"}
     s0 = float(weights.sum())
 
+    """Centred summary statistic for the bootstrap."""
     def statistic(vector: np.ndarray) -> float:
         centered = vector - vector.mean()
         return float(n / s0 * np.dot(centered, weights @ centered)
@@ -933,6 +964,7 @@ def fit_descriptive_model(
     }
 
 
+"""Spearman correlation of lights change with one covariate."""
 def _pair_correlation(panel: pd.DataFrame, column: str) -> dict[str, Any]:
     data = panel[["ntl_log_change", column]].replace(
         [np.inf, -np.inf], np.nan).dropna()
@@ -1077,6 +1109,7 @@ def create_validation_figure(
         "analysis is not causal and cannot separate grid from off-grid drivers.")
 
 
+"""Write the VIIRS source-provenance sidecar."""
 def _write_source_metadata(records: Sequence[Mapping[str, Any]]) -> None:
     payload = {
         "dataset": "VIIRS/VJ146A4 annual AllAngle_Composite_Snow_Free",
@@ -1089,6 +1122,7 @@ def _write_source_metadata(records: Sequence[Mapping[str, Any]]) -> None:
     _atomic_write_json(DATA_RAW / "viirs_sources.json", payload)
 
 
+"""Run the VIIRS descriptive validation stage."""
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--years", nargs=2, type=int, default=list(DEFAULT_YEARS))

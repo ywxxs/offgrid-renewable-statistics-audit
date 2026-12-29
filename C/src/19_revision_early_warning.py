@@ -102,6 +102,7 @@ def prep(df: pd.DataFrame, tech_levels: list[str], region_levels: list[str],
     return num.join(dummies).astype(float), x["label"].values, medians
 
 
+"""Run the revision early-warning stage (2021 features versus later revisions)."""
 def main() -> int:
     ensure_dirs()
     rates = pd.read_csv(TAB / "revision_rates.csv")

@@ -71,6 +71,7 @@ FAMILY_ORDER = ["Solar PV", "Wind", "Hydropower", "Bioenergy", "Geothermal",
 
 
 # ---------------------------------------------------------------- download layer
+"""Return the SHA-256 hex digest of a file."""
 def _sha256(path: Path) -> str:
     h = hashlib.sha256()
     with open(path, "rb") as fh:
@@ -79,12 +80,14 @@ def _sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+"""Fetch PXWeb table metadata (dimensions, codes) from the API."""
 def _px_meta(url: str) -> dict:
     r = requests.get(url, headers=UA, timeout=120)
     r.raise_for_status()
     return r.json()
 
 
+"""POST a PXWeb query with retries; return the JSON response."""
 def _px_query(url: str, selections: list[tuple], label: str,
               max_retry: int = 3) -> list[dict]:
     payload = {
@@ -110,6 +113,7 @@ def _px_query(url: str, selections: list[tuple], label: str,
     raise RuntimeError(f"PXWeb query failed: {label} ({last_exc})")
 
 
+"""Flatten PXWeb JSON rows into a CSV with key columns and one value column."""
 def _rows_to_csv(rows: list[dict], path: Path, key_names: list[str],
                  value_name: str) -> None:
     import csv
@@ -234,6 +238,7 @@ def _register_sources(files: dict) -> None:
 
 
 # ---------------------------------------------------------------- loading layer
+"""Load the snapshotted PXWeb off-grid capacity table."""
 def load_pxweb_offgrid() -> pd.DataFrame:
     df = pd.read_csv(RAW_PX / "elecstat_2026h2_offgrid_capacity.csv", dtype=str)
     df["value"] = pd.to_numeric(df["value"], errors="coerce")
@@ -242,6 +247,7 @@ def load_pxweb_offgrid() -> pd.DataFrame:
     return df
 
 
+"""Load the snapshotted PXWeb public-finance table."""
 def load_pxweb_pubfin() -> pd.DataFrame:
     df = pd.read_csv(RAW_PX / "pubfin_2026h2.csv", dtype=str)
     df["value_musd"] = pd.to_numeric(df["value_musd"], errors="coerce")
@@ -377,6 +383,7 @@ def out_of_time(px: pd.DataFrame) -> pd.DataFrame:
     return m
 
 
+"""Run the PXWeb official stage (download, reconcile, scope-drift decomposition)."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 25_pxweb_official — IRENA PXWeb 2026 H2 official comparison")

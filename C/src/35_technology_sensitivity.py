@@ -42,6 +42,7 @@ FORECAST_END = 2030
 POPULATION_THRESHOLDS = (0, 500_000, 1_000_000)
 
 
+"""World capacity total in a year."""
 def _world_total(panel: pd.DataFrame, year: int = YEAR) -> float:
     return float(panel.loc[panel["year"] == year, "capacity_mw"].sum())
 
@@ -143,6 +144,7 @@ def forecast_loo(panel: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(frames)
 
 
+"""Biofuels 2023 concentration (share, top-5, HHI)."""
 def biofuels_concentration(panel: pd.DataFrame) -> dict:
     y = panel[(panel["year"] == YEAR) & (panel["family"] == BIOFUELS_FAMILY)]
     by_country = (y.groupby(["iso3", "country"], as_index=False)
@@ -158,6 +160,7 @@ def biofuels_concentration(panel: pd.DataFrame) -> dict:
     }
 
 
+"""Render the leave-one-out sensitivity figure."""
 def make_figure(summary: pd.DataFrame) -> None:
     labels = {
         "reported_2023_mw": "Reported stock 2023",
@@ -191,6 +194,7 @@ def make_figure(summary: pd.DataFrame) -> None:
         "scenario aggregates, not observed functioning capacity.")
 
 
+"""Run the technology-sensitivity stage."""
 def main() -> int:
     ensure_dirs()
     panel = load_authoritative_capacity()
