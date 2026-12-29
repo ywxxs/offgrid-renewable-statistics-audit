@@ -83,7 +83,6 @@ def build_features() -> pd.DataFrame:
     return feat
 
 
-"""Train and evaluate the revision early-warning model (logistic regression, five-fold CV)."""
 def train_evaluate(feat: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     feat_cols = ["n_years_2021", "vol_2021", "first_year", "mean_log_cap", "log_gdp"]
     X = feat[feat_cols].to_numpy(dtype=float)
@@ -151,7 +150,6 @@ def train_evaluate(feat: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     return pd.DataFrame(rows), risk
 
 
-"""Render the revision-risk figure."""
 def make_figure(risk: pd.DataFrame) -> None:
     import matplotlib as mpl
     import matplotlib.pyplot as plt
@@ -187,7 +185,6 @@ def make_figure(risk: pd.DataFrame) -> None:
     print("    saved fig24_revision_forecast")
 
 
-"""Run the revision-forecasting stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 16_revision_forecast — revision-rate prediction (meta-science → early warning)")

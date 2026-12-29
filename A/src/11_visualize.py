@@ -42,7 +42,6 @@ C_TECH = {"Solar PV": "#F59E0B", "Hydropower": "#2D7FF9", "Wind": "#10B981",
 CAP = []  # caption collection
 
 
-"""Save a figure as PNG (300 dpi) and register its caption in the module CAP list."""
 def save(fig: plt.Figure, name: str, caption: str) -> None:
     fig.savefig(FIG / f"{name}.png", bbox_inches="tight")
     fig.savefig(FIG / f"{name}.svg", bbox_inches="tight")
@@ -51,14 +50,12 @@ def save(fig: plt.Figure, name: str, caption: str) -> None:
     print(f"    saved {name}.png/.svg")
 
 
-"""Load the named processed tables (parquet or csv) as a tuple."""
 def load(*names):
     return tuple(pd.read_parquet(PROCESSED / n) if n.endswith(".parquet")
                  else pd.read_csv(TAB / n) for n in names)
 
 
 # ---------------------------------------------------------------- data figures
-"""Figure 1: stacked area of the off-grid capacity stock by technology family, 2000-2023."""
 def fig01_offgrid_stacked(panel):
     by = (panel.groupby(["year", "tech_family"])["capacity_mw"].sum().unstack() / 1000)
     top = by.sum().sort_values(ascending=False).index[:8]
@@ -74,7 +71,6 @@ def fig01_offgrid_stacked(panel):
          "Source: IRENA Off-grid Renewable Energy Statistics 2024 dedicated extract (authoritative panel).")
 
 
-"""Figure 2: off-grid capacity versus survey electricity access for six benchmark countries."""
 def fig02_offgrid_vs_access(master, acc):
     sel = ["KEN", "NGA", "ETH", "BGD", "TZA", "UGA"]
     fig, axes = plt.subplots(1, 2, figsize=(6.2, 3.4), sharex=True)
@@ -93,7 +89,6 @@ def fig02_offgrid_vs_access(master, acc):
          "Source: IRENA Off-grid Renewable Energy Statistics 2024; World Bank/WHO electrification rate (OWID-hosted).")
 
 
-"""Figure 3: SDG 7.b.1 per-capita capacity heatmap (countries by years, log colour scale)."""
 def fig03_sdg7b1_heatmap(master):
     d = master[master["year"] >= 2005]
     top = (d[d["year"] == 2023].nlargest(32, "offgrid_renewable_w_per_capita")["iso3"].tolist())
@@ -116,7 +111,6 @@ def fig03_sdg7b1_heatmap(master):
          "Source: IRENA Off-grid Renewable Energy Statistics 2024 + UN WPP population.")
 
 
-"""Figure 4: validation-flag density heatmap by country and year."""
 def fig04_quality_heatmap(panel, flags=None):
     piv = panel.groupby(["iso3", "year"])["capacity_mw"].sum().unstack()
     cov = piv.notna().astype(int)
@@ -132,7 +126,6 @@ def fig04_quality_heatmap(panel, flags=None):
          "but this alone cannot prove a missingness mechanism. Source: IRENA Off-grid Renewable Energy Statistics 2024 dedicated extract.")
 
 
-"""Render a world choropleth map for one series and register it as a figure."""
 def _choropleth(values: pd.Series, name: str, caption: str, cmap="RdYlGn",
                 title=""):
     import geopandas as gpd
@@ -151,7 +144,6 @@ def _choropleth(values: pd.Series, name: str, caption: str, cmap="RdYlGn",
     save(fig, name, caption)
 
 
-"""Figure 5: world map of the descriptive data quality index (2022)."""
 def fig05_dqi_map(dqi):
     v = dqi[dqi["year"] == 2022].set_index("iso3")["dqi"]
     _choropleth(v, "fig05_dqi_choropleth",
@@ -160,7 +152,6 @@ def fig05_dqi_map(dqi):
                 cmap="RdYlGn", title="DQI data-quality index (2022)")
 
 
-"""Figure 6: world map of mean relative revision magnitude by country."""
 def fig06_revision_map(rev_country):
     v = rev_country.set_index("iso3")["rel_abs_mean"].dropna()
     _choropleth(v, "fig06_revision_map",
@@ -169,7 +160,6 @@ def fig06_revision_map(rev_country):
                 cmap="Reds", title="Revision magnitude (2021→2024)")
 
 
-"""Figure 7: world map of the mean absolute log reconciliation gap."""
 def fig07_reconciliation_map(attr):
     v = attr.dropna(subset=["abs_log_gap"]).groupby("iso3")["abs_log_gap"].mean()
     _choropleth(v, "fig07_reconciliation_residual_map",
@@ -178,7 +168,6 @@ def fig07_reconciliation_map(attr):
                 cmap="Purples", title="Cross-source residual |log(IRENA/UN)|")
 
 
-"""Figure 8: nameplate capacity versus energy index scatter (log-log, regional colour)."""
 def fig08_nameplate_vs_energy_index(ne):
     d = ne.dropna(subset=["nameplate_wc", "energy_index_wc"])
     d = d[(d["nameplate_wc"] > 0) & (d["energy_index_wc"] > 0)].copy()
@@ -201,7 +190,6 @@ def fig08_nameplate_vs_energy_index(ne):
          "Source: IRENA 2024; PV-GIS TMY (EU JRC).")
 
 
-"""Figure 9: missing-data penumbra - missing years versus log GDP with marginal histograms."""
 def fig09_penumbra(pen):
     d = pen.dropna(subset=["log_gdp"]).copy()
     fig, ax = plt.subplots(figsize=(5.8, 4.2))
@@ -226,7 +214,6 @@ def fig09_penumbra(pen):
          "but this alone cannot prove the mechanism. Source: IRENA Off-grid Renewable Energy Statistics 2024; World Bank.")
 
 
-"""Figure 10: world map of new-installation volatility (coefficient of variation)."""
 def fig10_volatility_map(vol):
     v = vol.dropna(subset=["cv_log"]).set_index("iso3")["cv_log"]
     _choropleth(v, "fig10_volatility_map",
@@ -235,7 +222,6 @@ def fig10_volatility_map(vol):
                 cmap="Oranges", title="Data volatility (log CV)")
 
 
-"""Figure 11: within-country inequality of renewable capacity per capita."""
 def fig11_inequality(ineq):
     d = ineq.dropna(subset=["total_renewable_capacity_w_per_capita"]).copy()
     fig, ax = plt.subplots(figsize=(5.8, 4.4))
@@ -255,7 +241,6 @@ def fig11_inequality(ineq):
          "World Bank Gini; electrification rate.")
 
 
-"""Figure 12: per-capita capacity ranking with bootstrap confidence intervals (top 25)."""
 def fig12_ranking_ci(rank):
     d = rank.head(25).iloc[::-1]
     fig, ax = plt.subplots(figsize=(6.2, 5.6))
@@ -274,7 +259,6 @@ def fig12_ranking_ci(rank):
          "the shared-shock pairwise difference intervals in sdg7_pairwise_covariance.csv; marginal-interval overlap must not be used to infer it.")
 
 
-"""Figure 13: capacity timelines for six countries with detected ruptures marked."""
 def fig13_rupture_timeline(master, rupture):
     sel = ["KEN", "IND", "TUN", "SLV", "SYR", "NRU"]
     fig, axes = plt.subplots(len(sel), 1, figsize=(6.2, 7.2), sharex=True)
@@ -300,7 +284,6 @@ def fig13_rupture_timeline(master, rupture):
          "Source: IRENA Off-grid Renewable Energy Statistics 2024 dedicated extract.")
 
 
-"""Figure 14: marginal association slopes of finance and access with capacity, by region."""
 def fig14_marginal(mc):
     d = mc.dropna(subset=["association_slope"])
     fig, ax = plt.subplots(figsize=(5.8, 3.2))
@@ -315,7 +298,6 @@ def fig14_marginal(mc):
          "Cross-sectional OLS cannot be interpreted as a causal marginal contribution. Source: IRENA 2024 + World Bank.")
 
 
-"""Figure 15: the conceptual ladder from nameplate to available energy (world totals)."""
 def fig15_ladder(L):
     g = L[["L1_nameplate_mw", "L2_energy_index_mw",
            "L3_generation_gwh", "L4_available_gwh"]].sum()
@@ -347,7 +329,6 @@ def fig15_ladder(L):
          "right=generation to available electricity. L2 is not reliable capacity. Source: IRENA 2024.")
 
 
-"""Figure 16: Benford first-digit diagnostic of capacity values (descriptive only)."""
 def fig16_benford(panel):
     off = panel[panel["capacity_mw"].fillna(0) > 0]
     v = off["capacity_mw"].dropna()
@@ -366,7 +347,6 @@ def fig16_benford(panel):
          "mixed magnitudes; forensic conclusions need cautious reading). Source: IRENA Off-grid Renewable Energy Statistics 2024 dedicated extract.")
 
 
-"""Figure 17: cross-source correlation matrix of the total-renewable indicator."""
 def fig17_source_corr(sources):
     d = pd.read_csv(TAB / "source_independence.csv")
     m = d[d["matrix"].str.startswith("2024")].drop(columns=["matrix"]).set_index("source")
@@ -385,7 +365,6 @@ def fig17_source_corr(sources):
          "the published column correlates lower without changing the provenance judgement. 'Independent corroboration' is pseudo-independence. Source: this study.")
 
 
-"""Figure 18: revision magnitude versus GDP and SPI (revision meta-science)."""
 def fig18_revision_meta(rev_country):
     d = rev_country.dropna(subset=["rel_abs_mean"])
     fig, ax = plt.subplots(figsize=(5.8, 4))
@@ -402,7 +381,6 @@ def fig18_revision_meta(rev_country):
 
 
 # ---------------------------------------------------------------- main
-"""Run the A visualisation suite (fig01-fig18) and write CAPTIONS.md."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 11_visualize — full visualisation suite (18 figures)")

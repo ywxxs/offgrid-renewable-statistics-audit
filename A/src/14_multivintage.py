@@ -76,7 +76,6 @@ def _rate_pair(old: pd.DataFrame, new: pd.DataFrame, cols: list[str],
               "value_old", "value_new", "revision_rate"]]
 
 
-"""Load the Ember/BP 2022-archive electricity-mix channel."""
 def channel_ember_archive() -> pd.DataFrame:
     a = pd.read_csv(EXT / "Electricity mix from BP & EMBER (2022) - archive"
                     / "Electricity mix from BP & EMBER (2022) - archive.csv")
@@ -116,7 +115,6 @@ def channel_ember_current() -> pd.DataFrame:
               "value_old", "value_new", "revision_rate"]]
 
 
-"""Load the BP 2020 energy-mix channel."""
 def channel_bp() -> pd.DataFrame:
     a = pd.read_csv(EXT / "Energy mix from BP (2020)" / "Energy mix from BP (2020).csv")
     b = pd.read_csv(EXT / "Energy mix from BP (2021)" / "Energy mix from BP (2021).csv")
@@ -125,7 +123,6 @@ def channel_bp() -> pd.DataFrame:
     return _rate_pair(a, b, cols, "BP 2020→2021", tech_map=tm)
 
 
-"""Load the IRENA revision-rate channel."""
 def channel_irena() -> pd.DataFrame:
     cells = R.compute_revision_rates()
     rev = cells[cells["revision_class"] == "revised"].copy()
@@ -153,7 +150,6 @@ def hoesly_smith_benchmark() -> pd.DataFrame:
     ])
 
 
-"""Summarise the multi-vintage channels into one comparison table."""
 def summarize(channels: dict[str, pd.DataFrame]) -> pd.DataFrame:
     rows = []
     for name, df in channels.items():
@@ -177,7 +173,6 @@ def summarize(channels: dict[str, pd.DataFrame]) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-"""Render the multi-vintage comparison figure."""
 def make_figure(summary: pd.DataFrame, channels: dict) -> None:
     import matplotlib as mpl
     import matplotlib.pyplot as plt
@@ -208,7 +203,6 @@ def make_figure(summary: pd.DataFrame, channels: dict) -> None:
     print("    saved fig21_multivintage_revision")
 
 
-"""Run the multi-vintage stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 | 14_multivintage - multi-source revision meta-science (four channels)")

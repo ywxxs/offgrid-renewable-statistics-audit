@@ -33,7 +33,6 @@ def build_corrected_beneficiaries() -> pd.DataFrame:
     return load_authoritative_beneficiaries()
 
 
-"""Run the scope-rebase stage (audit baselines versus authoritative panel)."""
 def main() -> None:
     cap = load_authoritative_capacity()
     ben = load_authoritative_beneficiaries()

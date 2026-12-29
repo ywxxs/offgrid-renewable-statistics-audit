@@ -170,7 +170,6 @@ def setup_style() -> None:
     mpl.rcParams["axes.prop_cycle"] = mpl.cycler(color=PALETTE)
 
 
-"""Create the C output directories."""
 def ensure_dirs() -> None:
     for d in (DATA_PROC, DATA_META, FIG, TAB, DOCS):
         d.mkdir(parents=True, exist_ok=True)
@@ -223,11 +222,9 @@ def save_table(frame, name: str, notes: str = "") -> pathlib.Path:
     return path
 
 
-"""Print a C-prefixed log line."""
 def log(*args: Any) -> None:
     print("[C]", *args)
 
 
-"""Inclusive year range."""
 def iter_years(start: int, end: int) -> Iterable[int]:
     return range(start, end + 1)

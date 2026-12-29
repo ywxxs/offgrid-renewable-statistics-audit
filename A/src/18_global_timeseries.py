@@ -105,7 +105,6 @@ def scenarios(ts: pd.DataFrame):
     return out, cagr, float((hi - lo) / (2 * 1.96 * proj)), proj
 
 
-"""Render the global time-series figure (history, growth scenarios, cumulative additions)."""
 def make_figure(ts: pd.DataFrame, scen, cagr, cum, proj) -> None:
     import matplotlib as mpl
     import matplotlib.pyplot as plt
@@ -147,7 +146,6 @@ def make_figure(ts: pd.DataFrame, scen, cagr, cum, proj) -> None:
     print("    saved fig26_global_timeseries")
 
 
-"""Run the global time-series stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 | 18_global_timeseries - global CI time series vs the 2030 target")

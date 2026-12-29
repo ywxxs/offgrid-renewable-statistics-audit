@@ -65,7 +65,6 @@ LEAF_FAMILIES = {
 }
 
 
-"""Load the raw IRENA 2024 extract from the Excel data sheet."""
 def load_offgrid_extract() -> pd.DataFrame:
     path = DATA_RAW / "irena_offgrid_extract_2024.xlsx"
     df = pd.read_excel(path, sheet_name="data")
@@ -194,7 +193,6 @@ def _archive_precontract(path, legacy_path) -> bool:
     return True
 
 
-"""Load the OWID population table."""
 def load_population() -> pd.DataFrame:
     p = pd.read_csv(DATA_RAW / "owid_population.csv")
     p = p.rename(columns={"Entity": "country_owid", "Code": "iso3",
@@ -203,7 +201,6 @@ def load_population() -> pd.DataFrame:
     return p[["iso3", "year", "population"]]
 
 
-"""Load one World Bank API JSON dump as a long table."""
 def load_wb(name: str, value_col: str) -> pd.DataFrame:
     rows = json.loads((DATA_RAW / name).read_text(encoding="utf-8"))
     df = pd.DataFrame(rows).dropna(subset=["value"])
@@ -211,7 +208,6 @@ def load_wb(name: str, value_col: str) -> pd.DataFrame:
     return df[["iso3", "year", value_col]]
 
 
-"""Join population, World Bank series and the upstream panel into the master country-year table."""
 def build_master(pop: pd.DataFrame) -> pd.DataFrame:
     frames = [pop]
     for name, col in [("wb_gdp_per_capita.json", "gdp_per_capita"),
@@ -264,7 +260,6 @@ def build_total_renewable_panel() -> pd.DataFrame:
     return total
 
 
-"""Run the C cleaning stage (contract panels, audit baselines, sidecars)."""
 def main() -> int:
     ensure_dirs()
     raw = load_offgrid_extract()

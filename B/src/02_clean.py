@@ -69,7 +69,6 @@ GENERATION_COLUMNS = [
 log: dict[str, list[str]] = {}
 
 
-"""Append a message to the run log under a stage name."""
 def _note(stage: str, message: str) -> None:
     log.setdefault(stage, []).append(message)
     print(f"[02:{stage}] {message}")
@@ -145,7 +144,6 @@ def clean_generation() -> pd.DataFrame:
     return long
 
 
-"""Melt a wide generation table to long form, keeping the technology columns present."""
 def _melt_keep(df: pd.DataFrame, label: str) -> pd.DataFrame:
     value_vars = [c for c in GENERATION_COLUMNS if c in df.columns]
     out = df.melt(
@@ -169,7 +167,6 @@ def _audit_codes(df: pd.DataFrame, stage: str) -> pd.DataFrame:
     return df[mapped].copy()
 
 
-"""Attach the region and subregion columns from the country reference."""
 def _attach_region(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     df["region"] = df["iso3"].map(ISO3_TO_REGION)
@@ -179,7 +176,6 @@ def _attach_region(df: pd.DataFrame) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 # capacity
 # ---------------------------------------------------------------------------
-"""Clean one OWID capacity-chart CSV into the canonical long format."""
 def _clean_capacity_chart(filename: str, technology: str,
                           unit: str) -> pd.DataFrame:
     raw = RAW_DIR / filename
@@ -206,7 +202,6 @@ def _clean_capacity_chart(filename: str, technology: str,
     return out
 
 
-"""Clean all capacity-chart sources into capacity_long.parquet."""
 def clean_capacity() -> pd.DataFrame:
     frames = [
         _clean_capacity_chart(
@@ -308,7 +303,6 @@ def _dedup(df: pd.DataFrame, keys: list[str], value: str,
     return df.drop_duplicates(subset=keys, keep="first").reset_index(drop=True)
 
 
-"""Write a processed table with optional sort."""
 def _write(df: pd.DataFrame, name: str, sort_by: list[str] | None = None) -> None:
     if sort_by:
         df = df.sort_values(sort_by).reset_index(drop=True)
@@ -318,7 +312,6 @@ def _write(df: pd.DataFrame, name: str, sort_by: list[str] | None = None) -> Non
 
 
 # ---------------------------------------------------------------------------
-"""Run the B cleaning stage."""
 def main() -> None:
     log.clear()
     gen = clean_generation()

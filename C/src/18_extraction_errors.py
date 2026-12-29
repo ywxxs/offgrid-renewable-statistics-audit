@@ -29,12 +29,10 @@ from common import DATA_RAW, TAB, ensure_dirs, log, save_table
 VINTAGES = [2021, 2022, 2023, 2024]
 
 
-"""Normalise a technology label."""
 def _norm_tech(s) -> str:
     return re.sub(r"\s+", " ", str(s).strip().lower())
 
 
-"""Load the gold-standard extract."""
 def _gold() -> pd.DataFrame:
     raw = pd.read_excel(DATA_RAW / "irena_offgrid_extract_2024.xlsx",
                         sheet_name="data")
@@ -44,7 +42,6 @@ def _gold() -> pd.DataFrame:
     return raw
 
 
-"""Catalogue the extraction errors against gold."""
 def catalogue() -> pd.DataFrame:
     gold = _gold()
     rows = []
@@ -113,7 +110,6 @@ def catalogue() -> pd.DataFrame:
     return df
 
 
-"""Run the extraction-error stage."""
 def main() -> int:
     ensure_dirs()
     df = catalogue()

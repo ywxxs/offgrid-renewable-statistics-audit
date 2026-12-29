@@ -47,7 +47,6 @@ RNG = np.random.default_rng(7)
 POP_FALLBACK_SIGMA = 0.005
 
 
-"""Return the B-side path if it exists, else raise with a clear message."""
 def _b(path: Path) -> Path | None:
     if path.exists():
         return path
@@ -56,7 +55,6 @@ def _b(path: Path) -> Path | None:
 
 
 # ---------------------------------------------------------------- 1. population σ
-"""Load B's population cross-source sigma table (same-progeny fusion, no sqrt-2 division)."""
 def population_sigma() -> pd.DataFrame:
     p = _b(CC.B_TABLES / "population_cross_source_sigma.csv")
     if p is None:
@@ -138,7 +136,6 @@ TECH_MAP = {  # Ember (OWID) technology → A's IRENA technology
 }
 
 
-"""Reconcile IRENA off-grid capacity against B's Ember-based generation series."""
 def ember_reconciliation() -> pd.DataFrame:
     p = _b(CC.B_PROCESSED / "generation_long.parquet")
     if p is None:
@@ -166,7 +163,6 @@ def ember_reconciliation() -> pd.DataFrame:
     res = pd.concat(rows, ignore_index=True)
     res = res.merge(ref, on="iso3", how="left")
 
-    """Attribute one reconciliation row to a category by its relative difference."""
     def attrib(r):
         d = r["rel_diff"]
         if abs(d) <= 0.05:
@@ -192,7 +188,6 @@ def ember_reconciliation() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- 4. CF cross-validation
-"""Cross-validate implied capacity factors from B against the off-grid panel."""
 def cf_cross_validation() -> pd.DataFrame:
     p = _b(CC.B_TABLES / "implied_capacity_factors.csv")
     if p is None:
@@ -216,7 +211,6 @@ def cf_cross_validation() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- figures
-"""Render the B-integration figures (population sigma, Ember reconciliation)."""
 def make_figures(sig: pd.DataFrame, ember: pd.DataFrame) -> None:
     import matplotlib as mpl
     import matplotlib.pyplot as plt
@@ -262,7 +256,6 @@ def make_figures(sig: pd.DataFrame, ember: pd.DataFrame) -> None:
 
 
 # ---------------------------------------------------------------- main
-"""Run the B-integration stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 13_b_integration — reusing RePipeline products")

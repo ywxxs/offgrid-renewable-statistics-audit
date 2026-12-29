@@ -45,7 +45,6 @@ BEN_TECH_MAP = {
 }
 
 
-"""Map a raw technology label to the beneficiary taxonomy."""
 def norm_tech(s: str) -> str:
     for k, v in BEN_TECH_MAP.items():
         if s.strip() == k:
@@ -66,7 +65,6 @@ def norm_tech(s: str) -> str:
     return "other"
 
 
-"""Load the beneficiaries and capacity panels."""
 def load_panels():
     ben = load_authoritative_beneficiaries()
     cap = load_authoritative_capacity()
@@ -74,7 +72,6 @@ def load_panels():
     return ben, cap
 
 
-"""Run the beneficiaries-frontier stage."""
 def main() -> None:
     ben, cap = load_panels()
 

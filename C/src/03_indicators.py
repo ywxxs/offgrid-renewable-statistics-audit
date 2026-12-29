@@ -29,7 +29,6 @@ N_MC = 5000
 FORECAST_MIN_YEAR = 2000
 
 
-"""Load the capacity, beneficiaries and derived indicator tables."""
 def load_panels():
     cap = load_authoritative_capacity()
     ben = load_authoritative_beneficiaries()
@@ -271,7 +270,6 @@ def imputation_holdout_evaluation(cap: pd.DataFrame,
     return pd.DataFrame(rows)
 
 
-"""Per-country volatility index of capacity additions."""
 def volatility_index(cap: pd.DataFrame) -> pd.DataFrame:
     tot = country_year_capacity(cap).sort_values(["iso3", "year"])
     tot["yoy"] = tot.groupby("iso3")["capacity_mw"].pct_change()
@@ -312,7 +310,6 @@ def sdg_access_association_by_region(master: pd.DataFrame,
     return pd.DataFrame(rows)
 
 
-"""Run the indicators stage."""
 def main() -> int:
     ensure_dirs()
     cap, ben, master, total = load_panels()

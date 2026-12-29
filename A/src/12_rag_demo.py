@@ -71,7 +71,6 @@ NAME_ALIASES = {
 class DataWarehouse:
     """An in-memory index of the clean sets and result tables (a real RAG's 'vectorised corpus' is replaced here by structured tables)."""
 
-    """Load the master table into memory."""
     def __init__(self):
         self.master = pd.read_parquet(P / "offgrid_master.parquet")
         self.dqi = pd.read_csv(T / "dqi_scores.csv")
@@ -84,7 +83,6 @@ class DataWarehouse:
         self.name2iso = {n.lower(): i for i, n in zip(self.ref["iso3"], self.ref["irena_name"])}
         self.iso2name = dict(zip(self.ref["iso3"], self.ref["irena_name"]))
 
-    """Resolve a free-text country mention to an ISO3 code via regex."""
     def resolve_country(self, text: str) -> str | None:
         m = re.search(r"\b([A-Z]{3})\b", text)
         if m and m.group(1) in self.iso2name:
@@ -98,7 +96,6 @@ class DataWarehouse:
         return None
 
 
-"""Answer a capacity lookup for one country-year from the warehouse."""
 def answer_capacity(dw: DataWarehouse, iso: str, year: int) -> str:
     r = dw.master[(dw.master["iso3"] == iso) & (dw.master["year"] == year)]
     if not len(r):
@@ -116,7 +113,6 @@ def answer_capacity(dw: DataWarehouse, iso: str, year: int) -> str:
     return "; ".join(out) + ". Source: IRENA 2024 + this study's DQI/revision history."
 
 
-"""Route a natural-language question to the retrieval answer (demo)."""
 def answer(dw: DataWarehouse, q: str) -> str:
     q0 = q
     year = None
@@ -168,7 +164,6 @@ def answer(dw: DataWarehouse, q: str) -> str:
             "nameplate vs energy-index ranking / highest off-grid share / off-grid renewable capacity ranking.")
 
 
-"""Run the retrieval demo loop."""
 def main() -> int:
     dw = DataWarehouse()
     questions = [

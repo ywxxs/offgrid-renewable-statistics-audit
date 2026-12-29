@@ -28,7 +28,6 @@ API = "https://power.larc.nasa.gov/api/temporal/climatology/point"
 PARAM = "ALLSKY_SFC_SW_DWN"
 
 
-"""Rebuild the country-level GHI table from the country geometry (area-weighted)."""
 def build() -> None:
     if not GEOJSON.exists():
         raise SystemExit(f"missing {GEOJSON}")

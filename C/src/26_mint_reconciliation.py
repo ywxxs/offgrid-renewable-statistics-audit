@@ -65,7 +65,6 @@ def damped_trend_forecast(hist: pd.Series, horizons: list[int],
     return pd.Series(out)
 
 
-"""Build the reconciliation nodes from the forecast and panels."""
 def build_nodes():
     fc = pd.read_csv(TAB / "forecast_to_2030.csv")
     corr = load_authoritative_capacity()
@@ -89,7 +88,6 @@ def backtest_variances(corr: pd.DataFrame, fc: pd.DataFrame,
     test = test or list(range(2019, 2024))
     var = {}
 
-    """Variance of a damped-trend residual."""
     def var_of(hist: pd.Series) -> float:
         f = damped_trend_forecast(hist[hist.index <= train_end], test)
         actual = hist.reindex(test)
@@ -158,7 +156,6 @@ def mint_reconcile(nodes: dict, variances: dict, horizons=None):
     return reconciled, pd.DataFrame(out_rows), all_keys
 
 
-"""Run the MINT reconciliation stage."""
 def main() -> None:
     nodes, fc, corr = build_nodes()
     variances = backtest_variances(corr, fc)
@@ -166,7 +163,6 @@ def main() -> None:
     long_df.to_csv(TAB / "mint_base_vs_reconciled.csv", index=False)
 
     # incoherence before vs after
-    """Sum country nodes for a year."""
     def sums(d, y):
         c = sum(d[k][y] for k in d if k[0] == "country")
         r = {reg: sum(d[k][y] for k in d if k[0] == "region" and k[1] == reg)

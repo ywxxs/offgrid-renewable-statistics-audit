@@ -1,4 +1,4 @@
-"""IRENA Tableau Public dashboard extractor.
+﻿"""IRENA Tableau Public dashboard extractor.
 
 IRENA publishes its statistics through embedded Tableau Public dashboards that
 are not directly downloadable. This module implements the vizql session

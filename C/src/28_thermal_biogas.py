@@ -36,7 +36,6 @@ TAB.mkdir(exist_ok=True)
 FIG.mkdir(exist_ok=True)
 
 
-"""Run the thermal and biogas scope stage."""
 def main() -> None:
     raw = pd.read_excel(RAW, sheet_name="data")
     raw = raw.rename(columns={"Country": "country", "ISO Code": "iso3",

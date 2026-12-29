@@ -27,7 +27,6 @@ A_REGION_COMMON_LOG_SIGMA = 0.02
 A_VINTAGE_COMMON_LOG_SIGMA = 0.01
 
 
-"""Map a technology to its family."""
 def _family(tech: str) -> str:
     name = str(tech).lower()
     if "hydro" in name:
@@ -47,7 +46,6 @@ def _family(tech: str) -> str:
     return "other"
 
 
-"""Robust sigma (1.4826 times the median absolute deviation)."""
 def _robust_sigma(values: np.ndarray) -> dict:
     values = np.asarray(values, dtype=float)
     values = values[np.isfinite(values)]
@@ -78,7 +76,6 @@ def _robust_sigma(values: np.ndarray) -> dict:
     }
 
 
-"""Adjacent-vintage dispersion per country-technology."""
 def adjacent_vintage_dispersion(dataset: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for prev_col, next_col in ADJACENT_PAIRS:
@@ -106,7 +103,6 @@ def adjacent_vintage_dispersion(dataset: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-"""Run the vintage-sigma stage."""
 def main() -> int:
     ensure_dirs()
     path = TAB / "revision_dataset_vintages.csv"

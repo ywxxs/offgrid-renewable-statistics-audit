@@ -89,7 +89,6 @@ def fetch_worldbank(indicator_code: str, out_name: str) -> bool:
         return False
 
 
-"""Run the C download stage (VIIRS composites, World Bank and NASA POWER caches)."""
 def main() -> int:
     ensure_dirs()
     ledger_path = DATA_RAW / "_SOURCES.json"

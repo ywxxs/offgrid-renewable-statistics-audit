@@ -28,7 +28,6 @@ warnings.filterwarnings("ignore")
 VINTAGES = [2021, 2022, 2023, 2024]
 
 
-"""Load the revision dataset across vintages."""
 def load_revisions() -> pd.DataFrame:
     rev = pd.read_csv("tables/revision_dataset_vintages.csv")
     return rev
@@ -123,7 +122,6 @@ def chow_rupture(rates: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-"""Run the C revision meta-science stage."""
 def main() -> int:
     ensure_dirs()
     rev = load_revisions()

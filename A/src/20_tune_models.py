@@ -35,7 +35,6 @@ SEED = 2026
 T = CC.TABLES
 
 
-"""Tune the revision-forecasting hyperparameters."""
 def main() -> int:
     feat = pd.read_csv(T / "revision_forecast_features.csv")
     feat_cols = ["n_years_2021", "vol_2021", "first_year", "mean_log_cap",
@@ -46,7 +45,6 @@ def main() -> int:
     Xf = np.hstack([X, regions])
     skf = StratifiedKFold(5, shuffle=True, random_state=SEED)
 
-    """Cross-validated AUC of a model on the feature matrix."""
     def cv_auc(m, Xm):
         yprob = np.zeros(len(y))
         for tr, te in skf.split(Xm, y):

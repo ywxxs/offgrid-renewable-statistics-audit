@@ -25,7 +25,6 @@ def viirs_zonal_stats(raster_path, countries_gdf, out_csv):
     return countries_gdf
 
 
-"""Build the claimed-beneficiaries versus survey-access comparison."""
 def build_claimed_vs_survey() -> pd.DataFrame:
     ben = load_authoritative_beneficiaries()
     master = load_country_year_master()
@@ -74,7 +73,6 @@ def build_claimed_vs_survey() -> pd.DataFrame:
     return out
 
 
-"""Run the nightlights descriptive stage."""
 def main() -> int:
     ensure_dirs()
     df = build_claimed_vs_survey()

@@ -72,7 +72,6 @@ def estimate_tech_cf() -> pd.DataFrame:
     return g
 
 
-"""Build the conceptual ladder table (nameplate, energy index, generation, available energy)."""
 def build_ladder(tcf: pd.DataFrame) -> pd.DataFrame:
     df = pd.read_parquet(PROCESSED / CC.GENERIC_IRENA_FILENAME)
     ref = pd.read_parquet(PROCESSED / "country_reference.parquet")[["iso3", "irena_name", "region"]]
@@ -213,7 +212,6 @@ def capacity_access_association(L: pd.DataFrame) -> pd.DataFrame:
     return res
 
 
-"""Run the SDG 7.b.1 ladder stage."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 08_sdg7_ladder — SDG 7.b.1 accounting and the conceptual ladder")

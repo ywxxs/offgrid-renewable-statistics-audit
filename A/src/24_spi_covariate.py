@@ -48,7 +48,6 @@ SPI_URL = ("https://api.worldbank.org/v2/country/all/indicator/SPI.INDEX"
 SPI_RAW = cm.RAW / "wb_spi.csv"
 
 
-"""Return the SHA-256 hex digest of a file."""
 def sha256_of(path: Path) -> str:
     h = hashlib.sha256()
     with open(path, "rb") as fh:
@@ -57,7 +56,6 @@ def sha256_of(path: Path) -> str:
     return h.hexdigest()
 
 
-"""Download (or reuse) the World Bank Statistical Performance Indicators."""
 def download_spi(force: bool = False) -> pd.DataFrame:
     if SPI_RAW.exists() and not force:
         return pd.read_csv(SPI_RAW)
@@ -84,7 +82,6 @@ def download_spi(force: bool = False) -> pd.DataFrame:
     raise RuntimeError(f"SPI download failed: {last_exc}")
 
 
-"""Run the SPI-covariate stage (revision magnitude versus statistical capacity)."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 24_spi_covariate — statistical performance (SPI) and revision magnitude")

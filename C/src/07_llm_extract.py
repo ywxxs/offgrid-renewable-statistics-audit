@@ -61,7 +61,6 @@ REGION_TOKENS = {"africa", "asia", "europe", "oceania", "world",
                  "south america", "north america", "central america"}
 
 
-"""ASCII-normalise a name for matching."""
 def _norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore")
     return s.decode().lower().strip()
@@ -79,7 +78,6 @@ def build_country_lookup() -> Dict[str, str]:
     return lut
 
 
-"""Resolve a country name to ISO3, recording unresolved names."""
 def name_to_iso(name: str, lut: Dict[str, str],
                 state: Optional[dict] = None) -> Optional[str]:
     n = _norm(name)
@@ -102,11 +100,9 @@ class LLMVerificationLayer:
     workload can be quantified (the human-in-the-loop metric of v2 4.4).
     """
 
-    """Initialise the resolver with an unresolved list."""
     def __init__(self):
         self.delegated: List[str] = []
 
-    """Resolve one name, delegating failures to the unresolved list."""
     def resolve(self, name: str, lut: Dict[str, str]) -> Optional[str]:
         iso = name_to_iso(name, lut, {"unresolved": self.delegated})
         if iso is None:
@@ -117,12 +113,10 @@ class LLMVerificationLayer:
 NUM_RE = re.compile(r"^-?\d[\d ,.]*$")
 
 
-"""True when a token is numeric."""
 def _is_num(tok: str) -> bool:
     return bool(NUM_RE.match(tok.replace(" ", "")))
 
 
-"""Parse a numeric token (spaces and thousands separators removed)."""
 def _to_float(tok: str) -> float:
     cleaned = tok.replace(" ", "").replace(",", "")
     return float(cleaned)
@@ -211,7 +205,6 @@ def extract_pdf_tables(pdf_path: pathlib.Path, pub_year: int,
 
 # ---------------------------------------------------------------------------
 
-"""Normalise a technology label."""
 def _norm_tech(s) -> str:
     return re.sub(r"\s+", " ", str(s).strip().lower())
 
@@ -284,7 +277,6 @@ def build_revision_dataset(vintages: Dict[int, pd.DataFrame]) -> pd.DataFrame:
 
 # ---------------------------------------------------------------------------
 
-"""Run the LLM-assisted extraction stage."""
 def main() -> int:
     ensure_dirs()
     lut = build_country_lookup()
@@ -331,7 +323,6 @@ def main() -> int:
     return 0
 
 
-"""Load the gold-standard extract for accuracy scoring."""
 def _gold() -> pd.DataFrame:
     raw = pd.read_excel(DATA_RAW / "irena_offgrid_extract_2024.xlsx",
                         sheet_name="data")

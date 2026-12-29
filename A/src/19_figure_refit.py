@@ -43,7 +43,6 @@ mpl.rcParams.update({
 })
 
 
-"""Save a refit figure as PNG and register its caption."""
 def save(fig, name, caption):
     fig.savefig(F / f"{name}.png", bbox_inches="tight", facecolor="white")
     fig.savefig(F / f"{name}.svg", bbox_inches="tight", facecolor="white")
@@ -51,7 +50,6 @@ def save(fig, name, caption):
     print(f"    refit {name}: {caption[:40]}...")
 
 
-"""Render a world choropleth for one refit series."""
 def _choropleth(values: pd.Series, name, caption, cmap, title, vmax=None):
     import geopandas as gpd
     import map_china
@@ -70,7 +68,6 @@ def _choropleth(values: pd.Series, name, caption, cmap, title, vmax=None):
     save(fig, name, caption)
 
 
-"""Redraw figure 02 (off-grid stacked) with the refit style."""
 def refit_02():
     master = pd.read_parquet(CC.PROCESSED / "offgrid_master.parquet")
     acc = pd.read_parquet(CC.PROCESSED / "owid_access.parquet")
@@ -94,7 +91,6 @@ def refit_02():
          "Source: IRENA Off-grid Renewable Energy Statistics 2024; World Bank/WHO electrification rate (OWID-hosted).")
 
 
-"""Redraw figure 07 (reconciliation map)."""
 def refit_07():
     attr = pd.read_csv(T / "reconciliation_attribution.csv")
     v = attr.dropna(subset=["abs_log_gap"]).groupby("iso3")["abs_log_gap"].mean()
@@ -104,7 +100,6 @@ def refit_07():
                 "Purples", "Cross-source residual |log(IRENA/UN)|", vmax=float(v.quantile(0.95)))
 
 
-"""Redraw figure 08 (nameplate versus energy index)."""
 def refit_08():
     ne = pd.read_csv(T / "nameplate_vs_energy_index.csv").dropna(
         subset=["nameplate_wc", "energy_index_wc"])
@@ -139,7 +134,6 @@ def refit_08():
          "colour = region. Source: IRENA 2024; PV-GIS TMY (EU JRC).")
 
 
-"""Redraw figure 09 (penumbra)."""
 def refit_09():
     pen = pd.read_csv(T / "penumbra_missing_by_country.csv").dropna(subset=["log_gdp"])
     fig, ax = plt.subplots(figsize=(6.6, 4.6))
@@ -173,7 +167,6 @@ def refit_09():
          "but this alone cannot prove the mechanism. Source: IRENA Off-grid Renewable Energy Statistics 2024; World Bank.")
 
 
-"""Redraw figure 11 (inequality)."""
 def refit_11():
     ineq = pd.read_csv(T / "inequality_index.csv").dropna(subset=["total_renewable_capacity_w_per_capita"])
     fig, ax = plt.subplots(figsize=(6.6, 5.0))
@@ -195,7 +188,6 @@ def refit_11():
          "(off-grid) + generic IRENA 2024 (total renewable); World Bank Gini; electrification rate.")
 
 
-"""Redraw figure 12 (ranking confidence intervals)."""
 def refit_12():
     rank = pd.read_csv(T / "sdg7_ranking_with_ci.csv")
     d = rank.head(20).iloc[::-1]
@@ -220,7 +212,6 @@ def refit_12():
          "the shared-shock pairwise difference intervals in sdg7_pairwise_covariance.csv. Source: this study's layered Monte Carlo.")
 
 
-"""Redraw figure 19 (population sigma)."""
 def refit_19():
     sig = pd.read_csv(T / "population_sigma_empirical.csv")
     fig, axes = plt.subplots(1, 2, figsize=(8.6, 3.8),
@@ -291,7 +282,6 @@ def refit_22():
          "The statistical signatures of Ember vs IRENA can only corroborate independence, not prove provenance independence alone. Source: this study.")
 
 
-"""Redraw figure 23 (global aggregate confidence intervals)."""
 def refit_23():
     glob = pd.read_csv(T / "global_aggregate_ci.csv")
     scen = pd.read_csv(T / "global_2030_scenarios.csv")
@@ -360,7 +350,6 @@ def write_captions_tail() -> None:
 
 
 # ---------------------------------------------------------------- main
-"""Run the figure-refit stage: redraw the weak figures and extend CAPTIONS.md."""
 def main() -> int:
     print("=" * 78)
     print("OffGrid-SDG7 · 19_figure_refit — redrawing weak figures (diagnostics-driven)")
