@@ -25,7 +25,7 @@ Each manuscript is independently readable and cross-cites the other three.
 
 1. **The 2023 world total reconciles to the official PDF**: 11,143.2 MW, maximum class-by-class difference 0.072 MW.
 2. **Off-grid revision is heavier than on-grid** (p = 2.42×10⁻⁹⁸) and is explained neither by income (p = 0.15) nor by statistical capacity (p = 0.42).
-3. **"Off-grid capacity" has no stable denominator**: the official 2026 API gives 14,744.9 MW for 2023 (+32.3%); ~70% of the gap is classification scope expansion. On identical country × technology cells the three-vintage chain moves only 2.4%.
+3. **The scope gap between IRENA's products is real but undocumented**: the official 2026 API gives 14,744.9 MW for 2023 (+32.3%); ~70% of the gap is classification scope expansion. On identical country × technology cells the three-vintage chain moves only 2.4% — the difference is scope, and no published bridge table tells the user.
 4. **Revisions dominate forecast error**: the 2026 official values deviate from 2024-vintage forecasts by a median +49.6%; conformal coverage 42.8%.
 5. **One technology category dominates**: solid biofuels is 45.7% of the 2023 stock (94% in five countries); excluding it moves the 2030 forecast by −43%.
 6. **Same-source agreement is not independent validation**: provenance-aware fusion widens the median 95% CI from 14.6% to 25.4%; capacity-to-beneficiaries conversion carries ±40% definitional freedom.
