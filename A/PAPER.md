@@ -74,7 +74,7 @@ In 2023, 119 countries reported 155 million beneficiaries. Across 2,160 country�
 
 ### 4.7 Publication transparency: a negative result
 
-A page-by-page scan of the four official off-grid statistics PDFs (2021–2024; 237 pages; about 0.43 million characters of text layer) finds zero source annotations: the patterns "Source", "Notes", "Sources" and "References" have no hits. The planned extraction of country–data point–source triplets has no object at the publication level. The negative result is itself the finding, and it supports the recommendation that source annotations be published alongside totals.
+A page-by-page scan of the four official off-grid statistics PDFs (2021–2024; 237 pages; about 0.43 million characters of text layer) finds zero data-point-level source annotations: the patterns "Source", "Notes", "Sources" and "References" have no hits. The planned extraction of country–data point–source triplets has no object at the publication level. The negative result is itself the finding, and it supports the recommendation that source annotations be published alongside totals.
 
 ## 5 Discussion
 
